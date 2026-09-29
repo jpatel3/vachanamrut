@@ -1,0 +1,103 @@
+{
+  "vachno": 5,
+  "title": { "en": "Insistence on Meditation", "hi": "ध्यान के आग्रह का" },
+  "date": { "gu": "સંવત ૧૮૭૬, માગશર સુદિ ૮", "en": "Samvat 1876, Magshar Sud 8", "hi": "संवत १८७६, मार्गशीर्ष सुदी ८" },
+  "paragraphs": [
+    {
+      "speaker": { "gu": "વર્ણનકાર", "en": "Narrator", "hi": "कथावाचक" },
+      "type": "narrative",
+      "en": "In Samvat 1876, on the eighth day (Ashtami) of the bright half of Magshar, Shriji Maharaj was seated in Dada Khachar’s darbar in Shri Gadhada. He was dressed entirely in white, and before His radiant face an assembly of paramhansas and of haribhaktas from many lands sat gathered.",
+      "hi": "संवत १८७६ के मार्गशीर्ष सुदी ८ अष्टमी के दिन श्रीजी महाराज श्रीगढ़ड़ा में दादाखाचर के दरबार में विराजमान थे और उन्होंने सब श्वेत वस्त्र धारण किए थे और अपने मुखारविंद के सामने परमहंसों तथा देश-देश के हरिभक्तों की सभा भरकर बैठी थी।"
+    },
+    {
+      "speaker": { "gu": "શ્રીજીમહારાજ", "en": "Shriji Maharaj", "hi": "श्रीजी महाराज" },
+      "type": "answer",
+      "en": "Then Shriji Maharaj said, “One should meditate on Shri Krishna Bhagwan together with Radhika. And while meditating, even if the murti is not seen in the heart, one should still meditate; but one should not become fainthearted and abandon that meditation. Upon one who has such insistence, God’s great grace descends, and through his devotion God comes under his control.”",
+      "hi": "फिर श्रीजी महाराज बोले, “राधिका सहित श्रीकृष्ण भगवान का ध्यान करना चाहिए। और वह ध्यान करते समय यदि मूर्ति हृदय में न दिखाई दे तो भी ध्यान करना चाहिए; परंतु कायर होकर उस ध्यान को छोड़ नहीं देना चाहिए। ऐसे आग्रह वाले पर भगवान की बड़ी कृपा होती है और उसकी भक्ति से भगवान उसके वश हो जाते हैं।”"
+    }
+  ],
+  "summary": {
+    "gu": "શ્રીજીમહારાજ રાધિકાસહિત શ્રીકૃષ્ણ ભગવાનનું ધ્યાન કરવાનું કહે છે. ધ્યાનમાં મૂર્તિ હૃદયમાં ન દેખાય તો પણ કાયર થઈને ધ્યાન મૂકવું નહીં. આવા આગ્રહવાળા ઉપર ભગવાનની મોટી કૃપા થાય છે અને ભગવાન તેની ભક્તિથી વશ થાય છે.",
+    "en": "Shriji Maharaj instructs one to meditate on Shri Krishna Bhagwan together with Radhika. Even if the murti does not appear in the heart, one should not lose heart and abandon meditation. Upon such a steadfast person God showers great grace and becomes subject to his devotion.",
+    "hi": "श्रीजी महाराज राधिका सहित श्रीकृष्ण भगवान का ध्यान करने को कहते हैं। ध्यान में मूर्ति हृदय में न दिखे तो भी कायर होकर ध्यान नहीं छोड़ना चाहिए। ऐसे आग्रही पर भगवान की बड़ी कृपा होती है और वे उसकी भक्ति से वश हो जाते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "મૂર્તિ ન દેખાય તો પણ કાયર થયા વિના ધ્યાનનો આગ્રહ રાખવાથી ભગવાન કૃપા કરે છે અને ભક્તિથી વશ થાય છે.",
+    "en": "One who keeps up the insistence on meditation without losing heart, even when the murti is not seen, earns God’s grace and God is won over by his devotion.",
+    "hi": "मूर्ति न दिखे तो भी कायर हुए बिना ध्यान का आग्रह रखने से भगवान कृपा करते हैं और भक्ति से वश हो जाते हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "શ્રીજીમહારાજે રાધિકાસહિત શ્રીકૃષ્ણ ભગવાનનું ધ્યાન કરવાનું કહ્યું.",
+        "en": "Shriji Maharaj said to meditate on Shri Krishna Bhagwan together with Radhika.",
+        "hi": "श्रीजी महाराज ने राधिका सहित श्रीकृष्ण भगवान का ध्यान करने को कहा।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "તેમણે કહ્યું કે રાધિકાએ સહિત એવા શ્રીકૃષ્ણ ભગવાનનું ધ્યાન કરવું.",
+        "en": "He said, “One should meditate on Shri Krishna Bhagwan together with Radhika.”",
+        "hi": "उन्होंने कहा कि राधिका सहित श्रीकृष्ण भगवान का ध्यान करना चाहिए।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "ધ્યાનમાં મૂર્તિ હૃદયમાં ન દેખાય તો ધ્યાન મૂકી દેવું.",
+        "en": "If the murti is not seen in the heart during meditation, one should give up meditation.",
+        "hi": "ध्यान में मूर्ति हृदय में न दिखे तो ध्यान छोड़ देना चाहिए।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે મૂર્તિ ન દેખાય તો પણ ધ્યાન કરવું; કાયર થઈને ધ્યાનને મૂકી દેવું નહીં.",
+        "en": "Shriji Maharaj said that even if the murti is not seen one should still meditate; one should not become fainthearted and abandon it.",
+        "hi": "श्रीजी महाराज ने कहा कि मूर्ति न दिखे तो भी ध्यान करना चाहिए; कायर होकर ध्यान को छोड़ना नहीं चाहिए।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "ધ્યાનનો આગ્રહ રાખનાર ઉપર ભગવાન શું કરે છે?",
+        "en": "What does God do for one who keeps up insistence on meditation?",
+        "hi": "ध्यान का आग्रह रखने वाले पर भगवान क्या करते हैं?"
+      },
+      "options": {
+        "gu": ["તેની પરીક્ષા લે છે", "તેને તરત ધામમાં લઈ જાય છે", "તેના પર મોટી કૃપા કરે છે અને તેની ભક્તિથી વશ થાય છે", "તેને કાયર કહે છે"],
+        "en": ["Tests him", "Immediately takes him to His abode", "Showers great grace on him and is won over by his devotion", "Calls him fainthearted"],
+        "hi": ["उसकी परीक्षा लेते हैं", "उसे तुरंत धाम में ले जाते हैं", "उस पर बड़ी कृपा करते हैं और उसकी भक्ति से वश हो जाते हैं", "उसे कायर कहते हैं"]
+      },
+      "explanation": {
+        "gu": "આગ્રહવાળા ઉપર ભગવાનની મોટી કૃપા થાય છે અને એની ભક્તિએ કરીને ભગવાન એને વશ થઈ જાય છે.",
+        "en": "Upon one with such insistence God’s great grace descends, and through his devotion God comes under his control.",
+        "hi": "आग्रह वाले पर भगवान की बड़ी कृपा होती है और उसकी भक्ति से भगवान उसके वश हो जाते हैं।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "આ વચનામૃતમાં શ્રીજીમહારાજની આગળ કોની સભા બેઠી હતી?",
+        "en": "Whose assembly sat before Shriji Maharaj in this Vachanamrut?",
+        "hi": "इस वचनामृत में श्रीजी महाराज के सामने किसकी सभा बैठी थी?"
+      },
+      "options": {
+        "gu": ["ફક્ત બ્રહ્મચારીઓની", "પરમહંસ તથા દેશદેશના હરિભક્તોની", "ફક્ત રાજાઓની", "ફક્ત સ્ત્રીભક્તોની"],
+        "en": ["Only brahmacharis", "Paramhansas and haribhaktas from many lands", "Only kings", "Only women devotees"],
+        "hi": ["केवल ब्रह्मचारियों की", "परमहंसों तथा देश-देश के हरिभक्तों की", "केवल राजाओं की", "केवल स्त्री-भक्तों की"]
+      },
+      "explanation": {
+        "gu": "શરૂઆતમાં કહ્યું છે કે પરમહંસ તથા દેશદેશના હરિભક્તની સભા ભરાઈને બેઠી હતી.",
+        "en": "The opening states that an assembly of paramhansas and of haribhaktas from many lands sat gathered.",
+        "hi": "आरंभ में कहा गया है कि परमहंसों तथा देश-देश के हरिभक्तों की सभा भरकर बैठी थी।"
+      }
+    }
+  ]
+}

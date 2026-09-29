@@ -1,0 +1,118 @@
+{
+  "vachno": 131,
+  "title": { "en": "Where Is Pride Good and Where Is Humility Good?", "hi": "मानीपन और निर्मानीपन कहाँ अच्छा है?" },
+  "date": { "gu": "સંવત ૧૮૭૭, ફાગણ વદિ ૮", "en": "Samvat 1877, Fagan Vad 8", "hi": "संवत १८७७, फाल्गुन वदी ८" },
+  "paragraphs": [
+    {
+      "speaker": { "gu": "વર્ણનકાર", "en": "Narrator", "hi": "कथावाचक" },
+      "type": "narrative",
+      "en": "In Samvat 1877, on the eighth day (Ashtami) of the dark half of Fagan, Shriji Maharaj was seated on a cot on the platform in Jhinabhai’s darbar in the village of Shri Panchala. He wore a white khes and a red short coat of warm cloth, had tied a white feto around His head and was draped in a white chadar; and before His radiant face the assembly of paramhansas and of haribhaktas from many lands sat gathered.",
+      "hi": "संवत १८७७ के फाल्गुन वदी ८ अष्टमी के दिन श्रीजी महाराज श्रीपंचाळा गाँव में झीणाभाई के दरबार में चबूतरे पर पलंग पर विराजमान थे और श्वेत खेस पहना था तथा गरम कपड़े की लाल डगली पहनी थी और मस्तक पर श्वेत फेंटा बाँधा था तथा श्वेत चादर ओढ़ी थी, और अपने मुखारविंद के सामने परमहंसों तथा देश-देश के हरिभक्तों की सभा भरकर बैठी थी।"
+    },
+    {
+      "speaker": { "gu": "શ્રીજીમહારાજ", "en": "Shriji Maharaj", "hi": "श्रीजी महाराज" },
+      "type": "answer",
+      "en": "Then Swayamprakashanand Swami asked, “In which place is man (pride) good and in which place is it not good? And in which place is humility good and in which place is it not good?” Then Shriji Maharaj said, “Before one who is an enemy of Satsang and speaks ill of Parameshwar and of great sants, it is good to maintain pride, and when he speaks ill, to strike him with words like sharp arrows; but to be humble before an opponent of God is not good. And before God and God’s sants it is not good to maintain pride; rather, before them it is good to set pride aside and behave with humility as the servant of servants.”",
+      "hi": "फिर स्वयंप्रकाशानंद स्वामी ने प्रश्न पूछा, “किस स्थान पर मान अच्छा है और किस स्थान पर अच्छा नहीं है? और किस स्थान पर निर्मानीपन अच्छा है और किस स्थान पर अच्छा नहीं है?” फिर श्रीजी महाराज बोले, “जो सत्संग का द्रोही हो और परमेश्वर की तथा बड़े संतों की निंदा करता हो, उसके सामने तो मान रखना ही अच्छा है और जब वह निंदा करे तब उसे तीखे बाण जैसे वचन मारना, परंतु विमुख के सामने निर्मानी होना नहीं, यही उचित है। और भगवान तथा भगवान के संतों के सामने तो मान रखना अच्छा नहीं है, उनके सामने तो मान को छोड़कर दासानुदास होकर निर्मानीपन से बर्तना ही उचित है।”"
+    }
+  ],
+  "summary": {
+    "gu": "સ્વયંપ્રકાશાનંદ સ્વામીના પ્રશ્નના ઉત્તરમાં શ્રીજીમહારાજ કહે છે કે સત્સંગના દ્રોહી અને ભગવાન કે સંતનું ઘસાતું બોલનારની આગળ માન રાખવું સારું છે. ભગવાન અને તેમના સંતની આગળ માન મૂકીને દાસાનુદાસ થઈને નિર્માનીપણે વર્તવું જ રૂડું છે.",
+    "en": "In reply to Swayamprakashanand Swami’s question, Shriji Maharaj says that before an enemy of Satsang and one who speaks ill of God or sants, it is good to maintain pride. Before God and His sants it is good to set pride aside and behave with humility as the servant of servants.",
+    "hi": "स्वयंप्रकाशानंद स्वामी के प्रश्न के उत्तर में श्रीजी महाराज कहते हैं कि सत्संग के द्रोही और भगवान या संत की निंदा करने वाले के सामने मान रखना अच्छा है। भगवान और उनके संतों के सामने मान छोड़कर दासानुदास होकर निर्मानीपन से बर्तना ही उचित है।"
+  },
+  "keyTeaching": {
+    "gu": "સત્સંગના દ્રોહી વિમુખની આગળ માન રાખવું અને ભગવાન તથા તેમના સંતની આગળ માન મૂકીને દાસાનુદાસપણે નિર્માની થઈને વર્તવું.",
+    "en": "Maintain pride before an opponent who is an enemy of Satsang, and set pride aside before God and His sants, behaving humbly as the servant of servants.",
+    "hi": "सत्संग के द्रोही विमुख के सामने मान रखना और भगवान तथा उनके संतों के सामने मान छोड़कर दासानुदास भाव से निर्मानी होकर बर्तना।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે ભગવાનના સંતની આગળ માનને મૂકીને નિર્માનીપણે વર્તવું રૂડું છે.",
+        "en": "Shriji Maharaj said that before God’s sants it is good to set pride aside and behave with humility.",
+        "hi": "श्रीजी महाराज ने कहा कि भगवान के संतों के सामने मान छोड़कर निर्मानीपन से बर्तना उचित है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "વચનામૃતમાં કહ્યું છે કે ભગવાન ને ભગવાનના સંતની આગળ માનને મૂકીને દાસાનુદાસ થઈને નિર્માનીપણે વર્તવું તે જ રૂડું છે.",
+        "en": "The text says that before God and God’s sants it is good to set pride aside and behave with humility as the servant of servants.",
+        "hi": "वचनामृत में कहा है कि भगवान और भगवान के संतों के सामने मान को छोड़कर दासानुदास होकर निर्मानीपन से बर्तना ही उचित है।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે સત્સંગના દ્રોહી વિમુખની આગળ નિર્માની થવું રૂડું છે.",
+        "en": "Shriji Maharaj said that it is good to be humble before an opponent who is an enemy of Satsang.",
+        "hi": "श्रीजी महाराज ने कहा कि सत्संग के द्रोही विमुख के सामने निर्मानी होना उचित है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "વચનામૃતમાં કહ્યું છે કે વિમુખની આગળ નિર્માની થવું નહીં; તેની આગળ માન રાખવું તે જ સારું છે.",
+        "en": "The text says that one should not be humble before an opponent; maintaining pride before him is what is good.",
+        "hi": "वचनामृत में कहा है कि विमुख के सामने निर्मानी होना नहीं; उसके सामने मान रखना ही अच्छा है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "આ વચનામૃતમાં પ્રશ્ન કોણે પૂછ્યો હતો?",
+        "en": "Who asked the question in this Vachanamrut?",
+        "hi": "इस वचनामृत में प्रश्न किसने पूछा था?"
+      },
+      "options": {
+        "gu": ["સ્વયંપ્રકાશાનંદ સ્વામી", "મુક્તાનંદ સ્વામી", "મુનિબાવો", "બ્રહ્માનંદ સ્વામી"],
+        "en": ["Swayamprakashanand Swami", "Muktanand Swami", "Munibava", "Brahmanand Swami"],
+        "hi": ["स्वयंप्रकाशानंद स्वामी", "मुक्तानंद स्वामी", "मुनिबावा", "ब्रह्मानंद स्वामी"]
+      },
+      "explanation": {
+        "gu": "વચનામૃતમાં લખ્યું છે કે સ્વયંપ્રકાશાનંદ સ્વામીએ પૂછ્યું કે કયે ઠેકાણે માન સારું છે ને કયે ઠેકાણે નિર્માનીપણું સારું છે.",
+        "en": "The text states that Swayamprakashanand Swami asked in which place pride is good and in which place humility is good.",
+        "hi": "वचनामृत में लिखा है कि स्वयंप्रकाशानंद स्वामी ने पूछा कि किस स्थान पर मान अच्छा है और किस स्थान पर निर्मानीपन अच्छा है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "પરમેશ્વર ને મોટા સંતનું ઘસાતું બોલનારને શ્રીજીમહારાજે શું કરવાનું કહ્યું?",
+        "en": "What did Shriji Maharaj say to do to one who speaks ill of Parameshwar and of great sants?",
+        "hi": "परमेश्वर और बड़े संतों की निंदा करने वाले के प्रति श्रीजी महाराज ने क्या करने को कहा?"
+      },
+      "options": {
+        "gu": [
+          "તેની આગળ નિર્માની થઈને નમવું",
+          "મૌન રહીને ત્યાંથી ચાલ્યા જવું",
+          "માન રાખવું અને તીખા બાણ જેવું વચન મારવું",
+          "તેની સેવા કરવી"
+        ],
+        "en": [
+          "Bow before him with humility",
+          "Remain silent and walk away",
+          "Maintain pride and strike him with words like sharp arrows",
+          "Serve him"
+        ],
+        "hi": [
+          "उसके सामने निर्मानी होकर झुकना",
+          "मौन रहकर वहाँ से चले जाना",
+          "मान रखना और तीखे बाण जैसे वचन मारना",
+          "उसकी सेवा करना"
+        ]
+      },
+      "explanation": {
+        "gu": "વચનામૃત પ્રમાણે સત્સંગના દ્રોહીની આગળ માન રાખવું અને તે ઘસાતું બોલે ત્યારે તેને તીખા બાણ જેવું વચન મારવું તે જ સારું છે.",
+        "en": "According to the text, before an enemy of Satsang it is good to maintain pride and, when he speaks ill, to strike him with words like sharp arrows.",
+        "hi": "वचनामृत के अनुसार सत्संग के द्रोही के सामने मान रखना और जब वह निंदा करे तब उसे तीखे बाण जैसे वचन मारना ही अच्छा है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "vachno": 86,
+  "title": { "en": "The Form of Envy", "hi": "ईर्ष्या के रूप का" },
+  "date": { "gu": "સંવત ૧૮૭૭, શ્રાવણ વદિ ૧૨", "en": "Samvat 1877, Shravan Vad 12", "hi": "संवत १८७७, श्रावण वदी १२" },
+  "paragraphs": [
+    {
+      "speaker": { "gu": "વર્ણનકાર", "en": "Narrator", "hi": "कथावाचक" },
+      "type": "narrative",
+      "en": "In Samvat 1877, on the twelfth day (Dwadashi) of the dark half of Shravan, Swami Shri Sahajanand Maharaj was sitting on a cot on the veranda of a room facing north, in Jivakhachar’s darbar in the village of Shri Sarangpur. He was dressed entirely in white, and before His radiant face an assembly of munis and of haribhaktas from many lands sat gathered.",
+      "hi": "संवत १८७७ के श्रावण वदी १२ द्वादशी के दिन स्वामी श्रीसहजानंदजी महाराज गाँव श्रीसारंगपुर में जीवाखाचर के दरबार में उत्तर द्वार वाले कमरे की ओसारी में पलंग पर विराजमान थे और उन्होंने सब श्वेत वस्त्र धारण किए थे और अपने मुखारविंद के सामने मुनियों तथा देश-देश के हरिभक्तों की सभा भरकर बैठी थी।"
+    },
+    {
+      "speaker": { "gu": "શ્રીજીમહારાજ", "en": "Shriji Maharaj", "hi": "श्रीजी महाराज" },
+      "type": "answer",
+      "en": "Then Chaitanyanand Swami asked, “O Maharaj! What is the form of envy?” Then Shriji Maharaj said, “Envy arises from the maan in a person’s heart, and anger, matsar and asuya also arise from maan. And the form of envy is this: even if someone is greater than oneself, one cannot bear to see him when he is honored. One who has such a nature should be understood to have envy in his heart. And one who is truly envious cannot bear to see anyone else’s greatness.”",
+      "hi": "तब चैतन्यानंद स्वामी ने पूछा, “हे महाराज! ईर्ष्या का क्या रूप है?” तब श्रीजी महाराज बोले, “जिसके हृदय में मान होता है, उस मान में से ईर्ष्या प्रवृत्त होती है और क्रोध, मत्सर तथा असूया भी मान में से प्रवृत्त होते हैं। और ईर्ष्या का यह रूप है कि अपने से जो बड़े हों, तो भी जब उनका सम्मान होता है तब उसे देख नहीं सकता; ऐसा जिसका स्वभाव हो, उसे ऐसा जानना कि इसके हृदय में ईर्ष्या है। और जो यथार्थ ईर्ष्यालु हो, वह तो किसी की भी बड़ाई को देख नहीं सकता।”"
+    }
+  ],
+  "summary": {
+    "gu": "ચૈતન્યાનંદ સ્વામીએ ઈર્ષ્યાનું રૂપ પૂછ્યું, ત્યારે શ્રીજીમહારાજે કહ્યું કે માનમાંથી ઈર્ષ્યા તથા ક્રોધ, મત્સર અને અસૂયા પ્રવર્તે છે. ઈર્ષ્યાનું રૂપ એ છે કે પોતાથી મોટાનું પણ સન્માન થાય તો તે દેખી શકાય નહીં.",
+    "en": "When Chaitanyanand Swami asked about the form of envy, Shriji Maharaj said that envy, as well as anger, matsar and asuya, arises from maan. The form of envy is that one cannot bear to see honor given even to someone greater than oneself.",
+    "hi": "चैतन्यानंद स्वामी ने ईर्ष्या का रूप पूछा, तब श्रीजी महाराज ने कहा कि मान में से ईर्ष्या तथा क्रोध, मत्सर और असूया प्रवृत्त होते हैं। ईर्ष्या का रूप यह है कि अपने से बड़े का भी सम्मान होता देख न सके।"
+  },
+  "keyTeaching": {
+    "gu": "ઈર્ષ્યા માનમાંથી ઊપજે છે, અને ઈર્ષ્યાવાળો માણસ કોઈની મોટાઈ દેખી શકતો નથી.",
+    "en": "Envy is born of maan, and an envious person cannot bear to see anyone else’s greatness.",
+    "hi": "ईर्ष्या मान में से उत्पन्न होती है, और ईर्ष्यालु मनुष्य किसी की बड़ाई देख नहीं सकता।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે ઈર્ષ્યા માનમાંથી પ્રવર્તે છે.",
+        "en": "Shriji Maharaj said that envy arises from maan.",
+        "hi": "श्रीजी महाराज ने कहा कि ईर्ष्या मान में से प्रवृत्त होती है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે જેના હૃદયમાં માન હોય તે માનમાંથી ઈર્ષ્યા પ્રવર્તે છે.",
+        "en": "Shriji Maharaj said that envy arises from the maan in a person’s heart.",
+        "hi": "श्रीजी महाराज ने कहा कि जिसके हृदय में मान होता है, उस मान में से ईर्ष्या प्रवृत्त होती है।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "શ્રીજીમહારાજના કહેવા પ્રમાણે ઈર્ષ્યાવાળો માણસ પોતાથી મોટા હોય તેનું સન્માન થાય તે રાજી થઈને જુએ છે.",
+        "en": "According to Shriji Maharaj, an envious person happily watches when someone greater than himself is honored.",
+        "hi": "श्रीजी महाराज के अनुसार ईर्ष्यालु मनुष्य अपने से बड़े का सम्मान होता देख प्रसन्न होकर देखता है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે પોતાથી મોટા હોય તેનું પણ સન્માન થાય ત્યારે ઈર્ષ્યાવાળો તેને દેખી શકતો નથી.",
+        "en": "Shriji Maharaj said that an envious person cannot bear to see even someone greater than himself being honored.",
+        "hi": "श्रीजी महाराज ने कहा कि अपने से बड़े का भी सम्मान होता है तब ईर्ष्यालु उसे देख नहीं सकता।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "ઈર્ષ્યા વિશે પ્રશ્ન કોણે પૂછ્યો?",
+        "en": "Who asked the question about envy?",
+        "hi": "ईर्ष्या के विषय में प्रश्न किसने पूछा?"
+      },
+      "options": {
+        "gu": ["મુક્તાનંદ સ્વામી", "ચૈતન્યાનંદ સ્વામી", "નિત્યાનંદ સ્વામી", "સ્વયંપ્રકાશાનંદ સ્વામી"],
+        "en": ["Muktanand Swami", "Chaitanyanand Swami", "Nityanand Swami", "Swayamprakashanand Swami"],
+        "hi": ["मुक्तानंद स्वामी", "चैतन्यानंद स्वामी", "नित्यानंद स्वामी", "स्वयंप्रकाशानंद स्वामी"]
+      },
+      "explanation": {
+        "gu": "ચૈતન્યાનંદ સ્વામીએ પૂછ્યું કે હે મહારાજ! ઈર્ષ્યાનું શું રૂપ છે?",
+        "en": "Chaitanyanand Swami asked, “O Maharaj! What is the form of envy?”",
+        "hi": "चैतन्यानंद स्वामी ने पूछा कि हे महाराज! ईर्ष्या का क्या रूप है?"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 3,
+      "question": {
+        "gu": "ઈર્ષ્યા ઉપરાંત માનમાંથી બીજાં કયાં પ્રવર્તે છે એમ શ્રીજીમહારાજે કહ્યું?",
+        "en": "Besides envy, what else did Shriji Maharaj say arises from maan?",
+        "hi": "ईर्ष्या के अतिरिक्त मान में से और क्या प्रवृत्त होते हैं, ऐसा श्रीजी महाराज ने कहा?"
+      },
+      "options": {
+        "gu": ["લોભ, મોહ અને કામ", "ભય, શોક અને આળસ", "વૈરાગ્ય અને ત્યાગ", "ક્રોધ, મત્સર અને અસૂયા"],
+        "en": ["Greed, moh and kam", "Fear, grief and laziness", "Vairagya and renunciation", "Anger, matsar and asuya"],
+        "hi": ["लोभ, मोह और काम", "भय, शोक और आलस्य", "वैराग्य और त्याग", "क्रोध, मत्सर और असूया"]
+      },
+      "explanation": {
+        "gu": "શ્રીજીમહારાજે કહ્યું કે ક્રોધ, મત્સર ને અસૂયા તે પણ માનમાંથી પ્રવર્તે છે.",
+        "en": "Shriji Maharaj said that anger, matsar and asuya also arise from maan.",
+        "hi": "श्रीजी महाराज ने कहा कि क्रोध, मत्सर और असूया भी मान में से प्रवृत्त होते हैं।"
+      }
+    }
+  ]
+}

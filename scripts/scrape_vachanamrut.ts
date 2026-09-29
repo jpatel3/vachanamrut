@@ -13,7 +13,11 @@ import * as fs from 'fs';
 import * as path from 'path';
 
 const BASE_URL = 'https://www.anirdesh.com/vachanamrut/index.php';
-const LANGUAGES = ['en', 'gu', 'hi'] as const;
+const ALL_LANGUAGES = ['en', 'gu', 'hi'] as const;
+// LANGS=gu limits a run to some languages
+const LANGUAGES = process.env.LANGS
+  ? ALL_LANGUAGES.filter((l) => process.env.LANGS!.split(',').includes(l))
+  : ALL_LANGUAGES;
 const TOTAL_VACHANAMRUTS = 273;
 const DELAY_MS = 500;
 const RAW_DIR = path.join(import.meta.dirname, 'raw');

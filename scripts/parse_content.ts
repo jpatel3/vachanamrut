@@ -14,7 +14,11 @@ import * as cheerio from 'cheerio';
 const RAW_DIR = path.join(import.meta.dirname, 'raw');
 const OUTPUT_DIR = path.join(import.meta.dirname, 'parsed');
 
-const LANGUAGES = ['en', 'gu', 'hi'] as const;
+const ALL_LANGUAGES = ['en', 'gu', 'hi'] as const;
+// LANGS=gu limits a run to some languages
+const LANGUAGES = process.env.LANGS
+  ? ALL_LANGUAGES.filter((l) => process.env.LANGS!.split(',').includes(l))
+  : ALL_LANGUAGES;
 const TOTAL_VACHANAMRUTS = 273;
 
 // Speaker detection patterns per language
