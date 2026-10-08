@@ -64,6 +64,13 @@ const names = readSectionNames(TARGETS[0].constants);
 const sources = Object.fromEntries(
   ORDER.map((k) => [k, JSON.parse(fs.readFileSync(path.join(UPANISHAD_DIR, `${k}.json`), 'utf-8'))]),
 );
+// Shown at the top of readings containing Brihadaranyaka 6.4 (a conception rite, translated in full)
+const RITE_NOTE: Record<Lang, string> = {
+  en: 'Note: this passage describes a traditional Vedic rite for conception and childbirth, translated in full.',
+  gu: 'નોંધ: આ ભાગમાં ગર્ભાધાન અને જન્મ માટેની પરંપરાગત વૈદિક વિધિનું વર્ણન છે, જેનો પૂર્ણ અનુવાદ આપેલો છે.',
+  hi: 'टिप्पणी: इस अंश में गर्भाधान और जन्म के लिए एक पारंपरिक वैदिक विधि का वर्णन है, जिसका पूरा अनुवाद दिया गया है।',
+};
+
 const out: Record<Lang, unknown[]> = { en: [], gu: [], hi: [] };
 const ranges = new Map<string, [number, number]>();
 
@@ -75,6 +82,7 @@ for (let id = 1; id <= total; id++) {
   const sectionIndex = ORDER.indexOf(plan.upanishad);
   const [first] = ranges.get(plan.upanishad) ?? [id];
   ranges.set(plan.upanishad, [first, id]);
+  const hasRite = plan.upanishad === 'brihadaranyaka' && plan.units.some((u: { ref: string }) => u.ref.startsWith('6.4.'));
   const from = plan.units[0].ref;
   const to = plan.units[plan.units.length - 1].ref;
 
@@ -95,7 +103,7 @@ for (let id = 1; id <= total; id++) {
       prakaranVachno: id - first + 1,
       title: ai.title[lang],
       date: refLabel(plan.upanishad, from, to, lang),
-      setting: '',
+      setting: hasRite ? RITE_NOTE[lang] : '',
       dialogue,
       summary: ai.summary[lang],
       keyTeaching: ai.keyTeaching[lang],
