@@ -1,5 +1,6 @@
 import { useState, useCallback, useRef, useEffect } from 'react';
 import type { Language } from '../types';
+import { speechFor } from '../utils/speechScript';
 
 export type TTSState = 'idle' | 'playing' | 'paused';
 
@@ -67,15 +68,17 @@ export function useTextToSpeech(): UseTextToSpeechReturn {
       return;
     }
 
-    const utterance = new SpeechSynthesisUtterance(textsRef.current[index]);
+    const nativeVoice = findVoice(langRef.current);
+    const { voiceLang, prepare } = speechFor(langRef.current, !!nativeVoice);
+    const utterance = new SpeechSynthesisUtterance(prepare(textsRef.current[index]));
     utterance.rate = speedRef.current;
 
-    const voice = findVoice(langRef.current);
+    const voice = voiceLang === langRef.current ? nativeVoice : findVoice(voiceLang);
     if (voice) {
       utterance.voice = voice;
       utterance.lang = voice.lang;
     } else {
-      utterance.lang = langMap[langRef.current][0];
+      utterance.lang = langMap[voiceLang][0];
     }
 
     const prefixLen = prefixLensRef.current[index] || 0;

@@ -4,6 +4,8 @@ export interface DialogueExchange {
   speaker: string;
   type: 'question' | 'answer' | 'narrative';
   text: string;
+  /** Original Sanskrit verse (Gita, Upanishads), shown above the translation */
+  sanskrit?: string;
 }
 
 export interface QuizQuestion {

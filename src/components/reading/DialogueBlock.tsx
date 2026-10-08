@@ -77,6 +77,11 @@ export function DialogueBlock({ exchange, isLast, isActive, activeWordRange, onS
           type={exchange.type}
           onSpeakerClick={onSpeakerClick ? () => onSpeakerClick(exchange.speaker) : undefined}
         />
+        {exchange.sanskrit && (
+          <div className="mt-2 whitespace-pre-line text-[1.05em] leading-relaxed font-medium text-accent dark:text-accent-light">
+            {exchange.sanskrit}
+          </div>
+        )}
         {showWordHighlight ? (
           <HighlightedText
             text={exchange.text}

@@ -1,0 +1,168 @@
+{
+  "id": 66,
+  "title": { "en": "Action, Doer, Understanding and Resolve by the Gunas", "gu": "ગુણ પ્રમાણે કર્મ, કર્તા, બુદ્ધિ અને ધૃતિ", "hi": "गुणों के अनुसार कर्म, कर्ता, बुद्धि और धृति" },
+  "verses": [
+    {
+      "verse": 23,
+      "en": "An action that is prescribed, free from attachment, done without liking or dislike by one who does not seek its fruit, is called sattvic.",
+      "gu": "જે નિયત કર્મ આસક્તિ વિનાનું, રાગદ્વેષ વિના, ફળની ઇચ્છા ન રાખનારે કર્યું હોય, તે સાત્ત્વિક કહેવાય છે.",
+      "hi": "जो नियत कर्म आसक्ति से रहित, राग-द्वेष के बिना, फल की इच्छा न रखने वाले द्वारा किया गया हो, वह सात्त्विक कहा जाता है।"
+    },
+    {
+      "verse": 24,
+      "en": "But the action that is done by one who longs for desires, or again with egoism, and with much exertion, is declared to be rajasic.",
+      "gu": "પરંતુ જે કર્મ કામનાઓ ઇચ્છનારે અથવા અહંકારસહિત, ઘણા શ્રમથી કરાય છે, તે રાજસ કહેવાયું છે.",
+      "hi": "परन्तु जो कर्म कामनाओं की इच्छा रखने वाले द्वारा अथवा अहंकार सहित, बहुत परिश्रम से किया जाता है, वह राजस कहा गया है।"
+    },
+    {
+      "verse": 25,
+      "en": "The action that is begun out of delusion, without regard for the consequence, the loss, the harm and one's own capacity, is called tamasic.",
+      "gu": "જે કર્મ પરિણામ, નુકસાન, હિંસા અને પોતાના સામર્થ્યનો વિચાર કર્યા વિના મોહથી આરંભાય છે, તે તામસ કહેવાય છે.",
+      "hi": "जो कर्म परिणाम, हानि, हिंसा और अपने सामर्थ्य का विचार किए बिना मोह से आरम्भ किया जाता है, वह तामस कहा जाता है।"
+    },
+    {
+      "verse": 26,
+      "en": "The doer who is free from attachment, not boastful, endowed with firmness and zeal, and unchanged in success and failure, is called sattvic.",
+      "gu": "આસક્તિથી મુક્ત, અહંકારી વાણી ન બોલનાર, ધૃતિ અને ઉત્સાહથી યુક્ત, સિદ્ધિ-અસિદ્ધિમાં વિકારરહિત કર્તા સાત્ત્વિક કહેવાય છે.",
+      "hi": "आसक्ति से मुक्त, अहंकारपूर्ण वचन न बोलने वाला, धृति और उत्साह से युक्त, सिद्धि-असिद्धि में विकाररहित कर्ता सात्त्विक कहा जाता है।"
+    },
+    {
+      "verse": 27,
+      "en": "The doer who is passionate, who seeks the fruit of action, greedy, harmful in nature, impure, and moved by joy and sorrow, is declared to be rajasic.",
+      "gu": "રાગી, કર્મફળને ઇચ્છનાર, લોભી, હિંસક સ્વભાવનો, અશુદ્ધ, હર્ષશોકથી યુક્ત કર્તા રાજસ કહેવાયો છે.",
+      "hi": "रागी, कर्मफल की इच्छा करने वाला, लोभी, हिंसक स्वभाव का, अशुद्ध, हर्ष-शोक से युक्त कर्ता राजस कहा गया है।"
+    },
+    {
+      "verse": 28,
+      "en": "The doer who is undisciplined, vulgar, stubborn, deceitful, malicious, lazy, despondent and procrastinating is called tamasic.",
+      "gu": "અસંયમી, અસંસ્કારી, હઠીલો, શઠ, બીજાનું અપમાન કરનાર, આળસુ, વિષાદી અને દીર્ઘસૂત્રી કર્તા તામસ કહેવાય છે.",
+      "hi": "असंयमी, असंस्कारी, हठी, शठ, दूसरों का अपमान करने वाला, आलसी, विषादी और दीर्घसूत्री कर्ता तामस कहा जाता है।"
+    },
+    {
+      "verse": 29,
+      "en": "Hear the threefold distinction of understanding and of firmness according to the gunas, as it is declared completely and separately, O Dhananjaya (winner of wealth).",
+      "gu": "હે ધનંજય (ધન જીતનાર)! બુદ્ધિનો અને ધૃતિનો ગુણ પ્રમાણે ત્રિવિધ ભેદ, સંપૂર્ણપણે અને અલગ અલગ કહેવાતો હું કહું છું તે સાંભળ.",
+      "hi": "हे धनंजय (धन को जीतने वाले)! बुद्धि और धृति का गुणों के अनुसार त्रिविध भेद, जो सम्पूर्णता से और अलग-अलग कहा जा रहा है, उसे सुनो।"
+    },
+    {
+      "verse": 30,
+      "en": "The understanding that knows action and cessation of action, what ought and ought not to be done, fear and fearlessness, bondage and liberation, is sattvic, O Partha.",
+      "gu": "હે પાર્થ! જે બુદ્ધિ પ્રવૃત્તિ અને નિવૃત્તિને, કર્તવ્ય અને અકર્તવ્યને, ભય અને અભયને, બંધન અને મોક્ષને જાણે છે, તે સાત્ત્વિકી છે.",
+      "hi": "हे पार्थ! जो बुद्धि प्रवृत्ति और निवृत्ति को, कर्तव्य और अकर्तव्य को, भय और अभय को, बन्धन और मोक्ष को जानती है, वह सात्त्विकी है।"
+    },
+    {
+      "verse": 31,
+      "en": "That by which one understands dharma and adharma, and what ought and ought not to be done, wrongly, that understanding is rajasic, O Partha.",
+      "gu": "હે પાર્થ! જેના વડે ધર્મ અને અધર્મને તથા કર્તવ્ય અને અકર્તવ્યને યથાર્થ રીતે નથી જાણતો, તે બુદ્ધિ રાજસી છે.",
+      "hi": "हे पार्थ! जिसके द्वारा धर्म और अधर्म को तथा कर्तव्य और अकर्तव्य को यथार्थ रूप से नहीं जाना जाता, वह बुद्धि राजसी है।"
+    },
+    {
+      "verse": 32,
+      "en": "The understanding that, enveloped in darkness, takes adharma to be dharma, and sees all things in the opposite way, is tamasic, O Partha.",
+      "gu": "હે પાર્થ! તમસથી ઢંકાયેલી જે બુદ્ધિ અધર્મને ધર્મ માને છે અને સર્વ પદાર્થોને વિપરીત રીતે જુએ છે, તે તામસી છે.",
+      "hi": "हे पार्थ! तमस से ढकी हुई जो बुद्धि अधर्म को धर्म मानती है और सब पदार्थों को विपरीत रूप में देखती है, वह तामसी है।"
+    },
+    {
+      "verse": 33,
+      "en": "The firmness by which one holds steady the activities of mind, breath and senses through unwavering yoga is sattvic, O Partha.",
+      "gu": "હે પાર્થ! જે અવ્યભિચારિણી યોગ વડે મન, પ્રાણ અને ઇન્દ્રિયોની ક્રિયાઓને ધારણ કરે છે, તે ધૃતિ સાત્ત્વિકી છે.",
+      "hi": "हे पार्थ! जिस अव्यभिचारिणी योग द्वारा मन, प्राण और इन्द्रियों की क्रियाओं को धारण किया जाता है, वह धृति सात्त्विकी है।"
+    },
+    {
+      "verse": 34,
+      "en": "But the firmness by which one holds to dharma, pleasure and wealth, O Arjuna, craving the fruit through attachment, is rajasic, O Partha.",
+      "gu": "પરંતુ હે અર્જુન! જે ધૃતિ વડે આસક્તિથી ફળની ઇચ્છા રાખનાર ધર્મ, કામ અને અર્થને ધારણ કરે છે, હે પાર્થ! તે ધૃતિ રાજસી છે.",
+      "hi": "परन्तु हे अर्जुन! जिस धृति से आसक्तिवश फल की आकांक्षा रखने वाला धर्म, काम और अर्थ को धारण करता है, हे पार्थ! वह धृति राजसी है।"
+    },
+    {
+      "verse": 35,
+      "en": "The firmness by which a dull-witted person does not let go of sleep, fear, grief, despondency and arrogance is tamasic, O Partha.",
+      "gu": "હે પાર્થ! જે ધૃતિ વડે દુર્બુદ્ધિ મનુષ્ય નિદ્રા, ભય, શોક, વિષાદ અને મદને છોડતો નથી, તે ધૃતિ તામસી છે.",
+      "hi": "हे पार्थ! जिस धृति से दुर्बुद्धि मनुष्य निद्रा, भय, शोक, विषाद और मद को नहीं छोड़ता, वह धृति तामसी है।"
+    }
+  ],
+  "summary": {
+    "gu": "કૃષ્ણ ગુણ પ્રમાણે કર્મ, કર્તા, બુદ્ધિ અને ધૃતિના ત્રણ ત્રણ પ્રકાર સમજાવે છે. સાત્ત્વિક કર્મ આસક્તિ અને ફળેચ્છા વિનાનું, રાજસ કામના અને અહંકારથી થતું શ્રમયુક્ત, અને તામસ મોહથી પરિણામનો વિચાર કર્યા વિનાનું છે. એ જ રીતે કર્તા, બુદ્ધિ અને ધૃતિ પણ સત્ત્વ, રજસ અને તમસ અનુસાર ભિન્ન ભિન્ન હોય છે.",
+    "en": "Krishna explains the three kinds of action, doer, understanding and firmness according to the gunas. Sattvic action is free of attachment and desire for fruit, rajasic action is driven by craving and ego with great exertion, and tamasic action begins in delusion without regard for consequences. The doer, the understanding and the firmness likewise differ as sattvic, rajasic and tamasic.",
+    "hi": "कृष्ण गुणों के अनुसार कर्म, कर्ता, बुद्धि और धृति के तीन-तीन प्रकार बताते हैं। सात्त्विक कर्म आसक्ति और फलेच्छा से रहित है, राजस कर्म कामना और अहंकार से बहुत परिश्रमपूर्वक किया जाता है, और तामस कर्म मोह से परिणाम का विचार किए बिना आरम्भ होता है। कर्ता, बुद्धि और धृति भी इसी प्रकार सात्त्विक, राजस और तामस भेद वाले होते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "આસક્તિ અને ફળેચ્છા વિના, સ્થિર ધૃતિ અને યથાર્થ બુદ્ધિથી કરાતું કર્મ સાત્ત્વિક છે.",
+    "en": "Action done without attachment or desire for fruit, with steady firmness and right understanding, is sattvic.",
+    "hi": "आसक्ति और फलेच्छा के बिना, स्थिर धृति और यथार्थ बुद्धि से किया गया कर्म सात्त्विक है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "જે બુદ્ધિ અધર્મને ધર્મ માને છે તે તામસી છે.",
+        "en": "The understanding that takes adharma to be dharma is tamasic.",
+        "hi": "जो बुद्धि अधर्म को धर्म मानती है वह तामसी है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્લોક ૩૨: તમસથી ઢંકાયેલી જે બુદ્ધિ અધર્મને ધર્મ માને છે તે તામસી છે.",
+        "en": "Verse 32: the understanding enveloped in darkness that takes adharma to be dharma is tamasic.",
+        "hi": "श्लोक ३२: तमस से ढकी जो बुद्धि अधर्म को धर्म मानती है वह तामसी है।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "સાત્ત્વિક કર્તા હર્ષ અને શોકથી યુક્ત હોય છે.",
+        "en": "The sattvic doer is moved by joy and sorrow.",
+        "hi": "सात्त्विक कर्ता हर्ष और शोक से युक्त होता है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્લોક ૨૬-૨૭: સાત્ત્વિક કર્તા સિદ્ધિ-અસિદ્ધિમાં વિકારરહિત છે; હર્ષશોકથી યુક્ત કર્તા રાજસ છે.",
+        "en": "Verses 26-27: the sattvic doer is unchanged in success and failure; the one moved by joy and sorrow is rajasic.",
+        "hi": "श्लोक २६-२७: सात्त्विक कर्ता सिद्धि-असिद्धि में विकाररहित है; हर्ष-शोक से युक्त कर्ता राजस है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "જે કર્મ મોહથી, પરિણામનો વિચાર કર્યા વિના આરંભાય છે તે કયું કહેવાય છે?",
+        "en": "What is the action called that is begun out of delusion without regard for consequences?",
+        "hi": "जो कर्म मोह से, परिणाम का विचार किए बिना आरम्भ होता है वह क्या कहलाता है?"
+      },
+      "options": {
+        "gu": ["સાત્ત્વિક", "તામસ", "રાજસ", "નિષ્કામ"],
+        "en": ["Sattvic", "Tamasic", "Rajasic", "Selfless"],
+        "hi": ["सात्त्विक", "तामस", "राजस", "निष्काम"]
+      },
+      "explanation": {
+        "gu": "શ્લોક ૨૫: પરિણામ, નુકસાન અને સામર્થ્યનો વિચાર કર્યા વિના મોહથી આરંભાતું કર્મ તામસ છે.",
+        "en": "Verse 25: action begun out of delusion without regard for consequence, loss and capacity is tamasic.",
+        "hi": "श्लोक २५: परिणाम, हानि और सामर्थ्य का विचार किए बिना मोह से आरम्भ किया गया कर्म तामस है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "મન, પ્રાણ અને ઇન્દ્રિયોની ક્રિયાઓને અવ્યભિચારિણી યોગથી ધારણ કરનારી ધૃતિ કઈ છે?",
+        "en": "Which firmness holds the activities of mind, breath and senses through unwavering yoga?",
+        "hi": "मन, प्राण और इन्द्रियों की क्रियाओं को अव्यभिचारिणी योग से धारण करने वाली धृति कौन-सी है?"
+      },
+      "options": {
+        "gu": ["તામસી", "રાજસી", "સાત્ત્વિકી", "આસુરી"],
+        "en": ["Tamasic", "Rajasic", "Sattvic", "Demonic"],
+        "hi": ["तामसी", "राजसी", "सात्त्विकी", "आसुरी"]
+      },
+      "explanation": {
+        "gu": "શ્લોક ૩૩: અવ્યભિચારિણી યોગ વડે મન, પ્રાણ અને ઇન્દ્રિયોની ક્રિયાઓને ધારણ કરનારી ધૃતિ સાત્ત્વિકી છે.",
+        "en": "Verse 33: the firmness that holds the activities of mind, breath and senses through unwavering yoga is sattvic.",
+        "hi": "श्लोक ३३: अव्यभिचारिणी योग से मन, प्राण और इन्द्रियों की क्रियाओं को धारण करने वाली धृति सात्त्विकी है।"
+      }
+    }
+  ]
+}

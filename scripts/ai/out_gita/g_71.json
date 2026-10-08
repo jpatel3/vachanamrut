@@ -1,0 +1,102 @@
+{
+  "id": 71,
+  "title": { "en": "Sanjaya's Closing Words", "gu": "સંજયનાં અંતિમ વચનો", "hi": "संजय के अन्तिम वचन" },
+  "verses": [
+    {
+      "verse": 77,
+      "en": "And remembering again and again that most wondrous form of Hari, great is my amazement, O King, and I rejoice again and again.",
+      "gu": "અને હરિના તે અતિ અદ્ભુત રૂપને વારંવાર સ્મરીને, હે રાજન! મને મહાન વિસ્મય થાય છે અને હું ફરી ફરી હર્ષ પામું છું.",
+      "hi": "और हरि के उस अत्यन्त अद्भुत रूप का बार-बार स्मरण करके, हे राजन्! मुझे महान विस्मय होता है और मैं पुनः-पुनः हर्षित होता हूँ।"
+    },
+    {
+      "verse": 78,
+      "en": "Wherever there is Krishna, the Lord of yoga, and wherever there is Partha, the archer, there are fortune, victory, prosperity and firm righteousness; this is my conviction.",
+      "gu": "જ્યાં યોગેશ્વર કૃષ્ણ છે અને જ્યાં ધનુર્ધર પાર્થ છે, ત્યાં શ્રી, વિજય, વૈભવ અને અચળ નીતિ છે, એવો મારો મત છે.",
+      "hi": "जहाँ योगेश्वर कृष्ण हैं और जहाँ धनुर्धर पार्थ हैं, वहाँ श्री, विजय, ऐश्वर्य और अचल नीति है, ऐसा मेरा मत है।"
+    }
+  ],
+  "summary": {
+    "gu": "સંજય હરિના અદ્ભુત વિશ્વરૂપનું વારંવાર સ્મરણ કરીને વિસ્મય અને હર્ષ અનુભવે છે. તે ગીતાનું સમાપન એમ કરે છે કે જ્યાં યોગેશ્વર કૃષ્ણ અને ધનુર્ધર અર્જુન છે, ત્યાં શ્રી, વિજય, વૈભવ અને અચળ નીતિ છે.",
+    "en": "Sanjaya, remembering again and again the wondrous form of Hari, feels amazement and joy. He closes the Gita by declaring that wherever Krishna, the Lord of yoga, and Arjuna, the archer, are present, there are fortune, victory, prosperity and firm righteousness.",
+    "hi": "संजय हरि के अद्भुत रूप का बार-बार स्मरण करके विस्मय और हर्ष का अनुभव करते हैं। वे गीता का समापन यह कहकर करते हैं कि जहाँ योगेश्वर कृष्ण और धनुर्धर अर्जुन हैं, वहाँ श्री, विजय, ऐश्वर्य और अचल नीति है।"
+  },
+  "keyTeaching": {
+    "gu": "જ્યાં યોગેશ્વર ભગવાન અને તેમના શરણાગત ભક્ત સાથે છે, ત્યાં શ્રી, વિજય અને નીતિ સ્થિર રહે છે.",
+    "en": "Where the Lord of yoga and his devoted instrument stand together, fortune, victory and righteousness endure.",
+    "hi": "जहाँ योगेश्वर भगवान और उनके शरणागत भक्त साथ हैं, वहाँ श्री, विजय और नीति स्थिर रहती है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "સંજય કહે છે કે જ્યાં કૃષ્ણ અને પાર્થ છે ત્યાં શ્રી અને વિજય છે.",
+        "en": "Sanjaya says that where Krishna and Partha are, there are fortune and victory.",
+        "hi": "संजय कहते हैं कि जहाँ कृष्ण और पार्थ हैं वहाँ श्री और विजय है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્લોક ૭૮: જ્યાં યોગેશ્વર કૃષ્ણ અને ધનુર્ધર પાર્થ છે, ત્યાં શ્રી, વિજય, વૈભવ અને નીતિ છે.",
+        "en": "Verse 78: where Krishna, the Lord of yoga, and Partha, the archer, are, there are fortune, victory, prosperity and righteousness.",
+        "hi": "श्लोक ७८: जहाँ योगेश्वर कृष्ण और धनुर्धर पार्थ हैं, वहाँ श्री, विजय, ऐश्वर्य और नीति है।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "સંજય રાજાને સંબોધીને કહે છે કે તેને હરિના રૂપનું સ્મરણ કરીને શોક થાય છે.",
+        "en": "Addressing the King, Sanjaya says that remembering the form of Hari fills him with sorrow.",
+        "hi": "राजा को सम्बोधित करके संजय कहते हैं कि हरि के रूप का स्मरण करके उन्हें शोक होता है।"
+      },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": {
+        "gu": "શ્લોક ૭૭: હરિના અદ્ભુત રૂપને સ્મરીને સંજયને મહાન વિસ્મય થાય છે અને તે ફરી ફરી હર્ષ પામે છે.",
+        "en": "Verse 77: remembering the wondrous form of Hari, Sanjaya feels great amazement and rejoices again and again.",
+        "hi": "श्लोक ७७: हरि के अद्भुत रूप का स्मरण करके संजय को महान विस्मय होता है और वे बार-बार हर्षित होते हैं।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "અંતિમ શ્લોકમાં કૃષ્ણને કયા નામથી સંબોધ્યા છે?",
+        "en": "By what title is Krishna described in the final verse?",
+        "hi": "अन्तिम श्लोक में कृष्ण को किस नाम से कहा गया है?"
+      },
+      "options": {
+        "gu": ["ગોવિંદ", "માધવ", "યોગેશ્વર", "અચ્યુત"],
+        "en": ["Govinda", "Madhava", "Lord of yoga (Yogeshvara)", "Achyuta"],
+        "hi": ["गोविन्द", "माधव", "योगेश्वर", "अच्युत"]
+      },
+      "explanation": {
+        "gu": "શ્લોક ૭૮માં ‘યત્ર યોગેશ્વરઃ કૃષ્ણઃ’ એમ કૃષ્ણને યોગેશ્વર કહ્યા છે.",
+        "en": "Verse 78 describes Krishna as the Lord of yoga (Yogeshvara).",
+        "hi": "श्लोक ७८ में कृष्ण को योगेश्वर कहा गया है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "સંજય મુજબ જ્યાં કૃષ્ણ અને પાર્થ છે ત્યાં કઈ વસ્તુ નથી ગણાવી?",
+        "en": "Which of these is not listed by Sanjaya as present where Krishna and Partha are?",
+        "hi": "संजय के अनुसार जहाँ कृष्ण और पार्थ हैं वहाँ इनमें से क्या नहीं गिनाया गया?"
+      },
+      "options": {
+        "gu": ["વૈરાગ્ય", "વિજય", "શ્રી", "નીતિ"],
+        "en": ["Renunciation", "Victory", "Fortune", "Righteousness"],
+        "hi": ["वैराग्य", "विजय", "श्री", "नीति"]
+      },
+      "explanation": {
+        "gu": "શ્લોક ૭૮માં શ્રી, વિજય, વૈભવ અને નીતિ ગણાવ્યાં છે; વૈરાગ્ય નહિ.",
+        "en": "Verse 78 lists fortune, victory, prosperity and righteousness, not renunciation.",
+        "hi": "श्लोक ७८ में श्री, विजय, ऐश्वर्य और नीति गिनाए गए हैं; वैराग्य नहीं।"
+      }
+    }
+  ]
+}
