@@ -1,0 +1,86 @@
+{
+  "id": 67,
+  "title": { "en": "Sleep, Hunger, Thirst and Being", "gu": "નિદ્રા, ભૂખ, તરસ અને સત્", "hi": "निद्रा, भूख, प्यास और सत्" },
+  "units": [
+    { "ref": "6.8.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "Uddalaka, son of Aruna, said to his son Shvetaketu: 'Dear son, learn from me the nature of sleep. When a person is said to sleep, then, dear son, he has become united with Being; he has gone into his own. Therefore they say of him 'he sleeps' (svapiti), for he has gone into his own (svam apita).'",
+      "gu": "અરુણના પુત્ર ઉદ્દાલકે પોતાના પુત્ર શ્વેતકેતુને કહ્યું: 'હે સૌમ્ય, મારી પાસેથી સ્વપ્નાંત, એટલે નિદ્રાનું સ્વરૂપ જાણ. જ્યારે પુરુષ સૂતો કહેવાય છે, ત્યારે હે સૌમ્ય, તે સત્ સાથે એકરૂપ થયો હોય છે; તે પોતાનામાં લય પામ્યો હોય છે. તેથી તેને 'સ્વપિતિ' કહે છે, કેમ કે તે સ્વમાં લય પામ્યો હોય છે.'",
+      "hi": "अरुण के पुत्र उद्दालक ने अपने पुत्र श्वेतकेतु से कहा: 'हे सौम्य, मुझसे स्वप्नांत, अर्थात निद्रा का स्वरूप जान लो। जब पुरुष सोया हुआ कहा जाता है, तब हे सौम्य, वह सत् से एकरूप हो गया होता है; वह अपने में लीन हो गया होता है। इसीलिए उसे 'स्वपिति' कहते हैं, क्योंकि वह स्व में लीन हो गया होता है।'" },
+    { "ref": "6.8.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'As a bird tied by a string flies in every direction, finds no other resting place, and settles at last on its very bond, so indeed, dear son, the mind flies in every direction, finds no other resting place, and settles on prana; for the mind, dear son, is bound to prana.'",
+      "gu": "'જેમ દોરીથી બંધાયેલું પક્ષી દરેક દિશામાં ઊડીને, બીજું કોઈ આશ્રયસ્થાન ન મળતાં, બંધન પર જ આશ્રય લે છે, તેમ જ હે સૌમ્ય, તે મન દરેક દિશામાં ઊડીને, બીજું કોઈ આશ્રયસ્થાન ન મળતાં, પ્રાણ પર જ આશ્રય લે છે; કેમ કે હે સૌમ્ય, મન પ્રાણથી બંધાયેલું છે.'",
+      "hi": "'जैसे डोरी से बँधा पक्षी प्रत्येक दिशा में उड़कर, कोई और आश्रय न पाकर, बंधन पर ही आश्रय लेता है, वैसे ही हे सौम्य, वह मन प्रत्येक दिशा में उड़कर, कोई और आश्रय न पाकर, प्राण पर ही आश्रय लेता है; क्योंकि हे सौम्य, मन प्राण से बँधा हुआ है।'" },
+    { "ref": "6.8.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Learn from me hunger and thirst, dear son. When a person is said to wish to eat, it is water that leads away what has been eaten. As they say 'cow-leader', 'horse-leader', 'man-leader', so they call water 'food-leader'. Here, dear son, know that this is a sprout that has shot up; it cannot be without a root.'",
+      "gu": "'હે સૌમ્ય, મારી પાસેથી ભૂખ અને તરસ જાણ. જ્યારે પુરુષ ખાવાની ઇચ્છાવાળો કહેવાય છે, ત્યારે પાણી જ ખાધેલાને લઈ જાય છે. જેમ ગોનાય, અશ્વનાય, પુરુષનાય કહેવાય છે, તેમ પાણીને 'અશનાયા' કહે છે. અહીં, હે સૌમ્ય, આને ઊગી નીકળેલો અંકુર જાણ; તે મૂળ વિનાનો ન હોઈ શકે.'",
+      "hi": "'हे सौम्य, मुझसे भूख और प्यास को जान लो। जब पुरुष खाने की इच्छा वाला कहा जाता है, तब जल ही खाए हुए को ले जाता है। जैसे गोनाय, अश्वनाय, पुरुषनाय कहते हैं, वैसे ही जल को 'अशनाया' कहते हैं। यहाँ, हे सौम्य, इसे उगा हुआ अंकुर जानो; यह मूल के बिना नहीं हो सकता।'" },
+    { "ref": "6.8.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Where could its root be, other than in food? So indeed, dear son, taking food as the sprout, seek water as the root. Taking water as the sprout, dear son, seek fire as the root. Taking fire as the sprout, dear son, seek Being as the root. All these creatures, dear son, have Being as their root, Being as their abode, Being as their foundation.'",
+      "gu": "'અન્ન સિવાય તેનું મૂળ ક્યાં હોય? તેથી જ હે સૌમ્ય, અન્નને અંકુર માની પાણીને મૂળ તરીકે શોધ. હે સૌમ્ય, પાણીને અંકુર માની તેજને મૂળ તરીકે શોધ. હે સૌમ્ય, તેજને અંકુર માની સત્ને મૂળ તરીકે શોધ. હે સૌમ્ય, આ સર્વ પ્રજાઓનું મૂળ સત્ છે, આશ્રય સત્ છે, પ્રતિષ્ઠા સત્ છે.'",
+      "hi": "'अन्न के सिवा उसका मूल कहाँ होगा? इसलिए हे सौम्य, अन्न को अंकुर मानकर जल को मूल के रूप में खोजो। हे सौम्य, जल को अंकुर मानकर तेज को मूल के रूप में खोजो। हे सौम्य, तेज को अंकुर मानकर सत् को मूल के रूप में खोजो। हे सौम्य, ये सब प्रजाएँ सत्-मूलक हैं, सत् में आश्रित हैं और सत् में प्रतिष्ठित हैं।'" },
+    { "ref": "6.8.5", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Now, when a person is said to be thirsty, it is fire that leads away what has been drunk. As they say 'cow-leader', 'horse-leader', 'man-leader', so they call fire 'water-leader'. Here too, dear son, know that this is a sprout that has shot up; it cannot be without a root.'",
+      "gu": "'હવે, જ્યારે પુરુષ તરસ્યો કહેવાય છે, ત્યારે તેજ જ પીધેલાને લઈ જાય છે. જેમ ગોનાય, અશ્વનાય, પુરુષનાય કહેવાય છે, તેમ તેજને 'ઉદન્યા' કહે છે. અહીં પણ, હે સૌમ્ય, આને ઊગી નીકળેલો અંકુર જાણ; તે મૂળ વિનાનો ન હોઈ શકે.'",
+      "hi": "'अब, जब पुरुष प्यासा कहा जाता है, तब तेज ही पीए हुए को ले जाता है। जैसे गोनाय, अश्वनाय, पुरुषनाय कहते हैं, वैसे ही तेज को 'उदन्या' कहते हैं। यहाँ भी, हे सौम्य, इसे उगा हुआ अंकुर जानो; यह मूल के बिना नहीं हो सकता।'" },
+    { "ref": "6.8.6", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Where could its root be, other than in water? Taking water as the sprout, dear son, seek fire as the root. Taking fire as the sprout, dear son, seek Being as the root. All these creatures, dear son, have Being as their root, Being as their abode, Being as their foundation. And as, dear son, these three deities, on reaching a person, each become threefold, this was said before. When this person departs, dear son, his speech merges into mind, mind into prana, prana into fire, and fire into the highest deity.'",
+      "gu": "'પાણી સિવાય તેનું મૂળ ક્યાં હોય? હે સૌમ્ય, પાણીને અંકુર માની તેજને મૂળ તરીકે શોધ. હે સૌમ્ય, તેજને અંકુર માની સત્ને મૂળ તરીકે શોધ. હે સૌમ્ય, આ સર્વ પ્રજાઓનું મૂળ સત્ છે, આશ્રય સત્ છે, પ્રતિષ્ઠા સત્ છે. અને હે સૌમ્ય, આ ત્રણ દેવતાઓ પુરુષને પામીને જે રીતે દરેક ત્રિવૃત્ ત્રિવૃત્ બને છે, તે પહેલાં કહેવાઈ ગયું છે. હે સૌમ્ય, જ્યારે આ પુરુષ પ્રયાણ કરે છે, ત્યારે તેની વાણી મનમાં લય પામે છે, મન પ્રાણમાં, પ્રાણ તેજમાં, અને તેજ પરમ દેવતામાં.'",
+      "hi": "'जल के सिवा उसका मूल कहाँ होगा? हे सौम्य, जल को अंकुर मानकर तेज को मूल के रूप में खोजो। हे सौम्य, तेज को अंकुर मानकर सत् को मूल के रूप में खोजो। हे सौम्य, ये सब प्रजाएँ सत्-मूलक हैं, सत् में आश्रित हैं और सत् में प्रतिष्ठित हैं। और हे सौम्य, ये तीन देवताएँ पुरुष को प्राप्त होकर जिस प्रकार प्रत्येक त्रिवृत् त्रिवृत् हो जाती है, वह पहले कहा जा चुका है। हे सौम्य, जब यह पुरुष प्रयाण करता है, तब उसकी वाणी मन में लीन होती है, मन प्राण में, प्राण तेज में, और तेज परम देवता में।'" },
+    { "ref": "6.8.7", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That which is this subtle essence, all this has it as its self. That is the True; that is the Self; that you are, Shvetaketu.' 'Sir, instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'જે આ અણિમા છે, આ સર્વ તે સ્વરૂપવાળું છે. તે સત્ય છે, તે આત્મા છે; હે શ્વેતકેતુ, તે તું છે.' 'ભગવન્, મને ફરી સમજાવો.' 'હે સૌમ્ય, ભલે,' એમ તેણે કહ્યું.",
+      "hi": "'जो यह अणिमा है, यह सब उसी स्वरूप वाला है। वह सत्य है, वह आत्मा है; हे श्वेतकेतु, वह तू है।' 'भगवन्, मुझे फिर समझाइए।' 'हे सौम्य, अच्छा,' ऐसा उसने कहा।" },
+    { "ref": "6.9.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'As, dear son, the honey-makers prepare honey by gathering the juices of trees of many kinds and reducing them to a single unity of juice,'",
+      "gu": "'હે સૌમ્ય, જેમ મધમાખીઓ અનેક પ્રકારનાં વૃક્ષોના રસ ભેગા કરીને તેમને એક રસરૂપ કરી મધ બનાવે છે,'",
+      "hi": "'हे सौम्य, जैसे मधुमक्खियाँ अनेक प्रकार के वृक्षों के रस एकत्र करके उन्हें एक रसरूप कर मधु बनाती हैं,'" },
+    { "ref": "6.9.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'and as those juices there have no discrimination, saying 'I am the juice of that tree, I am the juice of this tree', so indeed, dear son, all these creatures, having merged into Being, do not know that they have merged into Being.'",
+      "gu": "'અને જેમ તે રસો ત્યાં 'હું આ વૃક્ષનો રસ છું, હું પેલા વૃક્ષનો રસ છું' એવો ભેદ પામતા નથી, તેમ જ હે સૌમ્ય, આ સર્વ પ્રજાઓ સત્માં લય પામીને 'અમે સત્માં લય પામ્યા છીએ' એમ જાણતી નથી.'",
+      "hi": "'और जैसे वे रस वहाँ 'मैं उस वृक्ष का रस हूँ, मैं इस वृक्ष का रस हूँ' ऐसा भेद नहीं पाते, वैसे ही हे सौम्य, ये सब प्रजाएँ सत् में लीन होकर 'हम सत् में लीन हुए हैं' यह नहीं जानतीं।'" },
+    { "ref": "6.9.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Whatever they have been here, whether tiger, lion, wolf, boar, worm, moth, gnat or mosquito, that they become again.'",
+      "gu": "'અહીં તેઓ જે કંઈ હોય, વાઘ, સિંહ, વરુ, ભૂંડ, કીડો, પતંગિયું, ડાંસ કે મચ્છર, તે જ તેઓ ફરી બને છે.'",
+      "hi": "'यहाँ वे जो कुछ भी होते हैं, चाहे बाघ, सिंह, भेड़िया, सूअर, कीड़ा, पतंगा, डाँस या मच्छर, वही वे फिर हो जाते हैं।'" },
+    { "ref": "6.9.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That which is this subtle essence, all this has it as its self. That is the True; that is the Self; that you are, Shvetaketu.' 'Sir, instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'જે આ અણિમા છે, આ સર્વ તે સ્વરૂપવાળું છે. તે સત્ય છે, તે આત્મા છે; હે શ્વેતકેતુ, તે તું છે.' 'ભગવન્, મને ફરી સમજાવો.' 'હે સૌમ્ય, ભલે,' એમ તેણે કહ્યું.",
+      "hi": "'जो यह अणिमा है, यह सब उसी स्वरूप वाला है। वह सत्य है, वह आत्मा है; हे श्वेतकेतु, वह तू है।' 'भगवन्, मुझे फिर समझाइए।' 'हे सौम्य, अच्छा,' ऐसा उसने कहा।" }
+  ],
+  "summary": {
+    "gu": "ઉદ્દાલક શ્વેતકેતુને સમજાવે છે કે નિદ્રામાં જીવ સત્માં લય પામે છે, અને દોરીથી બંધાયેલા પક્ષીની જેમ મન પ્રાણનો આશ્રય લે છે. ભૂખ અને તરસના દૃષ્ટાંતથી તે અન્ન, પાણી અને તેજના મૂળ તરીકે સત્ને બતાવે છે. મધના દૃષ્ટાંતથી તે કહે છે કે સત્માં લય પામેલી પ્રજાઓ તેને જાણતી નથી, અને 'તત્ત્વમસિ' કહે છે.",
+    "en": "Uddalaka teaches Shvetaketu that in sleep a person merges into Being and the mind, like a tethered bird, settles on prana. Through hunger and thirst he traces food, water and fire back to Being as their root. With the image of honey he shows that creatures merged in Being do not know it, and declares 'that you are'.",
+    "hi": "उद्दालक श्वेतकेतु को समझाते हैं कि निद्रा में जीव सत् में लीन होता है और डोरी से बँधे पक्षी की भाँति मन प्राण का आश्रय लेता है। भूख और प्यास के उदाहरण से वे अन्न, जल और तेज का मूल सत् को बताते हैं। मधु के दृष्टांत से वे कहते हैं कि सत् में लीन प्रजाएँ उसे नहीं जानतीं, और 'तत्त्वमसि' का उपदेश देते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ પ્રજાનું મૂળ, આશ્રય અને પ્રતિષ્ઠા સત્ છે, અને તે સૂક્ષ્મ સત્ આત્મા છે: 'તે તું છે.'",
+    "en": "Being is the root, abode and foundation of all creatures, and that subtle Being is the Self: 'that you are'.",
+    "hi": "सब प्रजाओं का मूल, आश्रय और प्रतिष्ठा सत् है, और वह सूक्ष्म सत् ही आत्मा है: 'वह तू है।'"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "બંધાયેલા પક્ષીની જેમ મન અંતે સૂર્ય પર આશ્રય લે છે.", "en": "Like the tethered bird, the mind finally settles on the sun.", "hi": "बँधे हुए पक्षी की भाँति मन अंत में सूर्य पर आश्रय लेता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે મન પ્રાણ પર આશ્રય લે છે, કેમ કે મન પ્રાણથી બંધાયેલું છે.", "en": "The text says the mind settles on prana, for the mind is bound to prana.", "hi": "ग्रंथ कहता है कि मन प्राण पर आश्रय लेता है, क्योंकि मन प्राण से बँधा है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "સત્માં લય પામેલી પ્રજાઓ જાણતી નથી કે તેઓ સત્માં લય પામી છે.", "en": "Creatures merged into Being do not know that they have merged into Being.", "hi": "सत् में लीन प्रजाएँ नहीं जानतीं कि वे सत् में लीन हुई हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મધમાં ભળેલા રસોની જેમ તેઓ 'અમે સત્માં લય પામ્યા છીએ' એમ જાણતી નથી.", "en": "Like juices blended in honey, they do not know 'we have merged into Being'.", "hi": "मधु में मिले रसों की भाँति वे 'हम सत् में लीन हुए हैं' यह नहीं जानतीं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ઉદ્દાલક અનુસાર અન્ન, પાણી અને તેજનું અંતિમ મૂળ શું છે?", "en": "According to Uddalaka, what is the final root of food, water and fire?", "hi": "उद्दालक के अनुसार अन्न, जल और तेज का अंतिम मूल क्या है?" },
+      "options": { "gu": ["પૃથ્વી", "વાયુ", "આકાશ", "સત્"], "en": ["Earth", "Wind", "Space", "Being"], "hi": ["पृथ्वी", "वायु", "आकाश", "सत्"] },
+      "explanation": { "gu": "તેજને અંકુર માની સત્ને મૂળ તરીકે શોધવાનું કહ્યું છે; સર્વ પ્રજાઓનું મૂળ સત્ છે.", "en": "He says to take fire as the sprout and seek Being as the root; all creatures have Being as their root.", "hi": "उन्होंने तेज को अंकुर मानकर सत् को मूल के रूप में खोजने को कहा है; सब प्रजाओं का मूल सत् है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "મધના દૃષ્ટાંતમાં રસો શાની ઉપમા છે?", "en": "In the honey example, what do the juices stand for?", "hi": "मधु के दृष्टांत में रस किसके उपमान हैं?" },
+      "options": { "gu": ["સત્માં લય પામેલી પ્રજાઓ", "દેવતાઓ", "ઋતુઓ", "નદીઓ"], "en": ["Creatures merged into Being", "The deities", "The seasons", "The rivers"], "hi": ["सत् में लीन प्रजाएँ", "देवता", "ऋतुएँ", "नदियाँ"] },
+      "explanation": { "gu": "જેમ રસો ભેદ પામતા નથી, તેમ સત્માં લય પામેલી સર્વ પ્રજાઓ પોતાને જાણતી નથી.", "en": "As the juices keep no distinction, so all creatures merged into Being do not know it.", "hi": "जैसे रस भेद नहीं पाते, वैसे ही सत् में लीन सब प्रजाएँ उसे नहीं जानतीं।" }
+    }
+  ]
+}

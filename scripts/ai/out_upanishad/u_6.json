@@ -1,0 +1,90 @@
+{
+  "id": 6,
+  "title": { "en": "The Good and the Pleasant", "gu": "શ્રેય અને પ્રેય", "hi": "श्रेय और प्रेय" },
+  "units": [
+    { "ref": "1.2.1", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The good is one thing and the pleasant another. These two, with different aims, bind a person. Of the two, it is well for one who takes the good; one who chooses the pleasant falls away from the goal.",
+      "gu": "શ્રેય એક છે અને પ્રેય બીજું છે. જુદા જુદા હેતુવાળાં આ બંને મનુષ્યને બાંધે છે. તેમાંથી જે શ્રેયને ગ્રહણ કરે છે તેનું કલ્યાણ થાય છે; જે પ્રેયને પસંદ કરે છે તે લક્ષ્યથી ભ્રષ્ટ થાય છે.",
+      "hi": "श्रेय एक है और प्रेय दूसरा है। भिन्न-भिन्न प्रयोजन वाले ये दोनों मनुष्य को बाँधते हैं। इनमें से जो श्रेय को ग्रहण करता है उसका कल्याण होता है; जो प्रेय को चुनता है वह लक्ष्य से भ्रष्ट हो जाता है।" },
+    { "ref": "1.2.2", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Both the good and the pleasant come to a person. The wise one, examining them, distinguishes them. The wise chooses the good over the pleasant; the dull chooses the pleasant for the sake of getting and keeping.",
+      "gu": "શ્રેય અને પ્રેય બંને મનુષ્ય પાસે આવે છે. ધીર પુરુષ તેમને સારી રીતે તપાસીને જુદાં પારખે છે. ધીર પુરુષ પ્રેય કરતાં શ્રેયને પસંદ કરે છે; મંદબુદ્ધિ યોગક્ષેમ માટે પ્રેયને પસંદ કરે છે.",
+      "hi": "श्रेय और प्रेय दोनों मनुष्य के पास आते हैं। धीर पुरुष उन्हें भली-भाँति जाँचकर अलग-अलग पहचान लेता है। धीर पुरुष प्रेय की अपेक्षा श्रेय को चुनता है; मंदबुद्धि योगक्षेम के लिए प्रेय को चुनता है।" },
+    { "ref": "1.2.3", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "But you, Nachiketa, having reflected on desires dear and lovely in form, have let them go. You have not taken this garland of wealth in which many men sink.",
+      "gu": "પણ તેં, હે નચિકેતા, પ્રિય અને પ્રિય રૂપવાળી કામનાઓનું ચિંતન કરીને તેમને છોડી દીધી છે. જેમાં ઘણા મનુષ્યો ડૂબી જાય છે તે ધનમય માળા તેં સ્વીકારી નથી.",
+      "hi": "पर तूने, हे नचिकेता, प्रिय और प्रिय रूप वाली कामनाओं का चिंतन करके उन्हें छोड़ दिया है। जिसमें बहुत-से मनुष्य डूब जाते हैं, उस धनमयी माला को तूने स्वीकार नहीं किया।" },
+    { "ref": "1.2.4", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "These two, avidya and what is known as vidya, are far apart and opposed, leading in different directions. I consider Nachiketa one who seeks vidya; many desires did not tempt you.",
+      "gu": "અવિદ્યા અને જે વિદ્યા તરીકે જાણીતી છે, તે બંને દૂર દૂર અને વિપરીત છે, જુદી જુદી દિશામાં લઈ જનારી. હું નચિકેતાને વિદ્યાનો ઇચ્છુક માનું છું; ઘણી કામનાઓએ તને લલચાવ્યો નહિ.",
+      "hi": "अविद्या और जो विद्या के नाम से जानी जाती है, ये दोनों दूर-दूर और विपरीत हैं, भिन्न दिशाओं में ले जाने वाली। मैं नचिकेता को विद्या का इच्छुक मानता हूँ; बहुत-सी कामनाओं ने तुझे नहीं लुभाया।" },
+    { "ref": "1.2.5", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Dwelling within avidya, deeming themselves wise and learned, the deluded go round and round, staggering, like blind men led by one who is blind.",
+      "gu": "અવિદ્યાની વચ્ચે રહેતા, પોતાને ધીર અને પંડિત માનતા મૂઢ લોકો લથડિયાં ખાતા ફર્યા કરે છે, જેમ આંધળા આંધળાથી દોરાય તેમ.",
+      "hi": "अविद्या के बीच रहते हुए, अपने को धीर और पंडित मानने वाले मूढ़ लोग डगमगाते हुए भटकते रहते हैं, जैसे अंधे को अंधा ही राह दिखाए।" },
+    { "ref": "1.2.6", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The passage beyond does not shine for the child, careless and deluded by the glamour of wealth. 'This world is, there is no other,' thinking so, he comes again and again under my sway.",
+      "gu": "ધનના મોહથી મૂઢ બનેલા, પ્રમાદી બાળકને પરલોક સૂઝતો નથી. 'આ લોક જ છે, બીજો નથી' એમ માનનાર વારંવાર મારા વશમાં આવે છે.",
+      "hi": "धन के मोह से मूढ़ हुए, प्रमादी बालक को परलोक नहीं सूझता। 'यही लोक है, दूसरा नहीं' ऐसा माननेवाला बार-बार मेरे वश में आता है।" },
+    { "ref": "1.2.7", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Many do not even get to hear of it; many, though hearing, do not understand it. Wonderful is the speaker, skilled is the one who gains it; wonderful is the knower, taught by the skilled.",
+      "gu": "ઘણાને તો તે સાંભળવા પણ મળતું નથી; ઘણા સાંભળીને પણ તેને જાણતા નથી. તેનો વક્તા આશ્ચર્યરૂપ છે, તેને પામનાર કુશળ છે; કુશળથી ઉપદેશ પામેલો જ્ઞાતા આશ્ચર્યરૂપ છે.",
+      "hi": "बहुतों को तो वह सुनने को भी नहीं मिलता; बहुत-से सुनकर भी उसे नहीं जानते। उसका वक्ता आश्चर्य है, उसे पाने वाला कुशल है; कुशल से उपदिष्ट ज्ञाता आश्चर्य है।" },
+    { "ref": "1.2.8", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Taught by an inferior man, it is not easily known, though reflected on in many ways. Unless taught by another, there is no way to it; for it is subtler than the subtle, beyond argument.",
+      "gu": "હલકા માણસથી કહેવાયેલું, ઘણી રીતે વિચારવા છતાં, તે સહેલાઈથી જાણી શકાતું નથી. અન્ય દ્વારા કહેવાયા વિના તેમાં ગતિ નથી; કેમ કે તે સૂક્ષ્મથી પણ સૂક્ષ્મ અને તર્કથી પર છે.",
+      "hi": "हीन मनुष्य द्वारा कहा हुआ, अनेक प्रकार से चिंतन करने पर भी, वह सरलता से नहीं जाना जाता। दूसरे द्वारा कहे बिना उसमें गति नहीं है; क्योंकि वह सूक्ष्म से भी सूक्ष्म और तर्क से परे है।" },
+    { "ref": "1.2.9", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This understanding is not to be gained by argument. Taught by another, dearest one, it leads to right knowledge. You have attained it, steadfast in truth. May we have a questioner like you, Nachiketa.",
+      "gu": "આ બુદ્ધિ તર્કથી મેળવી શકાતી નથી. હે પ્રિય, અન્ય દ્વારા કહેવાયેલી તે સુજ્ઞાન માટે થાય છે. તેં જે પ્રાપ્ત કરી છે તે સત્યમાં દૃઢ છે. હે નચિકેતા, અમને તારા જેવો પ્રશ્નકર્તા મળતો રહે.",
+      "hi": "यह बुद्धि तर्क से प्राप्त नहीं की जा सकती। हे प्रियतम, दूसरे द्वारा कही हुई वह सुज्ञान के लिए होती है। तूने जिसे पाया है वह सत्य में दृढ़ है। हे नचिकेता, हमें तेरे जैसा प्रश्नकर्ता मिलता रहे।" },
+    { "ref": "1.2.10", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "I know that a treasure is impermanent; for the permanent is not attained by the impermanent. Therefore the Nachiketa fire was built by me, and by impermanent things I have reached the permanent.",
+      "gu": "હું જાણું છું કે નિધિ અનિત્ય છે; કેમ કે અનિત્ય સાધનોથી તે નિત્ય મળતું નથી. તેથી મેં નાચિકેત અગ્નિ ચયન કર્યો, અને અનિત્ય દ્રવ્યો વડે નિત્યને પામ્યો છું.",
+      "hi": "मैं जानता हूँ कि निधि अनित्य है; क्योंकि अनित्य साधनों से वह नित्य नहीं मिलता। इसीलिए मैंने नाचिकेत अग्नि का चयन किया, और अनित्य द्रव्यों से मैंने नित्य को पाया है।" },
+    { "ref": "1.2.11", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Having seen the fulfillment of desire, the foundation of the world, the endlessness of ritual, the far shore of fearlessness, the praised and wide-spread support, you, Nachiketa, wise and steadfast, let them all go.",
+      "gu": "કામનાની પૂર્ણતા, જગતનો આધાર, યજ્ઞના ફળની અનંતતા, અભયનો પાર, સ્તુતિપાત્ર મહાન અને વિશાળ આશ્રય, આ સર્વ જોઈને, હે નચિકેતા, તું ધીર અને દૃઢ બુદ્ધિથી તેમને છોડી ગયો.",
+      "hi": "कामना की पूर्ति, जगत् का आधार, यज्ञ के फल की अनंतता, अभय का पार, स्तुत्य, महान और विस्तृत आश्रय, इन सबको देखकर, हे नचिकेता, तू धीर और दृढ़ बुद्धि से उन्हें छोड़ गया।" },
+    { "ref": "1.2.12", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Hard to see, hidden, lodged in the depths, set in the cave, ancient: having known that god through the discipline of the inner self, the wise one leaves behind joy and sorrow.",
+      "gu": "દુર્દર્શ, ગૂઢ, અંદર પ્રવેશેલા, ગુફામાં સ્થિત, ઊંડાણમાં રહેલા, પુરાણ દેવને અધ્યાત્મયોગની પ્રાપ્તિથી જાણીને ધીર પુરુષ હર્ષ અને શોકને છોડે છે.",
+      "hi": "दुर्दर्श, गूढ़, भीतर प्रविष्ट, गुहा में स्थित, गहराई में रहने वाले, पुराने देव को अध्यात्मयोग की प्राप्ति से जानकर धीर पुरुष हर्ष और शोक को छोड़ देता है।" }
+  ],
+  "summary": {
+    "gu": "યમ સમજાવે છે કે શ્રેય અને પ્રેય બે જુદા માર્ગ છે; ધીર શ્રેય પસંદ કરે છે અને મંદ પ્રેય પસંદ કરે છે. નચિકેતાએ ભોગોને છોડીને વિદ્યા પસંદ કરી તેની પ્રશંસા કરાય છે. આત્મજ્ઞાન તર્કથી નહિ, પણ ગુરુના ઉપદેશથી મળે છે, અને તે જાણનાર હર્ષ-શોકથી પર થાય છે.",
+    "en": "Yama explains that the good and the pleasant are two different paths: the wise choose the good, the dull the pleasant. Nachiketa is praised for giving up pleasures to seek vidya. Knowledge of the Self comes not by argument but by a teacher's instruction, and one who knows it rises beyond joy and sorrow.",
+    "hi": "यम समझाते हैं कि श्रेय और प्रेय दो भिन्न मार्ग हैं; धीर श्रेय को चुनता है और मंद प्रेय को। नचिकेता ने भोगों को छोड़कर विद्या को चुना, इसकी प्रशंसा की जाती है। आत्मज्ञान तर्क से नहीं, गुरु के उपदेश से मिलता है, और उसे जानने वाला हर्ष-शोक से परे हो जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "શ્રેય અને પ્રેયમાંથી ધીર પુરુષ શ્રેય પસંદ કરે છે, અને ગુરુના ઉપદેશથી આત્માને જાણીને હર્ષ-શોકથી પર થાય છે.",
+    "en": "The wise choose the good over the pleasant, and, taught by a teacher, know the Self and pass beyond joy and sorrow.",
+    "hi": "धीर पुरुष प्रेय के स्थान पर श्रेय को चुनता है, और गुरु के उपदेश से आत्मा को जानकर हर्ष-शोक से परे हो जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યમ કહે છે કે ધીર પુરુષ શ્રેય કરતાં પ્રેય પસંદ કરે છે.", "en": "Yama says the wise person chooses the pleasant over the good.", "hi": "यम कहते हैं कि धीर पुरुष श्रेय की अपेक्षा प्रेय को चुनता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૨ માં કહ્યું છે કે ધીર પ્રેય કરતાં શ્રેય પસંદ કરે છે.", "en": "Verse 1.2.2 says the wise chooses the good over the pleasant.", "hi": "मंत्र १.२.२ में कहा है कि धीर प्रेय की अपेक्षा श्रेय को चुनता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ઉપનિષદ કહે છે કે આ બુદ્ધિ તર્કથી મેળવી શકાતી નથી.", "en": "The text says this understanding cannot be gained by argument.", "hi": "उपनिषद् कहता है कि यह बुद्धि तर्क से प्राप्त नहीं की जा सकती।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૯ માં કહ્યું છે કે આ મતિ તર્કથી પ્રાપ્ત કરવા જેવી નથી.", "en": "Verse 1.2.9 says this understanding is not to be reached by argument.", "hi": "मंत्र १.२.९ में कहा है कि यह मति तर्क से प्राप्त करने योग्य नहीं है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અવિદ્યામાં રહેતા મૂઢોને શાની સાથે સરખાવ્યા છે?", "en": "To whom are the deluded who dwell in avidya compared?", "hi": "अविद्या में रहने वाले मूढ़ों की तुलना किससे की गई है?" },
+      "options": { "gu": ["તરસ્યા પથિકો સાથે", "ભટકતાં પક્ષીઓ સાથે", "આંધળાથી દોરાતા આંધળા સાથે", "સૂતેલા રાજા સાથે"], "en": ["Thirsty travellers", "Wandering birds", "Blind men led by a blind man", "A sleeping king"], "hi": ["प्यासे पथिकों से", "भटकते पक्षियों से", "अंधे से राह पाते अंधों से", "सोए राजा से"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૫ માં કહ્યું છે: આંધળાથી દોરાતા આંધળાઓની જેમ.", "en": "Verse 1.2.5 says: like blind men led by one who is blind.", "hi": "मंत्र १.२.५ में कहा है: अंधे से चलाए जाते अंधों की भाँति।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "યમ નચિકેતાને કેવો માને છે?", "en": "How does Yama regard Nachiketa?", "hi": "यम नचिकेता को कैसा मानते हैं?" },
+      "options": { "gu": ["વિદ્યાનો ઇચ્છુક", "ધનનો ઇચ્છુક", "સ્વર્ગનો ઇચ્છુક", "રાજ્યનો ઇચ્છુક"], "en": ["One who seeks vidya", "One who seeks wealth", "One who seeks heaven", "One who seeks a kingdom"], "hi": ["विद्या का इच्छुक", "धन का इच्छुक", "स्वर्ग का इच्छुक", "राज्य का इच्छुक"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૪ માં યમ કહે છે કે નચિકેતા વિદ્યાનો ઇચ્છુક છે.", "en": "In 1.2.4 Yama says Nachiketa is one who seeks vidya.", "hi": "मंत्र १.२.४ में यम कहते हैं कि नचिकेता विद्या का इच्छुक है।" }
+    }
+  ]
+}

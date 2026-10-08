@@ -1,0 +1,306 @@
+{
+ "id": 52,
+ "title": {
+  "en": "Janashruti Seeks Raikva",
+  "gu": "જાનશ્રુતિ રૈક્વની શોધમાં",
+  "hi": "जानश्रुति रैक्व की खोज में"
+ },
+ "units": [
+  {
+   "ref": "4.1.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Janashruti, the great-grandson of Janashruta, was a faithful giver, a generous giver, and one who had much cooked. He had rest-houses built everywhere, thinking: 'Everywhere people will eat my food.'",
+   "gu": "પૌત્રાયણ જાનશ્રુતિ શ્રદ્ધાપૂર્વક આપનાર, ઘણું આપનાર અને ઘણું રંધાવનાર હતો. તેણે સર્વત્ર વિશ્રામગૃહો બંધાવ્યાં, 'સર્વત્ર લોકો મારું અન્ન ખાશે' એમ વિચારીને.",
+   "hi": "पौत्रायण जानश्रुति श्रद्धापूर्वक देने वाला, बहुत देने वाला और बहुत पकवाने वाला था। उसने सर्वत्र विश्रामगृह बनवाए, यह सोचकर कि 'सर्वत्र लोग मेरा अन्न खाएँगे।'"
+  },
+  {
+   "ref": "4.1.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then, at night, some swans flew past. One swan said to another: 'Ho, ho, bright-eyed one, bright-eyed one! The light of Janashruti, the great-grandson, is spread out like the day. Do not touch it, lest it burn you.'",
+   "gu": "પછી રાત્રે કેટલાક હંસો ઊડીને પસાર થયા. એક હંસે બીજા હંસને કહ્યું: 'ઓ, ઓ, ભલ્લાક્ષ, ભલ્લાક્ષ! પૌત્રાયણ જાનશ્રુતિનું તેજ દિવસ જેવું ફેલાયેલું છે. તેને ન અડ, નહીંતર તે તને બાળી નાખશે.'",
+   "hi": "फिर रात में कुछ हंस उड़ते हुए निकले। एक हंस ने दूसरे हंस से कहा: 'अरे, अरे, भल्लाक्ष, भल्लाक्ष! पौत्रायण जानश्रुति की ज्योति दिन के समान फैली हुई है। उसे मत छू, कहीं वह तुझे जला न दे।'"
+  },
+  {
+   "ref": "4.1.3",
+   "speaker": {
+    "en": "A Swan",
+    "gu": "એક હંસ",
+    "hi": "एक हंस"
+   },
+   "type": "answer",
+   "en": "The other answered him: 'Whom do you speak of as though he were like Raikva with the cart? How can that man be spoken of as Raikva with the cart?'",
+   "gu": "બીજાએ તેને ઉત્તર આપ્યો: 'તું આને શકટવાળા રૈક્વ જેવો કેમ કહે છે? શકટવાળો રૈક્વ કેવો છે?'",
+   "hi": "दूसरे ने उसे उत्तर दिया: 'तू इसे गाड़ी वाले रैक्व जैसा क्यों कहता है? गाड़ी वाला रैक्व कैसा है?'"
+  },
+  {
+   "ref": "4.1.4",
+   "speaker": {
+    "en": "A Swan",
+    "gu": "એક હંસ",
+    "hi": "एक हंस"
+   },
+   "type": "answer",
+   "en": "'As all the lower throws go to the one who wins with the krita throw, so all that people do well goes to him. Whoever knows that which he knows, of him I have spoken this.'",
+   "gu": "'જેમ કૃત પાસાથી જીતનારને નીચેના સર્વ પાસાઓ મળી જાય છે, તેમ પ્રજાઓ જે કંઈ સારું કરે છે તે સર્વ તેને મળી જાય છે. જે કોઈ તે જાણે છે જે તે જાણે છે, તેના વિશે મેં આ કહ્યું છે.'",
+   "hi": "'जैसे कृत पासे से जीतने वाले को नीचे के सब पासे प्राप्त हो जाते हैं, वैसे ही प्रजाएँ जो कुछ भी भला करती हैं वह सब उसे प्राप्त हो जाता है। जो कोई वह जानता है जो वह जानता है, उसके विषय में मैंने यह कहा है।'"
+  },
+  {
+   "ref": "4.1.5",
+   "speaker": {
+    "en": "Janashruti",
+    "gu": "જાનશ્રુતિ",
+    "hi": "जानश्रुति"
+   },
+   "type": "question",
+   "en": "Janashruti, the great-grandson, overheard this. Rising from his bed, he said to his attendant: 'Do you speak of me as though I were like Raikva with the cart?' 'Who is this Raikva with the cart?'",
+   "gu": "પૌત્રાયણ જાનશ્રુતિએ આ સાંભળ્યું. શય્યા પરથી ઊઠીને તેણે સેવકને કહ્યું: 'શું તું મને શકટવાળા રૈક્વ જેવો કહે છે?' 'આ શકટવાળો રૈક્વ કોણ છે?'",
+   "hi": "पौत्रायण जानश्रुति ने यह सुना। शय्या से उठते हुए उसने सेवक से कहा: 'क्या तू मुझे गाड़ी वाले रैक्व जैसा कहता है?' 'यह गाड़ी वाला रैक्व कौन है?'"
+  },
+  {
+   "ref": "4.1.6",
+   "speaker": {
+    "en": "The Attendant",
+    "gu": "સેવક",
+    "hi": "सेवक"
+   },
+   "type": "answer",
+   "en": "'As all the lower throws go to the one who wins with the krita throw, so all that people do well goes to him. Whoever knows that which he knows, of him I have spoken this.'",
+   "gu": "'જેમ કૃત પાસાથી જીતનારને નીચેના સર્વ પાસાઓ મળી જાય છે, તેમ પ્રજાઓ જે કંઈ સારું કરે છે તે સર્વ તેને મળી જાય છે. જે કોઈ તે જાણે છે જે તે જાણે છે, તેના વિશે મેં આ કહ્યું છે.'",
+   "hi": "'जैसे कृत पासे से जीतने वाले को नीचे के सब पासे प्राप्त हो जाते हैं, वैसे ही प्रजाएँ जो कुछ भी भला करती हैं वह सब उसे प्राप्त हो जाता है। जो कोई वह जानता है जो वह जानता है, उसके विषय में मैंने यह कहा है।'"
+  },
+  {
+   "ref": "4.1.7",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The attendant searched for him and returned, saying: 'I did not find him.' He said to him: 'Friend, where one seeks a Brahmin, go there to him.'",
+   "gu": "સેવક તેને શોધીને 'મને તે મળ્યો નહિ' એમ કહીને પાછો આવ્યો. તેણે તેને કહ્યું: 'અરે, જ્યાં બ્રાહ્મણની શોધ કરાય, ત્યાં તેની પાસે જા.'",
+   "hi": "सेवक उसे खोजकर 'मुझे वह नहीं मिला' ऐसा कहकर लौट आया। उसने उससे कहा: 'अरे, जहाँ ब्राह्मण की खोज की जाती है, वहाँ उसके पास जा।'"
+  },
+  {
+   "ref": "4.1.8",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He sat down beside one who was scratching his itch beneath a cart and said to him: 'Sir, are you Raikva with the cart?' 'Yes, indeed, I am,' he acknowledged. The attendant returned, saying: 'I have found him.'",
+   "gu": "તે શકટ નીચે ખંજવાળ ખંજવાળતા પુરુષ પાસે બેઠો અને તેને કહ્યું: 'ભગવન્, શું તમે શકટવાળા રૈક્વ છો?' 'હા, હું જ છું,' એમ તેણે સ્વીકાર્યું. સેવક 'મને તે મળ્યો' એમ કહીને પાછો આવ્યો.",
+   "hi": "वह गाड़ी के नीचे खुजली खुजलाते हुए पुरुष के पास बैठ गया और उससे कहा: 'भगवन्, क्या आप गाड़ी वाले रैक्व हैं?' 'हाँ, मैं ही हूँ,' ऐसा उसने स्वीकार किया। सेवक 'मुझे वह मिल गया' ऐसा कहकर लौट आया।"
+  },
+  {
+   "ref": "4.2.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then Janashruti, the great-grandson, took six hundred cows, a necklace and a mule-chariot, and went to him. He said to him:",
+   "gu": "પછી પૌત્રાયણ જાનશ્રુતિ છસો ગાયો, એક હાર અને ખચ્ચરોનો રથ લઈને તેની પાસે ગયો. તેણે તેને કહ્યું:",
+   "hi": "तब पौत्रायण जानश्रुति छह सौ गायें, एक हार और खच्चरों का रथ लेकर उसके पास गया। उसने उससे कहा:"
+  },
+  {
+   "ref": "4.2.2",
+   "speaker": {
+    "en": "Janashruti",
+    "gu": "જાનશ્રુતિ",
+    "hi": "जानश्रुति"
+   },
+   "type": "question",
+   "en": "'Raikva, here are six hundred cows, this necklace and this mule-chariot. Instruct me, sir, in the deity whom you worship.'",
+   "gu": "'રૈક્વ, આ છસો ગાયો, આ હાર અને આ ખચ્ચરોનો રથ છે. ભગવન્, તમે જે દેવતાની ઉપાસના કરો છો તે વિશે મને શીખવો.'",
+   "hi": "'रैक्व, ये छह सौ गायें, यह हार और यह खच्चरों का रथ हैं। भगवन्, आप जिस देवता की उपासना करते हैं, उसके विषय में मुझे उपदेश दीजिए।'"
+  },
+  {
+   "ref": "4.2.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The other replied to him: 'Ha! Take the necklace and the chariot with the cows, O Shudra; let them be yours.' Then Janashruti, the great-grandson, took a thousand cows, a necklace, a mule-chariot and his daughter, and went to him again.",
+   "gu": "બીજાએ તેને ઉત્તર આપ્યો: 'અરે, હે શૂદ્ર, હાર અને રથ ગાયો સાથે લઈ જા; તે તારાં જ રહો.' પછી પૌત્રાયણ જાનશ્રુતિ ફરી હજાર ગાયો, એક હાર, ખચ્ચરોનો રથ અને પોતાની પુત્રીને લઈને તેની પાસે ગયો.",
+   "hi": "दूसरे ने उसे उत्तर दिया: 'अरे, हे शूद्र, हार और रथ गायों सहित ले जा; वे तेरे ही रहें।' तब पौत्रायण जानश्रुति फिर हज़ार गायें, एक हार, खच्चरों का रथ और अपनी पुत्री को लेकर उसके पास गया।"
+  },
+  {
+   "ref": "4.2.4",
+   "speaker": {
+    "en": "Janashruti",
+    "gu": "જાનશ્રુતિ",
+    "hi": "जानश्रुति"
+   },
+   "type": "question",
+   "en": "He said to him: 'Raikva, here are a thousand cows, this necklace, this mule-chariot, this wife, and this village in which you dwell. Instruct me, sir.'",
+   "gu": "તેણે તેને કહ્યું: 'રૈક્વ, આ હજાર ગાયો, આ હાર, આ ખચ્ચરોનો રથ, આ પત્ની અને આ ગામ છે જેમાં તમે રહો છો. ભગવન્, મને શીખવો.'",
+   "hi": "उसने उससे कहा: 'रैक्व, ये हज़ार गायें, यह हार, यह खच्चरों का रथ, यह पत्नी और यह ग्राम हैं जिसमें आप रहते हैं। भगवन्, मुझे उपदेश दीजिए।'"
+  },
+  {
+   "ref": "4.2.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Raising her face, he said: 'He has brought these, O Shudra; with this very face you will make me speak.' These are the villages called Raikvaparna, among the Mahavrishas, where he lived for him. Then he said to him:",
+   "gu": "તેનું મુખ ઊંચું કરીને તેણે કહ્યું: 'હે શૂદ્ર, આ તો લાવ્યો છે; આ જ મુખ વડે તું મને બોલાવીશ.' તે મહાવૃષ દેશોમાં રૈક્વપર્ણ નામનાં ગામો છે, જ્યાં તે તેના માટે રહ્યો. પછી તેણે તેને કહ્યું:",
+   "hi": "उसका मुख ऊपर उठाकर उसने कहा: 'हे शूद्र, ये तो ले आया है; इसी मुख से तू मुझसे बुलवाएगा।' वे महावृषों के देश में रैक्वपर्ण नामक ग्राम हैं, जहाँ वह उसके लिए रहा। तब उसने उससे कहा:"
+  }
+ ],
+ "summary": {
+  "gu": "દાતાર રાજા જાનશ્રુતિ બે હંસોને શકટવાળા રૈક્વની પ્રશંસા કરતા સાંભળે છે, જે તેના કરતાં વધુ જાણે છે. તે સેવકને રૈક્વને શોધવા મોકલે છે, પછી પહેલાં છસો ગાયો લઈને અને પછી હજાર ગાયો, હાર, રથ, પુત્રી અને ગામ લઈને તેની પાસે જાય છે. અંતે રૈક્વ બોલવા તૈયાર થાય છે.",
+  "en": "The generous king Janashruti overhears two swans praising Raikva, the man with the cart, as one who knows more than he. He sends his attendant to find Raikva, then goes to him first with six hundred cows and later with a thousand cows, a necklace, a chariot, his daughter and a village. Raikva at last agrees to speak.",
+  "hi": "दानी राजा जानश्रुति दो हंसों को गाड़ी वाले रैक्व की प्रशंसा करते सुनता है, जो उससे अधिक जानता है। वह सेवक को रैक्व को खोजने भेजता है, फिर पहले छह सौ गायें लेकर और बाद में हज़ार गायें, हार, रथ, पुत्री और ग्राम लेकर उसके पास जाता है। अन्त में रैक्व बोलने को तैयार होता है।"
+ },
+ "keyTeaching": {
+  "gu": "દાન અને ઉદારતા માત્રથી જ્ઞાન મળતું નથી; જ્ઞાનીને શોધીને નમ્રતાથી ઉપદેશ માગવો જોઈએ.",
+  "en": "Worldly gifts and generosity do not by themselves bring knowledge; one must humbly seek out the knower and ask to be instructed.",
+  "hi": "दान और उदारता मात्र से ज्ञान नहीं मिलता; ज्ञानी को खोजकर विनम्रता से उपदेश माँगना चाहिए।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Janashruti found Raikva in a royal palace.",
+    "gu": "જાનશ્રુતિને રૈક્વ રાજમહેલમાં મળ્યો.",
+    "hi": "जानश्रुति को रैक्व राजमहल में मिला।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The attendant found him sitting beneath a cart, scratching his itch.",
+    "gu": "સેવકને તે શકટ નીચે ખંજવાળ ખંજવાળતો બેઠેલો મળ્યો.",
+    "hi": "सेवक को वह गाड़ी के नीचे खुजली खुजलाता बैठा मिला।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Janashruti first went to Raikva with six hundred cows.",
+    "gu": "જાનશ્રુતિ પ્રથમ છસો ગાયો લઈને રૈક્વ પાસે ગયો.",
+    "hi": "जानश्रुति पहले छह सौ गायें लेकर रैक्व के पास गया।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "He took six hundred cows, a necklace and a mule-chariot the first time.",
+    "gu": "પહેલી વાર તે છસો ગાયો, હાર અને ખચ્ચરોનો રથ લઈ ગયો.",
+    "hi": "पहली बार वह छह सौ गायें, हार और खच्चरों का रथ ले गया।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "en": "Who spoke of Raikva in the night?",
+    "gu": "રાત્રે રૈક્વની વાત કોણે કરી?",
+    "hi": "रात में रैक्व की बात किसने की?"
+   },
+   "options": {
+    "en": [
+     "Two sages",
+     "The attendant",
+     "Swans",
+     "Janashruti's daughter"
+    ],
+    "gu": [
+     "બે ઋષિઓએ",
+     "સેવકે",
+     "હંસોએ",
+     "જાનશ્રુતિની પુત્રીએ"
+    ],
+    "hi": [
+     "दो ऋषियों ने",
+     "सेवक ने",
+     "हंसों ने",
+     "जानश्रुति की पुत्री ने"
+    ]
+   },
+   "explanation": {
+    "en": "Swans flying past at night spoke of Raikva with the cart.",
+    "gu": "રાત્રે ઊડતા હંસોએ શકટવાળા રૈક્વની વાત કરી.",
+    "hi": "रात में उड़ते हंसों ने गाड़ी वाले रैक्व की बात की।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "en": "What did Janashruti offer on his second visit besides cows, a necklace and a chariot?",
+    "gu": "બીજી મુલાકાતમાં ગાયો, હાર અને રથ ઉપરાંત જાનશ્રુતિએ શું ધર્યું?",
+    "hi": "दूसरी भेंट में गायों, हार और रथ के अतिरिक्त जानश्रुति ने क्या अर्पित किया?"
+   },
+   "options": {
+    "en": [
+     "A horse",
+     "A temple",
+     "A book",
+     "His daughter and a village"
+    ],
+    "gu": [
+     "અશ્વ",
+     "મંદિર",
+     "ગ્રંથ",
+     "પોતાની પુત્રી અને ગામ"
+    ],
+    "hi": [
+     "अश्व",
+     "मन्दिर",
+     "ग्रंथ",
+     "अपनी पुत्री और ग्राम"
+    ]
+   },
+   "explanation": {
+    "en": "He brought a thousand cows, a necklace, a chariot, his daughter and the village where Raikva lived.",
+    "gu": "તે હજાર ગાયો, હાર, રથ, પુત્રી અને રૈક્વ જ્યાં રહેતો હતો તે ગામ લાવ્યો.",
+    "hi": "वह हज़ार गायें, हार, रथ, पुत्री और वह ग्राम लाया जहाँ रैक्व रहता था।"
+   }
+  }
+ ]
+}

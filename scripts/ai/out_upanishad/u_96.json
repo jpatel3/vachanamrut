@@ -1,0 +1,70 @@
+{
+  "id": 96,
+  "title": { "en": "Gargya and Ajatashatru: First Six Persons", "gu": "ગાર્ગ્ય અને અજાતશત્રુ: પ્રથમ છ પુરુષો", "hi": "गार्ग्य और अजातशत्रु: पहले छह पुरुष" },
+  "units": [
+    { "ref": "2.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "There was Dripta-Balaki Gargya, a learned man. He said to Ajatashatru of Kashi, 'Let me tell you Brahman.' Ajatashatru said, 'For this speech we give you a thousand cows. People run about saying, \"Janaka! Janaka!\"'",
+      "gu": "દૃપ્તબાલાકિ ગાર્ગ્ય વેદાધ્યાયી હતા. તેમણે કાશીના અજાતશત્રુને કહ્યું: 'હું તમને બ્રહ્મ કહું.' અજાતશત્રુએ કહ્યું: 'આ વાણી માટે અમે એક હજાર ગાય આપીએ છીએ. લોકો 'જનક! જનક!' એમ કહેતા દોડે છે.'",
+      "hi": "दृप्तबालाकि गार्ग्य वेदज्ञ थे। उन्होंने काशी के अजातशत्रु से कहा: 'मैं आपको ब्रह्म बताऊँ।' अजातशत्रु ने कहा: 'इस वाणी के लिए हम एक हजार गायें देते हैं। लोग 'जनक! जनक!' कहते हुए दौड़ते हैं।'" },
+    { "ref": "2.1.2", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in the sun, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as the pre-eminent, the head of all beings, the king.' He who worships him thus becomes pre-eminent, the head of all beings, a king.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ આદિત્યમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની અતિષ્ઠા, સર્વ ભૂતોનું મસ્તક, રાજા તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તે અતિષ્ઠ, સર્વ ભૂતોનું મસ્તક, રાજા થાય છે.",
+      "hi": "गार्ग्य ने कहा: 'जो यह आदित्य में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी अतिष्ठा, सब भूतों का मस्तक, राजा के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, वह अतिष्ठ, सब भूतों का मस्तक, राजा होता है।" },
+    { "ref": "2.1.3", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in the moon, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as the great, white-robed Soma, the king.' He who worships him thus has soma pressed and pressed again for him day after day; his food does not diminish.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ ચંદ્રમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની બૃહત્, શ્વેતવસ્ત્રધારી, સોમ રાજા તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તેના માટે દિવસે દિવસે સોમ નિચોવાય છે અને ફરી નિચોવાય છે; તેનું અન્ન ક્ષીણ થતું નથી.",
+      "hi": "गार्ग्य ने कहा: 'जो यह चंद्रमा में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी बृहत्, श्वेत वस्त्र वाले, सोम राजा के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, उसके लिए दिन-प्रतिदिन सोम निचोड़ा जाता है और फिर निचोड़ा जाता है; उसका अन्न क्षीण नहीं होता।" },
+    { "ref": "2.1.4", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in lightning, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as the radiant.' He who worships him thus becomes radiant, and his offspring become radiant.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ વિદ્યુતમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની તેજસ્વી તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તે તેજસ્વી થાય છે અને તેની પ્રજા તેજસ્વી થાય છે.",
+      "hi": "गार्ग्य ने कहा: 'जो यह विद्युत में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी तेजस्वी के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, वह तेजस्वी होता है और उसकी प्रजा तेजस्विनी होती है।" },
+    { "ref": "2.1.5", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in space, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as full and unmoving.' He who worships him thus is filled with offspring and cattle, and his offspring do not depart from this world.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ આકાશમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની પૂર્ણ અને અપ્રવર્તી તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તે પ્રજા અને પશુઓથી પૂરાય છે, અને તેની પ્રજા આ લોકમાંથી ચાલી જતી નથી.",
+      "hi": "गार्ग्य ने कहा: 'जो यह आकाश में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी पूर्ण और अप्रवर्ती के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, वह प्रजा और पशुओं से भर जाता है, और उसकी प्रजा इस लोक से नहीं जाती।" },
+    { "ref": "2.1.6", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in the wind, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as Indra Vaikuntha, the unconquered army.' He who worships him thus becomes victorious, unconquered, a conqueror of others.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ વાયુમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની ઇન્દ્ર વૈકુંઠ, અપરાજિત સેના તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તે વિજયી, અપરાજિત અને અન્યોનો વિજેતા થાય છે.",
+      "hi": "गार्ग्य ने कहा: 'जो यह वायु में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी इंद्र वैकुंठ, अपराजित सेना के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, वह विजयी, अपराजित और दूसरों का विजेता होता है।" },
+    { "ref": "2.1.7", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Gargya said: 'The person who is in fire, him I worship as Brahman.' Ajatashatru said: 'Do not talk to me on this. I worship him as the forbearing.' He who worships him thus becomes forbearing, and his offspring become forbearing.",
+      "gu": "ગાર્ગ્યે કહ્યું: 'જે આ અગ્નિમાં પુરુષ છે, તેની હું બ્રહ્મ તરીકે ઉપાસના કરું છું.' અજાતશત્રુએ કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો. હું તેની વિષાસહિ તરીકે ઉપાસના કરું છું.' જે તેની આમ ઉપાસના કરે છે તે સહનશીલ થાય છે અને તેની પ્રજા સહનશીલ થાય છે.",
+      "hi": "गार्ग्य ने कहा: 'जो यह अग्नि में पुरुष है, उसकी मैं ब्रह्म के रूप में उपासना करता हूँ।' अजातशत्रु ने कहा: 'इस विषय में मुझसे संवाद मत करो। मैं उसकी विषासहि के रूप में उपासना करता हूँ।' जो उसकी इस प्रकार उपासना करता है, वह सहनशील होता है और उसकी प्रजा सहनशील होती है।" }
+  ],
+  "summary": {
+    "gu": "દૃપ્તબાલાકિ ગાર્ગ્ય કાશીના રાજા અજાતશત્રુને બ્રહ્મ કહેવાની ઓફર કરે છે, અને રાજા હજાર ગાયો આપવા કહે છે. ગાર્ગ્ય આદિત્ય, ચંદ્ર, વિદ્યુત, આકાશ, વાયુ અને અગ્નિમાંના પુરુષને બ્રહ્મ તરીકે ઉપાસે છે. દરેક વખતે અજાતશત્રુ તેને અટકાવીને પોતે તે પુરુષને જુદા ગુણથી ઉપાસે છે અને તેનું ફળ કહે છે.",
+    "en": "Dripta-Balaki Gargya offers to tell King Ajatashatru of Kashi about Brahman, and the king promises a thousand cows. Gargya names the person in the sun, moon, lightning, space, wind and fire as Brahman. Each time Ajatashatru stops him, says how he himself worships that person under another aspect, and states its fruit.",
+    "hi": "दृप्तबालाकि गार्ग्य काशी के राजा अजातशत्रु को ब्रह्म बताने का प्रस्ताव रखते हैं, और राजा हजार गायें देने की बात कहता है। गार्ग्य आदित्य, चंद्र, विद्युत, आकाश, वायु और अग्नि के पुरुष को ब्रह्म बताते हैं। हर बार अजातशत्रु उन्हें रोककर बताता है कि वह उस पुरुष की किस अन्य रूप में उपासना करता है और उसका फल क्या है।"
+  },
+  "keyTeaching": {
+    "gu": "દરેક પુરુષની જુદા ગુણથી ઉપાસના જુદું ફળ આપે છે, પરંતુ ગાર્ગ્યે કહેલા આ પુરુષો બ્રહ્મ તરીકે અજાતશત્રુને સ્વીકાર્ય નથી.",
+    "en": "Worshipping each person under a particular aspect gives a particular fruit, but Ajatashatru does not accept these persons as Brahman as Gargya names them.",
+    "hi": "प्रत्येक पुरुष की किसी विशेष रूप में उपासना विशेष फल देती है, पर अजातशत्रु गार्ग्य द्वारा बताए इन पुरुषों को ब्रह्म के रूप में स्वीकार नहीं करता।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "અજાતશત્રુ કાશીનો રાજા હતો.", "en": "Ajatashatru was the king of Kashi.", "hi": "अजातशत्रु काशी का राजा था।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં તેમને 'કાશીના અજાતશત્રુ' કહ્યા છે.", "en": "The text calls him 'Ajatashatru of Kashi'.", "hi": "ग्रंथ में उन्हें 'काशी के अजातशत्रु' कहा गया है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અજાતશત્રુએ ગાર્ગ્યની પ્રથમ વાત સ્વીકારીને તેની પ્રશંસા કરી.", "en": "Ajatashatru accepted Gargya's first statement and praised it.", "hi": "अजातशत्रु ने गार्ग्य की पहली बात स्वीकार करके उसकी प्रशंसा की।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું: 'આ વિશે મારી સાથે સંવાદ ન કરો.'", "en": "He said: 'Do not talk to me on this.'", "hi": "उसने कहा: 'इस विषय में मुझसे संवाद मत करो।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ચંદ્રમાંના પુરુષની અજાતશત્રુ કોની તરીકે ઉપાસના કરે છે?", "en": "As what does Ajatashatru worship the person in the moon?", "hi": "चंद्रमा के पुरुष की अजातशत्रु किस रूप में उपासना करता है?" },
+      "options": { "gu": ["તેજસ્વી", "બૃહત્, શ્વેતવસ્ત્રધારી સોમ રાજા", "વિષાસહિ", "પૂર્ણ અને અપ્રવર્તી"], "en": ["The radiant", "The great, white-robed Soma, the king", "The forbearing", "The full and unmoving"], "hi": ["तेजस्वी", "बृहत्, श्वेत वस्त्र वाले सोम राजा", "विषासहि", "पूर्ण और अप्रवर्ती"] },
+      "explanation": { "gu": "લખ્યું છે: 'હું તેની બૃહત્, શ્વેતવસ્ત્રધારી, સોમ રાજા તરીકે ઉપાસના કરું છું.'", "en": "The text says: 'I worship him as the great, white-robed Soma, the king.'", "hi": "लिखा है: 'मैं उसकी बृहत्, श्वेत वस्त्र वाले, सोम राजा के रूप में उपासना करता हूँ।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "જે આકાશના પુરુષની પૂર્ણ અને અપ્રવર્તી તરીકે ઉપાસના કરે છે તેને શું મળે છે?", "en": "What does one who worships the person in space as full and unmoving gain?", "hi": "जो आकाश के पुरुष की पूर्ण और अप्रवर्ती के रूप में उपासना करता है, उसे क्या मिलता है?" },
+      "options": { "gu": ["તે તેજસ્વી થાય છે", "તે અપરાજિત થાય છે", "તે પ્રજા અને પશુઓથી પૂરાય છે", "તે રાજા થાય છે"], "en": ["He becomes radiant", "He becomes unconquered", "He is filled with offspring and cattle", "He becomes a king"], "hi": ["वह तेजस्वी होता है", "वह अपराजित होता है", "वह प्रजा और पशुओं से भर जाता है", "वह राजा होता है"] },
+      "explanation": { "gu": "લખ્યું છે: 'તે પ્રજા અને પશુઓથી પૂરાય છે.'", "en": "The text says: 'he is filled with offspring and cattle.'", "hi": "लिखा है: 'वह प्रजा और पशुओं से भर जाता है।'" }
+    }
+  ]
+}

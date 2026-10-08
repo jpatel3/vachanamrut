@@ -1,0 +1,78 @@
+{
+  "id": 69,
+  "title": { "en": "The Blindfolded Man, the Dying Man and the Ordeal", "gu": "આંખે પાટા બાંધેલો માણસ, મરણાસન્ન અને કસોટી", "hi": "आँखों पर पट्टी बँधा मनुष्य, मरणासन्न और परीक्षा" },
+  "units": [
+    { "ref": "6.14.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Dear son, suppose a man were brought from the Gandharas with his eyes bound and left in a lonely place beyond all people. As he there would cry out toward the east, the north, the south or the west, 'I have been brought here with my eyes bound, I have been left here with my eyes bound'...'",
+      "gu": "'હે સૌમ્ય, ધારો કે કોઈ માણસને ગાંધારોમાંથી આંખે પાટા બાંધીને લાવવામાં આવે અને માણસોથી દૂર નિર્જન સ્થળે છોડી દેવામાં આવે. જેમ તે ત્યાં પૂર્વ, ઉત્તર, દક્ષિણ કે પશ્ચિમ તરફ બૂમ પાડે કે 'મને આંખે પાટા બાંધીને લાવવામાં આવ્યો છે, મને આંખે પાટા બાંધીને છોડી દેવામાં આવ્યો છે'...'",
+      "hi": "'हे सौम्य, मान लो किसी मनुष्य को गांधारों से आँखों पर पट्टी बाँधकर लाया जाए और मनुष्यों से दूर निर्जन स्थान में छोड़ दिया जाए। जैसे वह वहाँ पूर्व, उत्तर, दक्षिण या पश्चिम की ओर पुकारे कि 'मुझे आँखों पर पट्टी बाँधकर लाया गया है, मुझे आँखों पर पट्टी बाँधकर छोड़ दिया गया है'...'" },
+    { "ref": "6.14.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'...and someone, loosening his bandage, were to tell him, 'The Gandharas are in this direction; go in this direction,' then, asking from village to village, being wise and intelligent, he would reach the Gandharas themselves. So also here a person who has a teacher knows: 'For me the delay lasts only as long as I am not freed; then I shall be united with it.''",
+      "gu": "'...અને કોઈ તેના પાટા છોડીને કહે કે 'ગાંધારો આ દિશામાં છે, આ દિશામાં જા', તો તે ગામેગામ પૂછતો, પંડિત અને બુદ્ધિમાન હોવાથી, ગાંધારો પાસે જ પહોંચે. એમ જ અહીં આચાર્યવાળો પુરુષ જાણે છે: 'મારે માટે વિલંબ ત્યાં સુધી જ છે જ્યાં સુધી હું મુક્ત નથી થતો; પછી હું તેને પામીશ.''",
+      "hi": "'...और कोई उसकी पट्टी खोलकर कहे कि 'गांधार इस दिशा में हैं, इस दिशा में जा', तो वह गाँव-गाँव पूछता हुआ, पंडित और मेधावी होने से, गांधारों तक ही पहुँचे। इसी प्रकार यहाँ आचार्यवान पुरुष जानता है: 'मेरे लिए विलंब तभी तक है जब तक मैं मुक्त नहीं होता; फिर मैं उसे प्राप्त होऊँगा।''" },
+    { "ref": "6.14.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That which is this subtle essence, all this has it as its self. That is the truth; that is the Self; that you are, Shvetaketu.' 'Let the venerable one instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'આ જે સૂક્ષ્મ તત્ત્વ છે, આ બધું તેનું જ સ્વરૂપ છે. તે સત્ય છે; તે આત્મા છે; તે તું છે, શ્વેતકેતુ.' 'પૂજ્ય, મને વધુ સમજાવો.' 'ભલે, હે સૌમ્ય,' તેણે કહ્યું.",
+      "hi": "'यह जो सूक्ष्म तत्त्व है, यह सब उसी के स्वरूप वाला है। वह सत्य है; वह आत्मा है; वह तू है, श्वेतकेतु।' 'पूज्य, मुझे और समझाइए।' 'ठीक है, हे सौम्य,' उसने कहा।" },
+    { "ref": "6.15.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Dear son, around a man who is suffering, his relatives sit and ask, 'Do you know me? Do you know me?' As long as his speech has not merged in his mind, his mind in prana, prana in fire, and fire in the highest deity, so long he knows them.'",
+      "gu": "'હે સૌમ્ય, પીડિત પુરુષની આસપાસ સગાંઓ બેસીને પૂછે છે: 'શું તું મને ઓળખે છે? શું તું મને ઓળખે છે?' જ્યાં સુધી તેની વાણી મનમાં, મન પ્રાણમાં, પ્રાણ તેજમાં અને તેજ પરમ દેવતામાં લય પામ્યાં નથી, ત્યાં સુધી તે ઓળખે છે.'",
+      "hi": "'हे सौम्य, पीड़ित पुरुष के चारों ओर संबंधी बैठकर पूछते हैं: 'क्या तू मुझे पहचानता है? क्या तू मुझे पहचानता है?' जब तक उसकी वाणी मन में, मन प्राण में, प्राण तेज में और तेज परम देवता में लीन नहीं होते, तब तक वह पहचानता है।'" },
+    { "ref": "6.15.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'But when his speech has merged in his mind, his mind in prana, prana in fire, and fire in the highest deity, then he does not know.'",
+      "gu": "'પરંતુ જ્યારે તેની વાણી મનમાં, મન પ્રાણમાં, પ્રાણ તેજમાં અને તેજ પરમ દેવતામાં લય પામે છે, ત્યારે તે ઓળખતો નથી.'",
+      "hi": "'परंतु जब उसकी वाणी मन में, मन प्राण में, प्राण तेज में और तेज परम देवता में लीन हो जाते हैं, तब वह नहीं पहचानता।'" },
+    { "ref": "6.15.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That which is this subtle essence, all this has it as its self. That is the truth; that is the Self; that you are, Shvetaketu.' 'Let the venerable one instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'આ જે સૂક્ષ્મ તત્ત્વ છે, આ બધું તેનું જ સ્વરૂપ છે. તે સત્ય છે; તે આત્મા છે; તે તું છે, શ્વેતકેતુ.' 'પૂજ્ય, મને વધુ સમજાવો.' 'ભલે, હે સૌમ્ય,' તેણે કહ્યું.",
+      "hi": "'यह जो सूक्ष्म तत्त्व है, यह सब उसी के स्वरूप वाला है। वह सत्य है; वह आत्मा है; वह तू है, श्वेतकेतु।' 'पूज्य, मुझे और समझाइए।' 'ठीक है, हे सौम्य,' उसने कहा।" },
+    { "ref": "6.16.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Dear son, they bring a man seized by the hand, saying, 'He has taken something, he has committed theft; heat the axe for him.' If he is the doer, he makes himself false; false in purpose, covering himself with falsehood, he takes hold of the heated axe; he is burned, and then he is killed.'",
+      "gu": "'હે સૌમ્ય, હાથથી પકડેલા પુરુષને લાવે છે અને કહે છે: 'તેણે ચોરી કરી છે, તેણે ચોરી કરી છે; તેના માટે કુહાડી તપાવો.' જો તે કરનાર હોય, તો તે પોતાને અસત્ય બનાવે છે; અસત્ય સંકલ્પવાળો તે અસત્યથી પોતાને ઢાંકીને તપેલી કુહાડી પકડે છે; તે દાઝે છે, પછી તેને મારી નાખવામાં આવે છે.'",
+      "hi": "'हे सौम्य, हाथ से पकड़े हुए पुरुष को लाते हैं और कहते हैं: 'इसने चोरी की है, इसने चोरी की है; इसके लिए कुल्हाड़ी तपाओ।' यदि वह करने वाला है, तो वह अपने को असत्य बनाता है; असत्य संकल्प वाला वह असत्य से अपने को ढककर तपी कुल्हाड़ी को पकड़ता है; वह जलता है, फिर मारा जाता है।'" },
+    { "ref": "6.16.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'But if he is not the doer, then he makes himself true; true in purpose, covering himself with truth, he takes hold of the heated axe; he is not burned, and then he is released.'",
+      "gu": "'પરંતુ જો તે કરનાર ન હોય, તો તે પોતાને સત્ય બનાવે છે; સત્ય સંકલ્પવાળો તે સત્યથી પોતાને ઢાંકીને તપેલી કુહાડી પકડે છે; તે દાઝતો નથી, પછી તેને છોડી મૂકવામાં આવે છે.'",
+      "hi": "'परंतु यदि वह करने वाला नहीं है, तो वह अपने को सत्य बनाता है; सत्य संकल्प वाला वह सत्य से अपने को ढककर तपी कुल्हाड़ी को पकड़ता है; वह नहीं जलता, फिर छोड़ दिया जाता है।'" },
+    { "ref": "6.16.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'As he is not burned there, so all this has that as its self. That is the truth; that is the Self; that you are, Shvetaketu.' So he understood it from him; he understood it.",
+      "gu": "'જેમ તે ત્યાં દાઝતો નથી, તેમ આ બધું તેનું જ સ્વરૂપ છે. તે સત્ય છે; તે આત્મા છે; તે તું છે, શ્વેતકેતુ.' એમ તે તેના દ્વારા સમજી ગયો; તે સમજી ગયો.",
+      "hi": "'जैसे वह वहाँ नहीं जलता, वैसे ही यह सब उसी के स्वरूप वाला है। वह सत्य है; वह आत्मा है; वह तू है, श्वेतकेतु।' इस प्रकार उसने उससे यह समझ लिया; उसने समझ लिया।" }
+  ],
+  "summary": {
+    "gu": "ઉદ્દાલક આંખે પાટા બાંધેલા ગાંધાર-યાત્રીના દૃષ્ટાંતથી કહે છે કે આચાર્ય મળતાં માણસ મુક્તિ સુધી પહોંચે છે. મરણાસન્ન પુરુષની વાણી મનમાં, મન પ્રાણમાં, પ્રાણ તેજમાં અને તેજ પરમ દેવતામાં લય પામે ત્યારે તે સગાંઓને ઓળખતો નથી. તપેલી કુહાડીની કસોટીમાં સત્યવાળો દાઝતો નથી, અને દરેક વખતે તે કહે છે: 'તે તું છે, શ્વેતકેતુ.'",
+    "en": "Uddalaka uses the blindfolded man from Gandhara to show that one with a teacher reaches the goal. When a dying man's speech merges in mind, mind in prana, prana in fire and fire in the highest deity, he no longer knows his relatives. In the ordeal of the heated axe the truthful man is not burned, and each time he says: 'that you are, Shvetaketu'.",
+    "hi": "उद्दालक आँखों पर पट्टी बँधे गांधार के पथिक के दृष्टांत से कहते हैं कि आचार्य मिलने पर मनुष्य मुक्ति तक पहुँचता है। मरणासन्न पुरुष की वाणी मन में, मन प्राण में, प्राण तेज में और तेज परम देवता में लीन होने पर वह संबंधियों को नहीं पहचानता। तपी कुल्हाड़ी की परीक्षा में सत्यवादी नहीं जलता, और हर बार वे कहते हैं: 'वह तू है, श्वेतकेतु।'"
+  },
+  "keyTeaching": {
+    "gu": "આચાર્યના માર્ગદર્શનથી જીવ સત્ તરફ પહોંચે છે, અને સત્યથી પોતાને ઢાંકનાર સત્ સાથે અવિનાશી રહે છે: 'તે તું છે.'",
+    "en": "Guided by a teacher a person reaches Being, and one who covers himself with truth is not burned: 'that you are'.",
+    "hi": "आचार्य के मार्गदर्शन से मनुष्य सत् तक पहुँचता है, और सत्य से अपने को ढकने वाला नहीं जलता: 'वह तू है।'"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગાંધારથી લવાયેલા માણસને કોઈએ ક્યારેય માર્ગ બતાવ્યો નહીં.", "en": "Nobody ever showed the way to the man brought from Gandhara.", "hi": "गांधार से लाए गए मनुष्य को किसी ने कभी मार्ग नहीं बताया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "કોઈ તેના પાટા છોડીને દિશા બતાવે છે, અને પછી તે ગામેગામ પૂછતો ગાંધારો પાસે પહોંચે છે.", "en": "Someone loosens his bandage and shows the direction, and he then reaches the Gandharas asking from village to village.", "hi": "कोई उसकी पट्टी खोलकर दिशा बताता है, और फिर वह गाँव-गाँव पूछता हुआ गांधारों तक पहुँचता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "મરણાસન્ન પુરુષ ત્યારે ઓળખતો નથી જ્યારે તેનું તેજ પરમ દેવતામાં લય પામે છે.", "en": "A dying man no longer knows when his fire merges in the highest deity.", "hi": "मरणासन्न पुरुष तब नहीं पहचानता जब उसका तेज परम देवता में लीन हो जाता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે વાણી, મન, પ્રાણ અને તેજ પરમ દેવતામાં લય પામે ત્યારે તે જાણતો નથી.", "en": "The text says that when speech, mind, prana and fire have merged in the highest deity he does not know.", "hi": "ग्रंथ कहता है कि वाणी, मन, प्राण और तेज परम देवता में लीन होने पर वह नहीं जानता।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "કસોટીમાં જે નિર્દોષ છે તે તપેલી કુહાડી પકડે ત્યારે શું થાય છે?", "en": "What happens when the innocent man takes hold of the heated axe in the ordeal?", "hi": "परीक्षा में निर्दोष व्यक्ति तपी कुल्हाड़ी पकड़ता है तब क्या होता है?" },
+      "options": { "gu": ["તે દાઝતો નથી અને મુક્ત થાય છે", "તે દાઝે છે પણ જીવે છે", "તે કુહાડી છોડી દે છે", "તેને ફરી પૂછવામાં આવે છે"], "en": ["He is not burned and is released", "He is burned but lives", "He drops the axe", "He is questioned again"], "hi": ["वह नहीं जलता और छोड़ दिया जाता है", "वह जलता है पर जीवित रहता है", "वह कुल्हाड़ी छोड़ देता है", "उससे फिर पूछताछ होती है"] },
+      "explanation": { "gu": "સત્યથી પોતાને ઢાંકેલો તે દાઝતો નથી અને પછી તેને છોડી મૂકવામાં આવે છે.", "en": "Covered with truth, he is not burned and is then released.", "hi": "सत्य से ढका वह नहीं जलता और फिर छोड़ दिया जाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગાંધારના દૃષ્ટાંતમાં પાટા છોડી દિશા બતાવનારો કોનું પ્રતીક છે?", "en": "In the Gandhara image, the one who loosens the bandage and shows the direction is compared to what?", "hi": "गांधार के दृष्टांत में पट्टी खोलकर दिशा बताने वाले की तुलना किससे है?" },
+      "options": { "gu": ["રાજા", "સગાં", "આચાર્ય", "પિતૃઓ"], "en": ["A king", "Relatives", "A teacher", "The fathers"], "hi": ["राजा", "संबंधी", "आचार्य", "पितर"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'એમ જ અહીં આચાર્યવાળો પુરુષ જાણે છે.'", "en": "The text says: 'So also here a person who has a teacher knows.'", "hi": "ग्रंथ कहता है: 'इसी प्रकार यहाँ आचार्यवान पुरुष जानता है।'" }
+    }
+  ]
+}

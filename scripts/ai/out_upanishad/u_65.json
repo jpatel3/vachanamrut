@@ -1,0 +1,102 @@
+{
+  "id": 65,
+  "title": { "en": "Being Alone Was in the Beginning", "gu": "આરંભમાં સત્ જ હતું", "hi": "आरंभ में सत् ही था" },
+  "units": [
+    { "ref": "6.2.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'In the beginning, dear son, this was Being alone, one only, without a second. Some say about this: 'In the beginning this was non-being alone, one only, without a second; from that non-being, being was born.''",
+      "gu": "'હે સૌમ્ય, આરંભમાં આ સત્ જ હતું, એક જ, અદ્વિતીય. તે વિશે કેટલાક કહે છે: 'આરંભમાં આ અસત્ જ હતું, એક જ, અદ્વિતીય; તે અસતમાંથી સત્ જન્મ્યું.''",
+      "hi": "'हे सौम्य, आरंभ में यह सत् ही था, एक ही, अद्वितीय। इस विषय में कुछ लोग कहते हैं: 'आरंभ में यह असत् ही था, एक ही, अद्वितीय; उस असत् से सत् उत्पन्न हुआ।''" },
+    { "ref": "6.2.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'But how, indeed, dear son, could that be?' he said. 'How could being be born from non-being? Rather, dear son, in the beginning this was Being alone, one only, without a second.'",
+      "gu": "'પરંતુ હે સૌમ્ય, એ કેવી રીતે હોઈ શકે?' તેણે કહ્યું. 'અસતમાંથી સત્ કેવી રીતે જન્મે? પરંતુ હે સૌમ્ય, આરંભમાં આ સત્ જ હતું, એક જ, અદ્વિતીય.'",
+      "hi": "'परंतु हे सौम्य, यह कैसे हो सकता है?' उसने कहा। 'असत् से सत् कैसे उत्पन्न हो? बल्कि हे सौम्य, आरंभ में यह सत् ही था, एक ही, अद्वितीय।'" },
+    { "ref": "6.2.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That thought: 'May I be many, may I be born forth.' It sent forth fire. That fire thought: 'May I be many, may I be born forth.' It sent forth water. Therefore wherever a person grieves or sweats, water is born from fire.'",
+      "gu": "'તેણે વિચાર્યું: 'હું અનેક થાઉં, હું પ્રજારૂપે જન્મું.' તેણે તેજ સર્જ્યું. તે તેજે વિચાર્યું: 'હું અનેક થાઉં, હું પ્રજારૂપે જન્મું.' તેણે જળ સર્જ્યું. તેથી જ્યાં કોઈ પુરુષ શોક કરે છે અથવા પરસેવે નહાય છે, ત્યાં તેજમાંથી જ જળ ઉત્પન્ન થાય છે.'",
+      "hi": "'उसने विचार किया: 'मैं बहुत हो जाऊँ, मैं प्रजा रूप में उत्पन्न होऊँ।' उसने तेज की सृष्टि की। उस तेज ने विचार किया: 'मैं बहुत हो जाऊँ, मैं प्रजा रूप में उत्पन्न होऊँ।' उसने जल की सृष्टि की। इसीलिए जहाँ कहीं पुरुष शोक करता है या पसीने से भीगता है, वहाँ तेज से ही जल उत्पन्न होता है।'" },
+    { "ref": "6.2.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Those waters thought: 'May we be many, may we be born forth.' They sent forth food. Therefore wherever it rains, there is the most food; edible food is born from water alone.'",
+      "gu": "'તે જળે વિચાર્યું: 'અમે અનેક થઈએ, અમે પ્રજારૂપે જન્મીએ.' તેમણે અન્ન સર્જ્યું. તેથી જ્યાં કંઈ વરસાદ પડે છે ત્યાં જ સૌથી વધુ અન્ન થાય છે; ખાવાલાયક અન્ન જળમાંથી જ ઉત્પન્ન થાય છે.'",
+      "hi": "'उस जल ने विचार किया: 'हम बहुत हो जाएँ, हम प्रजा रूप में उत्पन्न हों।' उन्होंने अन्न की सृष्टि की। इसीलिए जहाँ कहीं वर्षा होती है वहीं सबसे अधिक अन्न होता है; खाने योग्य अन्न जल से ही उत्पन्न होता है।'" },
+    { "ref": "6.3.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Of these beings there are only three origins: born from an egg, born from a living being, and born from a sprout.'",
+      "gu": "'આ ભૂતોના ત્રણ જ બીજ હોય છે: અંડજ, જીવજ અને ઉદ્ભિજ્જ.'",
+      "hi": "'इन भूतों के तीन ही बीज होते हैं: अंडज, जीवज और उद्भिज्ज।'" },
+    { "ref": "6.3.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'That deity thought: 'Come, let me enter these three deities with this living self and unfold name and form.'",
+      "gu": "'તે દેવતાએ વિચાર્યું: 'ચાલો, હું આ જીવાત્મા રૂપે આ ત્રણ દેવતાઓમાં પ્રવેશ કરીને નામ અને રૂપને પ્રગટ કરું.'",
+      "hi": "'उस देवता ने विचार किया: 'आओ, मैं इस जीवात्मा के रूप में इन तीन देवताओं में प्रवेश करके नाम और रूप को प्रकट करूँ।'" },
+    { "ref": "6.3.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Let me make each one of them threefold.' So that deity, entering these three deities with this very living self, unfolded name and form.'",
+      "gu": "'હું તેમાંના દરેકને ત્રિવૃત્ કરું.' એમ તે દેવતાએ આ જ જીવાત્મા રૂપે આ ત્રણ દેવતાઓમાં પ્રવેશ કરીને નામ અને રૂપ પ્રગટ કર્યાં.'",
+      "hi": "'मैं उनमें से प्रत्येक को त्रिवृत् करूँ।' ऐसा करके उस देवता ने इसी जीवात्मा के रूप में इन तीन देवताओं में प्रवेश करके नाम और रूप प्रकट किए।'" },
+    { "ref": "6.3.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'He made each one of them threefold. Now learn from me, dear son, how each of these three deities becomes threefold.'",
+      "gu": "'તેણે તેમાંના દરેકને ત્રિવૃત્ કર્યું. હે સૌમ્ય, આ ત્રણ દેવતાઓમાંનો દરેક કેવી રીતે ત્રિવૃત્ થાય છે તે મારી પાસેથી જાણી લે.'",
+      "hi": "'उसने उनमें से प्रत्येक को त्रिवृत् किया। हे सौम्य, इन तीन देवताओं में से प्रत्येक कैसे त्रिवृत् होता है, यह मुझसे जान लो।'" },
+    { "ref": "6.4.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'The red form of fire is the form of fire; the white is that of water; the black is that of food. Thus the fire-ness of fire has gone: the change is a matter of words and only a name; the truth is just 'the three forms'.'",
+      "gu": "'અગ્નિનું જે લાલ રૂપ છે તે તેજનું રૂપ છે; જે સફેદ છે તે જળનું; જે કાળું છે તે અન્નનું. એમ અગ્નિનું અગ્નિપણું ગયું: વિકાર તો વાણીથી આરંભાયેલું માત્ર નામ છે; સત્ય તો 'ત્રણ રૂપો' એટલું જ છે.'",
+      "hi": "'अग्नि का जो लाल रूप है वह तेज का रूप है; जो श्वेत है वह जल का; जो काला है वह अन्न का। इस प्रकार अग्नि का अग्निपन चला गया: विकार वाणी से आरंभ हुआ केवल नाम है; सत्य तो 'तीन रूप' इतना ही है।'" },
+    { "ref": "6.4.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'The red form of the sun is the form of fire; the white is that of water; the black is that of food. Thus the sun-ness of the sun has gone: the change is a matter of words and only a name; the truth is just 'the three forms'.'",
+      "gu": "'આદિત્યનું જે લાલ રૂપ છે તે તેજનું રૂપ છે; જે સફેદ છે તે જળનું; જે કાળું છે તે અન્નનું. એમ આદિત્યનું આદિત્યપણું ગયું: વિકાર તો વાણીથી આરંભાયેલું માત્ર નામ છે; સત્ય તો 'ત્રણ રૂપો' એટલું જ છે.'",
+      "hi": "'आदित्य का जो लाल रूप है वह तेज का रूप है; जो श्वेत है वह जल का; जो काला है वह अन्न का। इस प्रकार आदित्य का आदित्यपन चला गया: विकार वाणी से आरंभ हुआ केवल नाम है; सत्य तो 'तीन रूप' इतना ही है।'" },
+    { "ref": "6.4.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'The red form of the moon is the form of fire; the white is that of water; the black is that of food. Thus the moon-ness of the moon has gone: the change is a matter of words and only a name; the truth is just 'the three forms'.'",
+      "gu": "'ચંદ્રનું જે લાલ રૂપ છે તે તેજનું રૂપ છે; જે સફેદ છે તે જળનું; જે કાળું છે તે અન્નનું. એમ ચંદ્રનું ચંદ્રપણું ગયું: વિકાર તો વાણીથી આરંભાયેલું માત્ર નામ છે; સત્ય તો 'ત્રણ રૂપો' એટલું જ છે.'",
+      "hi": "'चंद्रमा का जो लाल रूप है वह तेज का रूप है; जो श्वेत है वह जल का; जो काला है वह अन्न का। इस प्रकार चंद्रमा का चंद्रपन चला गया: विकार वाणी से आरंभ हुआ केवल नाम है; सत्य तो 'तीन रूप' इतना ही है।'" },
+    { "ref": "6.4.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'The red form of lightning is the form of fire; the white is that of water; the black is that of food. Thus the lightning-ness of lightning has gone: the change is a matter of words and only a name; the truth is just 'the three forms'.'",
+      "gu": "'વિદ્યુતનું જે લાલ રૂપ છે તે તેજનું રૂપ છે; જે સફેદ છે તે જળનું; જે કાળું છે તે અન્નનું. એમ વિદ્યુતનું વિદ્યુતપણું ગયું: વિકાર તો વાણીથી આરંભાયેલું માત્ર નામ છે; સત્ય તો 'ત્રણ રૂપો' એટલું જ છે.'",
+      "hi": "'विद्युत का जो लाल रूप है वह तेज का रूप है; जो श्वेत है वह जल का; जो काला है वह अन्न का। इस प्रकार विद्युत का विद्युत्पन चला गया: विकार वाणी से आरंभ हुआ केवल नाम है; सत्य तो 'तीन रूप' इतना ही है।'" },
+    { "ref": "6.4.5", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Indeed, knowing this, the ancient great householders and great scholars of the Veda said: 'Now no one will bring up anything unheard, unthought or unknown to us'; for by these they knew everything.'",
+      "gu": "'ખરેખર, આ જાણનારા પ્રાચીન મહાગૃહસ્થો અને મહાશ્રોત્રિયો કહેતા: 'હવે આપણને કોઈ અશ્રુત, અમત કે અવિજ્ઞાત વાત કહી શકશે નહીં'; કેમ કે તેમણે આ દ્વારા બધું જાણી લીધું હતું.'",
+      "hi": "'निश्चय ही इसे जानने वाले प्राचीन महागृहस्थ और महाश्रोत्रिय कहा करते थे: 'अब कोई हमारे सामने अश्रुत, अमत या अविज्ञात बात नहीं कह सकेगा'; क्योंकि उन्होंने इनके द्वारा सब कुछ जान लिया था।'" },
+    { "ref": "6.4.6", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'They knew that whatever seemed red is the form of fire; they knew that whatever seemed white is the form of water; they knew that whatever seemed black is the form of food.'",
+      "gu": "'જે કંઈ લાલ જેવું જણાયું તે તેજનું રૂપ છે એમ તેમણે જાણ્યું; જે કંઈ સફેદ જેવું જણાયું તે જળનું રૂપ છે એમ તેમણે જાણ્યું; જે કંઈ કાળું જેવું જણાયું તે અન્નનું રૂપ છે એમ તેમણે જાણ્યું.'",
+      "hi": "'जो कुछ लाल-सा प्रतीत हुआ वह तेज का रूप है, यह उन्होंने जाना; जो कुछ श्वेत-सा प्रतीत हुआ वह जल का रूप है, यह उन्होंने जाना; जो कुछ काला-सा प्रतीत हुआ वह अन्न का रूप है, यह उन्होंने जाना।'" },
+    { "ref": "6.4.7", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Whatever seemed unknown, they knew that to be a combination of just these deities. Now learn from me, dear son, how each of these three deities, on reaching a person, becomes threefold.'",
+      "gu": "'જે કંઈ અવિજ્ઞાત જેવું જણાયું તે આ જ દેવતાઓનો સમાસ છે એમ તેમણે જાણ્યું. હે સૌમ્ય, આ ત્રણ દેવતાઓ પુરુષને પામીને દરેક કેવી રીતે ત્રિવૃત્ થાય છે તે મારી પાસેથી જાણી લે.'",
+      "hi": "'जो कुछ अविज्ञात-सा प्रतीत हुआ वह इन्हीं देवताओं का समास है, यह उन्होंने जाना। हे सौम्य, ये तीन देवता पुरुष को प्राप्त होकर प्रत्येक कैसे त्रिवृत् होता है, यह मुझसे जान लो।'" }
+  ],
+  "summary": {
+    "gu": "ઉદ્દાલક શ્વેતકેતુને કહે છે કે આરંભમાં એક અદ્વિતીય સત્ જ હતું; અસતમાંથી સત્ કેવી રીતે જન્મે એમ કહી તે અસત્વાદ નકારે છે. સત્ તત્ત્વે વિચાર્યું અને તેજ, જળ અને અન્ન સર્જ્યાં, પછી જીવાત્મા રૂપે પ્રવેશીને નામ-રૂપ પ્રગટ કર્યાં અને દરેકને ત્રિવૃત્ કર્યું. અગ્નિ, સૂર્ય, ચંદ્ર અને વિદ્યુતનાં લાલ, સફેદ અને કાળાં રૂપ ક્રમે તેજ, જળ અને અન્નનાં છે.",
+    "en": "Uddalaka tells Shvetaketu that in the beginning there was Being alone, one without a second, and rejects the view that being came from non-being. Being thought, sent forth fire, water and food, then entered them as the living self, unfolded name and form, and made each threefold. The red, white and black forms of fire, sun, moon and lightning belong respectively to fire, water and food.",
+    "hi": "उद्दालक श्वेतकेतु से कहते हैं कि आरंभ में एक अद्वितीय सत् ही था; असत् से सत् कैसे उत्पन्न हो, यह कहकर वे असत्वाद को अस्वीकार करते हैं। सत् ने विचार किया और तेज, जल तथा अन्न की सृष्टि की, फिर जीवात्मा रूप में प्रवेश करके नाम-रूप प्रकट किए और प्रत्येक को त्रिवृत् किया। अग्नि, सूर्य, चंद्रमा और विद्युत के लाल, श्वेत और काले रूप क्रम से तेज, जल और अन्न के हैं।"
+  },
+  "keyTeaching": {
+    "gu": "આરંભમાં એક અદ્વિતીય સત્ જ હતું, અને તેમાંથી તેજ, જળ અને અન્ન થયાં; બાકી બધું વાણીથી આરંભાયેલું નામમાત્ર છે.",
+    "en": "In the beginning there was only one Being without a second, from which came fire, water and food; the rest are names begun by speech.",
+    "hi": "आरंभ में केवल एक अद्वितीय सत् था, जिससे तेज, जल और अन्न हुए; शेष सब वाणी से आरंभ हुए नाम मात्र हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉદ્દાલક કહે છે કે સત્ અસતમાંથી જન્મ્યું.", "en": "Uddalaka says that being was born from non-being.", "hi": "उद्दालक कहते हैं कि सत् असत् से उत्पन्न हुआ।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તે પૂછે છે 'અસતમાંથી સત્ કેવી રીતે જન્મે?' અને કહે છે કે આરંભમાં સત્ જ હતું.", "en": "He asks 'how could being be born from non-being?' and says that in the beginning there was Being alone.", "hi": "वे पूछते हैं 'असत् से सत् कैसे उत्पन्न हो?' और कहते हैं कि आरंभ में सत् ही था।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "અગ્નિનું સફેદ રૂપ જળનું રૂપ છે.", "en": "The white form of fire is the form of water.", "hi": "अग्नि का श्वेत रूप जल का रूप है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં લાલ તેજનું, સફેદ જળનું અને કાળું અન્નનું રૂપ કહ્યું છે.", "en": "The text assigns red to fire, white to water and black to food.", "hi": "ग्रंथ में लाल तेज का, श्वेत जल का और काला अन्न का रूप कहा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "સત્ તત્ત્વે સૌથી પહેલાં શું સર્જ્યું?", "en": "What did Being send forth first?", "hi": "सत् ने सबसे पहले क्या सृजन किया?" },
+      "options": { "gu": ["તેજ", "જળ", "અન્ન", "આકાશ"], "en": ["Fire", "Water", "Food", "Space"], "hi": ["तेज", "जल", "अन्न", "आकाश"] },
+      "explanation": { "gu": "સત્ તત્ત્વે વિચાર્યું 'હું અનેક થાઉં' અને તેજ સર્જ્યું; પછી તેજમાંથી જળ અને જળમાંથી અન્ન.", "en": "Being thought 'may I be many' and sent forth fire; then water from fire and food from water.", "hi": "सत् ने विचार किया 'मैं बहुत हो जाऊँ' और तेज की सृष्टि की; फिर तेज से जल और जल से अन्न।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ભૂતોના ત્રણ બીજ કયા કહ્યાં છે?", "en": "Which three origins of beings are named?", "hi": "भूतों के कौन-से तीन बीज बताए गए हैं?" },
+      "options": { "gu": ["સ્થૂળ, સૂક્ષ્મ, કારણ", "અન્ન, જળ, તેજ", "અંડજ, જીવજ, ઉદ્ભિજ્જ", "દેવ, પિતૃ, મનુષ્ય"], "en": ["Gross, subtle, causal", "Food, water, fire", "Egg-born, living-born, sprout-born", "Deva, fathers, humans"], "hi": ["स्थूल, सूक्ष्म, कारण", "अन्न, जल, तेज", "अंडज, जीवज, उद्भिज्ज", "देव, पितर, मनुष्य"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ભૂતોના ત્રણ જ બીજ છે: અંડજ, જીવજ અને ઉદ્ભિજ્જ.", "en": "The text says beings have only three origins: egg-born, living-born and sprout-born.", "hi": "ग्रंथ कहता है कि भूतों के तीन ही बीज हैं: अंडज, जीवज और उद्भिज्ज।" }
+    }
+  ]
+}

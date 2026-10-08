@@ -1,0 +1,58 @@
+{
+  "id": 115,
+  "title": { "en": "At the Command of the Imperishable", "gu": "અક્ષરના શાસનમાં", "hi": "अक्षर के शासन में" },
+  "units": [
+    { "ref": "3.8.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'At the command of this imperishable, Gargi, the sun and moon stand held apart. At the command of this imperishable, Gargi, heaven and earth stand held apart. At the command of this imperishable, Gargi, moments, hours, days and nights, half-months, months, seasons and years stand held apart. At the command of this imperishable, Gargi, some rivers flow eastward from the white mountains, others westward, each in whatever direction it goes. At the command of this imperishable, Gargi, people praise those who give, the gods depend on the sacrificer, and the ancestors on the ladle.'",
+      "gu": "'ગાર્ગી, આ અક્ષરના શાસનમાં સૂર્ય અને ચંદ્ર અલગ ધારણ થઈને ઊભા છે. ગાર્ગી, આ અક્ષરના શાસનમાં દ્યુલોક અને પૃથ્વી અલગ ધારણ થઈને ઊભાં છે. ગાર્ગી, આ અક્ષરના શાસનમાં નિમેષ, મુહૂર્ત, અહોરાત્ર, અર્ધમાસ, માસ, ઋતુઓ અને વર્ષો અલગ ધારણ થઈને ઊભાં છે. ગાર્ગી, આ અક્ષરના શાસનમાં શ્વેત પર્વતોમાંથી કેટલીક નદીઓ પૂર્વ તરફ વહે છે, કેટલીક પશ્ચિમ તરફ, જે જે દિશા તરફ તે જાય છે. ગાર્ગી, આ અક્ષરના શાસનમાં મનુષ્યો દાતાઓની પ્રશંસા કરે છે, દેવો યજમાન પર અને પિતૃઓ દર્વી પર આધારિત છે.'",
+      "hi": "'गार्गी, इस अक्षर के शासन में सूर्य और चंद्रमा अलग-अलग धारण किए हुए खड़े हैं। गार्गी, इस अक्षर के शासन में द्युलोक और पृथ्वी अलग-अलग धारण किए हुए खड़े हैं। गार्गी, इस अक्षर के शासन में निमेष, मुहूर्त, अहोरात्र, अर्धमास, मास, ऋतुएँ और वर्ष अलग-अलग धारण किए हुए खड़े हैं। गार्गी, इस अक्षर के शासन में श्वेत पर्वतों से कुछ नदियाँ पूर्व की ओर बहती हैं, कुछ पश्चिम की ओर, जो-जो दिशा वे पकड़ती हैं। गार्गी, इस अक्षर के शासन में मनुष्य दाताओं की प्रशंसा करते हैं, देवता यजमान पर और पितर दर्वी पर आश्रित हैं।'" },
+    { "ref": "3.8.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Whoever, Gargi, without knowing this imperishable, makes offerings in this world, performs sacrifices, practises austerity for many thousands of years, finds that it has an end. Whoever, Gargi, departs from this world without knowing this imperishable is pitiable. But whoever, Gargi, knowing this imperishable, departs from this world is a brahmin.'",
+      "gu": "'ગાર્ગી, જે આ અક્ષરને જાણ્યા વિના આ લોકમાં હોમ કરે છે, યજ્ઞ કરે છે, અનેક હજાર વર્ષ તપ કરે છે, તેનું તે કર્મ અંતવાળું જ થાય છે. ગાર્ગી, જે આ અક્ષરને જાણ્યા વિના આ લોકમાંથી જાય છે તે દયાપાત્ર છે. પરંતુ ગાર્ગી, જે આ અક્ષરને જાણીને આ લોકમાંથી જાય છે તે બ્રાહ્મણ છે.'",
+      "hi": "'गार्गी, जो इस अक्षर को जाने बिना इस लोक में होम करता है, यज्ञ करता है, अनेक हज़ार वर्ष तप करता है, उसका वह कर्म अंत वाला ही होता है। गार्गी, जो इस अक्षर को जाने बिना इस लोक से जाता है वह दयनीय है। परंतु गार्गी, जो इस अक्षर को जानकर इस लोक से जाता है वह ब्राह्मण है।'" },
+    { "ref": "3.8.11", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'That imperishable, Gargi, is unseen, yet the seer; unheard, yet the hearer; unthought, yet the thinker; unknown, yet the knower. There is nothing else that sees, nothing else that hears, nothing else that thinks, nothing else that knows. In this imperishable, Gargi, space is woven, warp and woof.'",
+      "gu": "'ગાર્ગી, તે અક્ષર અદૃષ્ટ છે છતાં દ્રષ્ટા છે; અશ્રુત છે છતાં શ્રોતા છે; અમત છે છતાં મનન કરનાર છે; અવિજ્ઞાત છે છતાં જ્ઞાતા છે. તેનાથી અન્ય કોઈ જોનાર નથી, અન્ય કોઈ સાંભળનાર નથી, અન્ય કોઈ મનન કરનાર નથી, અન્ય કોઈ જાણનાર નથી. ગાર્ગી, આ અક્ષરમાં જ આકાશ તાણાવાણાની જેમ વણાયેલું છે.'",
+      "hi": "'गार्गी, वह अक्षर अदृष्ट है फिर भी द्रष्टा है; अश्रुत है फिर भी श्रोता है; अमत है फिर भी मनन करने वाला है; अविज्ञात है फिर भी विज्ञाता है। उससे अन्य कोई देखने वाला नहीं, अन्य कोई सुनने वाला नहीं, अन्य कोई मनन करने वाला नहीं, अन्य कोई जानने वाला नहीं। गार्गी, इसी अक्षर में आकाश ताने-बाने की तरह बुना हुआ है।'" },
+    { "ref": "3.8.12", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "narrative",
+      "en": "She said: 'Venerable brahmins, you should count it a great thing if you are released from him with a salutation. None of you will ever defeat him in a discussion about Brahman.' Thereupon Vachaknavi fell silent.",
+      "gu": "તેણે કહ્યું: 'પૂજ્ય બ્રાહ્મણો, જો તમે તેમને નમસ્કાર કરીને છૂટી જાઓ તો તેને જ મોટી વાત માનજો. તમારામાંથી કોઈ પણ ક્યારેય બ્રહ્મચર્ચામાં તેમને જીતી શકશે નહિ.' ત્યારે વાચક્નવી મૌન થઈ ગયાં.",
+      "hi": "उसने कहा: 'पूज्य ब्राह्मणो, यदि आप उन्हें नमस्कार करके छूट जाएँ तो उसी को बड़ी बात मानिए। आप में से कोई भी कभी ब्रह्मचर्चा में उन्हें नहीं जीत सकेगा।' तब वाचक्नवी मौन हो गईं।" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય કહે છે કે અક્ષરના શાસનમાં સૂર્ય-ચંદ્ર, દ્યુલોક-પૃથ્વી, કાળના વિભાગો અને નદીઓ પોતપોતાની રીતે ધારણ થયેલાં છે. જે અક્ષરને જાણ્યા વિના હોમ, યજ્ઞ અને તપ કરે તેનું ફળ અંતવાળું છે, અને જે તેને જાણે છે તે બ્રાહ્મણ છે. અંતે ગાર્ગી સભાને કહે છે કે યાજ્ઞવલ્ક્યને નમસ્કાર કરીને છૂટી જવું જ મોટી વાત છે.",
+    "en": "Yajnavalkya says that at the command of the imperishable sun and moon, heaven and earth, the divisions of time and the rivers are each held in their place. Offerings, sacrifices and austerity without knowing it have an end, and whoever knows it is a brahmin. Gargi finally tells the assembly that to be released from him with a salutation is itself a great thing.",
+    "hi": "याज्ञवल्क्य कहते हैं कि अक्षर के शासन में सूर्य-चंद्र, द्युलोक-पृथ्वी, काल के विभाग और नदियाँ अपने-अपने स्थान पर धारण किए हुए हैं। जो उसे जाने बिना होम, यज्ञ और तप करता है उसका फल अंत वाला है, और जो उसे जानता है वह ब्राह्मण है। अंत में गार्गी सभा से कहती है कि याज्ञवल्क्य को नमस्कार करके छूट जाना ही बड़ी बात है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ જગત અક્ષરના શાસનમાં ધારણ થયેલું છે, અને તેને જાણ્યા વિનાનાં કર્મો અંતવાળાં છે, જ્યારે તેને જાણનાર બ્રાહ્મણ છે.",
+    "en": "The whole world is held in place at the command of the imperishable; works done without knowing it come to an end, while one who knows it is a brahmin.",
+    "hi": "सारा जगत अक्षर के शासन में धारण किया हुआ है; उसे जाने बिना किए कर्म अंत वाले हैं, जबकि उसे जानने वाला ब्राह्मण है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર અક્ષરના શાસનમાં સૂર્ય અને ચંદ્ર ધારણ થયેલા છે.", "en": "According to Yajnavalkya, the sun and moon are held in place at the command of the imperishable.", "hi": "याज्ञवल्क्य के अनुसार अक्षर के शासन में सूर्य और चंद्रमा धारण किए हुए हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આ અક્ષરના શાસનમાં સૂર્ય અને ચંદ્ર અલગ ધારણ થઈને ઊભા છે.'", "en": "He said: 'At the command of this imperishable the sun and moon stand held apart.'", "hi": "उन्होंने कहा: 'इस अक्षर के शासन में सूर्य और चंद्रमा अलग-अलग धारण किए हुए खड़े हैं।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે અક્ષરને જાણ્યા વિનાનું તપ અનંત ફળ આપે છે.", "en": "Yajnavalkya said that austerity without knowing the imperishable gives endless fruit.", "hi": "याज्ञवल्क्य ने कहा कि अक्षर को जाने बिना किया तप अनंत फल देता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે તેનું તે કર્મ અંતવાળું જ થાય છે.", "en": "He said that such work has an end.", "hi": "उन्होंने कहा कि उसका वह कर्म अंत वाला ही होता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અક્ષરને જાણીને આ લોકમાંથી જનાર કોણ છે?", "en": "Who is the one who departs from this world knowing the imperishable?", "hi": "अक्षर को जानकर इस लोक से जाने वाला कौन है?" },
+      "options": { "gu": ["કૃપણ", "યજમાન", "બ્રાહ્મણ", "પિતૃ"], "en": ["A pitiable one", "A sacrificer", "A brahmin", "An ancestor"], "hi": ["दयनीय", "यजमान", "ब्राह्मण", "पितर"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જે આ અક્ષરને જાણીને આ લોકમાંથી જાય છે તે બ્રાહ્મણ છે.'", "en": "He said: 'whoever, knowing this imperishable, departs from this world is a brahmin.'", "hi": "उन्होंने कहा: 'जो इस अक्षर को जानकर इस लोक से जाता है वह ब्राह्मण है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "અક્ષરમાં શું તાણાવાણાની જેમ વણાયેલું છે?", "en": "What is woven, warp and woof, in the imperishable?", "hi": "अक्षर में क्या ताने-बाने की तरह बुना हुआ है?" },
+      "options": { "gu": ["જળ", "આકાશ", "અગ્નિ", "વાયુ"], "en": ["Water", "Space", "Fire", "Wind"], "hi": ["जल", "आकाश", "अग्नि", "वायु"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આ અક્ષરમાં આકાશ તાણાવાણાની જેમ વણાયેલું છે.'", "en": "He said: 'In this imperishable space is woven, warp and woof.'", "hi": "उन्होंने कहा: 'इसी अक्षर में आकाश ताने-बाने की तरह बुना हुआ है।'" }
+    }
+  ]
+}

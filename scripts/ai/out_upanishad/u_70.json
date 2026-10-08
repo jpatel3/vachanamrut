@@ -1,0 +1,78 @@
+{
+  "id": 70,
+  "title": { "en": "Narada Seeks Sanatkumara: Name, Speech and Mind", "gu": "નારદ સનત્કુમાર પાસે: નામ, વાણી અને મન", "hi": "नारद सनत्कुमार के पास: नाम, वाणी और मन" },
+  "units": [
+    { "ref": "7.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Narada approached Sanatkumara, saying, 'Teach me, venerable one.' Sanatkumara said to him: 'Come to me with what you know; then I shall tell you what lies beyond it.' Narada said:",
+      "gu": "નારદ 'પૂજ્ય, મને ભણાવો' એમ કહીને સનત્કુમાર પાસે ગયા. સનત્કુમારે તેમને કહ્યું: 'તું જે જાણે છે તે સાથે મારી પાસે આવ; પછી હું તેનાથી આગળનું તને કહીશ.' નારદે કહ્યું:",
+      "hi": "नारद 'पूज्य, मुझे पढ़ाइए' ऐसा कहकर सनत्कुमार के पास गए। सनत्कुमार ने उनसे कहा: 'तुम जो जानते हो उसके साथ मेरे पास आओ; फिर मैं उससे आगे की बात तुम्हें कहूँगा।' नारद ने कहा:" },
+    { "ref": "7.1.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'Venerable one, I have studied the Rig Veda, the Yajur Veda, the Sama Veda, the Atharva Veda as the fourth, the Itihasa and Purana as the fifth Veda, the Veda of the Vedas, the rites of the fathers, the science of numbers, the science of portents, the science of treasures, the art of dialogue, the doctrine of the one way, the science of the devas, the science of Brahman, the science of beings, the science of rule, the science of the stars, and the science of serpents and divine beings. This, venerable one, I have studied.'",
+      "gu": "'પૂજ્ય, મેં ઋગ્વેદ, યજુર્વેદ, સામવેદ, ચોથો અથર્વવેદ, પાંચમો વેદ ઇતિહાસ-પુરાણ, વેદોનો વેદ, પિતૃકર્મ, રાશિ-વિદ્યા, દૈવ-વિદ્યા, નિધિ-વિદ્યા, વાકોવાક્ય, એકાયન, દેવવિદ્યા, બ્રહ્મવિદ્યા, ભૂતવિદ્યા, ક્ષત્રવિદ્યા, નક્ષત્રવિદ્યા અને સર્પ-દેવજન-વિદ્યાનું અધ્યયન કર્યું છે. પૂજ્ય, આ બધું મેં ભણ્યું છે.'",
+      "hi": "'पूज्य, मैंने ऋग्वेद, यजुर्वेद, सामवेद, चौथा अथर्ववेद, पाँचवाँ वेद इतिहास-पुराण, वेदों का वेद, पित्र्य कर्म, राशि विद्या, दैव विद्या, निधि विद्या, वाकोवाक्य, एकायन, देवविद्या, ब्रह्मविद्या, भूतविद्या, क्षत्रविद्या, नक्षत्रविद्या और सर्प-देवजन विद्या का अध्ययन किया है। पूज्य, यह सब मैंने पढ़ा है।'" },
+    { "ref": "7.1.3", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'So I, venerable one, am only a knower of mantras, not a knower of the Self. I have heard from those like you that one who knows the Self crosses beyond sorrow. I, venerable one, grieve; let the venerable one take me across to the far shore of sorrow.' He said to him: 'Whatever you have studied here is only name.'",
+      "gu": "'એ હું, પૂજ્ય, માત્ર મંત્રવેત્તા જ છું, આત્મવેત્તા નથી. આપના જેવાઓ પાસેથી મેં સાંભળ્યું છે કે આત્મવેત્તા શોકને તરી જાય છે. એ હું, પૂજ્ય, શોક કરું છું; પૂજ્ય, મને શોકના પારે લઈ જાઓ.' તેણે તેમને કહ્યું: 'તેં અહીં જે કંઈ ભણ્યું છે તે નામ જ છે.'",
+      "hi": "'सो मैं, पूज्य, केवल मंत्रवेत्ता ही हूँ, आत्मवेत्ता नहीं। आप जैसों से मैंने सुना है कि आत्मवेत्ता शोक को पार कर जाता है। सो मैं, पूज्य, शोक करता हूँ; पूज्य, मुझे शोक के पार ले चलिए।' उसने उनसे कहा: 'तुमने यहाँ जो कुछ पढ़ा है वह नाम ही है।'" },
+    { "ref": "7.1.4", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'The Rig Veda is name, the Yajur Veda, the Sama Veda, the Atharva Veda as the fourth, the Itihasa and Purana as the fifth, the Veda of the Vedas, the rites of the fathers, the science of numbers, the science of portents, the science of treasures, the art of dialogue, the doctrine of the one way, the science of the devas, the science of Brahman, the science of beings, the science of rule, the science of the stars, the science of serpents and divine beings: all this is name alone. Worship name.'",
+      "gu": "'ઋગ્વેદ નામ છે, યજુર્વેદ, સામવેદ, ચોથો અથર્વવેદ, પાંચમો ઇતિહાસ-પુરાણ, વેદોનો વેદ, પિતૃકર્મ, રાશિ-વિદ્યા, દૈવ-વિદ્યા, નિધિ-વિદ્યા, વાકોવાક્ય, એકાયન, દેવવિદ્યા, બ્રહ્મવિદ્યા, ભૂતવિદ્યા, ક્ષત્રવિદ્યા, નક્ષત્રવિદ્યા, સર્પ-દેવજન-વિદ્યા: આ બધું નામ જ છે. નામની ઉપાસના કર.'",
+      "hi": "'ऋग्वेद नाम है, यजुर्वेद, सामवेद, चौथा अथर्ववेद, पाँचवाँ इतिहास-पुराण, वेदों का वेद, पित्र्य कर्म, राशि विद्या, दैव विद्या, निधि विद्या, वाकोवाक्य, एकायन, देवविद्या, ब्रह्मविद्या, भूतविद्या, क्षत्रविद्या, नक्षत्रविद्या, सर्प-देवजन विद्या: यह सब नाम ही है। नाम की उपासना कर।'" },
+    { "ref": "7.1.5", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships name as Brahman moves at will as far as name extends: so it is for one who worships name as Brahman.' 'Venerable one, is there something greater than name?' 'There is indeed something greater than name.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે નામને બ્રહ્મ માનીને ઉપાસે છે, તે નામની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે નામને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, નામથી મોટું કંઈ છે?' 'નામથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो नाम को ब्रह्म मानकर उपासना करता है, वह नाम की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो नाम को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या नाम से बड़ा कुछ है?' 'नाम से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.2.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Speech is indeed greater than name. Speech makes known the Rig Veda, the Yajur Veda, the Sama Veda, the Atharva Veda as the fourth, the Itihasa and Purana as the fifth, the Veda of the Vedas, the rites of the fathers, the science of numbers, the science of portents, the science of treasures, the art of dialogue, the doctrine of the one way, the science of the devas, the science of Brahman, the science of beings, the science of rule, the science of the stars, the science of serpents and divine beings; heaven and earth, wind and space, waters and fire, devas and humans, cattle and birds, grasses and trees, beasts down to worms, moths and ants; dharma and adharma, truth and untruth, good and bad, the pleasing and the displeasing. If speech did not exist, neither dharma nor adharma would be made known, neither truth nor untruth, neither good nor bad, neither the pleasing nor the displeasing. Speech alone makes all this known. Worship speech.'",
+      "gu": "'વાણી ખરેખર નામથી મોટી છે. વાણી ઋગ્વેદ, યજુર્વેદ, સામવેદ, ચોથો અથર્વવેદ, પાંચમો ઇતિહાસ-પુરાણ, વેદોનો વેદ, પિતૃકર્મ, રાશિ-વિદ્યા, દૈવ-વિદ્યા, નિધિ-વિદ્યા, વાકોવાક્ય, એકાયન, દેવવિદ્યા, બ્રહ્મવિદ્યા, ભૂતવિદ્યા, ક્ષત્રવિદ્યા, નક્ષત્રવિદ્યા, સર્પ-દેવજન-વિદ્યા; દ્યુલોક અને પૃથ્વી, વાયુ અને આકાશ, જળ અને તેજ, દેવો અને મનુષ્યો, પશુઓ અને પક્ષીઓ, ઘાસ અને વનસ્પતિઓ, કીડા, પતંગિયા અને કીડી સુધીનાં શ્વાપદો; ધર્મ અને અધર્મ, સત્ય અને અસત્ય, સારું અને ખરાબ, હૃદયને ગમતું અને ન ગમતું જણાવે છે. જો વાણી ન હોત તો ન ધર્મ જણાત ન અધર્મ, ન સત્ય ન અસત્ય, ન સારું ન ખરાબ, ન ગમતું ન ન ગમતું. વાણી જ આ બધું જણાવે છે. વાણીની ઉપાસના કર.'",
+      "hi": "'वाणी निश्चय ही नाम से बड़ी है। वाणी ऋग्वेद, यजुर्वेद, सामवेद, चौथा अथर्ववेद, पाँचवाँ इतिहास-पुराण, वेदों का वेद, पित्र्य कर्म, राशि विद्या, दैव विद्या, निधि विद्या, वाकोवाक्य, एकायन, देवविद्या, ब्रह्मविद्या, भूतविद्या, क्षत्रविद्या, नक्षत्रविद्या, सर्प-देवजन विद्या; द्युलोक और पृथ्वी, वायु और आकाश, जल और तेज, देव और मनुष्य, पशु और पक्षी, तृण और वनस्पतियाँ, कीड़े, पतंगे और चींटी तक के श्वापद; धर्म और अधर्म, सत्य और असत्य, भला और बुरा, हृदय को भाने वाला और न भाने वाला, इन सबको जनाती है। यदि वाणी न होती तो न धर्म जाना जाता न अधर्म, न सत्य न असत्य, न भला न बुरा, न भाने वाला न न भाने वाला। वाणी ही यह सब जनाती है। वाणी की उपासना कर।'" },
+    { "ref": "7.2.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships speech as Brahman moves at will as far as speech extends: so it is for one who worships speech as Brahman.' 'Venerable one, is there something greater than speech?' 'There is indeed something greater than speech.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે વાણીને બ્રહ્મ માનીને ઉપાસે છે, તે વાણીની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે વાણીને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, વાણીથી મોટું કંઈ છે?' 'વાણીથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो वाणी को ब्रह्म मानकर उपासना करता है, वह वाणी की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो वाणी को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या वाणी से बड़ा कुछ है?' 'वाणी से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.3.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Mind is indeed greater than speech. As a fist holds two myrobalan fruits, or two jujubes, or two nuts, so mind holds speech and name. When one resolves with the mind, 'let me recite the mantras', he recites them; 'let me perform rites', he performs them; 'let me wish for sons and cattle', he wishes for them; 'let me wish for this world and the other', he wishes for them. For mind is the self, mind is the world, mind is Brahman. Worship mind.'",
+      "gu": "'મન ખરેખર વાણીથી મોટું છે. જેમ મુઠ્ઠી બે આમળાં, બે બોર કે બે બહેડાંને પકડી રાખે છે, તેમ મન વાણી અને નામને પકડી રાખે છે. જ્યારે માણસ મનથી સંકલ્પ કરે છે કે 'હું મંત્રો ભણું', ત્યારે તે ભણે છે; 'હું કર્મો કરું', ત્યારે તે કરે છે; 'હું પુત્રો અને પશુઓ ઇચ્છું', ત્યારે ઇચ્છે છે; 'હું આ લોક અને પરલોક ઇચ્છું', ત્યારે ઇચ્છે છે. કેમ કે મન આત્મા છે, મન લોક છે, મન બ્રહ્મ છે. મનની ઉપાસના કર.'",
+      "hi": "'मन निश्चय ही वाणी से बड़ा है। जैसे मुट्ठी दो आँवले, दो बेर या दो बहेड़े को पकड़े रखती है, वैसे ही मन वाणी और नाम को पकड़े रखता है। जब मनुष्य मन से संकल्प करता है कि 'मैं मंत्र पढ़ूँ', तब वह पढ़ता है; 'मैं कर्म करूँ', तब करता है; 'मैं पुत्र और पशु चाहूँ', तब चाहता है; 'मैं इस लोक और उस लोक को चाहूँ', तब चाहता है। क्योंकि मन आत्मा है, मन लोक है, मन ब्रह्म है। मन की उपासना कर।'" },
+    { "ref": "7.3.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships mind as Brahman moves at will as far as mind extends: so it is for one who worships mind as Brahman.' 'Venerable one, is there something greater than mind?' 'There is indeed something greater than mind.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે મનને બ્રહ્મ માનીને ઉપાસે છે, તે મનની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે મનને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, મનથી મોટું કંઈ છે?' 'મનથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो मन को ब्रह्म मानकर उपासना करता है, वह मन की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो मन को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या मन से बड़ा कुछ है?' 'मन से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" }
+  ],
+  "summary": {
+    "gu": "નારદ સનત્કુમાર પાસે આવીને કહે છે કે તેમણે બધા વેદો અને વિદ્યાઓ ભણી છે પણ તે માત્ર મંત્રવેત્તા છે, આત્મવેત્તા નથી, અને શોક કરે છે. સનત્કુમાર કહે છે કે ભણેલું બધું નામ છે, અને પછી ક્રમે વાણી અને મનની ઉપાસના બતાવે છે, જે દરેક પાછલા કરતાં મોટાં છે. દરેક સ્તરે નારદ પૂછે છે કે તેનાથી મોટું કંઈ છે કે નહીં.",
+    "en": "Narada comes to Sanatkumara saying he has studied all the Vedas and sciences but is only a knower of mantras, not of the Self, and he grieves. Sanatkumara says all he has learned is name, and then in turn teaches worship of speech and of mind, each greater than the one before. At each stage Narada asks whether there is something greater still.",
+    "hi": "नारद सनत्कुमार के पास आकर कहते हैं कि उन्होंने सब वेद और विद्याएँ पढ़ी हैं पर वे केवल मंत्रवेत्ता हैं, आत्मवेत्ता नहीं, और शोक करते हैं। सनत्कुमार कहते हैं कि पढ़ा हुआ सब नाम है, और फिर क्रम से वाणी और मन की उपासना बताते हैं, जो प्रत्येक पिछले से बड़े हैं। हर स्तर पर नारद पूछते हैं कि क्या इससे भी बड़ा कुछ है।"
+  },
+  "keyTeaching": {
+    "gu": "જે મંત્રોનું જ્ઞાન ધરાવે છે પણ આત્માને જાણતો નથી તે શોકના પાર જતો નથી; નામથી વાણી અને વાણીથી મન મોટાં છે, અને તેથી પણ આગળ કંઈક છે.",
+    "en": "One who knows only mantras and not the Self does not cross beyond sorrow; speech is greater than name and mind greater than speech, and there is still something beyond.",
+    "hi": "जो केवल मंत्रों को जानता है और आत्मा को नहीं, वह शोक के पार नहीं जाता; नाम से वाणी और वाणी से मन बड़े हैं, और उससे भी आगे कुछ है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "નારદ પોતાને આત્મવેત્તા ગણાવે છે.", "en": "Narada describes himself as a knower of the Self.", "hi": "नारद अपने को आत्मवेत्ता बताते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "નારદ કહે છે કે તે માત્ર મંત્રવેત્તા છે, આત્મવેત્તા નથી, અને શોક કરે છે.", "en": "Narada says he is only a knower of mantras, not of the Self, and that he grieves.", "hi": "नारद कहते हैं कि वे केवल मंत्रवेत्ता हैं, आत्मवेत्ता नहीं, और शोक करते हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "સનત્કુમારે કહ્યું કે નારદે ભણેલું બધું નામ જ છે.", "en": "Sanatkumara said that all Narada had studied is only name.", "hi": "सनत्कुमार ने कहा कि नारद ने जो पढ़ा वह सब नाम ही है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'તેં અહીં જે કંઈ ભણ્યું છે તે નામ જ છે.'", "en": "He said: 'Whatever you have studied here is only name.'", "hi": "उन्होंने कहा: 'तुमने यहाँ जो कुछ पढ़ा है वह नाम ही है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "નામ પછી સનત્કુમાર કોની ઉપાસના બતાવે છે?", "en": "After name, whose worship does Sanatkumara teach?", "hi": "नाम के बाद सनत्कुमार किसकी उपासना बताते हैं?" },
+      "options": { "gu": ["મન", "વાણી", "પ્રાણ", "આશા"], "en": ["Mind", "Speech", "Prana", "Hope"], "hi": ["मन", "वाणी", "प्राण", "आशा"] },
+      "explanation": { "gu": "નામ પછી વાણી, અને વાણી પછી મનની ઉપાસના બતાવવામાં આવે છે.", "en": "Speech comes after name, and mind comes after speech.", "hi": "नाम के बाद वाणी, और वाणी के बाद मन की उपासना बताई गई है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "મન વાણી અને નામને કોની જેમ પકડી રાખે છે?", "en": "Mind holds speech and name like what?", "hi": "मन वाणी और नाम को किसकी तरह पकड़े रखता है?" },
+      "options": { "gu": ["નદી સમુદ્રને", "દોરી પક્ષીને", "મુઠ્ઠી બે ફળોને", "વૃક્ષ ડાળીઓને"], "en": ["A river holds the sea", "A string holds a bird", "A fist holds two fruits", "A tree holds its branches"], "hi": ["नदी समुद्र को", "डोरी पक्षी को", "मुट्ठी दो फलों को", "वृक्ष शाखाओं को"] },
+      "explanation": { "gu": "જેમ મુઠ્ઠી બે આમળાં, બે બોર કે બે બહેડાં પકડે છે, તેમ મન વાણી અને નામને પકડે છે.", "en": "As a fist holds two myrobalans, two jujubes or two nuts, so mind holds speech and name.", "hi": "जैसे मुट्ठी दो आँवले, दो बेर या दो बहेड़े पकड़ती है, वैसे ही मन वाणी और नाम को पकड़ता है।" }
+    }
+  ]
+}

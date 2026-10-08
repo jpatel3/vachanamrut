@@ -1,0 +1,78 @@
+{
+  "id": 124,
+  "title": { "en": "The Light of the Person", "gu": "પુરુષની જ્યોતિ", "hi": "पुरुष की ज्योति" },
+  "units": [
+    { "ref": "4.3.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Yajnavalkya went to Janaka of Videha, thinking, 'I shall converse with him.' But once, when Janaka of Videha and Yajnavalkya had conversed together on the agnihotra, Yajnavalkya had granted him a boon. He chose the freedom to ask questions as he wished, and Yajnavalkya gave it to him. So the emperor was the first to question him.",
+      "gu": "યાજ્ઞવલ્ક્ય વિદેહના જનક પાસે ગયા, 'હું તેની સાથે વાર્તાલાપ કરીશ' એમ વિચારીને. પણ જ્યારે એક વાર વિદેહના જનક અને યાજ્ઞવલ્ક્ય અગ્નિહોત્ર વિશે સાથે વાર્તાલાપ કરતા હતા, ત્યારે યાજ્ઞવલ્ક્યે તેને વરદાન આપ્યું હતું. તેણે ઇચ્છા પ્રમાણે પ્રશ્ન પૂછવાનું વરદાન માગ્યું, અને યાજ્ઞવલ્ક્યે તે તેને આપ્યું. તેથી સમ્રાટે જ પહેલાં તેમને પૂછ્યું.",
+      "hi": "याज्ञवल्क्य विदेह के जनक के पास गए, यह सोचकर कि 'मैं उससे संवाद करूँगा।' पर जब एक बार विदेह के जनक और याज्ञवल्क्य अग्निहोत्र के विषय में साथ संवाद कर रहे थे, तब याज्ञवल्क्य ने उन्हें वर दिया था। उन्होंने इच्छानुसार प्रश्न पूछने का वर माँगा, और याज्ञवल्क्य ने वह उन्हें दिया। इसलिए सम्राट ने ही पहले उनसे पूछा।" },
+    { "ref": "4.3.2", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "'Yajnavalkya, what is the light of this person?' 'The sun is his light, O emperor,' he said. 'By the sun as his light he sits, moves about, does his work and returns.' 'So it is, Yajnavalkya.'",
+      "gu": "'યાજ્ઞવલ્ક્ય, આ પુરુષની જ્યોતિ શી છે?' 'હે સમ્રાટ, આદિત્ય તેની જ્યોતિ છે,' તેમણે કહ્યું. 'આદિત્યની જ્યોતિથી જ તે બેસે છે, હરેફરે છે, કર્મ કરે છે અને પાછો ફરે છે.' 'યાજ્ઞવલ્ક્ય, એમ જ છે.'",
+      "hi": "'याज्ञवल्क्य, इस पुरुष की ज्योति क्या है?' 'हे सम्राट, आदित्य उसकी ज्योति है,' उन्होंने कहा। 'आदित्य की ज्योति से ही वह बैठता है, चलता-फिरता है, कर्म करता है और लौट आता है।' 'याज्ञवल्क्य, ऐसा ही है।'" },
+    { "ref": "4.3.3", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "'When the sun has set, Yajnavalkya, what is the light of this person?' 'The moon is his light,' he said. 'By the moon as his light he sits, moves about, does his work and returns.' 'So it is, Yajnavalkya.'",
+      "gu": "'યાજ્ઞવલ્ક્ય, આદિત્ય અસ્ત થઈ જાય ત્યારે આ પુરુષની જ્યોતિ શી છે?' 'ચંદ્રમા તેની જ્યોતિ છે,' તેમણે કહ્યું. 'ચંદ્રમાની જ્યોતિથી જ તે બેસે છે, હરેફરે છે, કર્મ કરે છે અને પાછો ફરે છે.' 'યાજ્ઞવલ્ક્ય, એમ જ છે.'",
+      "hi": "'याज्ञवल्क्य, आदित्य के अस्त हो जाने पर इस पुरुष की ज्योति क्या है?' 'चंद्रमा उसकी ज्योति है,' उन्होंने कहा। 'चंद्रमा की ज्योति से ही वह बैठता है, चलता-फिरता है, कर्म करता है और लौट आता है।' 'याज्ञवल्क्य, ऐसा ही है।'" },
+    { "ref": "4.3.4", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "'When the sun has set, Yajnavalkya, and the moon has set, what is the light of this person?' 'Fire is his light,' he said. 'By fire as his light he sits, moves about, does his work and returns.' 'So it is, Yajnavalkya.'",
+      "gu": "'યાજ્ઞવલ્ક્ય, આદિત્ય અસ્ત થઈ જાય અને ચંદ્રમા અસ્ત થઈ જાય ત્યારે આ પુરુષની જ્યોતિ શી છે?' 'અગ્નિ તેની જ્યોતિ છે,' તેમણે કહ્યું. 'અગ્નિની જ્યોતિથી જ તે બેસે છે, હરેફરે છે, કર્મ કરે છે અને પાછો ફરે છે.' 'યાજ્ઞવલ્ક્ય, એમ જ છે.'",
+      "hi": "'याज्ञवल्क्य, आदित्य के अस्त हो जाने पर और चंद्रमा के अस्त हो जाने पर इस पुरुष की ज्योति क्या है?' 'अग्नि उसकी ज्योति है,' उन्होंने कहा। 'अग्नि की ज्योति से ही वह बैठता है, चलता-फिरता है, कर्म करता है और लौट आता है।' 'याज्ञवल्क्य, ऐसा ही है।'" },
+    { "ref": "4.3.5", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "'When the sun has set, Yajnavalkya, the moon has set and the fire has died down, what is the light of this person?' 'Speech is his light,' he said. 'By speech as his light he sits, moves about, does his work and returns. Therefore, O emperor, even where one cannot make out his own hand, there, when a voice is raised, one goes straight toward it.' 'So it is, Yajnavalkya.'",
+      "gu": "'યાજ્ઞવલ્ક્ય, આદિત્ય અસ્ત થાય, ચંદ્રમા અસ્ત થાય અને અગ્નિ શાંત થાય ત્યારે આ પુરુષની જ્યોતિ શી છે?' 'વાણી તેની જ્યોતિ છે,' તેમણે કહ્યું. 'વાણીની જ્યોતિથી જ તે બેસે છે, હરેફરે છે, કર્મ કરે છે અને પાછો ફરે છે. તેથી, હે સમ્રાટ, જ્યાં પોતાનો હાથ પણ ઓળખાતો નથી, ત્યાં જ્યારે વાણી બોલાય છે ત્યારે માણસ તેની તરફ સીધો જ જાય છે.' 'યાજ્ઞવલ્ક્ય, એમ જ છે.'",
+      "hi": "'याज्ञवल्क्य, आदित्य के अस्त हो जाने पर, चंद्रमा के अस्त हो जाने पर और अग्नि के शांत हो जाने पर इस पुरुष की ज्योति क्या है?' 'वाणी उसकी ज्योति है,' उन्होंने कहा। 'वाणी की ज्योति से ही वह बैठता है, चलता-फिरता है, कर्म करता है और लौट आता है। इसलिए, हे सम्राट, जहाँ अपना हाथ भी पहचाना नहीं जाता, वहाँ जब वाणी उच्चरित होती है तब मनुष्य उसकी ओर सीधा ही जाता है।' 'याज्ञवल्क्य, ऐसा ही है।'" },
+    { "ref": "4.3.6", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "'When the sun has set, Yajnavalkya, the moon has set, the fire has died down and speech has become still, what is the light of this person?' 'The Self is his light,' he said. 'By the Self as his light he sits, moves about, does his work and returns.'",
+      "gu": "'યાજ્ઞવલ્ક્ય, આદિત્ય અસ્ત થાય, ચંદ્રમા અસ્ત થાય, અગ્નિ શાંત થાય અને વાણી શાંત થાય ત્યારે આ પુરુષની જ્યોતિ શી છે?' 'આત્મા જ તેની જ્યોતિ છે,' તેમણે કહ્યું. 'આત્માની જ્યોતિથી જ તે બેસે છે, હરેફરે છે, કર્મ કરે છે અને પાછો ફરે છે.'",
+      "hi": "'याज्ञवल्क्य, आदित्य के अस्त हो जाने पर, चंद्रमा के अस्त हो जाने पर, अग्नि के शांत हो जाने पर और वाणी के शांत हो जाने पर इस पुरुष की ज्योति क्या है?' 'आत्मा ही उसकी ज्योति है,' उन्होंने कहा। 'आत्मा की ज्योति से ही वह बैठता है, चलता-फिरता है, कर्म करता है और लौट आता है।'" },
+    { "ref": "4.3.7", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which is the Self?' 'This person consisting of knowledge among the breaths, the light within the heart. Remaining the same, he travels through both worlds, as if thinking, as if moving. For becoming a dream, he passes beyond this world, the forms of death.'",
+      "gu": "'આત્મા કયો?' 'પ્રાણોમાં, હૃદયની અંદર, જે આ વિજ્ઞાનમય જ્યોતિરૂપ પુરુષ છે તે. તે સમાન રહીને બન્ને લોકોમાં સંચરે છે, જાણે ધ્યાન કરતો હોય, જાણે હલતો હોય. કેમ કે સ્વપ્ન થઈને તે આ લોકને, મૃત્યુનાં રૂપોને, ઓળંગી જાય છે.'",
+      "hi": "'आत्मा कौन-सा है?' 'प्राणों में, हृदय के भीतर, जो यह विज्ञानमय ज्योतिरूप पुरुष है, वह। वह समान रहकर दोनों लोकों में संचरण करता है, मानो ध्यान करता हो, मानो हिलता हो। क्योंकि स्वप्न होकर वह इस लोक को, मृत्यु के रूपों को, पार कर जाता है।'" },
+    { "ref": "4.3.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This person, when born and taking on a body, is joined with evils. When he departs and dies, he casts off the evils.",
+      "gu": "આ પુરુષ જન્મ લઈને શરીર ધારણ કરતાં પાપોથી જોડાય છે. તે ઉત્ક્રમણ કરીને, મૃત્યુ પામીને, પાપોને છોડી દે છે.",
+      "hi": "यह पुरुष जन्म लेकर शरीर धारण करते हुए पापों से जुड़ता है। वह उत्क्रमण करके, मरकर, पापों को छोड़ देता है।" },
+    { "ref": "4.3.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This person has just two states: this one and the state of the other world. The third is the junction, the state of dream. Standing in that junction state, he sees both states, this one and the state of the other world. Now, whatever the way is that leads into the state of the other world, having gone by that way he sees both evils and joys. When he goes to sleep, taking a measure of this all-containing world, himself dismantling it, himself building it, he sleeps by his own radiance, by his own light. Here this person becomes self-luminous.",
+      "gu": "આ પુરુષનાં બે જ સ્થાન છે: આ લોકનું અને પરલોકનું. ત્રીજું સંધ્ય છે, સ્વપ્નસ્થાન. તે સંધ્ય સ્થાનમાં રહીને તે બન્ને સ્થાનો જુએ છે, આ લોકનું અને પરલોકનું. હવે પરલોકના સ્થાનમાં જે પ્રવેશમાર્ગ છે, તે માર્ગે જઈને તે પાપો અને આનંદો બન્ને જુએ છે. જ્યારે તે સૂઈ જાય છે, ત્યારે આ સર્વાવસ્થાવાળા લોકની એક માત્રા લઈને, પોતે તેને તોડીને, પોતે તેને રચીને, પોતાના પ્રકાશથી, પોતાની જ્યોતિથી સૂએ છે. અહીં આ પુરુષ સ્વયંજ્યોતિ બને છે.",
+      "hi": "इस पुरुष के दो ही स्थान हैं: यह लोक और परलोक का स्थान। तीसरा संध्य है, स्वप्न-स्थान। उस संध्य स्थान में रहकर वह दोनों स्थानों को देखता है, इस लोक को और परलोक के स्थान को। अब परलोक के स्थान में जो प्रवेश-मार्ग है, उस मार्ग से जाकर वह पापों और आनंदों दोनों को देखता है। जब वह सो जाता है, तब इस सर्वावस्था वाले लोक की एक मात्रा लेकर, स्वयं उसे तोड़कर, स्वयं उसे रचकर, अपने प्रकाश से, अपनी ज्योति से सोता है। यहाँ यह पुरुष स्वयंज्योति होता है।" }
+  ],
+  "summary": {
+    "gu": "જનક યાજ્ઞવલ્ક્યને વારંવાર પૂછે છે કે આ પુરુષની જ્યોતિ શી છે, અને જવાબ ક્રમશ: આદિત્ય, ચંદ્રમા, અગ્નિ, વાણી અને અંતે આત્મા આવે છે. પછી યાજ્ઞવલ્ક્ય હૃદયમાંના વિજ્ઞાનમય પુરુષનું વર્ણન કરે છે, જે બન્ને લોકોમાં સંચરે છે. તેનાં બે સ્થાન અને ત્રીજું સ્વપ્નસ્થાન કહીને તે સમજાવે છે કે સ્વપ્નમાં પુરુષ સ્વયંજ્યોતિ બને છે.",
+    "en": "Janaka repeatedly asks Yajnavalkya what the light of the person is, and the answers run from the sun to the moon, fire, speech and finally the Self. Yajnavalkya then describes the person of knowledge in the heart, who travels through both worlds. Naming his two states and the third, the state of dream, he explains that in dream the person becomes self-luminous.",
+    "hi": "जनक याज्ञवल्क्य से बार-बार पूछते हैं कि इस पुरुष की ज्योति क्या है, और उत्तर क्रम से आदित्य, चंद्रमा, अग्नि, वाणी और अंत में आत्मा आता है। फिर याज्ञवल्क्य हृदय में स्थित विज्ञानमय पुरुष का वर्णन करते हैं, जो दोनों लोकों में संचरण करता है। उसके दो स्थान और तीसरा स्वप्न-स्थान बताकर वे समझाते हैं कि स्वप्न में पुरुष स्वयंज्योति होता है।"
+  },
+  "keyTeaching": {
+    "gu": "જ્યારે સૂર્ય, ચંદ્ર, અગ્નિ અને વાણી શાંત થાય છે ત્યારે પુરુષની જ્યોતિ આત્મા જ છે.",
+    "en": "When the sun, moon, fire and speech are stilled, the light of the person is the Self alone.",
+    "hi": "जब सूर्य, चंद्र, अग्नि और वाणी शांत हो जाते हैं, तब पुरुष की ज्योति आत्मा ही है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે આદિત્ય અસ્ત થાય ત્યારે ચંદ્રમા પુરુષની જ્યોતિ છે.", "en": "Yajnavalkya said that when the sun has set, the moon is the person's light.", "hi": "याज्ञवल्क्य ने कहा कि आदित्य के अस्त होने पर चंद्रमा पुरुष की ज्योति है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'ચંદ્રમા જ તેની જ્યોતિ છે.'", "en": "He said: 'The moon is his light.'", "hi": "उन्होंने कहा: 'चंद्रमा ही उसकी ज्योति है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે પુરુષનાં બે જ સ્થાન છે અને ત્રીજું કોઈ સ્થાન નથી.", "en": "Yajnavalkya said the person has only two states and there is no third.", "hi": "याज्ञवल्क्य ने कहा कि पुरुष के केवल दो स्थान हैं और कोई तीसरा स्थान नहीं है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે બે સ્થાન છે, અને ત્રીજું સંધ્ય છે, સ્વપ્નસ્થાન.", "en": "He said there are two states, and the third is the junction, the state of dream.", "hi": "उन्होंने कहा कि दो स्थान हैं, और तीसरा संध्य है, स्वप्न-स्थान।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "સૂર્ય, ચંદ્ર, અગ્નિ અને વાણી શાંત થાય ત્યારે પુરુષની જ્યોતિ શી છે?", "en": "When sun, moon, fire and speech are all still, what is the person's light?", "hi": "सूर्य, चंद्र, अग्नि और वाणी के शांत होने पर पुरुष की ज्योति क्या है?" },
+      "options": { "gu": ["તારાઓ", "દીપક", "વીજળી", "આત્મા"], "en": ["The stars", "A lamp", "Lightning", "The Self"], "hi": ["तारे", "दीपक", "बिजली", "आत्मा"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આત્મા જ તેની જ્યોતિ છે.'", "en": "He said: 'The Self is his light.'", "hi": "उन्होंने कहा: 'आत्मा ही उसकी ज्योति है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "અંધારામાં હાથ ન ઓળખાય ત્યારે માણસ કોની તરફ જાય છે?", "en": "Where one cannot make out one's own hand, what does a person move toward?", "hi": "जहाँ अपना हाथ भी पहचाना न जाए, वहाँ मनुष्य किसकी ओर जाता है?" },
+      "options": { "gu": ["ચંદ્રની તરફ", "ઉચ્ચારાતી વાણીની તરફ", "અગ્નિની તરફ", "સૂર્યની તરફ"], "en": ["Toward the moon", "Toward the voice that is raised", "Toward the fire", "Toward the sun"], "hi": ["चंद्र की ओर", "उच्चरित वाणी की ओर", "अग्नि की ओर", "सूर्य की ओर"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે જ્યાં વાણી બોલાય છે ત્યાં માણસ સીધો જ જાય છે.", "en": "He said that where a voice is raised, one goes straight toward it.", "hi": "उन्होंने कहा कि जहाँ वाणी उच्चरित होती है, वहाँ मनुष्य सीधा ही जाता है।" }
+    }
+  ]
+}

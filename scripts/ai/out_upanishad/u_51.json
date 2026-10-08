@@ -1,0 +1,354 @@
+{
+ "id": 51,
+ "title": {
+  "en": "Life as a Sacrifice, the Four Feet of Brahman and the Golden Egg",
+  "gu": "યજ્ઞરૂપ જીવન, બ્રહ્મના ચાર પાદ અને સુવર્ણ ઈંડું",
+  "hi": "यज्ञरूप जीवन, ब्रह्म के चार पाद और सुवर्ण अण्ड"
+ },
+ "units": [
+  {
+   "ref": "3.17.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "When he hungers, when he thirsts, when he does not delight, that is his initiation.",
+   "gu": "તે જે ભૂખ્યો થાય છે, તરસ્યો થાય છે, રમણ કરતો નથી, તે તેની દીક્ષાઓ છે.",
+   "hi": "वह जो भूखा होता है, प्यासा होता है, रमण नहीं करता, वह उसकी दीक्षाएँ हैं।"
+  },
+  {
+   "ref": "3.17.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now when he eats, when he drinks, when he delights, that is with the upasada rites.",
+   "gu": "હવે તે જે ખાય છે, પીએ છે, રમણ કરે છે, તે ઉપસદ વિધિઓ સાથે જાય છે.",
+   "hi": "अब वह जो खाता है, पीता है, रमण करता है, वह उपसद कर्मों के साथ जाता है।"
+  },
+  {
+   "ref": "3.17.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now when he laughs, when he feasts, when he practises union, that is with the stuta and shastra recitations.",
+   "gu": "હવે તે જે હસે છે, જમે છે, મૈથુન આચરે છે, તે સ્તુત અને શસ્ત્ર પાઠો સાથે જાય છે.",
+   "hi": "अब वह जो हँसता है, भोजन करता है, मैथुन करता है, वह स्तुत और शस्त्र पाठों के साथ जाता है।"
+  },
+  {
+   "ref": "3.17.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now austerity, giving, uprightness, non-injury, and truthful speech: these are his sacrificial fees.",
+   "gu": "હવે તપ, દાન, સરળતા, અહિંસા અને સત્યવચન, તે તેની દક્ષિણાઓ છે.",
+   "hi": "अब तप, दान, सरलता, अहिंसा और सत्यवचन, वे उसकी दक्षिणाएँ हैं।"
+  },
+  {
+   "ref": "3.17.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Therefore they say 'he will press the soma' and 'he has pressed the soma'. His birth again is this; his death is the concluding bath.",
+   "gu": "તેથી તેઓ કહે છે કે 'તે સોમ નિચોવશે' અને 'તેણે સોમ નિચોવ્યો'. તેનું પુનર્જન્મ એ જ છે; તેનું મરણ અવભૃથ સ્નાન છે.",
+   "hi": "इसलिए वे कहते हैं 'वह सोम निचोड़ेगा' और 'उसने सोम निचोड़ा'। उसका पुनः उत्पन्न होना वही है; उसका मरण अवभृथ स्नान है।"
+  },
+  {
+   "ref": "3.17.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Ghora Angirasa, having told this to Krishna, son of Devaki, said, and he became free of thirst: 'At the final hour one should take refuge in these three: You are the indestructible; you are the unshaken; you are sharpened by prana.' On this there are these two verses.",
+   "gu": "ઘોર આંગિરસે દેવકીપુત્ર કૃષ્ણને આ કહીને કહ્યું, અને તે તૃષ્ણા વિનાનો થઈ ગયો: 'અંતકાળે આ ત્રણનું શરણ લેવું: તું અક્ષિત છે, તું અચ્યુત છે, તું પ્રાણથી તીક્ષ્ણ કરાયેલો છે.' તે વિશે આ બે ઋચાઓ છે.",
+   "hi": "घोर आंगिरस ने देवकीपुत्र कृष्ण से यह कहकर कहा, और वह तृष्णा से रहित हो गया: 'अन्तकाल में इन तीनों की शरण लेनी चाहिए: तू अक्षित है, तू अच्युत है, तू प्राण से तीक्ष्ण किया हुआ है।' इस विषय में ये दो ऋचाएँ हैं।"
+  },
+  {
+   "ref": "3.17.7",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "From the ancient seed indeed, looking beyond the darkness at the higher light, looking at the higher heaven, we have come to the god among the gods, to the sun, the highest light, the highest light.",
+   "gu": "પુરાતન બીજમાંથી જ, અંધકારથી પર ઉત્તમ જ્યોતિને જોતાં, ઉત્તમ સ્વર્ગને જોતાં, અમે દેવોમાં દેવ સૂર્ય સુધી, ઉત્તમ જ્યોતિ સુધી પહોંચ્યા, ઉત્તમ જ્યોતિ સુધી.",
+   "hi": "पुरातन बीज से ही, अन्धकार से परे उत्तम ज्योति को देखते हुए, उत्तम स्वर्ग को देखते हुए, हम देवों में देव सूर्य तक, उत्तम ज्योति तक पहुँचे, उत्तम ज्योति तक।"
+  },
+  {
+   "ref": "3.18.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "One should meditate on mind as Brahman: this with regard to the self. Now with regard to the deities: space is Brahman. Thus both are taught, with regard to the self and with regard to the deities.",
+   "gu": "'મન બ્રહ્મ છે' એમ ઉપાસવું: આ અધ્યાત્મ છે. હવે અધિદૈવત: આકાશ બ્રહ્મ છે. આમ બંને ઉપદેશાયા છે, અધ્યાત્મ અને અધિદૈવત.",
+   "hi": "'मन ब्रह्म है' ऐसी उपासना करनी चाहिए: यह अध्यात्म है। अब अधिदैवत: आकाश ब्रह्म है। इस प्रकार दोनों का उपदेश हुआ, अध्यात्म और अधिदैवत।"
+  },
+  {
+   "ref": "3.18.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "This Brahman has four feet. Speech is a foot, prana is a foot, the eye is a foot, the ear is a foot: this with regard to the self. Now with regard to the deities: fire is a foot, wind is a foot, the sun is a foot, the directions are a foot. Thus both are taught, with regard to the self and with regard to the deities.",
+   "gu": "આ બ્રહ્મ ચાર પાદવાળું છે: વાણી પાદ છે, પ્રાણ પાદ છે, ચક્ષુ પાદ છે, શ્રોત્ર પાદ છે: આ અધ્યાત્મ. હવે અધિદૈવત: અગ્નિ પાદ છે, વાયુ પાદ છે, આદિત્ય પાદ છે, દિશાઓ પાદ છે. આમ બંને ઉપદેશાયા છે, અધ્યાત્મ અને અધિદૈવત.",
+   "hi": "यह ब्रह्म चार पादों वाला है: वाणी पाद है, प्राण पाद है, चक्षु पाद है, श्रोत्र पाद है: यह अध्यात्म। अब अधिदैवत: अग्नि पाद है, वायु पाद है, आदित्य पाद है, दिशाएँ पाद हैं। इस प्रकार दोनों का उपदेश हुआ, अध्यात्म और अधिदैवत।"
+  },
+  {
+   "ref": "3.18.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Speech is indeed the fourth foot of Brahman. It shines and burns with fire as its light, and with fame, renown and the radiance of Brahman: he who knows this.",
+   "gu": "વાણી જ બ્રહ્મનો ચોથો પાદ છે. તે અગ્નિરૂપ જ્યોતિથી પ્રકાશે છે અને તપે છે, અને કીર્તિ, યશ અને બ્રહ્મવર્ચસથી પ્રકાશે છે અને તપે છે: જે આમ જાણે છે.",
+   "hi": "वाणी ही ब्रह्म का चौथा पाद है। वह अग्निरूप ज्योति से प्रकाशित होता है और तपता है, और कीर्ति, यश तथा ब्रह्मवर्चस से प्रकाशित होता है और तपता है: जो ऐसा जानता है।"
+  },
+  {
+   "ref": "3.18.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Prana is indeed the fourth foot of Brahman. It shines and burns with wind as its light, and with fame, renown and the radiance of Brahman: he who knows this.",
+   "gu": "પ્રાણ જ બ્રહ્મનો ચોથો પાદ છે. તે વાયુરૂપ જ્યોતિથી પ્રકાશે છે અને તપે છે, અને કીર્તિ, યશ અને બ્રહ્મવર્ચસથી પ્રકાશે છે અને તપે છે: જે આમ જાણે છે.",
+   "hi": "प्राण ही ब्रह्म का चौथा पाद है। वह वायुरूप ज्योति से प्रकाशित होता है और तपता है, और कीर्ति, यश तथा ब्रह्मवर्चस से प्रकाशित होता है और तपता है: जो ऐसा जानता है।"
+  },
+  {
+   "ref": "3.18.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The eye is indeed the fourth foot of Brahman. It shines and burns with the sun as its light, and with fame, renown and the radiance of Brahman: he who knows this.",
+   "gu": "ચક્ષુ જ બ્રહ્મનો ચોથો પાદ છે. તે આદિત્યરૂપ જ્યોતિથી પ્રકાશે છે અને તપે છે, અને કીર્તિ, યશ અને બ્રહ્મવર્ચસથી પ્રકાશે છે અને તપે છે: જે આમ જાણે છે.",
+   "hi": "चक्षु ही ब्रह्म का चौथा पाद है। वह आदित्यरूप ज्योति से प्रकाशित होता है और तपता है, और कीर्ति, यश तथा ब्रह्मवर्चस से प्रकाशित होता है और तपता है: जो ऐसा जानता है।"
+  },
+  {
+   "ref": "3.18.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The ear is indeed the fourth foot of Brahman. It shines and burns with the directions as its light, and with fame, renown and the radiance of Brahman: he who knows this, he who knows this.",
+   "gu": "શ્રોત્ર જ બ્રહ્મનો ચોથો પાદ છે. તે દિશારૂપ જ્યોતિથી પ્રકાશે છે અને તપે છે, અને કીર્તિ, યશ અને બ્રહ્મવર્ચસથી પ્રકાશે છે અને તપે છે: જે આમ જાણે છે, જે આમ જાણે છે.",
+   "hi": "श्रोत्र ही ब्रह्म का चौथा पाद है। वह दिशारूप ज्योति से प्रकाशित होता है और तपता है, और कीर्ति, यश तथा ब्रह्मवर्चस से प्रकाशित होता है और तपता है: जो ऐसा जानता है, जो ऐसा जानता है।"
+  },
+  {
+   "ref": "3.19.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "'The sun is Brahman': this is the instruction, and this is its explanation. In the beginning this was non-being. That became being; it grew; it turned into an egg. It lay for the span of a year; it broke open. Of the two halves of the egg-shell, one became silver and the other gold.",
+   "gu": "'આદિત્ય બ્રહ્મ છે' એવો આદેશ છે, અને તેનું આ ઉપવ્યાખ્યાન છે. આ પહેલાં અસત્ જ હતું. તે સત્ બન્યું; તે વિકસ્યું; તે ઈંડું બન્યું. તે એક વર્ષ જેટલો સમય પડી રહ્યું; તે ફાટ્યું. તે ઈંડાનાં બે કપાલમાં એક ચાંદી અને એક સોનું બન્યું.",
+   "hi": "'आदित्य ब्रह्म है' ऐसा आदेश है, और उसकी यह व्याख्या है। आरम्भ में यह असत् ही था। वह सत् हुआ; वह बढ़ा; वह अण्डा बन गया। वह एक वर्ष के काल तक पड़ा रहा; वह फूटा। उस अण्डे के दो कपालों में एक रजत और एक सुवर्ण हुआ।"
+  },
+  {
+   "ref": "3.19.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "What was silver is this earth; what was gold is heaven. What was the outer membrane is the mountains; what was the inner membrane is the cloud and mist. What were the veins are the rivers; what was the fluid of the bladder is the ocean.",
+   "gu": "જે ચાંદી હતું તે આ પૃથ્વી છે; જે સોનું હતું તે દ્યુલોક છે. જે બહારનું આવરણ હતું તે પર્વતો છે; જે અંદરનું આવરણ હતું તે મેઘ અને ધુમ્મસ છે. જે ધમનીઓ હતી તે નદીઓ છે; જે વસ્તિનું પ્રવાહી હતું તે સમુદ્ર છે.",
+   "hi": "जो रजत था वह यह पृथ्वी है; जो सुवर्ण था वह द्युलोक है। जो बाहरी आवरण था वह पर्वत हैं; जो भीतरी आवरण था वह मेघ और कुहरा है। जो धमनियाँ थीं वे नदियाँ हैं; जो वस्ति का जल था वह समुद्र है।"
+  },
+  {
+   "ref": "3.19.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now what was born was that sun. As it was being born, shouts and cheers rose up, and all beings and all desires. Therefore at its rising and at each return, shouts and cheers rise up, and all beings and all desires.",
+   "gu": "હવે જે જન્મ્યું તે આ આદિત્ય છે. તે જન્મતો હતો ત્યારે ઘોષો અને ઉલૂલુ ધ્વનિઓ ઊઠ્યા, અને સર્વ ભૂતો તથા સર્વ કામનાઓ ઊઠ્યાં. તેથી તેના ઉદય વખતે અને દરેક પુનરાગમન વખતે ઘોષો અને ઉલૂલુ ધ્વનિઓ ઊઠે છે, અને સર્વ ભૂતો તથા સર્વ કામનાઓ ઊઠે છે.",
+   "hi": "अब जो उत्पन्न हुआ वह यह आदित्य है। उसके उत्पन्न होते समय घोष और उलूलु ध्वनियाँ उठीं, और सब भूत तथा सब कामनाएँ उठीं। इसलिए उसके उदय के समय और प्रत्येक पुनरागमन के समय घोष और उलूलु ध्वनियाँ उठती हैं, और सब भूत तथा सब कामनाएँ उठती हैं।"
+  },
+  {
+   "ref": "3.19.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who, knowing this, meditates on the sun as Brahman: it is near that good voices and cheers will come to him and delight him, delight him.",
+   "gu": "જે આમ જાણીને આદિત્યને બ્રહ્મ તરીકે ઉપાસે છે, તેની પાસે સારા ઘોષો અને ઉલૂલુ ધ્વનિઓ આવે અને તેને પ્રસન્ન કરે, પ્રસન્ન કરે એ નિકટ છે.",
+   "hi": "जो ऐसा जानकर आदित्य की ब्रह्म के रूप में उपासना करता है, उसके पास शुभ घोष और उलूलु ध्वनियाँ आएँ और उसे प्रसन्न करें, प्रसन्न करें, यह निकट है।"
+  }
+ ],
+ "summary": {
+  "gu": "આ વાચનમાં ભૂખ, ભોજન, હાસ્ય, તપ અને મરણને યજ્ઞના અંગો સાથે સરખાવ્યા છે, અને ઘોર આંગિરસે દેવકીપુત્ર કૃષ્ણને કરેલો ઉપદેશ કહ્યો છે. પછી મન અને આકાશને ચાર પાદવાળા બ્રહ્મ તરીકે અધ્યાત્મ અને અધિદૈવત બંને રીતે ઉપાસવાનું શીખવ્યું છે. અંતે સુવર્ણ અને રજતના બ્રહ્માંડ-ઈંડામાંથી આદિત્યના જન્મની કથા છે.",
+  "en": "The reading compares hunger, eating, laughing, austerity and death to the parts of a sacrifice, and tells how Ghora Angirasa instructed Krishna, son of Devaki. It then teaches meditation on mind and space as Brahman with four feet, in both the self and the deities. Finally it tells how the sun was born from the golden and silver cosmic egg.",
+  "hi": "इस वाचन में भूख, भोजन, हास्य, तप और मरण की तुलना यज्ञ के अंगों से की गई है, और घोर आंगिरस द्वारा देवकीपुत्र कृष्ण को दिए उपदेश का वर्णन है। फिर मन और आकाश को चार पादों वाले ब्रह्म के रूप में अध्यात्म और अधिदैवत दोनों प्रकार से उपासने को कहा गया है। अन्त में सुवर्ण और रजत के ब्रह्माण्ड-अण्ड से आदित्य के जन्म की कथा है।"
+ },
+ "keyTeaching": {
+  "gu": "પુરુષનું સમગ્ર જીવન યજ્ઞ તરીકે જીવી શકાય છે, જેની દક્ષિણા તપ, દાન, સરળતા, અહિંસા અને સત્ય છે, અને બ્રહ્મને અંદર તથા જગતમાં બંને રીતે ઉપાસવું.",
+  "en": "A person's whole life can be lived as a sacrifice whose fees are austerity, giving, uprightness, non-injury and truthfulness, and Brahman is to be meditated on both within the self and in the world.",
+  "hi": "पुरुष का सम्पूर्ण जीवन यज्ञ के रूप में जिया जा सकता है, जिसकी दक्षिणाएँ तप, दान, सरलता, अहिंसा और सत्य हैं, और ब्रह्म की उपासना भीतर तथा जगत में दोनों प्रकार से करनी चाहिए।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Hunger and thirst are said to be the sacrificial fees.",
+    "gu": "ભૂખ અને તરસને દક્ષિણા કહી છે.",
+    "hi": "भूख और प्यास को दक्षिणा कहा गया है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "Hunger, thirst and not delighting are his initiation; the fees are austerity, giving, uprightness, non-injury and truthful speech.",
+    "gu": "ભૂખ, તરસ અને રમણ ન કરવું તે દીક્ષા છે; દક્ષિણા તપ, દાન, સરળતા, અહિંસા અને સત્યવચન છે.",
+    "hi": "भूख, प्यास और रमण न करना दीक्षा है; दक्षिणाएँ तप, दान, सरलता, अहिंसा और सत्यवचन हैं।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Brahman is described as having four feet.",
+    "gu": "બ્રહ્મને ચાર પાદવાળું વર્ણવ્યું છે.",
+    "hi": "ब्रह्म को चार पादों वाला बताया गया है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says Brahman has four feet: speech, prana, eye and ear in the self.",
+    "gu": "ગ્રંથ કહે છે કે બ્રહ્મ ચાર પાદવાળું છે: અધ્યાત્મમાં વાણી, પ્રાણ, ચક્ષુ અને શ્રોત્ર.",
+    "hi": "ग्रंथ कहता है कि ब्रह्म चार पादों वाला है: अध्यात्म में वाणी, प्राण, चक्षु और श्रोत्र।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "en": "According to the text, what became the earth when the cosmic egg broke?",
+    "gu": "ગ્રંથ અનુસાર ઈંડું ફાટતાં પૃથ્વી શું બની?",
+    "hi": "ग्रंथ के अनुसार अण्ड के फूटने पर पृथ्वी क्या बनी?"
+   },
+   "options": {
+    "en": [
+     "Gold",
+     "Mist",
+     "Mountains",
+     "Silver"
+    ],
+    "gu": [
+     "સોનું",
+     "ધુમ્મસ",
+     "પર્વતો",
+     "ચાંદી"
+    ],
+    "hi": [
+     "सुवर्ण",
+     "कुहरा",
+     "पर्वत",
+     "रजत"
+    ]
+   },
+   "explanation": {
+    "en": "What was silver is the earth; what was gold is heaven.",
+    "gu": "જે ચાંદી હતું તે પૃથ્વી છે; જે સોનું હતું તે દ્યુલોક છે.",
+    "hi": "जो रजत था वह पृथ्वी है; जो सुवर्ण था वह द्युलोक है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Whom did Ghora Angirasa instruct?",
+    "gu": "ઘોર આંગિરસે કોને ઉપદેશ આપ્યો?",
+    "hi": "घोर आंगिरस ने किसे उपदेश दिया?"
+   },
+   "options": {
+    "en": [
+     "Krishna, son of Devaki",
+     "Svetaketu",
+     "Satyakama",
+     "Janashruti"
+    ],
+    "gu": [
+     "દેવકીપુત્ર કૃષ્ણને",
+     "શ્વેતકેતુને",
+     "સત્યકામને",
+     "જાનશ્રુતિને"
+    ],
+    "hi": [
+     "देवकीपुत्र कृष्ण को",
+     "श्वेतकेतु को",
+     "सत्यकाम को",
+     "जानश्रुति को"
+    ]
+   },
+   "explanation": {
+    "en": "The text says Ghora Angirasa told this to Krishna, son of Devaki.",
+    "gu": "ગ્રંથ કહે છે કે ઘોર આંગિરસે દેવકીપુત્ર કૃષ્ણને આ કહ્યું.",
+    "hi": "ग्रंथ कहता है कि घोर आंगिरस ने देवकीपुत्र कृष्ण से यह कहा।"
+   }
+  }
+ ]
+}

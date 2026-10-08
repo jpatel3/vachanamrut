@@ -1,0 +1,66 @@
+{
+  "id": 100,
+  "title": { "en": "The Two Forms of Brahman", "gu": "બ્રહ્મનાં બે રૂપો", "hi": "ब्रह्म के दो रूप" },
+  "units": [
+    { "ref": "2.3.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "There are indeed two forms of Brahman: the formed and the formless, the mortal and the immortal, the still and the moving, the actual (sat) and the beyond (tyam).",
+      "gu": "બ્રહ્મનાં બે જ રૂપો છે: મૂર્ત અને અમૂર્ત, મર્ત્ય અને અમૃત, સ્થિત અને ગતિશીલ, સત્ અને ત્યત્.",
+      "hi": "ब्रह्म के दो ही रूप हैं: मूर्त और अमूर्त, मर्त्य और अमृत, स्थित और गतिशील, सत् और त्यत्।" },
+    { "ref": "2.3.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This is the formed: whatever is other than air and the atmosphere. This is mortal; this is still; this is sat. Of this formed, this mortal, this still, this sat, the essence is he who burns there, for he is the essence of the sat.",
+      "gu": "આ મૂર્ત છે: જે વાયુ અને અંતરિક્ષથી અન્ય છે. આ મર્ત્ય છે, આ સ્થિત છે, આ સત્ છે. આ મૂર્ત, આ મર્ત્ય, આ સ્થિત, આ સત્નો રસ (સાર) તે છે જે આ તપે છે; કેમ કે તે સત્નો રસ છે.",
+      "hi": "यह मूर्त है: जो वायु और अंतरिक्ष से भिन्न है। यह मर्त्य है, यह स्थित है, यह सत् है। इस मूर्त, इस मर्त्य, इस स्थित, इस सत् का रस (सार) वह है जो यह तपता है; क्योंकि वह सत् का रस है।" },
+    { "ref": "2.3.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "Now the formless: air and the atmosphere. This is immortal; this is moving; this is tyam. Of this formless, this immortal, this moving, this tyam, the essence is the purusha in this orb, for he is the essence of the tyam. This is with regard to the deities.",
+      "gu": "હવે અમૂર્ત: વાયુ અને અંતરિક્ષ. આ અમૃત છે, આ ગતિશીલ છે, આ ત્યત્ છે. આ અમૂર્ત, આ અમૃત, આ ગતિશીલ, આ ત્યત્નો રસ તે પુરુષ છે જે આ મંડળમાં છે; કેમ કે તે ત્યત્નો રસ છે. આ અધિદૈવત (દેવતાઓ વિશે) છે.",
+      "hi": "अब अमूर्त: वायु और अंतरिक्ष। यह अमृत है, यह गतिशील है, यह त्यत् है। इस अमूर्त, इस अमृत, इस गतिशील, इस त्यत् का रस वह पुरुष है जो इस मंडल में है; क्योंकि वह त्यत् का रस है। यह अधिदैवत (देवताओं के विषय में) है।" },
+    { "ref": "2.3.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "Now with regard to the self. This is the formed: whatever is other than prana and the space within the self. This is mortal; this is still; this is sat. Of this formed, this mortal, this still, this sat, the essence is the eye, for it is the essence of the sat.",
+      "gu": "હવે અધ્યાત્મ (આત્મા વિશે). આ મૂર્ત છે: જે પ્રાણ અને આત્માની અંદરના આકાશથી અન્ય છે. આ મર્ત્ય છે, આ સ્થિત છે, આ સત્ છે. આ મૂર્ત, આ મર્ત્ય, આ સ્થિત, આ સત્નો રસ ચક્ષુ છે; કેમ કે તે સત્નો રસ છે.",
+      "hi": "अब अध्यात्म (आत्मा के विषय में)। यह मूर्त है: जो प्राण और आत्मा के भीतर के आकाश से भिन्न है। यह मर्त्य है, यह स्थित है, यह सत् है। इस मूर्त, इस मर्त्य, इस स्थित, इस सत् का रस चक्षु है; क्योंकि वह सत् का रस है।" },
+    { "ref": "2.3.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "Now the formless: prana and the space within the self. This is immortal; this is moving; this is tyam. Of this formless, this immortal, this moving, this tyam, the essence is the purusha in the right eye, for he is the essence of the tyam.",
+      "gu": "હવે અમૂર્ત: પ્રાણ અને આત્માની અંદરનું આકાશ. આ અમૃત છે, આ ગતિશીલ છે, આ ત્યત્ છે. આ અમૂર્ત, આ અમૃત, આ ગતિશીલ, આ ત્યત્નો રસ તે પુરુષ છે જે જમણી આંખમાં છે; કેમ કે તે ત્યત્નો રસ છે.",
+      "hi": "अब अमूर्त: प्राण और आत्मा के भीतर का आकाश। यह अमृत है, यह गतिशील है, यह त्यत् है। इस अमूर्त, इस अमृत, इस गतिशील, इस त्यत् का रस वह पुरुष है जो दाहिनी आँख में है; क्योंकि वह त्यत् का रस है।" },
+    { "ref": "2.3.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "The form of this purusha is like a garment dyed with saffron, like white wool, like the indragopa insect, like a flame of fire, like a white lotus, like a flash of lightning. Like a flash of lightning is the splendour of him who knows this. Now therefore the instruction: 'Not so, not so'; for there is nothing beyond this 'not so.' Now its name: the truth of the true. The pranas are the true, and of them this is the truth.",
+      "gu": "આ પુરુષનું રૂપ આવું છે: જેમ હળદર-કેસર જેવા રંગનું વસ્ત્ર, જેમ સફેદ ઊન, જેમ ઇન્દ્રગોપ કીડો, જેમ અગ્નિની જ્વાળા, જેમ શ્વેત કમળ, જેમ એક વાર ચમકેલી વીજળી. જે આ પ્રમાણે જાણે છે તેની શોભા એક વાર ચમકેલી વીજળી જેવી થાય છે. હવે તેથી આદેશ: “નેતિ નેતિ” (આમ નહીં, આમ નહીં); કેમ કે આ “નહીં” થી અન્ય કંઈ પર નથી. હવે તેનું નામ: સત્યનું સત્ય. પ્રાણો સત્ય છે, અને તેમનું આ સત્ય છે.",
+      "hi": "इस पुरुष का रूप ऐसा है: जैसे हल्दी-केसर के रंग का वस्त्र, जैसे श्वेत ऊन, जैसे इंद्रगोप कीट, जैसे अग्नि की ज्वाला, जैसे श्वेत कमल, जैसे एक बार चमकी हुई बिजली। जो ऐसा जानता है, उसकी शोभा एक बार चमकी हुई बिजली जैसी होती है। अब इसलिए आदेश: \"नेति नेति\" (ऐसा नहीं, ऐसा नहीं); क्योंकि इस \"नहीं\" से परे और कुछ नहीं है। अब इसका नाम: सत्य का सत्य। प्राण सत्य हैं, और उनका यह सत्य है।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ બ્રહ્મનાં બે રૂપો કહે છે: મૂર્ત-અમૂર્ત, મર્ત્ય-અમૃત, સ્થિત-ગતિશીલ, સત્-ત્યત્. મૂર્તનો રસ સૂર્ય અને ચક્ષુ છે, અમૂર્તનો રસ મંડળનો પુરુષ અને જમણી આંખનો પુરુષ છે. અંતે તે પુરુષના રૂપનું વર્ણન કરીને “નેતિ નેતિ”નો આદેશ અને “સત્યનું સત્ય” નામ આપે છે.",
+    "en": "The text states the two forms of Brahman: formed and formless, mortal and immortal, still and moving, sat and tyam. The essence of the formed is the sun and the eye; the essence of the formless is the purusha in the orb and the purusha in the right eye. It ends by describing that purusha's form, then gives the instruction 'not so, not so' and the name 'the truth of the true.'",
+    "hi": "ग्रंथ ब्रह्म के दो रूप बताता है: मूर्त-अमूर्त, मर्त्य-अमृत, स्थित-गतिशील, सत्-त्यत्। मूर्त का रस सूर्य और चक्षु है, अमूर्त का रस मंडल का पुरुष और दाहिनी आँख का पुरुष है। अंत में उस पुरुष के रूप का वर्णन करके \"नेति नेति\" का आदेश और \"सत्य का सत्य\" नाम दिया गया है।"
+  },
+  "keyTeaching": {
+    "gu": "બ્રહ્મનાં મૂર્ત અને અમૂર્ત એમ બે રૂપો છે, અને તેનો આદેશ “નેતિ નેતિ” તથા નામ “સત્યનું સત્ય” છે.",
+    "en": "Brahman has a formed and a formless aspect; its instruction is 'not so, not so' and its name is 'the truth of the true.'",
+    "hi": "ब्रह्म के मूर्त और अमूर्त दो रूप हैं, और उसका आदेश \"नेति नेति\" तथा नाम \"सत्य का सत्य\" है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર વાયુ અને અંતરિક્ષ મૂર્ત છે.", "en": "According to the text, air and the atmosphere are the formed.", "hi": "ग्रंथ के अनुसार वायु और अंतरिक्ष मूर्त हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'અમૂર્ત: વાયુ અને અંતરિક્ષ.'", "en": "The text says: 'Now the formless: air and the atmosphere.'", "hi": "ग्रंथ कहता है: 'अब अमूर्त: वायु और अंतरिक्ष।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથમાં “નેતિ નેતિ” નો આદેશ આપ્યો છે.", "en": "The text gives the instruction 'not so, not so.'", "hi": "ग्रंथ में \"नेति नेति\" का आदेश दिया गया है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'હવે તેથી આદેશ: નેતિ નેતિ.'", "en": "The text says: 'Now therefore the instruction: Not so, not so.'", "hi": "ग्रंथ कहता है: 'अब इसलिए आदेश: नेति नेति।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "અધ્યાત્મમાં મૂર્તનો રસ કયો છે?", "en": "With regard to the self, what is the essence of the formed?", "hi": "अध्यात्म में मूर्त का रस क्या है?" },
+      "options": { "gu": ["પ્રાણ", "હૃદયનું આકાશ", "જમણી આંખનો પુરુષ", "ચક્ષુ"], "en": ["Prana", "The space of the heart", "The purusha in the right eye", "The eye"], "hi": ["प्राण", "हृदय का आकाश", "दाहिनी आँख का पुरुष", "चक्षु"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ સત્નો રસ ચક્ષુ છે.'", "en": "The text says: 'The essence is the eye, for it is the essence of the sat.'", "hi": "ग्रंथ कहता है: 'इस सत् का रस चक्षु है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથમાં બ્રહ્મનું નામ શું કહ્યું છે?", "en": "What name of Brahman does the text give?", "hi": "ग्रंथ में ब्रह्म का नाम क्या बताया गया है?" },
+      "options": { "gu": ["સત્યનું સત્ય", "આનંદનો આનંદ", "પ્રકાશનો પ્રકાશ", "જીવનનું જીવન"], "en": ["The truth of the true", "The bliss of bliss", "The light of light", "The life of life"], "hi": ["सत्य का सत्य", "आनंद का आनंद", "प्रकाश का प्रकाश", "जीवन का जीवन"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'હવે તેનું નામ: સત્યનું સત્ય.'", "en": "The text says: 'Now its name: the truth of the true.'", "hi": "ग्रंथ कहता है: 'अब इसका नाम: सत्य का सत्य।'" }
+    }
+  ]
+}

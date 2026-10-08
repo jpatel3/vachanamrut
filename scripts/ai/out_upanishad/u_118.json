@@ -1,0 +1,66 @@
+{
+  "id": 118,
+  "title": { "en": "The Quarters and Their Deities", "gu": "દિશાઓ અને તેમના દેવતાઓ", "hi": "दिशाएँ और उनके देवता" },
+  "units": [
+    { "ref": "3.9.18", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "question",
+      "en": "'Shakalya,' said Yajnavalkya, 'have these brahmins made you their coal-raker?'",
+      "gu": "યાજ્ઞવલ્ક્યે કહ્યું: 'શાકલ્ય, શું આ બ્રાહ્મણોએ તને પોતાનો અંગારા હટાવવાનો સાધન બનાવ્યો છે?'",
+      "hi": "याज्ञवल्क्य ने कहा: 'शाकल्य, क्या इन ब्राह्मणों ने तुम्हें अपना अंगारे हटाने का साधन बना लिया है?'" },
+    { "ref": "3.9.19", "speaker": { "en": "Vidagdha Shakalya", "gu": "વિદગ્ધ શાકલ્ય", "hi": "विदग्ध शाकल्य" }, "type": "question",
+      "en": "'Yajnavalkya,' said Shakalya, 'since you have spoken so boldly over the brahmins of the Kurus and Panchalas, what Brahman do you know?' 'I know the quarters, with their gods and their foundations.' 'Since you know the quarters with their gods and their foundations...'",
+      "gu": "શાકલ્યે કહ્યું: 'યાજ્ઞવલ્ક્ય, કુરુ અને પાંચાલોના બ્રાહ્મણો ઉપર તમે આટલા આગળ બોલ્યા, તો તમે કયું બ્રહ્મ જાણો છો?' 'હું દેવતાઓ અને પ્રતિષ્ઠાઓ સહિત દિશાઓને જાણું છું.' 'તમે દેવતાઓ અને પ્રતિષ્ઠાઓ સહિત દિશાઓને જાણો છો, તો...'",
+      "hi": "शाकल्य ने कहा: 'याज्ञवल्क्य, कुरु और पांचालों के ब्राह्मणों के ऊपर आपने इतना आगे बढ़कर कहा, तो आप कौन-सा ब्रह्म जानते हैं?' 'मैं देवताओं और प्रतिष्ठाओं सहित दिशाओं को जानता हूँ।' 'आप देवताओं और प्रतिष्ठाओं सहित दिशाओं को जानते हैं, तो...'" },
+    { "ref": "3.9.20", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'What deity do you have in this eastern quarter?' 'The sun is the deity.' 'In what is that sun established?' 'In the eye.' 'In what is the eye established?' 'In forms; for with the eye one sees forms.' 'In what are forms established?' 'In the heart,' he said; 'for with the heart one knows forms; for in the heart alone are forms established.' 'So it is, Yajnavalkya.'",
+      "gu": "'આ પૂર્વ દિશામાં તમારો દેવતા કયો છે?' 'આદિત્ય દેવતા છે.' 'તે આદિત્ય શામાં પ્રતિષ્ઠિત છે?' 'ચક્ષુમાં.' 'ચક્ષુ શામાં પ્રતિષ્ઠિત છે?' 'રૂપોમાં; કારણ કે ચક્ષુથી માણસ રૂપોને જુએ છે.' 'રૂપો શામાં પ્રતિષ્ઠિત છે?' 'હૃદયમાં,' તેમણે કહ્યું; 'કારણ કે હૃદયથી માણસ રૂપોને જાણે છે; રૂપો હૃદયમાં જ પ્રતિષ્ઠિત હોય છે.' 'એમ જ છે, યાજ્ઞવલ્ક્ય.'",
+      "hi": "'इस पूर्व दिशा में आपका देवता कौन है?' 'आदित्य देवता है।' 'वह आदित्य किसमें प्रतिष्ठित है?' 'चक्षु में।' 'चक्षु किसमें प्रतिष्ठित है?' 'रूपों में; क्योंकि चक्षु से मनुष्य रूपों को देखता है।' 'रूप किसमें प्रतिष्ठित हैं?' 'हृदय में,' उन्होंने कहा; 'क्योंकि हृदय से मनुष्य रूपों को जानता है; रूप हृदय में ही प्रतिष्ठित होते हैं।' 'ऐसा ही है, याज्ञवल्क्य।'" },
+    { "ref": "3.9.21", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'What deity do you have in this southern quarter?' 'Yama is the deity.' 'In what is that Yama established?' 'In the sacrifice.' 'In what is the sacrifice established?' 'In the sacrificial gift.' 'In what is the sacrificial gift established?' 'In faith; for when one has faith, then one gives the gift; in faith alone the gift is established.' 'In what is faith established?' 'In the heart,' he said; 'for with the heart one knows faith; in the heart alone is faith established.' 'So it is, Yajnavalkya.'",
+      "gu": "'આ દક્ષિણ દિશામાં તમારો દેવતા કયો છે?' 'યમ દેવતા છે.' 'તે યમ શામાં પ્રતિષ્ઠિત છે?' 'યજ્ઞમાં.' 'યજ્ઞ શામાં પ્રતિષ્ઠિત છે?' 'દક્ષિણામાં.' 'દક્ષિણા શામાં પ્રતિષ્ઠિત છે?' 'શ્રદ્ધામાં; કારણ કે જ્યારે માણસ શ્રદ્ધા રાખે છે ત્યારે જ દક્ષિણા આપે છે; દક્ષિણા શ્રદ્ધામાં જ પ્રતિષ્ઠિત છે.' 'શ્રદ્ધા શામાં પ્રતિષ્ઠિત છે?' 'હૃદયમાં,' તેમણે કહ્યું; 'કારણ કે હૃદયથી માણસ શ્રદ્ધાને જાણે છે; શ્રદ્ધા હૃદયમાં જ પ્રતિષ્ઠિત હોય છે.' 'એમ જ છે, યાજ્ઞવલ્ક્ય.'",
+      "hi": "'इस दक्षिण दिशा में आपका देवता कौन है?' 'यम देवता है।' 'वह यम किसमें प्रतिष्ठित है?' 'यज्ञ में।' 'यज्ञ किसमें प्रतिष्ठित है?' 'दक्षिणा में।' 'दक्षिणा किसमें प्रतिष्ठित है?' 'श्रद्धा में; क्योंकि जब मनुष्य श्रद्धा करता है तभी दक्षिणा देता है; दक्षिणा श्रद्धा में ही प्रतिष्ठित है।' 'श्रद्धा किसमें प्रतिष्ठित है?' 'हृदय में,' उन्होंने कहा; 'क्योंकि हृदय से मनुष्य श्रद्धा को जानता है; श्रद्धा हृदय में ही प्रतिष्ठित होती है।' 'ऐसा ही है, याज्ञवल्क्य।'" },
+    { "ref": "3.9.22", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'What deity do you have in this western quarter?' 'Varuna is the deity.' 'In what is that Varuna established?' 'In the waters.' 'In what are the waters established?' 'In semen.' 'In what is semen established?' 'In the heart. Therefore they say of one born like his father, \"He seems to have slipped out of the heart, he seems to have been fashioned from the heart\"; for in the heart alone is semen established.' 'So it is, Yajnavalkya.'",
+      "gu": "'આ પશ્ચિમ દિશામાં તમારો દેવતા કયો છે?' 'વરુણ દેવતા છે.' 'તે વરુણ શામાં પ્રતિષ્ઠિત છે?' 'જળમાં.' 'જળ શામાં પ્રતિષ્ઠિત છે?' 'વીર્યમાં.' 'વીર્ય શામાં પ્રતિષ્ઠિત છે?' 'હૃદયમાં. તેથી પિતા જેવા જન્મેલા વિશે લોકો કહે છે: \"જાણે હૃદયમાંથી સરકી આવ્યો છે, જાણે હૃદયમાંથી ઘડાયો છે\"; કારણ કે વીર્ય હૃદયમાં જ પ્રતિષ્ઠિત હોય છે.' 'એમ જ છે, યાજ્ઞવલ્ક્ય.'",
+      "hi": "'इस पश्चिम दिशा में आपका देवता कौन है?' 'वरुण देवता है।' 'वह वरुण किसमें प्रतिष्ठित है?' 'जल में।' 'जल किसमें प्रतिष्ठित है?' 'वीर्य में।' 'वीर्य किसमें प्रतिष्ठित है?' 'हृदय में। इसीलिए पिता के समान उत्पन्न हुए के विषय में लोग कहते हैं: \"मानो हृदय से सरककर आया है, मानो हृदय से गढ़ा गया है\"; क्योंकि वीर्य हृदय में ही प्रतिष्ठित होता है।' 'ऐसा ही है, याज्ञवल्क्य।'" },
+    { "ref": "3.9.23", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'What deity do you have in this northern quarter?' 'Soma is the deity.' 'In what is that Soma established?' 'In initiation.' 'In what is initiation established?' 'In truth. Therefore they say to the initiated, \"Speak the truth\"; for in truth alone is initiation established.' 'In what is truth established?' 'In the heart,' he said; 'for with the heart one knows truth; in the heart alone is truth established.' 'So it is, Yajnavalkya.'",
+      "gu": "'આ ઉત્તર દિશામાં તમારો દેવતા કયો છે?' 'સોમ દેવતા છે.' 'તે સોમ શામાં પ્રતિષ્ઠિત છે?' 'દીક્ષામાં.' 'દીક્ષા શામાં પ્રતિષ્ઠિત છે?' 'સત્યમાં. તેથી દીક્ષિતને લોકો કહે છે: \"સત્ય બોલ\"; કારણ કે દીક્ષા સત્યમાં જ પ્રતિષ્ઠિત છે.' 'સત્ય શામાં પ્રતિષ્ઠિત છે?' 'હૃદયમાં,' તેમણે કહ્યું; 'કારણ કે હૃદયથી માણસ સત્યને જાણે છે; સત્ય હૃદયમાં જ પ્રતિષ્ઠિત હોય છે.' 'એમ જ છે, યાજ્ઞવલ્ક્ય.'",
+      "hi": "'इस उत्तर दिशा में आपका देवता कौन है?' 'सोम देवता है।' 'वह सोम किसमें प्रतिष्ठित है?' 'दीक्षा में।' 'दीक्षा किसमें प्रतिष्ठित है?' 'सत्य में। इसीलिए दीक्षित से लोग कहते हैं: \"सत्य बोलो\"; क्योंकि दीक्षा सत्य में ही प्रतिष्ठित है।' 'सत्य किसमें प्रतिष्ठित है?' 'हृदय में,' उन्होंने कहा; 'क्योंकि हृदय से मनुष्य सत्य को जानता है; सत्य हृदय में ही प्रतिष्ठित होता है।' 'ऐसा ही है, याज्ञवल्क्य।'" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય શાકલ્યને પૂછે છે કે બ્રાહ્મણોએ તેને પોતાનું સાધન બનાવ્યો છે કે શું, અને શાકલ્ય દેવતાઓ સહિત દિશાઓ વિશે પૂછે છે. પૂર્વમાં આદિત્ય, દક્ષિણમાં યમ, પશ્ચિમમાં વરુણ અને ઉત્તરમાં સોમ દેવતા કહેવાય છે, અને દરેકની પ્રતિષ્ઠાની શૃંખલા અંતે હૃદયમાં પહોંચે છે. આમ રૂપ, શ્રદ્ધા, વીર્ય અને સત્ય બધાં હૃદયમાં જ પ્રતિષ્ઠિત છે.",
+    "en": "Yajnavalkya asks Shakalya whether the brahmins have made him their tool, and Shakalya questions him on the quarters with their deities. The sun is named for the east, Yama for the south, Varuna for the west and Soma for the north, and each chain of foundations ends in the heart. Thus forms, faith, semen and truth are all established in the heart.",
+    "hi": "याज्ञवल्क्य शाकल्य से पूछते हैं कि क्या ब्राह्मणों ने उसे अपना साधन बना लिया है, और शाकल्य उनसे देवताओं सहित दिशाओं के विषय में पूछता है। पूर्व में आदित्य, दक्षिण में यम, पश्चिम में वरुण और उत्तर में सोम देवता बताए जाते हैं, और प्रत्येक की प्रतिष्ठा की शृंखला अंत में हृदय में पहुँचती है। इस प्रकार रूप, श्रद्धा, वीर्य और सत्य सब हृदय में ही प्रतिष्ठित हैं।"
+  },
+  "keyTeaching": {
+    "gu": "દિશાઓના દેવતાઓની પ્રતિષ્ઠાની શૃંખલા અંતે હૃદયમાં આવીને ઠરે છે.",
+    "en": "The chain of foundations behind the deities of the quarters comes to rest in the heart.",
+    "hi": "दिशाओं के देवताओं की प्रतिष्ठा की शृंखला अंत में हृदय में आकर ठहरती है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર દક્ષિણ દિશાનો દેવતા વરુણ છે.", "en": "According to Yajnavalkya, the deity of the southern quarter is Varuna.", "hi": "याज्ञवल्क्य के अनुसार दक्षिण दिशा का देवता वरुण है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'યમ દેવતા છે'; વરુણ પશ્ચિમ દિશાનો દેવતા છે.", "en": "He said: 'Yama is the deity'; Varuna is the deity of the western quarter.", "hi": "उन्होंने कहा: 'यम देवता है'; वरुण पश्चिम दिशा का देवता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર શ્રદ્ધા હૃદયમાં પ્રતિષ્ઠિત છે.", "en": "According to Yajnavalkya, faith is established in the heart.", "hi": "याज्ञवल्क्य के अनुसार श्रद्धा हृदय में प्रतिष्ठित है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'હૃદયમાં... શ્રદ્ધા હૃદયમાં જ પ્રતિષ્ઠિત હોય છે.'", "en": "He said: 'In the heart... in the heart alone is faith established.'", "hi": "उन्होंने कहा: 'हृदय में... श्रद्धा हृदय में ही प्रतिष्ठित होती है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ઉત્તર દિશાનો દેવતા કયો છે?", "en": "Who is the deity of the northern quarter?", "hi": "उत्तर दिशा का देवता कौन है?" },
+      "options": { "gu": ["આદિત્ય", "યમ", "વરુણ", "સોમ"], "en": ["The sun", "Yama", "Varuna", "Soma"], "hi": ["आदित्य", "यम", "वरुण", "सोम"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'સોમ દેવતા છે.'", "en": "He said: 'Soma is the deity.'", "hi": "उन्होंने कहा: 'सोम देवता है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "દીક્ષા શામાં પ્રતિષ્ઠિત છે?", "en": "In what is initiation established?", "hi": "दीक्षा किसमें प्रतिष्ठित है?" },
+      "options": { "gu": ["શ્રદ્ધામાં", "સત્યમાં", "જળમાં", "દક્ષિણામાં"], "en": ["In faith", "In truth", "In the waters", "In the sacrificial gift"], "hi": ["श्रद्धा में", "सत्य में", "जल में", "दक्षिणा में"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે દીક્ષા સત્યમાં જ પ્રતિષ્ઠિત છે.", "en": "He said that initiation is established in truth alone.", "hi": "उन्होंने कहा कि दीक्षा सत्य में ही प्रतिष्ठित है।" }
+    }
+  ]
+}

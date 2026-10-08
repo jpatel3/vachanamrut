@@ -1,0 +1,74 @@
+{
+  "id": 86,
+  "title": { "en": "Saman, Udgitha and the Prayer from Untruth to Truth", "gu": "સામ, ઉદ્ગીથ અને અસતથી સત તરફની પ્રાર્થના", "hi": "साम, उद्गीथ और असत् से सत् की प्रार्थना" },
+  "units": [
+    { "ref": "1.3.21", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This same is Brahmanaspati. Speech is indeed Brahman; he is her lord; therefore he is Brahmanaspati.",
+      "gu": "આ જ બ્રહ્મણસ્પતિ છે. વાણી જ બ્રહ્મ છે; આ તેનો પતિ છે, તેથી તે બ્રહ્મણસ્પતિ છે.",
+      "hi": "यही ब्रह्मणस्पति है। वाणी ही ब्रह्म है; यह उसका पति है, इसलिए यह ब्रह्मणस्पति है।" },
+    { "ref": "1.3.22", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This same is the saman. Speech is indeed saman; she is 'sa' and he is 'ama'; that is the sama-ness of saman. Or, because he is equal to a small insect, equal to a mosquito, equal to an elephant, equal to these three worlds, equal to this whole universe; therefore he is saman. He who knows this saman in this way attains union with saman and dwelling in the same world.",
+      "gu": "આ જ સામ છે. વાણી જ સામ છે; તે 'સા' છે અને આ 'અમ' છે, એ સામનું સામત્વ છે. અથવા, તે નાના જંતુ સમાન છે, મચ્છર સમાન છે, હાથી સમાન છે, આ ત્રણ લોક સમાન છે, આ સમસ્ત જગત સમાન છે; તેથી તે સામ છે. જે આ સામને આમ જાણે છે તે સામ સાથે સાયુજ્ય અને સમાન લોકની પ્રાપ્તિ કરે છે.",
+      "hi": "यही साम है। वाणी ही साम है; वह 'सा' है और यह 'अम' है, यही साम का सामत्व है। अथवा, वह छोटे जंतु के समान है, मच्छर के समान है, हाथी के समान है, इन तीनों लोकों के समान है, इस समस्त जगत के समान है; इसलिए वह साम है। जो इस साम को इस प्रकार जानता है, वह साम के साथ सायुज्य और समान लोक को प्राप्त करता है।" },
+    { "ref": "1.3.23", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This same is the udgitha. Breath is 'ut', for by breath all this is held up. Speech is the 'githa', the song. 'Ut' and 'githa': thus it is the udgitha.",
+      "gu": "આ જ ઉદ્ગીથ છે. પ્રાણ 'ઉત્' છે, કારણ કે પ્રાણ વડે આ સર્વ ઊંચકાયેલું છે. વાણી જ 'ગીથા' છે. 'ઉત્' અને 'ગીથા', એમ તે ઉદ્ગીથ છે.",
+      "hi": "यही उद्गीथ है। प्राण 'उत्' है, क्योंकि प्राण के द्वारा यह सब ऊपर थामा हुआ है। वाणी ही 'गीथा' है। 'उत्' और 'गीथा', इस प्रकार वह उद्गीथ है।" },
+    { "ref": "1.3.24", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "On this point Brahmadatta Chaikitaneya, while drinking soma, once said: 'May this soma strike off my head if Ayasya Angirasa sang the udgitha with anything other than this.' For he sang with speech and with breath.",
+      "gu": "આ વિશે ચૈકિતાનેય બ્રહ્મદત્તે સોમ પીતાં કહ્યું હતું: 'જો આયાસ્ય આંગિરસે આના સિવાય બીજા વડે ઉદ્ગાન કર્યું હોય તો આ સોમ મારું માથું પાડી નાખે.' કારણ કે તેણે વાણી વડે અને પ્રાણ વડે ઉદ્ગાન કર્યું હતું.",
+      "hi": "इस विषय में चैकितानेय ब्रह्मदत्त ने सोम पीते हुए कहा था: 'यदि आयास्य आंगिरस ने इसके सिवा अन्य से उद्गान किया हो, तो यह सोम मेरा सिर गिरा दे।' क्योंकि उसने वाणी से और प्राण से उद्गान किया था।" },
+    { "ref": "1.3.25", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows the own-wealth of this saman comes to have wealth of his own. Its own-wealth is indeed the voice. Therefore one who is about to perform the priest's office should wish for a good voice in his speech; with that speech endowed with voice he should perform the priest's office. Therefore at a sacrifice people wish to see one who has a voice. And so he who has wealth of his own: he who knows in this way the own-wealth of the saman comes to have wealth of his own.",
+      "gu": "જે આ સામના 'સ્વ'ને જાણે છે તેને પોતાનું ધન પ્રાપ્ત થાય છે. તેનું 'સ્વ' સ્વર જ છે. તેથી ઋત્વિજનું કર્મ કરવા ઇચ્છનારે વાણીમાં સ્વર ઇચ્છવો. સ્વરસંપન્ન તે વાણી વડે ઋત્વિજનું કર્મ કરવું. તેથી યજ્ઞમાં સ્વરવાળાને જોવા લોકો ઇચ્છે છે. અને જેનું પોતાનું ધન હોય તેને પણ જોવા ઇચ્છે છે. જે સામના 'સ્વ'ને આમ જાણે છે તેને પોતાનું ધન પ્રાપ્ત થાય છે.",
+      "hi": "जो इस साम के 'स्व' को जानता है, उसे अपना धन प्राप्त होता है। उसका 'स्व' स्वर ही है। इसलिए ऋत्विज का कर्म करने वाले को वाणी में स्वर की इच्छा करनी चाहिए। स्वर-संपन्न उस वाणी से ऋत्विज का कर्म करे। इसलिए यज्ञ में लोग स्वर वाले को देखना चाहते हैं। और जिसके पास अपना धन होता है उसे भी। जो साम के 'स्व' को इस प्रकार जानता है, उसे अपना धन प्राप्त होता है।" },
+    { "ref": "1.3.26", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows the gold of this saman comes to have gold. Its gold is indeed the voice. He who knows in this way the gold of the saman comes to have gold.",
+      "gu": "જે આ સામના સુવર્ણને જાણે છે તેને સુવર્ણ પ્રાપ્ત થાય છે. તેનું સુવર્ણ સ્વર જ છે. જે સામના સુવર્ણને આમ જાણે છે તેને સુવર્ણ પ્રાપ્ત થાય છે.",
+      "hi": "जो इस साम के सुवर्ण को जानता है, उसे सुवर्ण प्राप्त होता है। उसका सुवर्ण स्वर ही है। जो साम के सुवर्ण को इस प्रकार जानता है, उसे सुवर्ण प्राप्त होता है।" },
+    { "ref": "1.3.27", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows the support of this saman is himself established. Its support is indeed speech, for it is in speech that this breath is sung, established. Some say it is in food.",
+      "gu": "જે આ સામની પ્રતિષ્ઠાને જાણે છે તે પ્રતિષ્ઠિત થાય છે. તેની પ્રતિષ્ઠા વાણી જ છે, કારણ કે વાણીમાં જ આ પ્રાણ પ્રતિષ્ઠિત થઈને ગવાય છે. કેટલાક કહે છે કે અન્નમાં.",
+      "hi": "जो इस साम की प्रतिष्ठा को जानता है, वह प्रतिष्ठित होता है। उसकी प्रतिष्ठा वाणी ही है, क्योंकि वाणी में ही यह प्राण प्रतिष्ठित होकर गाया जाता है। कुछ कहते हैं कि अन्न में।" },
+    { "ref": "1.3.28", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now follows the ascent of the pavamana verses only. The prastotar, indeed, begins the saman. Where he begins, there one should mutter these: 'Lead me from the unreal to the real; lead me from darkness to light; lead me from death to immortality.' When he says 'Lead me from the unreal to the real,' the unreal is death and the real is immortality: he says, 'Lead me from death to immortality; make me immortal.' When he says 'Lead me from darkness to light,' darkness is death and light is immortality: he says, 'Lead me from death to immortality; make me immortal.' When he says 'Lead me from death to immortality,' there is nothing here that is hidden. Then, in the other stotras, he should sing for himself the eating of food. Therefore in them one should choose a boon, whatever desire one desires. Such a knowing udgatar sings for himself or for the sacrificer whatever desire he desires. This indeed wins the worlds. For him who knows this saman in this way, there is no hope of being without a world.",
+      "gu": "હવે પવમાન સ્તોત્રોનું અભ્યારોહણ જ કહીએ. પ્રસ્તોતા સામનો પ્રસ્તાવ કરે છે. તે જ્યાં પ્રસ્તાવ કરે ત્યાં આ જપવું: 'અસતથી મને સત તરફ લઈ જા, અંધકારથી મને જ્યોતિ તરફ લઈ જા, મૃત્યુથી મને અમૃત તરફ લઈ જા.' તે જ્યારે કહે છે 'અસતથી મને સત તરફ લઈ જા' ત્યારે મૃત્યુ અસત છે અને અમૃત સત છે; તે કહે છે કે 'મૃત્યુથી મને અમૃત તરફ લઈ જા, મને અમર કર.' 'અંધકારથી મને જ્યોતિ તરફ લઈ જા' એમાં મૃત્યુ અંધકાર છે અને અમૃત જ્યોતિ છે; તે કહે છે કે 'મૃત્યુથી મને અમૃત તરફ લઈ જા, મને અમર કર.' 'મૃત્યુથી મને અમૃત તરફ લઈ જા' એમાં અહીં કંઈ ગુપ્ત જેવું નથી. પછી જે બીજાં સ્તોત્રો છે તેમાં પોતાને માટે અન્નનું ગાન કરવું. તેથી તેમાં વરદાન માગવું, જે કામના કરે તે. આમ જાણનાર ઉદ્ગાતા પોતાને માટે અથવા યજમાનને માટે જે કામના કરે તેનું ગાન કરે છે. આ ખરેખર લોક જીતનાર છે. જે આ સામને આમ જાણે છે તેને લોકરહિત થવાની કોઈ આશંકા રહેતી નથી.",
+      "hi": "अब पवमान स्तोत्रों का अभ्यारोह ही कहते हैं। प्रस्तोता साम का प्रस्ताव करता है। वह जहाँ प्रस्ताव करे, वहाँ इन्हें जपे: 'असत् से मुझे सत् की ओर ले चल, अंधकार से मुझे ज्योति की ओर ले चल, मृत्यु से मुझे अमृत की ओर ले चल।' जब वह कहता है 'असत् से मुझे सत् की ओर ले चल', तब मृत्यु असत् है और अमृत सत् है; वह कहता है कि 'मृत्यु से मुझे अमृत की ओर ले चल, मुझे अमर कर।' 'अंधकार से मुझे ज्योति की ओर ले चल' में मृत्यु अंधकार है और अमृत ज्योति है; वह कहता है कि 'मृत्यु से मुझे अमृत की ओर ले चल, मुझे अमर कर।' 'मृत्यु से मुझे अमृत की ओर ले चल' में यहाँ कुछ छिपा हुआ-सा नहीं है। फिर जो अन्य स्तोत्र हैं, उनमें अपने लिए अन्न का गान करे। इसलिए उनमें वर माँगे, जो कामना करे वही। ऐसा जानने वाला उद्गाता अपने लिए अथवा यजमान के लिए जो कामना करता है, उसका गान करता है। यह निश्चय ही लोक को जीतने वाला है। जो इस साम को इस प्रकार जानता है, उसे लोकहीन होने की कोई आशंका नहीं रहती।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગમાં પ્રાણ બ્રહ્મણસ્પતિ, સામ અને ઉદ્ગીથ તરીકે વર્ણવાય છે, અને વાણી સાથે તેનો સંબંધ બતાવાય છે. સ્વર સામનું 'સ્વ' અને સુવર્ણ છે, અને વાણી તેની પ્રતિષ્ઠા છે. અંતે પવમાન સ્તોત્રોમાં જપવાની પ્રાર્થના આવે છે: અસતથી સત તરફ, અંધકારથી જ્યોતિ તરફ, મૃત્યુથી અમૃત તરફ.",
+    "en": "The breath is described as Brahmanaspati, saman and udgitha, and shown in relation to speech. The voice is the saman's own wealth and its gold, and speech is its support. The reading ends with the prayer muttered at the pavamana chants: from the unreal to the real, from darkness to light, from death to immortality.",
+    "hi": "इस भाग में प्राण को ब्रह्मणस्पति, साम और उद्गीथ के रूप में बताया गया है और वाणी से उसका संबंध दिखाया गया है। स्वर साम का 'स्व' और सुवर्ण है, और वाणी उसकी प्रतिष्ठा है। अंत में पवमान स्तोत्रों में जपी जाने वाली प्रार्थना आती है: असत् से सत् की ओर, अंधकार से ज्योति की ओर, मृत्यु से अमृत की ओर।"
+  },
+  "keyTeaching": {
+    "gu": "'અસતથી સત તરફ, અંધકારથી જ્યોતિ તરફ, મૃત્યુથી અમૃત તરફ લઈ જા' એ પ્રાર્થના મૃત્યુથી અમૃતત્વ તરફ જવાની માગણી છે.",
+    "en": "The prayer 'lead me from the unreal to the real, from darkness to light, from death to immortality' asks to be led from death to immortality.",
+    "hi": "'असत् से सत् की ओर, अंधकार से ज्योति की ओर, मृत्यु से अमृत की ओर ले चल' यह प्रार्थना मृत्यु से अमृतत्व की ओर ले जाने की माँग है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "આ ભાગમાં કહ્યું છે કે સ્વર સામનું સુવર્ણ છે.", "en": "This reading says that the voice is the gold of the saman.", "hi": "इस भाग में कहा गया है कि स्वर साम का सुवर्ण है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'તેનું સુવર્ણ સ્વર જ છે.'", "en": "The text says: 'Its gold is indeed the voice.'", "hi": "लिखा है: 'उसका सुवर्ण स्वर ही है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર 'અસત' અમૃત છે.", "en": "According to the text, the 'unreal' is immortality.", "hi": "ग्रंथ के अनुसार 'असत्' अमृत है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે કે મૃત્યુ અસત છે અને અમૃત સત છે.", "en": "It says that the unreal is death and the real is immortality.", "hi": "लिखा है कि मृत्यु असत् है और अमृत सत् है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગ્રંથ અનુસાર 'અંધકાર' શું છે?", "en": "According to the text, what is 'darkness'?", "hi": "ग्रंथ के अनुसार 'अंधकार' क्या है?" },
+      "options": { "gu": ["અમૃત", "વાણી", "મૃત્યુ", "સામ"], "en": ["Immortality", "Speech", "Death", "Saman"], "hi": ["अमृत", "वाणी", "मृत्यु", "साम"] },
+      "explanation": { "gu": "લખ્યું છે: 'મૃત્યુ અંધકાર છે અને અમૃત જ્યોતિ છે.'", "en": "The text says: 'Darkness is death and light is immortality.'", "hi": "लिखा है: 'मृत्यु अंधकार है और अमृत ज्योति है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "'ઉદ્ગીથ' શબ્દમાં 'ઉત્' શું છે?", "en": "In the word 'udgitha', what is 'ut'?", "hi": "'उद्गीथ' शब्द में 'उत्' क्या है?" },
+      "options": { "gu": ["વાણી", "પ્રાણ", "ચક્ષુ", "મન"], "en": ["Speech", "Breath", "The eye", "The mind"], "hi": ["वाणी", "प्राण", "चक्षु", "मन"] },
+      "explanation": { "gu": "લખ્યું છે: 'પ્રાણ 'ઉત્' છે, કારણ કે પ્રાણ વડે આ સર્વ ઊંચકાયેલું છે.'", "en": "The text says: 'Breath is 'ut', for by breath all this is held up.'", "hi": "लिखा है: 'प्राण 'उत्' है, क्योंकि प्राण के द्वारा यह सब थामा हुआ है।'" }
+    }
+  ]
+}

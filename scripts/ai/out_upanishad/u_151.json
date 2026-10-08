@@ -1,0 +1,198 @@
+{
+ "id": 151,
+ "title": {
+  "gu": "ગુરુપરંપરાની વંશાવળી",
+  "en": "The Line of Teachers",
+  "hi": "गुरुपरम्परा की वंशावली"
+ },
+ "units": [
+  {
+   "ref": "6.5.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The son of Paitimashi, from the son of Katyayani. The son of Katyayani, from the son of Gautami. The son of Gautami, from the son of Bharadvaji. The son of Bharadvaji, from the son of Parashari. The son of Parashari, from the son of Aupasvasti. The son of Aupasvasti, from the son of Parashari. The son of Parashari, from the son of Katyayani. The son of Katyayani, from the son of Kaushiki. The son of Kaushiki, from the son of Alambi and from the son of Vaiyaghrapadi. The son of Vaiyaghrapadi, from the son of Kanvi and from the son of Kapi. The son of Kapi.",
+   "gu": "પૌતિમાષીપુત્ર, કાત્યાયનીપુત્ર પાસેથી. કાત્યાયનીપુત્ર, ગૌતમીપુત્ર પાસેથી. ગૌતમીપુત્ર, ભારદ્વાજીપુત્ર પાસેથી. ભારદ્વાજીપુત્ર, પારાશરીપુત્ર પાસેથી. પારાશરીપુત્ર, ઔપસ્વસ્તીપુત્ર પાસેથી. ઔપસ્વસ્તીપુત્ર, પારાશરીપુત્ર પાસેથી. પારાશરીપુત્ર, કાત્યાયનીપુત્ર પાસેથી. કાત્યાયનીપુત્ર, કૌશિકીપુત્ર પાસેથી. કૌશિકીપુત્ર, આલમ્બીપુત્ર અને વૈયાઘ્રપદીપુત્ર પાસેથી. વૈયાઘ્રપદીપુત્ર, કાણ્વીપુત્ર અને કાપીપુત્ર પાસેથી. કાપીપુત્ર.",
+   "hi": "पौतिमाषीपुत्र, कात्यायनीपुत्र से। कात्यायनीपुत्र, गौतमीपुत्र से। गौतमीपुत्र, भारद्वाजीपुत्र से। भारद्वाजीपुत्र, पाराशरीपुत्र से। पाराशरीपुत्र, औपस्वस्तीपुत्र से। औपस्वस्तीपुत्र, पाराशरीपुत्र से। पाराशरीपुत्र, कात्यायनीपुत्र से। कात्यायनीपुत्र, कौशिकीपुत्र से। कौशिकीपुत्र, आलम्बीपुत्र और वैयाघ्रपदीपुत्र से। वैयाघ्रपदीपुत्र, काण्वीपुत्र और कापीपुत्र से। कापीपुत्र।"
+  },
+  {
+   "ref": "6.5.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "From the son of Atreyi. The son of Atreyi, from the son of Gautami. The son of Gautami, from the son of Bharadvaji. The son of Bharadvaji, from the son of Parashari. The son of Parashari, from the son of Vatsi. The son of Vatsi, from the son of Parashari. The son of Parashari, from the son of Varkaruni. The son of Varkaruni, from the son of Varkaruni. The son of Varkaruni, from the son of Artabhagi. The son of Artabhagi, from the son of Shaungi. The son of Shaungi, from the son of Sankriti. The son of Sankriti, from the son of Alambayani. The son of Alambayani, from the son of Alambi. The son of Alambi, from the son of Jayanti. The son of Jayanti, from the son of Mandukayani. The son of Mandukayani, from the son of Manduki. The son of Manduki, from the son of Shandili. The son of Shandili, from the son of Rathitari. The son of Rathitari, from the son of Bhaluki. The son of Bhaluki, from the two sons of Kraunchiki. The two sons of Kraunchiki, from the son of Vaidabhriti. The son of Vaidabhriti, from the son of Karshakeyi. The son of Karshakeyi, from the son of Prachinayogi. The son of Prachinayogi, from the son of Sanjivi. The son of Sanjivi, from the son of Prashni and from Asurivasin. The son of Prashni, from Asurayana. Asurayana, from Asuri. Asuri.",
+   "gu": "આત્રેયીપુત્ર પાસેથી. આત્રેયીપુત્ર, ગૌતમીપુત્ર પાસેથી. ગૌતમીપુત્ર, ભારદ્વાજીપુત્ર પાસેથી. ભારદ્વાજીપુત્ર, પારાશરીપુત્ર પાસેથી. પારાશરીપુત્ર, વાત્સીપુત્ર પાસેથી. વાત્સીપુત્ર, પારાશરીપુત્ર પાસેથી. પારાશરીપુત્ર, વાર્કારુણીપુત્ર પાસેથી. વાર્કારુણીપુત્ર, વાર્કારુણીપુત્ર પાસેથી. વાર્કારુણીપુત્ર, આર્તભાગીપુત્ર પાસેથી. આર્તભાગીપુત્ર, શૌઙ્ગીપુત્ર પાસેથી. શૌઙ્ગીપુત્ર, સાંકૃતીપુત્ર પાસેથી. સાંકૃતીપુત્ર, આલમ્બાયનીપુત્ર પાસેથી. આલમ્બાયનીપુત્ર, આલમ્બીપુત્ર પાસેથી. આલમ્બીપુત્ર, જાયન્તીપુત્ર પાસેથી. જાયન્તીપુત્ર, માણ્ડૂકાયનીપુત્ર પાસેથી. માણ્ડૂકાયનીપુત્ર, માણ્ડૂકીપુત્ર પાસેથી. માણ્ડૂકીપુત્ર, શાણ્ડિલીપુત્ર પાસેથી. શાણ્ડિલીપુત્ર, રાથીતરીપુત્ર પાસેથી. રાથીતરીપુત્ર, ભાલુકીપુત્ર પાસેથી. ભાલુકીપુત્ર, ક્રૌંચિકીના બે પુત્રો પાસેથી. ક્રૌંચિકીના બે પુત્રો, વૈદભૃતીપુત્ર પાસેથી. વૈદભૃતીપુત્ર, કાર્શકેયીપુત્ર પાસેથી. કાર્શકેયીપુત્ર, પ્રાચીનયોગીપુત્ર પાસેથી. પ્રાચીનયોગીપુત્ર, સાંજીવીપુત્ર પાસેથી. સાંજીવીપુત્ર, પ્રાશ્નીપુત્ર અને આસુરિવાસી પાસેથી. પ્રાશ્નીપુત્ર, આસુરાયણ પાસેથી. આસુરાયણ, આસુરિ પાસેથી. આસુરિ.",
+   "hi": "आत्रेयीपुत्र से। आत्रेयीपुत्र, गौतमीपुत्र से। गौतमीपुत्र, भारद्वाजीपुत्र से। भारद्वाजीपुत्र, पाराशरीपुत्र से। पाराशरीपुत्र, वात्सीपुत्र से। वात्सीपुत्र, पाराशरीपुत्र से। पाराशरीपुत्र, वार्कारुणीपुत्र से। वार्कारुणीपुत्र, वार्कारुणीपुत्र से। वार्कारुणीपुत्र, आर्तभागीपुत्र से। आर्तभागीपुत्र, शौङ्गीपुत्र से। शौङ्गीपुत्र, सांकृतीपुत्र से। सांकृतीपुत्र, आलम्बायनीपुत्र से। आलम्बायनीपुत्र, आलम्बीपुत्र से। आलम्बीपुत्र, जायन्तीपुत्र से। जायन्तीपुत्र, माण्डूकायनीपुत्र से। माण्डूकायनीपुत्र, माण्डूकीपुत्र से। माण्डूकीपुत्र, शाण्डिलीपुत्र से। शाण्डिलीपुत्र, राथीतरीपुत्र से। राथीतरीपुत्र, भालुकीपुत्र से। भालुकीपुत्र, क्रौञ्चिकी के दोनों पुत्रों से। क्रौञ्चिकी के दोनों पुत्र, वैदभृतीपुत्र से। वैदभृतीपुत्र, कार्शकेयीपुत्र से। कार्शकेयीपुत्र, प्राचीनयोगीपुत्र से। प्राचीनयोगीपुत्र, साञ्जीवीपुत्र से। साञ्जीवीपुत्र, प्राश्नीपुत्र और आसुरिवासी से। प्राश्नीपुत्र, आसुरायण से। आसुरायण, आसुरि से। आसुरि।"
+  },
+  {
+   "ref": "6.5.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "From Yajnavalkya. Yajnavalkya, from Uddalaka. Uddalaka, from Aruna. Aruna, from Upaveshi. Upaveshi, from Kushri. Kushri, from Vajashravas. Vajashravas, from Jihvavat Badhyoga. Jihvavat Badhyoga, from Asita Varshagana. Asita Varshagana, from Harita Kashyapa. Harita Kashyapa, from Shilpa Kashyapa. Shilpa Kashyapa, from Kashyapa Naidhruvi. Kashyapa Naidhruvi, from Vac. Vac, from Ambhini. Ambhini, from Aditya. These white Yajus verses coming from Aditya are declared by Yajnavalkya of the Vajasaneya line.",
+   "gu": "યાજ્ઞવલ્ક્ય પાસેથી. યાજ્ઞવલ્ક્ય, ઉદ્દાલક પાસેથી. ઉદ્દાલક, અરુણ પાસેથી. અરુણ, ઉપવેશિ પાસેથી. ઉપવેશિ, કુશ્રિ પાસેથી. કુશ્રિ, વાજશ્રવસ્ પાસેથી. વાજશ્રવસ્, જીહ્વાવાન્ બાધ્યોગ પાસેથી. જીહ્વાવાન્ બાધ્યોગ, અસિત વાર્ષગણ પાસેથી. અસિત વાર્ષગણ, હરિત કશ્યપ પાસેથી. હરિત કશ્યપ, શિલ્પ કશ્યપ પાસેથી. શિલ્પ કશ્યપ, નૈધ્રુવિ કશ્યપ પાસેથી. નૈધ્રુવિ કશ્યપ, વાક્ પાસેથી. વાક્, અમ્ભિણી પાસેથી. અમ્ભિણી, આદિત્ય પાસેથી. આદિત્યથી આવેલાં આ શુક્લ યજુઓ વાજસનેય યાજ્ઞવલ્ક્ય દ્વારા કહેવાય છે.",
+   "hi": "याज्ञवल्क्य से। याज्ञवल्क्य, उद्दालक से। उद्दालक, अरुण से। अरुण, उपवेशि से। उपवेशि, कुश्रि से। कुश्रि, वाजश्रवस् से। वाजश्रवस्, जीह्वावान् बाध्योग से। जीह्वावान् बाध्योग, असित वार्षगण से। असित वार्षगण, हरित कश्यप से। हरित कश्यप, शिल्प कश्यप से। शिल्प कश्यप, नैध्रुवि कश्यप से। नैध्रुवि कश्यप, वाक् से। वाक्, अम्भिणी से। अम्भिणी, आदित्य से। आदित्य से आए ये शुक्ल यजुष् वाजसनेय याज्ञवल्क्य द्वारा कहे जाते हैं।"
+  },
+  {
+   "ref": "6.5.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The same up to the son of Sanjivi. The son of Sanjivi, from Mandukayani. Mandukayani, from Mandavya. Mandavya, from Kautsa. Kautsa, from Mahitthi. Mahitthi, from Vamakakshayana. Vamakakshayana, from Shandilya. Shandilya, from Vatsya. Vatsya, from Kushri. Kushri, from Yajnavachas Rajastambayana. Yajnavachas Rajastambayana, from Tura Kavasheya. Tura Kavasheya, from Prajapati. Prajapati, from Brahman. Brahman is self-existent. Homage to Brahman.",
+   "gu": "સાંજીવીપુત્ર સુધી સમાન છે. સાંજીવીપુત્ર, માણ્ડૂકાયનિ પાસેથી. માણ્ડૂકાયનિ, માણ્ડવ્ય પાસેથી. માણ્ડવ્ય, કૌત્સ પાસેથી. કૌત્સ, માહિત્થિ પાસેથી. માહિત્થિ, વામકક્ષાયણ પાસેથી. વામકક્ષાયણ, શાણ્ડિલ્ય પાસેથી. શાણ્ડિલ્ય, વાત્સ્ય પાસેથી. વાત્સ્ય, કુશ્રિ પાસેથી. કુશ્રિ, યજ્ઞવચસ્ રાજસ્તમ્બાયન પાસેથી. યજ્ઞવચસ્ રાજસ્તમ્બાયન, તુર કાવષેય પાસેથી. તુર કાવષેય, પ્રજાપતિ પાસેથી. પ્રજાપતિ, બ્રહ્મ પાસેથી. બ્રહ્મ સ્વયંભૂ છે. બ્રહ્મને નમસ્કાર.",
+   "hi": "साञ्जीवीपुत्र तक समान है। साञ्जीवीपुत्र, माण्डूकायनि से। माण्डूकायनि, माण्डव्य से। माण्डव्य, कौत्स से। कौत्स, माहित्थि से। माहित्थि, वामकक्षायण से। वामकक्षायण, शाण्डिल्य से। शाण्डिल्य, वात्स्य से। वात्स्य, कुश्रि से। कुश्रि, यज्ञवचस् राजस्तम्बायन से। यज्ञवचस् राजस्तम्बायन, तुर कावषेय से। तुर कावषेय, प्रजापति से। प्रजापति, ब्रह्म से। ब्रह्म स्वयंभू है। ब्रह्म को नमस्कार।"
+  }
+ ],
+ "summary": {
+  "gu": "આ ભાગ બૃહદારણ્યકની ગુરુ-શિષ્ય પરંપરાની વંશાવળી આપે છે, જેમાં ઘણાં નામ માતાના નામ સાથેના 'પુત્ર' રૂપે છે. એક ક્રમ યાજ્ઞવલ્ક્ય, ઉદ્દાલક, અરુણ આદિથી આદિત્ય સુધી જાય છે, અને કહેવાય છે કે આ શુક્લ યજુઓ વાજસનેય યાજ્ઞવલ્ક્ય દ્વારા કહેવાયાં. બીજો ક્રમ સાંજીવીપુત્રથી પ્રજાપતિ અને સ્વયંભૂ બ્રહ્મ સુધી જાય છે અને બ્રહ્મને નમસ્કારથી પૂરો થાય છે.",
+  "en": "The reading gives the lineage of teachers and pupils of the Brihadaranyaka, many of them named as the son of a mother. One line runs from Yajnavalkya through Uddalaka and Aruna back to Aditya, and the white Yajus verses are said to be declared by Yajnavalkya Vajasaneya. Another runs from the son of Sanjivi up to Prajapati and self-existent Brahman, ending with homage to Brahman.",
+  "hi": "यह भाग बृहदारण्यक की गुरु-शिष्य परम्परा की वंशावली देता है, जिसमें अनेक नाम माता के नाम के साथ 'पुत्र' रूप में हैं। एक क्रम याज्ञवल्क्य, उद्दालक, अरुण आदि से आदित्य तक जाता है, और कहा जाता है कि ये शुक्ल यजुष् वाजसनेय याज्ञवल्क्य द्वारा कहे गए। दूसरा क्रम साञ्जीवीपुत्र से प्रजापति और स्वयंभू ब्रह्म तक जाता है और ब्रह्म को नमस्कार से पूरा होता है।"
+ },
+ "keyTeaching": {
+  "gu": "આ વિદ્યા ગુરુપરંપરાથી મળે છે, જેનું મૂળ આદિત્યમાં અને અંતે સ્વયંભૂ બ્રહ્મમાં કહેવાયું છે.",
+  "en": "This teaching is handed down through a line of teachers whose source is traced to Aditya and finally to self-existent Brahman.",
+  "hi": "यह विद्या गुरुपरम्परा से प्राप्त होती है, जिसका मूल आदित्य में और अन्त में स्वयंभू ब्रह्म में बताया गया है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "gu": "ગ્રંથ અનુસાર શુક્લ યજુઓ ઉદ્દાલક દ્વારા કહેવાયાં.",
+    "en": "According to the text, the white Yajus verses are declared by Uddalaka.",
+    "hi": "ग्रंथ के अनुसार शुक्ल यजुष् उद्दालक द्वारा कहे गए।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે કે શુક્લ યજુઓ વાજસનેય યાજ્ઞવલ્ક્ય દ્વારા કહેવાય છે.",
+    "en": "The text says the white Yajus verses are declared by Yajnavalkya of the Vajasaneya line.",
+    "hi": "ग्रंथ कहता है कि शुक्ल यजुष् वाजसनेय याज्ञवल्क्य द्वारा कहे जाते हैं।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "gu": "આ પરંપરા અંતે પ્રજાપતિ અને બ્રહ્મ સુધી પહોંચે છે.",
+    "en": "This line ends by reaching Prajapati and Brahman.",
+    "hi": "यह परम्परा अन्त में प्रजापति और ब्रह्म तक पहुँचती है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે: 'પ્રજાપતિ, બ્રહ્મ પાસેથી. બ્રહ્મ સ્વયંભૂ છે.'",
+    "en": "The text says: 'Prajapati, from Brahman. Brahman is self-existent.'",
+    "hi": "ग्रंथ कहता है: 'प्रजापति, ब्रह्म से। ब्रह्म स्वयंभू है।'"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "gu": "યાજ્ઞવલ્ક્યની પરંપરા કોના સુધી પહોંચે છે?",
+    "en": "To whom does the line of Yajnavalkya trace back?",
+    "hi": "याज्ञवल्क्य की परम्परा किस तक पहुँचती है?"
+   },
+   "options": {
+    "gu": [
+     "ઇન્દ્ર",
+     "વરુણ",
+     "આદિત્ય",
+     "યમ"
+    ],
+    "en": [
+     "Indra",
+     "Varuna",
+     "Aditya",
+     "Yama"
+    ],
+    "hi": [
+     "इन्द्र",
+     "वरुण",
+     "आदित्य",
+     "यम"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથમાં ક્રમ અમ્ભિણી, પછી આદિત્ય સુધી જાય છે.",
+    "en": "The text's sequence goes from Ambhini to Aditya.",
+    "hi": "ग्रंथ का क्रम अम्भिणी से आदित्य तक जाता है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 1,
+   "question": {
+    "gu": "ગ્રંથ કયા શબ્દોથી સમાપ્ત થાય છે?",
+    "en": "With what words does the reading end?",
+    "hi": "ग्रंथ किन शब्दों से समाप्त होता है?"
+   },
+   "options": {
+    "gu": [
+     "ઓમ્ શાંતિ",
+     "બ્રહ્મને નમસ્કાર",
+     "સ્વાહા",
+     "સત્યમેવ જયતે"
+    ],
+    "en": [
+     "Om, peace",
+     "Homage to Brahman",
+     "Svaha",
+     "Truth alone triumphs"
+    ],
+    "hi": [
+     "ओम् शान्ति",
+     "ब्रह्म को नमस्कार",
+     "स्वाहा",
+     "सत्यमेव जयते"
+    ]
+   },
+   "explanation": {
+    "gu": "અંતિમ વાક્ય છે: 'બ્રહ્મણે નમઃ.'",
+    "en": "The final line is: 'Homage to Brahman.'",
+    "hi": "अन्तिम वाक्य है: 'ब्रह्मणे नमः।'"
+   }
+  }
+ ]
+}

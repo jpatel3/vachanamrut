@@ -1,0 +1,90 @@
+{
+  "id": 63,
+  "title": { "en": "Vaishvanara and the Offering to Prana", "gu": "વૈશ્વાનર અને પ્રાણને આહુતિ", "hi": "वैश्वानर और प्राण को आहुति" },
+  "units": [
+    { "ref": "5.15.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then he said to Jana Sharkarakshya: 'Which Self do you worship?' 'Space alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara that is abundant, which you worship as the Self. Therefore you are abundant in offspring and in wealth.'",
+      "gu": "પછી તેણે જન શાર્કરાક્ષ્યને કહ્યું: 'તું કયા આત્માની ઉપાસના કરે છે?' 'આકાશની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ બહુલ વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તું સંતતિ અને ધનથી બહુલ છે.'",
+      "hi": "फिर उसने जन शार्कराक्ष्य से कहा: 'तुम किस आत्मा की उपासना करते हो?' 'आकाश की ही, पूज्य राजन,' उसने कहा। 'यही बहुल वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम संतान और धन से बहुल हो।'" },
+    { "ref": "5.15.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'You eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But this is only the middle of the Self,' he said. And he said: 'Your middle would have fallen apart had you not come to me.'",
+      "gu": "'તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માનો મધ્યભાગ જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તારો મધ્યભાગ વિખરાઈ ગયો હોત.'",
+      "hi": "'तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु यह तो आत्मा का मध्यभाग ही है,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम्हारा मध्यभाग बिखर जाता।'" },
+    { "ref": "5.16.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then he said to Budila Ashvatarashvi: 'Vaiyaghrapadya, which Self do you worship?' 'Water alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara that is wealth, which you worship as the Self. Therefore you are wealthy and thriving.'",
+      "gu": "પછી તેણે બુડિલ આશ્વતરાશ્વિને કહ્યું: 'વૈયાઘ્રપદ્ય, તું કયા આત્માની ઉપાસના કરે છે?' 'જળની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ રયિરૂપ વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તું ધનવાન અને પુષ્ટિમાન છે.'",
+      "hi": "फिर उसने बुडिल आश्वतराश्वि से कहा: 'वैयाघ्रपद्य, तुम किस आत्मा की उपासना करते हो?' 'जल की ही, पूज्य राजन,' उसने कहा। 'यही रयिरूप वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम धनवान और पुष्टिमान हो।'" },
+    { "ref": "5.16.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'You eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But this is only the bladder of the Self,' he said. And he said: 'Your bladder would have burst had you not come to me.'",
+      "gu": "'તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માનું મૂત્રાશય જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તારું મૂત્રાશય ફાટી ગયું હોત.'",
+      "hi": "'तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु यह तो आत्मा का मूत्राशय ही है,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम्हारा मूत्राशय फट जाता।'" },
+    { "ref": "5.17.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then he said to Uddalaka Aruni: 'Gautama, which Self do you worship?' 'The earth alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara that is the foundation, which you worship as the Self. Therefore you are well established in offspring and cattle.'",
+      "gu": "પછી તેણે ઉદ્દાલક આરુણિને કહ્યું: 'ગૌતમ, તું કયા આત્માની ઉપાસના કરે છે?' 'પૃથ્વીની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ પ્રતિષ્ઠારૂપ વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તું સંતતિ અને પશુઓથી પ્રતિષ્ઠિત છે.'",
+      "hi": "फिर उसने उद्दालक आरुणि से कहा: 'गौतम, तुम किस आत्मा की उपासना करते हो?' 'पृथ्वी की ही, पूज्य राजन,' उसने कहा। 'यही प्रतिष्ठारूप वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम संतान और पशुओं से प्रतिष्ठित हो।'" },
+    { "ref": "5.17.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'You eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But these are only the feet of the Self,' he said. And he said: 'Your feet would have withered had you not come to me.'",
+      "gu": "'તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માના પગ જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તારા પગ સુકાઈ ગયા હોત.'",
+      "hi": "'तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु ये तो आत्मा के पैर ही हैं,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम्हारे पैर सूख जाते।'" },
+    { "ref": "5.18.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "He said to them: 'You, indeed, eat food while knowing this Self, Vaishvanara, as if it were separate. But one who worships this Self, Vaishvanara, as measured by a span and yet all-pervading, eats food in all worlds, in all beings, in all selves.'",
+      "gu": "તેણે તેમને કહ્યું: 'તમે બધા આ વૈશ્વાનર આત્માને જાણે જુદો હોય તેમ જાણીને અન્ન ખાઓ છો. પરંતુ જે આ વૈશ્વાનર આત્માની પ્રાદેશમાત્ર અને અભિવિમાન રૂપે ઉપાસના કરે છે, તે સર્વ લોકોમાં, સર્વ ભૂતોમાં અને સર્વ આત્માઓમાં અન્ન ખાય છે.'",
+      "hi": "उसने उनसे कहा: 'तुम सब इस वैश्वानर आत्मा को मानो अलग जानकर अन्न खाते हो। परंतु जो इस वैश्वानर आत्मा की प्रादेशमात्र और अभिविमान रूप में उपासना करता है, वह सब लोकों में, सब भूतों में और सब आत्माओं में अन्न खाता है।'" },
+    { "ref": "5.18.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Of this Self, Vaishvanara, the head is Sutejas, the eye is Vishvarupa, the prana is Prithagvartma, the middle is Bahula, the bladder is Rayi, the feet are the earth itself, the chest is the altar, the hairs are the sacred grass, the heart is the garhapatya fire, the mind is the anvaharyapachana fire, and the mouth is the ahavaniya fire.",
+      "gu": "આ વૈશ્વાનર આત્માનું મસ્તક સુતેજા છે, આંખ વિશ્વરૂપ છે, પ્રાણ પૃથગ્વર્ત્મા છે, મધ્યભાગ બહુલ છે, મૂત્રાશય રયિ છે, પગ પૃથ્વી જ છે, છાતી વેદી છે, રોમ દર્ભ છે, હૃદય ગાર્હપત્ય અગ્નિ છે, મન અન્વાહાર્યપચન અગ્નિ છે, અને મુખ આહવનીય અગ્નિ છે.",
+      "hi": "इस वैश्वानर आत्मा का मस्तक सुतेजा है, आँख विश्वरूप है, प्राण पृथग्वर्त्मा है, मध्यभाग बहुल है, मूत्राशय रयि है, पैर पृथ्वी ही हैं, छाती वेदी है, रोम कुश हैं, हृदय गार्हपत्य अग्नि है, मन अन्वाहार्यपचन अग्नि है, और मुख आहवनीय अग्नि है।" },
+    { "ref": "5.19.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Therefore the food that comes first is to be offered. The first oblation that he offers, he should offer with the words 'to prana, svaha'; thus prana is satisfied.",
+      "gu": "તેથી જે અન્ન પ્રથમ આવે તે હોમ માટે છે. જે પ્રથમ આહુતિ તે આપે, તે 'પ્રાણાય સ્વાહા' એમ આપે; તેથી પ્રાણ તૃપ્ત થાય છે.",
+      "hi": "इसलिए जो अन्न पहले आए वह हवन के लिए है। जो प्रथम आहुति वह दे, उसे 'प्राणाय स्वाहा' कहकर दे; इससे प्राण तृप्त होता है।" },
+    { "ref": "5.19.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "When prana is satisfied, the eye is satisfied; when the eye is satisfied, the sun is satisfied; when the sun is satisfied, heaven is satisfied; when heaven is satisfied, whatever heaven and the sun preside over is satisfied; and he himself is satisfied, with offspring, cattle, food, radiance and Brahman-radiance, in accord with their satisfaction.",
+      "gu": "પ્રાણ તૃપ્ત થતાં આંખ તૃપ્ત થાય છે; આંખ તૃપ્ત થતાં સૂર્ય તૃપ્ત થાય છે; સૂર્ય તૃપ્ત થતાં દ્યુલોક તૃપ્ત થાય છે; દ્યુલોક તૃપ્ત થતાં દ્યુલોક અને સૂર્ય જેના અધિષ્ઠાતા છે તે બધું તૃપ્ત થાય છે; અને તેની તૃપ્તિ પછી તે પોતે સંતતિ, પશુ, અન્નભોજન, તેજ અને બ્રહ્મવર્ચસથી તૃપ્ત થાય છે.",
+      "hi": "प्राण के तृप्त होने पर आँख तृप्त होती है; आँख के तृप्त होने पर सूर्य तृप्त होता है; सूर्य के तृप्त होने पर द्युलोक तृप्त होता है; द्युलोक के तृप्त होने पर द्युलोक और सूर्य जिसके अधिष्ठाता हैं वह सब तृप्त होता है; और उनकी तृप्ति के अनुसार वह स्वयं संतान, पशु, अन्न-भोग, तेज और ब्रह्मवर्चस से तृप्त होता है।" },
+    { "ref": "5.20.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then the second oblation that he offers, he should offer with the words 'to vyana, svaha'; thus vyana is satisfied.",
+      "gu": "પછી જે બીજી આહુતિ તે આપે, તે 'વ્યાનાય સ્વાહા' એમ આપે; તેથી વ્યાન તૃપ્ત થાય છે.",
+      "hi": "फिर जो दूसरी आहुति वह दे, उसे 'व्यानाय स्वाहा' कहकर दे; इससे व्यान तृप्त होता है।" },
+    { "ref": "5.20.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "When vyana is satisfied, the ear is satisfied; when the ear is satisfied, the moon is satisfied; when the moon is satisfied, the quarters are satisfied; when the quarters are satisfied, whatever the quarters and the moon preside over is satisfied; and he himself is satisfied, with offspring, cattle, food, radiance and Brahman-radiance, in accord with their satisfaction.",
+      "gu": "વ્યાન તૃપ્ત થતાં કાન તૃપ્ત થાય છે; કાન તૃપ્ત થતાં ચંદ્ર તૃપ્ત થાય છે; ચંદ્ર તૃપ્ત થતાં દિશાઓ તૃપ્ત થાય છે; દિશાઓ તૃપ્ત થતાં દિશાઓ અને ચંદ્ર જેના અધિષ્ઠાતા છે તે બધું તૃપ્ત થાય છે; અને તેની તૃપ્તિ પછી તે પોતે સંતતિ, પશુ, અન્નભોજન, તેજ અને બ્રહ્મવર્ચસથી તૃપ્ત થાય છે.",
+      "hi": "व्यान के तृप्त होने पर कान तृप्त होता है; कान के तृप्त होने पर चंद्रमा तृप्त होता है; चंद्रमा के तृप्त होने पर दिशाएँ तृप्त होती हैं; दिशाओं के तृप्त होने पर दिशाएँ और चंद्रमा जिसके अधिष्ठाता हैं वह सब तृप्त होता है; और उनकी तृप्ति के अनुसार वह स्वयं संतान, पशु, अन्न-भोग, तेज और ब्रह्मवर्चस से तृप्त होता है।" }
+  ],
+  "summary": {
+    "gu": "અશ્વપતિ કૈકેય બાકીના ઉપાસકોને પણ કહે છે કે આકાશ, જળ અને પૃથ્વી વૈશ્વાનર આત્માનો મધ્યભાગ, મૂત્રાશય અને પગ જ છે, અને અલગ અલગ અંગની ઉપાસનાથી અધૂરાપણું રહે છે. પછી તે આખા વૈશ્વાનર આત્માની ઉપાસના બતાવે છે, જેમાં મસ્તકથી મુખ સુધીનાં અંગો લોક અને યજ્ઞાગ્નિ સાથે જોડાયેલાં છે. ભોજન પહેલાં પ્રાણ અને વ્યાનને આહુતિ આપવાથી તેમના તૃપ્ત થવા સાથે સમગ્ર સૃષ્ટિ તૃપ્ત થાય છે.",
+    "en": "Ashvapati tells the remaining worshippers that space, water and earth are only the middle, bladder and feet of the Self Vaishvanara, and that worship of separate parts leaves it incomplete. He then presents the whole Vaishvanara Self, whose limbs from head to mouth are linked with the worlds and the sacrificial fires. Offering first to prana and vyana before eating satisfies them, and with them the whole creation that rests on them.",
+    "hi": "अश्वपति शेष उपासकों से भी कहते हैं कि आकाश, जल और पृथ्वी वैश्वानर आत्मा के मध्यभाग, मूत्राशय और पैर ही हैं, और अलग-अलग अंगों की उपासना से अधूरापन रहता है। फिर वे पूरे वैश्वानर आत्मा की उपासना बताते हैं, जिसके मस्तक से मुख तक के अंग लोकों और यज्ञाग्नियों से जुड़े हैं। भोजन से पहले प्राण और व्यान को आहुति देने से उनके साथ उन पर टिकी समस्त सृष्टि तृप्त होती है।"
+  },
+  "keyTeaching": {
+    "gu": "જે વૈશ્વાનર આત્માને સમગ્ર રૂપે જાણી ઉપાસે છે તે સર્વ લોક, ભૂત અને આત્મામાં અન્ન ખાય છે, અને ભોજન પ્રાણાદિને આહુતિરૂપ છે.",
+    "en": "One who knows and worships the Self Vaishvanara in its wholeness eats food in all worlds, beings and selves, and a meal is an offering to prana and the other breaths.",
+    "hi": "जो वैश्वानर आत्मा को समग्र रूप में जानकर उपासना करता है वह सब लोकों, भूतों और आत्माओं में अन्न खाता है, और भोजन प्राण आदि को आहुति है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અશ્વપતિ અનુસાર પૃથ્વી વૈશ્વાનર આત્માનું મસ્તક છે.", "en": "According to Ashvapati, the earth is the head of the Self Vaishvanara.", "hi": "अश्वपति के अनुसार पृथ्वी वैश्वानर आत्मा का मस्तक है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે કે પૃથ્વી જ તેના પગ છે; મસ્તક સુતેજા છે.", "en": "The text says the feet are the earth itself; the head is Sutejas.", "hi": "ग्रंथ में कहा है कि पैर पृथ्वी ही हैं; मस्तक सुतेजा है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "પ્રથમ આહુતિ 'પ્રાણાય સ્વાહા' કહીને આપવામાં આવે છે.", "en": "The first oblation is offered with the words 'to prana, svaha'.", "hi": "प्रथम आहुति 'प्राणाय स्वाहा' कहकर दी जाती है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પ્રથમ આહુતિ 'પ્રાણાય સ્વાહા' એમ આપે, તેથી પ્રાણ તૃપ્ત થાય છે.", "en": "The text says he should offer the first oblation with 'to prana, svaha', and prana is satisfied.", "hi": "ग्रंथ कहता है कि प्रथम आहुति 'प्राणाय स्वाहा' कहकर दे, इससे प्राण तृप्त होता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "આ વૈશ્વાનર આત્માનું મુખ કયો અગ્નિ છે?", "en": "Which fire is the mouth of this Self Vaishvanara?", "hi": "इस वैश्वानर आत्मा का मुख कौन-सी अग्नि है?" },
+      "options": { "gu": ["ગાર્હપત્ય", "અન્વાહાર્યપચન", "દક્ષિણાગ્નિ", "આહવનીય"], "en": ["Garhapatya", "Anvaharyapachana", "Dakshinagni", "Ahavaniya"], "hi": ["गार्हपत्य", "अन्वाहार्यपचन", "दक्षिणाग्नि", "आहवनीय"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે કે મુખ આહવનીય છે, હૃદય ગાર્હપત્ય અને મન અન્વાહાર્યપચન છે.", "en": "The text says the mouth is the ahavaniya, the heart the garhapatya and the mind the anvaharyapachana.", "hi": "ग्रंथ में कहा है कि मुख आहवनीय है, हृदय गार्हपत्य और मन अन्वाहार्यपचन है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "વ્યાન તૃપ્ત થતાં પ્રથમ કઈ ઇન્દ્રિય તૃપ્ત થાય છે?", "en": "When vyana is satisfied, which organ is satisfied first?", "hi": "व्यान के तृप्त होने पर सबसे पहले कौन-सी इंद्रिय तृप्त होती है?" },
+      "options": { "gu": ["આંખ", "કાન", "ત્વચા", "વાણી"], "en": ["The eye", "The ear", "The skin", "Speech"], "hi": ["आँख", "कान", "त्वचा", "वाणी"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે વ્યાન તૃપ્ત થતાં કાન તૃપ્ત થાય છે, પછી ચંદ્ર અને દિશાઓ.", "en": "The text says when vyana is satisfied the ear is satisfied, then the moon and the quarters.", "hi": "ग्रंथ कहता है कि व्यान के तृप्त होने पर कान तृप्त होता है, फिर चंद्रमा और दिशाएँ।" }
+    }
+  ]
+}

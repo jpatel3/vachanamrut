@@ -1,0 +1,78 @@
+{
+  "id": 32,
+  "title": { "en": "The Creation of the Worlds and the Person", "gu": "લોકો અને પુરુષની સૃષ્ટિ", "hi": "लोकों और पुरुष की सृष्टि" },
+  "units": [
+    { "ref": "1.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "In the beginning this was the Self alone; there was nothing else at all that blinked. He thought: 'Let me create the worlds.'",
+      "gu": "પ્રારંભમાં આ એક આત્મા જ હતો; બીજું કંઈ પણ પલકારો મારનારું નહોતું. તેણે વિચાર્યું: 'હું લોકો રચું.'",
+      "hi": "आरंभ में यह एक आत्मा ही था; और कुछ भी पलक झपकाने वाला नहीं था। उसने विचार किया: 'मैं लोकों की रचना करूँ।'" },
+    { "ref": "1.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He created these worlds: ambhas, marichi, mara and apas. Ambhas is above the heaven; heaven is its support. The middle space is marichi. The earth is mara. The waters that are below are apas.",
+      "gu": "તેણે આ લોકો રચ્યા: અંભસ્, મરીચિ, મર અને આપઃ. અંભસ્ દ્યુલોકની ઉપર છે; દ્યુલોક તેનો આધાર છે. અંતરિક્ષ મરીચિ છે. પૃથ્વી મર છે. જે નીચે છે તે આપઃ છે.",
+      "hi": "उसने ये लोक रचे: अंभस्, मरीचि, मर और आपः। अंभस् द्युलोक के ऊपर है; द्युलोक उसका आधार है। अंतरिक्ष मरीचि है। पृथ्वी मर है। जो नीचे हैं वे आपः हैं।" },
+    { "ref": "1.1.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He thought: 'These are the worlds; let me create guardians of the worlds.' From the waters themselves he drew forth a person and gave him form.",
+      "gu": "તેણે વિચાર્યું: 'આ લોકો છે; હું લોકપાલો રચું.' તેણે જળમાંથી જ પુરુષને ઉપાડીને તેને આકાર આપ્યો.",
+      "hi": "उसने विचार किया: 'ये लोक हैं; मैं लोकपालों की रचना करूँ।' उसने जल से ही पुरुष को उठाकर उसे आकार दिया।" },
+    { "ref": "1.1.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He brooded upon him. As he was brooded upon, the mouth split open like an egg. From the mouth came speech; from speech, fire. The nostrils split open. From the nostrils came prana; from prana, wind. The eyes split open. From the eyes came sight; from sight, the sun. The ears split open. From the ears came hearing; from hearing, the directions. The skin split open. From the skin came hair; from hair, plants and trees. The heart split open. From the heart came mind; from mind, the moon. The navel split open. From the navel came apana; from apana, death. The organ of generation split open. From it came seed; from seed, the waters.",
+      "gu": "તેણે તેના પર તપ કર્યું. તપાયેલા તેનું મુખ ઈંડાની જેમ ફાટી નીકળ્યું. મુખમાંથી વાણી, વાણીમાંથી અગ્નિ. નાસિકાઓ ફાટી નીકળી. નાસિકાઓમાંથી પ્રાણ, પ્રાણમાંથી વાયુ. આંખો ફાટી નીકળી. આંખોમાંથી ચક્ષુ, ચક્ષુમાંથી આદિત્ય. કાન ફાટી નીકળ્યા. કાનમાંથી શ્રોત્ર, શ્રોત્રમાંથી દિશાઓ. ત્વચા ફાટી નીકળી. ત્વચામાંથી રોમ, રોમમાંથી ઔષધિઓ અને વનસ્પતિઓ. હૃદય ફાટી નીકળ્યું. હૃદયમાંથી મન, મનમાંથી ચંદ્ર. નાભિ ફાટી નીકળી. નાભિમાંથી અપાન, અપાનમાંથી મૃત્યુ. શિશ્ન ફાટી નીકળ્યું. શિશ્નમાંથી વીર્ય, વીર્યમાંથી જળ.",
+      "hi": "उसने उस पर तप किया। तपे हुए उसका मुख अंडे की भाँति फट गया। मुख से वाणी, वाणी से अग्नि। नासिकाएँ फट गईं। नासिकाओं से प्राण, प्राण से वायु। आँखें फट गईं। आँखों से चक्षु, चक्षु से आदित्य। कान फट गए। कानों से श्रोत्र, श्रोत्र से दिशाएँ। त्वचा फट गई। त्वचा से रोम, रोम से ओषधियाँ और वनस्पतियाँ। हृदय फट गया। हृदय से मन, मन से चंद्रमा। नाभि फट गई। नाभि से अपान, अपान से मृत्यु। शिश्न फट गया। शिश्न से वीर्य, वीर्य से जल।" },
+    { "ref": "1.2.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These deities, having been created, fell into this great ocean. He afflicted him with hunger and thirst. They said to him: 'Find for us an abode in which we may be established and eat food.'",
+      "gu": "આ રચાયેલા દેવતાઓ આ મહાન સમુદ્રમાં પડ્યા. તેણે તેને ભૂખ અને તરસથી જોડ્યો. તેઓએ તેને કહ્યું: 'અમારા માટે એવું આયતન શોધી આપ, જેમાં પ્રતિષ્ઠિત થઈને અમે અન્ન ખાઈએ.'",
+      "hi": "ये रची हुई देवताएँ इस महान समुद्र में गिर पड़ीं। उसने उसे भूख और प्यास से युक्त किया। उन्होंने उससे कहा: 'हमारे लिए ऐसा आयतन खोज दो, जिसमें प्रतिष्ठित होकर हम अन्न खाएँ।'" },
+    { "ref": "1.2.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He brought them a cow. They said: 'This is not enough for us.' He brought them a horse. They said: 'This is not enough for us.'",
+      "gu": "તેણે તેમની પાસે ગાય લાવી. તેઓએ કહ્યું: 'આ અમારા માટે પૂરતી નથી.' તેણે તેમની પાસે અશ્વ લાવ્યો. તેઓએ કહ્યું: 'આ અમારા માટે પૂરતો નથી.'",
+      "hi": "उसने उनके पास गाय लाई। उन्होंने कहा: 'यह हमारे लिए पर्याप्त नहीं है।' उसने उनके पास अश्व लाया। उन्होंने कहा: 'यह हमारे लिए पर्याप्त नहीं है।'" },
+    { "ref": "1.2.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He brought them a person. They said: 'Well made indeed!' For the person is indeed well made. He said to them: 'Enter, each into its own abode.'",
+      "gu": "તેણે તેમની પાસે પુરુષ લાવ્યો. તેઓએ કહ્યું: 'ખરેખર સુકૃત!' કેમ કે પુરુષ જ સુકૃત છે. તેણે તેમને કહ્યું: 'પોતપોતાના આયતનમાં પ્રવેશ કરો.'",
+      "hi": "उसने उनके पास पुरुष लाया। उन्होंने कहा: 'सचमुच सुकृत!' क्योंकि पुरुष ही सुकृत है। उसने उनसे कहा: 'अपने-अपने आयतन में प्रवेश करो।'" },
+    { "ref": "1.2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Fire, having become speech, entered the mouth. Wind, having become prana, entered the nostrils. The sun, having become sight, entered the eyes. The directions, having become hearing, entered the ears. Plants and trees, having become hair, entered the skin. The moon, having become mind, entered the heart. Death, having become apana, entered the navel. The waters, having become seed, entered the organ of generation.",
+      "gu": "અગ્નિ વાણી બનીને મુખમાં પ્રવેશ્યો. વાયુ પ્રાણ બનીને નાસિકાઓમાં પ્રવેશ્યો. આદિત્ય ચક્ષુ બનીને આંખોમાં પ્રવેશ્યો. દિશાઓ શ્રોત્ર બનીને કાનોમાં પ્રવેશી. ઔષધિઓ અને વનસ્પતિઓ રોમ બનીને ત્વચામાં પ્રવેશી. ચંદ્ર મન બનીને હૃદયમાં પ્રવેશ્યો. મૃત્યુ અપાન બનીને નાભિમાં પ્રવેશ્યો. જળ વીર્ય બનીને શિશ્નમાં પ્રવેશ્યું.",
+      "hi": "अग्नि वाणी बनकर मुख में प्रविष्ट हुआ। वायु प्राण बनकर नासिकाओं में प्रविष्ट हुआ। आदित्य चक्षु बनकर आँखों में प्रविष्ट हुआ। दिशाएँ श्रोत्र बनकर कानों में प्रविष्ट हुईं। ओषधियाँ और वनस्पतियाँ रोम बनकर त्वचा में प्रविष्ट हुईं। चंद्रमा मन बनकर हृदय में प्रविष्ट हुआ। मृत्यु अपान बनकर नाभि में प्रविष्ट हुआ। जल वीर्य बनकर शिश्न में प्रविष्ट हुआ।" },
+    { "ref": "1.2.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Hunger and thirst said to him: 'Find an abode for us two as well.' He said to them both: 'I assign you a share among these very deities; I make you sharers in them.' Therefore, to whichever deity an offering is taken, hunger and thirst become sharers in it.",
+      "gu": "ભૂખ અને તરસે તેને કહ્યું: 'અમારા બંને માટે પણ આયતન શોધી આપ.' તેણે તે બંનેને કહ્યું: 'આ જ દેવતાઓમાં હું તમને ભાગ આપું છું; તેમાં તમને ભાગીદાર બનાવું છું.' તેથી જે કોઈ દેવતા માટે હવિ લેવાય છે, તેમાં ભૂખ અને તરસ ભાગીદાર બને છે.",
+      "hi": "भूख और प्यास ने उससे कहा: 'हम दोनों के लिए भी आयतन खोज दो।' उसने उन दोनों से कहा: 'इन्हीं देवताओं में मैं तुम्हें भाग देता हूँ; इनमें तुम्हें भागीदार बनाता हूँ।' इसलिए जिस किसी देवता के लिए हवि ली जाती है, उसमें भूख और प्यास भागीदार होती हैं।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ કહે છે કે પ્રારંભમાં એકલો આત્મા જ હતો; તેણે વિચારીને લોકો રચ્યા અને જળમાંથી પુરુષને ઘડ્યો. તેના તપથી મુખ, નાસિકા, આંખ, કાન, ત્વચા, હૃદય, નાભિ અને શિશ્ન પ્રગટ્યાં, અને દરેકમાંથી એક દેવતા. ગાય અને અશ્વ પૂરતાં ન લાગ્યાં, પુરુષ સુકૃત લાગ્યો, અને દેવતાઓ તેમાં પ્રવેશ્યા; ભૂખ અને તરસને હવિમાં ભાગ મળ્યો.",
+    "en": "The text says that in the beginning the Self alone existed; he thought, created the worlds and shaped a person from the waters. From his brooding the mouth, nostrils, eyes, ears, skin, heart, navel and generative organ opened, each giving rise to a deity. A cow and a horse were not enough, the person was called well made, the deities entered him, and hunger and thirst were given a share in every offering.",
+    "hi": "ग्रंथ कहता है कि आरंभ में आत्मा अकेला ही था; उसने विचार करके लोक रचे और जल से पुरुष को गढ़ा। उसके तप से मुख, नासिका, आँख, कान, त्वचा, हृदय, नाभि और शिश्न प्रकट हुए, और प्रत्येक से एक देवता। गाय और अश्व पर्याप्त नहीं लगे, पुरुष सुकृत लगा, और देवता उसमें प्रविष्ट हुए; भूख और प्यास को हवि में भाग मिला।"
+  },
+  "keyTeaching": {
+    "gu": "આ સર્વ પ્રારંભમાં એકલો આત્મા જ હતો, અને તેણે જ લોકો, લોકપાલો અને પુરુષની રચના કરી.",
+    "en": "In the beginning all this was the Self alone, and he himself created the worlds, the guardians and the person.",
+    "hi": "आरंभ में यह सब अकेला आत्मा ही था, और उसी ने लोकों, लोकपालों और पुरुष की रचना की।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે પ્રારંભમાં આ એક આત્મા જ હતો.", "en": "The text says that in the beginning this was the Self alone.", "hi": "ग्रंथ कहता है कि आरंभ में यह एक आत्मा ही था।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આત્મા જ આ પ્રારંભમાં એક હતો; બીજું કંઈ નહોતું.'", "en": "The text says: 'In the beginning this was the Self alone; there was nothing else.'", "hi": "ग्रंथ कहता है: 'आरंभ में यह एक आत्मा ही था; और कुछ नहीं था।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "દેવતાઓએ કહ્યું કે ગાય તેમના માટે પૂરતી છે.", "en": "The deities said that the cow was enough for them.", "hi": "देवताओं ने कहा कि गाय उनके लिए पर्याप्त है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેઓએ કહ્યું: 'આ અમારા માટે પૂરતી નથી.' પુરુષને જોઈને જ તેઓએ 'સુકૃત' કહ્યું.", "en": "They said: 'This is not enough for us.' Only on seeing the person did they say 'well made'.", "hi": "उन्होंने कहा: 'यह हमारे लिए पर्याप्त नहीं है।' पुरुष को देखकर ही उन्होंने 'सुकृत' कहा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "મુખમાંથી વાણી પ્રગટ્યા પછી તેમાંથી કયો દેવતા ઉત્પન્ન થયો?", "en": "After speech came from the mouth, which deity came from speech?", "hi": "मुख से वाणी प्रकट होने के बाद उससे कौन सा देवता उत्पन्न हुआ?" },
+      "options": { "gu": ["વાયુ", "આદિત્ય", "અગ્નિ", "ચંદ્ર"], "en": ["Wind", "The sun", "Fire", "The moon"], "hi": ["वायु", "आदित्य", "अग्नि", "चंद्र"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'મુખમાંથી વાણી, વાણીમાંથી અગ્નિ.'", "en": "The text says: 'From the mouth came speech; from speech, fire.'", "hi": "ग्रंथ कहता है: 'मुख से वाणी, वाणी से अग्नि।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ભૂખ અને તરસને કયા સ્થાને ભાગ મળ્યો?", "en": "Where were hunger and thirst given a share?", "hi": "भूख और प्यास को कहाँ भाग मिला?" },
+      "options": { "gu": ["માત્ર અગ્નિમાં", "માત્ર પુરુષના હૃદયમાં", "માત્ર જળમાં", "જે દેવતા માટે હવિ લેવાય તેમાં"], "en": ["Only in fire", "Only in the heart of the person", "Only in the waters", "In whichever deity an offering is taken for"], "hi": ["केवल अग्नि में", "केवल पुरुष के हृदय में", "केवल जल में", "जिस देवता के लिए हवि ली जाए उसमें"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જે કોઈ દેવતા માટે હવિ લેવાય છે, તેમાં ભૂખ અને તરસ ભાગીદાર બને છે.", "en": "The text says that to whichever deity an offering is taken, hunger and thirst become sharers in it.", "hi": "ग्रंथ कहता है कि जिस किसी देवता के लिए हवि ली जाती है, उसमें भूख और प्यास भागीदार होती हैं।" }
+    }
+  ]
+}

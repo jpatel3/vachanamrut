@@ -1,0 +1,74 @@
+{
+  "id": 72,
+  "title": { "en": "Understanding, Strength, Food and Water", "gu": "વિજ્ઞાન, બળ, અન્ન અને જળ", "hi": "विज्ञान, बल, अन्न और जल" },
+  "units": [
+    { "ref": "7.7.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Understanding is indeed greater than meditation. By understanding one knows the Rig Veda, the Yajur Veda, the Sama Veda, the Atharva Veda as the fourth, the Itihasa and Purana as the fifth, the Veda of the Vedas, the rites of the fathers, the science of numbers, the science of portents, the science of treasures, the art of dialogue, the doctrine of the one way, the science of the devas, the science of Brahman, the science of beings, the science of rule, the science of the stars, the science of serpents and divine beings; heaven and earth, wind and space, waters and fire, devas and humans, cattle and birds, grasses and trees, beasts down to worms, moths and ants; dharma and adharma, truth and untruth, good and bad, the pleasing and the displeasing, food and taste, this world and the other: by understanding alone one knows all this. Worship understanding.'",
+      "gu": "'વિજ્ઞાન ખરેખર ધ્યાનથી મોટું છે. વિજ્ઞાનથી માણસ ઋગ્વેદ, યજુર્વેદ, સામવેદ, ચોથો અથર્વવેદ, પાંચમો ઇતિહાસ-પુરાણ, વેદોનો વેદ, પિતૃકર્મ, રાશિ-વિદ્યા, દૈવ-વિદ્યા, નિધિ-વિદ્યા, વાકોવાક્ય, એકાયન, દેવવિદ્યા, બ્રહ્મવિદ્યા, ભૂતવિદ્યા, ક્ષત્રવિદ્યા, નક્ષત્રવિદ્યા, સર્પ-દેવજન-વિદ્યા; દ્યુલોક અને પૃથ્વી, વાયુ અને આકાશ, જળ અને તેજ, દેવો અને મનુષ્યો, પશુઓ અને પક્ષીઓ, ઘાસ અને વનસ્પતિઓ, કીડા, પતંગિયા અને કીડી સુધીનાં શ્વાપદો; ધર્મ અને અધર્મ, સત્ય અને અસત્ય, સારું અને ખરાબ, હૃદયને ગમતું અને ન ગમતું, અન્ન અને રસ, આ લોક અને પરલોક: આ બધું વિજ્ઞાનથી જ જાણે છે. વિજ્ઞાનની ઉપાસના કર.'",
+      "hi": "'विज्ञान निश्चय ही ध्यान से बड़ा है। विज्ञान से मनुष्य ऋग्वेद, यजुर्वेद, सामवेद, चौथा अथर्ववेद, पाँचवाँ इतिहास-पुराण, वेदों का वेद, पित्र्य कर्म, राशि विद्या, दैव विद्या, निधि विद्या, वाकोवाक्य, एकायन, देवविद्या, ब्रह्मविद्या, भूतविद्या, क्षत्रविद्या, नक्षत्रविद्या, सर्प-देवजन विद्या; द्युलोक और पृथ्वी, वायु और आकाश, जल और तेज, देव और मनुष्य, पशु और पक्षी, तृण और वनस्पतियाँ, कीड़े, पतंगे और चींटी तक के श्वापद; धर्म और अधर्म, सत्य और असत्य, भला और बुरा, हृदय को भाने वाला और न भाने वाला, अन्न और रस, यह लोक और वह लोक: यह सब विज्ञान से ही जानता है। विज्ञान की उपासना कर।'" },
+    { "ref": "7.7.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships understanding as Brahman attains the worlds of those who have understanding and knowledge. He moves at will as far as understanding extends: so it is for one who worships understanding as Brahman.' 'Venerable one, is there something greater than understanding?' 'There is indeed something greater than understanding.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે વિજ્ઞાનને બ્રહ્મ માનીને ઉપાસે છે, તે વિજ્ઞાનવાળા અને જ્ઞાનવાળાઓના લોકો પામે છે. તે વિજ્ઞાનની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે વિજ્ઞાનને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, વિજ્ઞાનથી મોટું કંઈ છે?' 'વિજ્ઞાનથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो विज्ञान को ब्रह्म मानकर उपासना करता है, वह विज्ञानवानों और ज्ञानवानों के लोकों को प्राप्त होता है। वह विज्ञान की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो विज्ञान को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या विज्ञान से बड़ा कुछ है?' 'विज्ञान से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.8.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Strength is indeed greater than understanding. Even a hundred men of understanding are made to tremble by one strong man. When a man becomes strong, he becomes one who rises up; rising up, he becomes one who serves; serving, he becomes one who attends; attending, he becomes a seer, a hearer, a thinker, a perceiver, a doer, a knower. By strength the earth stands, by strength the atmosphere, by strength heaven, by strength the mountains, by strength devas and humans, by strength cattle and birds, grasses and trees, beasts down to worms, moths and ants; by strength the world stands. Worship strength.'",
+      "gu": "'બળ ખરેખર વિજ્ઞાનથી મોટું છે. વિજ્ઞાનવાળા સો માણસોને પણ એક બળવાન ધ્રુજાવે છે. જ્યારે માણસ બળવાન થાય છે, ત્યારે તે ઊભો થનારો બને છે; ઊભો થઈને સેવા કરનારો બને છે; સેવા કરતાં સમીપ બેસનારો બને છે; સમીપ બેસીને દ્રષ્ટા, શ્રોતા, મનન કરનારો, સમજનારો, કર્તા અને જ્ઞાતા બને છે. બળથી પૃથ્વી ટકે છે, બળથી અંતરિક્ષ, બળથી દ્યુલોક, બળથી પર્વતો, બળથી દેવો અને મનુષ્યો, બળથી પશુઓ અને પક્ષીઓ, ઘાસ અને વનસ્પતિઓ, કીડા, પતંગિયા અને કીડી સુધીનાં શ્વાપદો; બળથી લોક ટકે છે. બળની ઉપાસના કર.'",
+      "hi": "'बल निश्चय ही विज्ञान से बड़ा है। विज्ञानवानों के सौ पुरुषों को भी एक बलवान कँपा देता है। जब मनुष्य बलवान होता है, तब वह उठने वाला होता है; उठकर सेवा करने वाला होता है; सेवा करते हुए समीप बैठने वाला होता है; समीप बैठकर द्रष्टा, श्रोता, मनन करने वाला, समझने वाला, कर्ता और ज्ञाता होता है। बल से पृथ्वी टिकी है, बल से अंतरिक्ष, बल से द्युलोक, बल से पर्वत, बल से देव और मनुष्य, बल से पशु और पक्षी, तृण और वनस्पतियाँ, कीड़े, पतंगे और चींटी तक के श्वापद; बल से लोक टिका है। बल की उपासना कर।'" },
+    { "ref": "7.8.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships strength as Brahman moves at will as far as strength extends: so it is for one who worships strength as Brahman.' 'Venerable one, is there something greater than strength?' 'There is indeed something greater than strength.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે બળને બ્રહ્મ માનીને ઉપાસે છે, તે બળની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે બળને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, બળથી મોટું કંઈ છે?' 'બળથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो बल को ब्रह्म मानकर उपासना करता है, वह बल की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो बल को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या बल से बड़ा कुछ है?' 'बल से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.9.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Food is indeed greater than strength. Therefore if one does not eat for ten nights, even if he lives, he becomes one who does not see, does not hear, does not think, does not perceive, does not act and does not know. But when food comes, he becomes a seer, a hearer, a thinker, a perceiver, a doer, a knower. Worship food.'",
+      "gu": "'અન્ન ખરેખર બળથી મોટું છે. તેથી જો કોઈ દસ રાત ખાય નહીં, તો જીવતો રહે તો પણ તે જોનારો, સાંભળનારો, મનન કરનારો, સમજનારો, કરનારો અને જાણનારો રહેતો નથી. પણ અન્ન આવતાં તે દ્રષ્ટા, શ્રોતા, મનન કરનારો, સમજનારો, કર્તા અને જ્ઞાતા બને છે. અન્નની ઉપાસના કર.'",
+      "hi": "'अन्न निश्चय ही बल से बड़ा है। इसलिए यदि कोई दस रात भोजन न करे, तो जीवित रहे भी तो वह न देखने वाला, न सुनने वाला, न मनन करने वाला, न समझने वाला, न करने वाला और न जानने वाला हो जाता है। पर अन्न के आने पर वह द्रष्टा, श्रोता, मनन करने वाला, समझने वाला, कर्ता और ज्ञाता होता है। अन्न की उपासना कर।'" },
+    { "ref": "7.9.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships food as Brahman attains the worlds of abundant food and drink. He moves at will as far as food extends: so it is for one who worships food as Brahman.' 'Venerable one, is there something greater than food?' 'There is indeed something greater than food.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે અન્નને બ્રહ્મ માનીને ઉપાસે છે, તે અન્ન અને પીણાંવાળા લોકો પામે છે. તે અન્નની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે અન્નને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, અન્નથી મોટું કંઈ છે?' 'અન્નથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो अन्न को ब्रह्म मानकर उपासना करता है, वह अन्न और पेय से भरे लोकों को प्राप्त होता है। वह अन्न की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो अन्न को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या अन्न से बड़ा कुछ है?' 'अन्न से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.10.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Water is indeed greater than food. Therefore when there is no good rain, the pranas suffer, thinking 'food will become scarce'; but when there is good rain, the pranas are glad, thinking 'food will be plentiful'. These very waters have taken form as this earth, as the atmosphere, as heaven, as the mountains, as devas and humans, as cattle and birds, grasses and trees, beasts down to worms, moths and ants. These are waters embodied. Worship water.'",
+      "gu": "'જળ ખરેખર અન્નથી મોટું છે. તેથી જ્યારે સારો વરસાદ પડતો નથી ત્યારે 'અન્ન ઓછું થશે' એમ વિચારી પ્રાણો પીડાય છે; પણ જ્યારે સારો વરસાદ પડે છે ત્યારે 'અન્ન ઘણું થશે' એમ વિચારી પ્રાણો આનંદિત થાય છે. આ જળ જ આ પૃથ્વી, અંતરિક્ષ, દ્યુલોક, પર્વતો, દેવો અને મનુષ્યો, પશુઓ અને પક્ષીઓ, ઘાસ અને વનસ્પતિઓ, કીડા, પતંગિયા અને કીડી સુધીનાં શ્વાપદો રૂપે મૂર્ત થયાં છે. આ જળ જ મૂર્ત છે. જળની ઉપાસના કર.'",
+      "hi": "'जल निश्चय ही अन्न से बड़ा है। इसलिए जब अच्छी वर्षा नहीं होती तब 'अन्न कम होगा' ऐसा सोचकर प्राण पीड़ित होते हैं; पर जब अच्छी वर्षा होती है तब 'अन्न बहुत होगा' ऐसा सोचकर प्राण आनंदित होते हैं। ये जल ही इस पृथ्वी, अंतरिक्ष, द्युलोक, पर्वतों, देवों और मनुष्यों, पशुओं और पक्षियों, तृण और वनस्पतियों, कीड़े, पतंगे और चींटी तक के श्वापदों के रूप में मूर्त हुए हैं। ये जल ही मूर्त हैं। जल की उपासना कर।'" },
+    { "ref": "7.10.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships water as Brahman obtains all desires and becomes satisfied. He moves at will as far as water extends: so it is for one who worships water as Brahman.' 'Venerable one, is there something greater than water?' 'There is indeed something greater than water.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે જળને બ્રહ્મ માનીને ઉપાસે છે, તે સર્વ કામનાઓ પામે છે અને તૃપ્ત થાય છે. તે જળની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે જળને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, જળથી મોટું કંઈ છે?' 'જળથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो जल को ब्रह्म मानकर उपासना करता है, वह सब कामनाओं को प्राप्त होता है और तृप्त होता है। वह जल की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो जल को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या जल से बड़ा कुछ है?' 'जल से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" }
+  ],
+  "summary": {
+    "gu": "સનત્કુમાર નારદને ક્રમે વિજ્ઞાન, બળ, અન્ન અને જળની ઉપાસના બતાવે છે, દરેક પાછલા કરતાં મોટાં. વિજ્ઞાનથી બધું જાણાય છે, એક બળવાન સો વિજ્ઞાનવાળાઓને ધ્રુજાવે છે, દસ રાત અન્ન વિના માણસ જાણતો નથી, અને વરસાદ ન હોય ત્યારે પ્રાણો પીડાય છે. દરેક પગલે નારદ પૂછે છે કે તેનાથી મોટું કંઈ છે કે નહીં.",
+    "en": "Sanatkumara teaches Narada the worship of understanding, strength, food and water in turn, each greater than the one before. Through understanding all is known, one strong man makes a hundred men of understanding tremble, without food for ten nights a man cannot know, and when rain fails the pranas suffer. At each step Narada asks whether there is something greater still.",
+    "hi": "सनत्कुमार नारद को क्रम से विज्ञान, बल, अन्न और जल की उपासना बताते हैं, प्रत्येक पिछले से बड़ी। विज्ञान से सब जाना जाता है, एक बलवान सौ विज्ञानवानों को कँपा देता है, दस रात अन्न के बिना मनुष्य जान नहीं पाता, और वर्षा न होने पर प्राण पीड़ित होते हैं। हर चरण पर नारद पूछते हैं कि क्या इससे भी बड़ा कुछ है।"
+  },
+  "keyTeaching": {
+    "gu": "વિજ્ઞાન ધ્યાનથી, બળ વિજ્ઞાનથી, અન્ન બળથી અને જળ અન્નથી મોટું છે, અને દરેકથી આગળ પણ કંઈક છે.",
+    "en": "Understanding is greater than meditation, strength than understanding, food than strength, and water than food, and there is still something beyond each.",
+    "hi": "विज्ञान ध्यान से, बल विज्ञान से, अन्न बल से और जल अन्न से बड़ा है, और हर एक से आगे भी कुछ है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર અન્ન જળથી મોટું છે.", "en": "According to the text, food is greater than water.", "hi": "ग्रंथ के अनुसार अन्न जल से बड़ा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'જળ ખરેખર અન્નથી મોટું છે.'", "en": "The text says: 'Water is indeed greater than food.'", "hi": "ग्रंथ कहता है: 'जल निश्चय ही अन्न से बड़ा है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "એક બળવાન માણસ વિજ્ઞાનવાળા સો માણસોને ધ્રુજાવે છે.", "en": "One strong man makes a hundred men of understanding tremble.", "hi": "एक बलवान मनुष्य विज्ञानवान सौ मनुष्यों को कँपा देता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે વિજ્ઞાનવાળા સો જણને પણ એક બળવાન ધ્રુજાવે છે.", "en": "The text says even a hundred men of understanding are made to tremble by one strong man.", "hi": "ग्रंथ कहता है कि विज्ञानवानों के सौ पुरुषों को भी एक बलवान कँपा देता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "અન્ન વિના કેટલી રાત પછી માણસ જોતો, સાંભળતો અને જાણતો રહેતો નથી?", "en": "After how many nights without food does a man cease to see, hear and know?", "hi": "कितनी रात अन्न के बिना रहने पर मनुष्य देखता, सुनता और जानता नहीं रहता?" },
+      "options": { "gu": ["ત્રણ", "પાંચ", "સાત", "દસ"], "en": ["Three", "Five", "Seven", "Ten"], "hi": ["तीन", "पाँच", "सात", "दस"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે દસ રાત ખાય નહીં તો જીવતો રહે તો પણ તે જોતો, સાંભળતો કે જાણતો નથી.", "en": "The text says that if one does not eat for ten nights, even if he lives he does not see, hear or know.", "hi": "ग्रंथ कहता है कि दस रात भोजन न करे तो जीवित रहे भी तो वह न देखता, न सुनता, न जानता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "સારો વરસાદ ન પડે ત્યારે પ્રાણો કેમ પીડાય છે?", "en": "Why do the pranas suffer when there is no good rain?", "hi": "अच्छी वर्षा न होने पर प्राण क्यों पीड़ित होते हैं?" },
+      "options": { "gu": ["પર્વતો સુકાય છે", "વાયુ ઓછો થાય છે", "તેઓ વિચારે છે કે અન્ન ઓછું થશે", "દેવો ક્રોધિત થાય છે"], "en": ["The mountains dry up", "The wind lessens", "They think that food will become scarce", "The devas are angry"], "hi": ["पर्वत सूख जाते हैं", "वायु कम हो जाता है", "वे सोचते हैं कि अन्न कम होगा", "देव क्रोधित होते हैं"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે 'અન્ન ઓછું થશે' એમ વિચારી પ્રાણો પીડાય છે.", "en": "The text says the pranas suffer, thinking 'food will become scarce'.", "hi": "ग्रंथ कहता है कि 'अन्न कम होगा' ऐसा सोचकर प्राण पीड़ित होते हैं।" }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": 22,
+  "title": { "en": "The Self Chooses, and the Rivers Reach the Sea", "gu": "આત્મા વરે છે, અને નદીઓ સમુદ્રને પામે છે", "hi": "आत्मा वरण करता है, और नदियाँ समुद्र को पाती हैं" },
+  "units": [
+    { "ref": "3.2.1", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He knows that supreme abode of Brahman in which the universe is placed and shines pure. The wise who, free from desire, worship the person pass beyond this seed.'",
+      "gu": "'તે બ્રહ્મના તે પરમ ધામને જાણે છે, જેમાં વિશ્વ સ્થિત થઈને શુભ્ર પ્રકાશે છે. જે ધીર પુરુષો નિષ્કામ થઈને પુરુષની ઉપાસના કરે છે, તેઓ આ શુક્રને ઓળંગી જાય છે.'",
+      "hi": "'वह ब्रह्म के उस परम धाम को जानता है, जिसमें विश्व स्थित होकर शुभ्र प्रकाशित होता है। जो धीर पुरुष निष्काम होकर पुरुष की उपासना करते हैं, वे इस शुक्र का अतिक्रमण कर जाते हैं।'" },
+    { "ref": "3.2.2", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He who, thinking of objects of desire, desires them is born again and again, here and there, through his desires. But for one whose desires are fulfilled and whose self is perfected, all desires dissolve right here.'",
+      "gu": "'જે કામ્ય વિષયોનું મનન કરીને તેમને ઇચ્છે છે, તે કામનાઓને કારણે જ્યાં ત્યાં જન્મ લે છે. પણ જેની કામનાઓ પૂર્ણ થઈ છે અને જેનો આત્મા કૃતાર્થ છે, તેની બધી કામનાઓ અહીં જ લીન થઈ જાય છે.'",
+      "hi": "'जो काम्य विषयों का मनन करके उन्हें चाहता है, वह कामनाओं के कारण जहाँ-तहाँ जन्म लेता है। पर जिसकी कामनाएँ पूर्ण हो चुकी हैं और जिसका आत्मा कृतार्थ है, उसकी सब कामनाएँ यहीं लीन हो जाती हैं।'" },
+    { "ref": "3.2.3", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This Self is not won by discourse, nor by intellect, nor by much hearing. He whom it chooses wins it; to him this Self reveals its own form.'",
+      "gu": "'આ આત્મા પ્રવચનથી પમાતો નથી, બુદ્ધિથી નહિ, ઘણું સાંભળવાથી પણ નહિ. આ આત્મા જેને વરે છે, તેના દ્વારા જ પમાય છે; તેની સામે આ આત્મા પોતાનું સ્વરૂપ પ્રગટ કરે છે.'",
+      "hi": "'यह आत्मा प्रवचन से प्राप्त नहीं होता, न बुद्धि से, न बहुत सुनने से। यह जिसे वरण करता है, उसी से प्राप्त होता है; उसके सामने यह आत्मा अपना स्वरूप प्रकट करता है।'" },
+    { "ref": "3.2.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This Self is not won by one without strength, nor through carelessness, nor through tapas without the right mark. But the knower who strives by these means, his Self enters the abode of Brahman.'",
+      "gu": "'આ આત્મા બળહીનથી પમાતો નથી, પ્રમાદથી નહિ, કે લક્ષણ વિનાના તપથી પણ નહિ. પણ જે જ્ઞાની આ ઉપાયોથી પ્રયત્ન કરે છે, તેનો આ આત્મા બ્રહ્મધામમાં પ્રવેશે છે.'",
+      "hi": "'यह आत्मा बलहीन से प्राप्त नहीं होता, न प्रमाद से, न लक्षण रहित तप से। पर जो ज्ञानी इन उपायों से प्रयत्न करता है, उसका यह आत्मा ब्रह्मधाम में प्रवेश करता है।'" },
+    { "ref": "3.2.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Having reached him, the rishis, satisfied with knowledge, perfected in self, free from passion and tranquil, those wise ones, their selves joined to him, having attained the all-pervading from every side, enter into the all itself.'",
+      "gu": "'તેને પામીને જ્ઞાનથી તૃપ્ત, કૃતાત્મા, વીતરાગ અને પ્રશાંત ઋષિઓ, તે ધીર, યુક્તાત્મા પુરુષો સર્વવ્યાપીને સર્વત્રથી પામીને સર્વમાં જ પ્રવેશે છે.'",
+      "hi": "'उसे पाकर ज्ञान से तृप्त, कृतात्मा, वीतराग और प्रशांत ऋषि, वे धीर, युक्तात्मा पुरुष सर्वव्यापी को सब ओर से पाकर सर्व में ही प्रवेश करते हैं।'" },
+    { "ref": "3.2.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The ascetics who have ascertained the meaning through the knowledge of the Vedanta, pure in being through the yoga of renunciation, all of them, supremely immortal, are released in the worlds of Brahman at the end of time.'",
+      "gu": "'વેદાંતના જ્ઞાનથી અર્થને સુનિશ્ચિત કરનારા, સંન્યાસયોગથી શુદ્ધ સત્ત્વવાળા યતિઓ, તે બધા પરમ અમૃત થઈને અંતકાળે બ્રહ્મલોકોમાં મુક્ત થાય છે.'",
+      "hi": "'वेदांत के विज्ञान से अर्थ को भली-भाँति निश्चित करने वाले, संन्यासयोग से शुद्ध सत्त्व वाले यति, वे सब परम अमृत होकर अंतकाल में ब्रह्मलोकों में मुक्त हो जाते हैं।'" },
+    { "ref": "3.2.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The fifteen parts go to their foundations, and all the devas to their corresponding deities. Actions and the Self made of knowledge: all become one in the supreme, the imperishable.'",
+      "gu": "'પંદર કળાઓ પોતાના આધારમાં જાય છે, અને બધા દેવો પોતપોતાના દેવતાઓમાં. કર્મો અને વિજ્ઞાનમય આત્મા, બધા પર અને અવ્યયમાં એક થઈ જાય છે.'",
+      "hi": "'पंद्रह कलाएँ अपनी प्रतिष्ठा में चली जाती हैं, और सब देव अपने-अपने देवताओं में। कर्म और विज्ञानमय आत्मा, सब पर और अव्यय में एक हो जाते हैं।'" },
+    { "ref": "3.2.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'As flowing rivers go to their end in the sea, leaving name and form, so the knower, freed from name and form, reaches the divine person, higher than the highest.'",
+      "gu": "'જેમ વહેતી નદીઓ નામરૂપ છોડીને સમુદ્રમાં અસ્ત પામે છે, તેમ નામરૂપથી મુક્ત થયેલો જ્ઞાની પરથી પર દિવ્ય પુરુષને પામે છે.'",
+      "hi": "'जैसे बहती नदियाँ नामरूप छोड़कर समुद्र में अस्त हो जाती हैं, वैसे नामरूप से मुक्त हुआ ज्ञानी परात्पर दिव्य पुरुष को प्राप्त होता है।'" },
+    { "ref": "3.2.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He who knows that supreme Brahman becomes Brahman itself. In his family no one is born who does not know Brahman. He crosses sorrow, he crosses sin; freed from the knots of the cave, he becomes immortal.'",
+      "gu": "'જે તે પરમ બ્રહ્મને જાણે છે, તે બ્રહ્મ જ થાય છે. તેના કુળમાં બ્રહ્મને ન જાણનાર કોઈ જન્મતો નથી. તે શોકને તરે છે, પાપને તરે છે; ગુહાની ગાંઠોથી મુક્ત થઈને તે અમૃત થાય છે.'",
+      "hi": "'जो उस परम ब्रह्म को जानता है, वह ब्रह्म ही हो जाता है। उसके कुल में ब्रह्म को न जानने वाला कोई उत्पन्न नहीं होता। वह शोक को तरता है, पाप को तरता है; गुहा की गाँठों से मुक्त होकर वह अमृत हो जाता है।'" },
+    { "ref": "3.2.10", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This is declared in a verse: Let one speak this knowledge of Brahman only to those who perform rites, who are learned in the scripture and established in Brahman, who themselves offer to the one rishi with faith, and by whom the vow of the head has been duly observed.'",
+      "gu": "'આ વિષે ઋચામાં કહ્યું છે: જે ક્રિયાવાન, શ્રોત્રિય, બ્રહ્મનિષ્ઠ છે, જે શ્રદ્ધાથી પોતે એકર્ષિને હોમે છે, અને જેમણે શિરોવ્રતનું વિધિપૂર્વક પાલન કર્યું છે, તેમને જ આ બ્રહ્મવિદ્યા કહેવી.'",
+      "hi": "'इस विषय में ऋचा में कहा गया है: जो क्रियावान, श्रोत्रिय, ब्रह्मनिष्ठ हैं, जो श्रद्धा से स्वयं एकर्षि को हवन करते हैं, और जिन्होंने शिरोव्रत का विधिपूर्वक पालन किया है, उन्हीं को यह ब्रह्मविद्या कहनी चाहिए।'" },
+    { "ref": "3.2.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is that truth; the rishi Angiras told it in former times. One who has not performed the vow does not study it. Homage to the supreme rishis, homage to the supreme rishis.",
+      "gu": "આ તે જ સત્ય છે; ઋષિ અંગિરસે તે પ્રાચીન કાળમાં કહ્યું. જેણે વ્રત પાળ્યું નથી તે આનું અધ્યયન કરતો નથી. પરમ ઋષિઓને નમસ્કાર, પરમ ઋષિઓને નમસ્કાર.",
+      "hi": "यह वही सत्य है; ऋषि अंगिरस ने इसे प्राचीन काल में कहा। जिसने व्रत नहीं किया वह इसका अध्ययन नहीं करता। परम ऋषियों को नमस्कार, परम ऋषियों को नमस्कार।" }
+  ],
+  "summary": {
+    "gu": "અંગિરસ કહે છે કે નિષ્કામ ઉપાસકો બ્રહ્મના પરમ ધામને જાણે છે, અને કામનાવાળો કામનાઓને કારણે જન્મ લે છે. આત્મા પ્રવચન, બુદ્ધિ કે ઘણું સાંભળવાથી નહિ, પણ જેને તે વરે છે તેને પમાય છે, અને તે બળ, અપ્રમાદ અને યોગ્ય તપથી થાય છે. જેમ નદીઓ નામરૂપ છોડી સમુદ્રમાં લય પામે છે, તેમ જ્ઞાની દિવ્ય પુરુષને પામે છે અને બ્રહ્મ જ થાય છે.",
+    "en": "Angiras says those who worship without desire know the supreme abode of Brahman, while one who desires is born again through his desires. The Self is won not by discourse, intellect or much hearing, but by the one whom it chooses, and strength, vigilance and right tapas are the means. As rivers lose name and form in the sea, the knower reaches the divine person and becomes Brahman.",
+    "hi": "अंगिरस कहते हैं कि निष्काम उपासक ब्रह्म के परम धाम को जानते हैं, और कामना वाला कामनाओं के कारण जन्म लेता है। आत्मा प्रवचन, बुद्धि या बहुत सुनने से नहीं, बल्कि जिसे वह वरण करता है उसे प्राप्त होता है, और बल, अप्रमाद तथा उचित तप उसके उपाय हैं। जैसे नदियाँ नामरूप छोड़कर समुद्र में लीन होती हैं, वैसे ज्ञानी दिव्य पुरुष को प्राप्त होकर ब्रह्म ही हो जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "આત્મા કેવળ પ્રવચન કે બુદ્ધિથી નહિ, પણ જેને તે વરે છે તેને પમાય છે, અને તેને જાણનાર નામરૂપથી મુક્ત થઈને બ્રહ્મ જ થાય છે.",
+    "en": "The Self is won not by discourse or intellect alone but by the one it chooses, and one who knows it, freed from name and form, becomes Brahman itself.",
+    "hi": "आत्मा केवल प्रवचन या बुद्धि से नहीं, बल्कि जिसे वह वरण करता है उसे प्राप्त होता है, और उसे जानने वाला नामरूप से मुक्त होकर ब्रह्म ही हो जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે આત્મા ઘણું સાંભળવાથી પમાય છે.", "en": "The text says the Self is won by much hearing.", "hi": "ग्रंथ कहता है कि आत्मा बहुत सुनने से प्राप्त होता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આત્મા પ્રવચનથી, બુદ્ધિથી કે ઘણું સાંભળવાથી પમાતો નથી.", "en": "The text says the Self is not won by discourse, intellect or much hearing.", "hi": "ग्रंथ कहता है कि आत्मा प्रवचन, बुद्धि या बहुत सुनने से प्राप्त नहीं होता।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "જે પરમ બ્રહ્મને જાણે છે તે બ્રહ્મ જ થાય છે.", "en": "One who knows the supreme Brahman becomes Brahman itself.", "hi": "जो परम ब्रह्म को जानता है वह ब्रह्म ही हो जाता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: જે તે પરમ બ્રહ્મને જાણે છે, તે બ્રહ્મ જ થાય છે.", "en": "The text says: he who knows that supreme Brahman becomes Brahman itself.", "hi": "ग्रंथ कहता है: जो उस परम ब्रह्म को जानता है वह ब्रह्म ही हो जाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ પ્રમાણે આત્મા કોના દ્વારા પમાય છે?", "en": "According to the text, by whom is the Self won?", "hi": "ग्रंथ के अनुसार आत्मा किसके द्वारा प्राप्त होता है?" },
+      "options": { "gu": ["જે સૌથી વધુ વિદ્વાન હોય", "જેને તે વરે છે", "જે સૌથી વધુ યજ્ઞ કરે", "જે સૌથી વધુ ધનવાન હોય"], "en": ["The most learned", "The one whom it chooses", "The one who performs the most sacrifices", "The wealthiest"], "hi": ["जो सबसे अधिक विद्वान हो", "जिसे वह वरण करता है", "जो सबसे अधिक यज्ञ करे", "जो सबसे अधिक धनवान हो"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આત્મા જેને વરે છે તેના દ્વારા જ પમાય છે, અને તેની સામે તે પોતાનું સ્વરૂપ પ્રગટ કરે છે.", "en": "The text says the Self is won by the one it chooses, and to him it reveals its own form.", "hi": "ग्रंथ कहता है कि आत्मा जिसे वरण करता है उसी से प्राप्त होता है, और उसके सामने वह अपना स्वरूप प्रकट करता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "જ્ઞાની નામરૂપ છોડીને પુરુષને પામે છે તે કયા દૃષ્ટાંતથી કહ્યું છે?", "en": "By what comparison is the knower's reaching the person, leaving name and form, expressed?", "hi": "ज्ञानी का नामरूप छोड़कर पुरुष को पाना किस दृष्टांत से कहा गया है?" },
+      "options": { "gu": ["સાપ કાંચળી છોડે છે", "બે પક્ષીઓ એક વૃક્ષ પર", "તણખા અગ્નિમાંથી ઊડે છે", "નદીઓ સમુદ્રમાં અસ્ત પામે છે"], "en": ["A snake shedding its skin", "Two birds on one tree", "Sparks flying from a fire", "Rivers reaching their end in the sea"], "hi": ["साँप केंचुली छोड़ता है", "एक वृक्ष पर दो पक्षी", "अग्नि से चिनगारियाँ निकलती हैं", "नदियाँ समुद्र में अस्त होती हैं"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જેમ નદીઓ નામરૂપ છોડીને સમુદ્રમાં અસ્ત પામે છે, તેમ જ્ઞાની દિવ્ય પુરુષને પામે છે.", "en": "The text says that as rivers leave name and form and reach their end in the sea, so the knower reaches the divine person.", "hi": "ग्रंथ कहता है कि जैसे नदियाँ नामरूप छोड़कर समुद्र में अस्त होती हैं, वैसे ज्ञानी दिव्य पुरुष को प्राप्त होता है।" }
+    }
+  ]
+}

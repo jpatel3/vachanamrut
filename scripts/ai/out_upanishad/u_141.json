@@ -1,0 +1,46 @@
+{
+  "id": 141,
+  "title": { "en": "Prayer to the Sun at Death", "gu": "મૃત્યુ સમયે સૂર્યને પ્રાર્થના", "hi": "मृत्यु के समय सूर्य से प्रार्थना" },
+  "units": [
+    { "ref": "5.15.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The face of the true is covered by a golden vessel. Uncover it, O Pushan, that I whose law is truth may see. O Pushan, sole seer, Yama, Surya, son of Prajapati, spread out your rays and gather your radiance. That form of yours which is most auspicious, that I see. That person who is yonder, I am he. May my breath go to the immortal wind; then let this body end in ashes. Om. O will, remember; remember what was done. O will, remember; remember what was done. O Agni, lead us by a good path to prosperity, O god, who know all our deeds. Remove from us deceiving sin. To you we would offer the fullest words of homage.",
+      "gu": "સત્યનું મુખ સુવર્ણના પાત્ર વડે ઢંકાયેલું છે. હે પૂષન્, સત્યધર્મવાળા મને દર્શન થાય તે માટે તેને ખોલી દે. હે પૂષન્, એકર્ષિ, યમ, સૂર્ય, પ્રજાપતિના પુત્ર, કિરણોને ફેલાવ, તેજને સમેટી લે. તારું જે અતિ કલ્યાણકારી રૂપ છે, તેને હું જોઉં છું. જે પેલો પુરુષ છે, તે હું છું. મારો પ્રાણ અમર વાયુમાં લીન થાઓ; પછી આ શરીર ભસ્મમાં પરિણમો. ઓમ્. હે સંકલ્પ, સ્મરણ કર; કરેલું સ્મરણ કર. હે સંકલ્પ, સ્મરણ કર; કરેલું સ્મરણ કર. હે અગ્નિ, અમને સુમાર્ગે સમૃદ્ધિ તરફ લઈ જા, હે દેવ, તું સર્વ કર્મોને જાણે છે. અમારામાંથી કુટિલ પાપ દૂર કર. તને અમે અતિ ઘણા નમસ્કારવચનો અર્પીએ.",
+      "hi": "सत्य का मुख स्वर्णमय पात्र से ढका है। हे पूषन्, उसे खोल दे, ताकि सत्यधर्म वाला मैं देख सकूँ। हे पूषन्, एकर्षि, यम, सूर्य, प्रजापति के पुत्र, किरणों को फैला, तेज को समेट ले। तेरा जो अत्यंत कल्याणकारी रूप है, उसे मैं देखता हूँ। जो वह पुरुष है, वह मैं हूँ। मेरा प्राण अमर वायु में लीन हो; फिर यह शरीर भस्म में परिणत हो। ओम्। हे संकल्प, स्मरण कर; किए हुए का स्मरण कर। हे संकल्प, स्मरण कर; किए हुए का स्मरण कर। हे अग्नि, हमें सुमार्ग से समृद्धि की ओर ले चल, हे देव, तू सब कर्मों को जानता है। हमसे कुटिल पाप को दूर कर। तुझे हम अत्यधिक नमस्कार-वचन अर्पित करें।" }
+  ],
+  "summary": {
+    "gu": "સત્યનું મુખ સુવર્ણના પાત્રથી ઢંકાયેલું છે, અને સાધક પૂષન્ને તે ખોલવા પ્રાર્થે છે. તે સૂર્યના કલ્યાણતમ રૂપને જુએ છે અને કહે છે કે જે પેલો પુરુષ છે તે હું છું. અંતે પ્રાણ અમર વાયુમાં લીન થવાની, કરેલાનું સ્મરણ કરવાની અને અગ્નિ પાસે સુમાર્ગે લઈ જવા તથા પાપ દૂર કરવાની પ્રાર્થના છે.",
+    "en": "The face of the true is covered by a golden vessel, and the seeker asks Pushan to uncover it. He sees the most auspicious form of the sun and declares that the person yonder is he. The prayer ends with the breath going to the immortal wind, the remembrance of deeds done, and a plea to Agni to lead by a good path and remove sin.",
+    "hi": "सत्य का मुख स्वर्णमय पात्र से ढका है, और साधक पूषन् से उसे खोलने की प्रार्थना करता है। वह सूर्य के कल्याणतम रूप को देखता है और कहता है कि जो वह पुरुष है वह मैं हूँ। अंत में प्राण के अमर वायु में लीन होने, किए हुए के स्मरण और अग्नि से सुमार्ग पर ले चलने तथा पाप दूर करने की प्रार्थना है।"
+  },
+  "keyTeaching": {
+    "gu": "સત્યનું મુખ ઢંકાયેલું છે, અને તેના ઉઘાડવાથી સાધક જાણે છે કે પેલા સૂર્યમંડળનો પુરુષ તે જ છે.",
+    "en": "The face of the true is covered, and when it is uncovered the seeker knows that the person in the sun is himself.",
+    "hi": "सत्य का मुख ढका है, और उसके खुलने पर साधक जानता है कि सूर्यमंडल का पुरुष वही है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "સત્યનું મુખ સુવર્ણના પાત્ર વડે ઢંકાયેલું છે.", "en": "The face of the true is covered by a golden vessel.", "hi": "सत्य का मुख स्वर्णमय पात्र से ढका है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્રમાં કહ્યું છે: 'સત્યનું મુખ સુવર્ણના પાત્ર વડે ઢંકાયેલું છે.'", "en": "The verse says: 'The face of the true is covered by a golden vessel.'", "hi": "मंत्र में कहा है: 'सत्य का मुख स्वर्णमय पात्र से ढका है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "મંત્રમાં સાધક વરુણને આવરણ ખોલવા પ્રાર્થે છે.", "en": "In the verse the seeker asks Varuna to uncover the face of the true.", "hi": "मंत्र में साधक वरुण से आवरण खोलने की प्रार्थना करता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તે પૂષન્ને કહે છે: 'હે પૂષન્, તેને ખોલી દે.'", "en": "He says to Pushan: 'Uncover it, O Pushan.'", "hi": "वह पूषन् से कहता है: 'हे पूषन्, उसे खोल दे।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "મંત્રમાં અંતે કોને સુમાર્ગે લઈ જવા પ્રાર્થના કરી છે?", "en": "Whom does the verse finally ask to lead by a good path?", "hi": "मंत्र में अंत में किससे सुमार्ग पर ले चलने की प्रार्थना की गई है?" },
+      "options": { "gu": ["વાયુ", "સૂર્ય", "યમ", "અગ્નિ"], "en": ["Wind", "The sun", "Yama", "Agni"], "hi": ["वायु", "सूर्य", "यम", "अग्नि"] },
+      "explanation": { "gu": "મંત્રમાં કહ્યું છે: 'હે અગ્નિ, અમને સુમાર્ગે સમૃદ્ધિ તરફ લઈ જા.'", "en": "The verse says: 'O Agni, lead us by a good path to prosperity.'", "hi": "मंत्र में कहा है: 'हे अग्नि, हमें सुमार्ग से समृद्धि की ओर ले चल।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "'જે પેલો પુરુષ છે' તે વિશે સાધક શું કહે છે?", "en": "What does the seeker say of 'that person who is yonder'?", "hi": "'जो वह पुरुष है' उसके विषय में साधक क्या कहता है?" },
+      "options": { "gu": ["તે મારાથી જુદો છે", "તે હું છું", "તે મૃત્યુ છે", "તે અજ્ઞાત છે"], "en": ["He is other than I", "I am he", "He is death", "He is unknown"], "hi": ["वह मुझसे भिन्न है", "वह मैं हूँ", "वह मृत्यु है", "वह अज्ञात है"] },
+      "explanation": { "gu": "મંત્રમાં કહ્યું છે: 'જે પેલો પુરુષ છે, તે હું છું.'", "en": "The verse says: 'That person who is yonder, I am he.'", "hi": "मंत्र में कहा है: 'जो वह पुरुष है, वह मैं हूँ।'" }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": 17,
+  "title": { "en": "The Higher and the Lower Knowledge", "gu": "પરા અને અપરા વિદ્યા", "hi": "परा और अपरा विद्या" },
+  "units": [
+    { "ref": "1.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Om. Brahma arose first among the devas, the maker of the universe and the protector of the world. He told the knowledge of Brahman, the foundation of all knowledge, to his eldest son Atharva.",
+      "gu": "ઓમ્. દેવોમાં સૌથી પહેલા બ્રહ્મા પ્રગટ થયા, જે વિશ્વના કર્તા અને ભુવનના રક્ષક છે. તેમણે સર્વ વિદ્યાના આધારરૂપ બ્રહ્મવિદ્યા પોતાના જ્યેષ્ઠ પુત્ર અથર્વાને કહી.",
+      "hi": "ओम्। देवों में सबसे पहले ब्रह्मा प्रकट हुए, जो विश्व के कर्ता और भुवन के रक्षक हैं। उन्होंने सब विद्याओं की आधारभूत ब्रह्मविद्या अपने ज्येष्ठ पुत्र अथर्वा को कही।" },
+    { "ref": "1.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The knowledge of Brahman which Brahma told to Atharva, Atharva told in olden days to Angir. He told it to Bharadvaja Satyavaha, and Bharadvaja told it to Angiras, the higher together with the lower.",
+      "gu": "બ્રહ્માએ અથર્વાને જે બ્રહ્મવિદ્યા કહી, તે અથર્વાએ પ્રાચીન કાળમાં અંગિરને કહી. તેમણે તે ભારદ્વાજ સત્યવાહને કહી, અને ભારદ્વાજે અંગિરસને પર અને અપર સહિત કહી.",
+      "hi": "ब्रह्मा ने अथर्वा को जो ब्रह्मविद्या कही, वह अथर्वा ने प्राचीन काल में अंगिर को कही। उन्होंने उसे भारद्वाज सत्यवाह को कहा, और भारद्वाज ने अंगिरस को पर और अपर सहित कहा।" },
+    { "ref": "1.1.3", "speaker": { "en": "Shaunaka", "gu": "શૌનક", "hi": "शौनक" }, "type": "question",
+      "en": "Shaunaka, the great householder, approached Angiras in due form and asked: 'Venerable sir, by knowing what does all this become known?'",
+      "gu": "મહાશાલ શૌનકે વિધિપૂર્વક અંગિરસ પાસે જઈને પૂછ્યું: 'હે ભગવન્, શું જાણવાથી આ બધું જાણેલું થાય છે?'",
+      "hi": "महाशाल शौनक ने विधिपूर्वक अंगिरस के पास जाकर पूछा: 'हे भगवन्, क्या जान लेने पर यह सब जाना हुआ हो जाता है?'" },
+    { "ref": "1.1.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "To him he said: 'Two knowledges are to be known, so the knowers of Brahman declare: the higher and the lower.'",
+      "gu": "તેમને તેમણે કહ્યું: 'બ્રહ્મવેત્તાઓ કહે છે કે બે વિદ્યાઓ જાણવા યોગ્ય છે: પરા અને અપરા.'",
+      "hi": "उनसे उन्होंने कहा: 'ब्रह्मवेत्ता कहते हैं कि दो विद्याएँ जानने योग्य हैं: परा और अपरा।'" },
+    { "ref": "1.1.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Of these, the lower is the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda, phonetics, ritual, grammar, etymology, metre and astronomy. Then the higher is that by which that imperishable is attained.'",
+      "gu": "'તેમાં અપરા એ ઋગ્વેદ, યજુર્વેદ, સામવેદ, અથર્વવેદ, શિક્ષા, કલ્પ, વ્યાકરણ, નિરુક્ત, છંદ અને જ્યોતિષ છે. અને પરા તે છે જેના વડે તે અક્ષર પમાય છે.'",
+      "hi": "'उनमें अपरा ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद, शिक्षा, कल्प, व्याकरण, निरुक्त, छंद और ज्योतिष है। और परा वह है जिससे वह अक्षर प्राप्त होता है।'" },
+    { "ref": "1.1.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'That which is unseen, ungraspable, without lineage, without color, without eye or ear, without hands or feet; eternal, all-pervading, present everywhere, exceedingly subtle; that imperishable which the wise behold as the source of beings.'",
+      "gu": "'જે અદૃશ્ય, અગ્રાહ્ય, ગોત્રરહિત, વર્ણરહિત, ચક્ષુ અને શ્રોત્ર વિનાનું, હાથ અને પગ વિનાનું છે; જે નિત્ય, વિભુ, સર્વગત, અતિ સૂક્ષ્મ છે; તે અવ્યય, જેને ધીર પુરુષો ભૂતોનું મૂળ જાણીને સર્વત્ર જુએ છે.'",
+      "hi": "'जो अदृश्य, अग्राह्य, गोत्ररहित, वर्णरहित, नेत्र और कान से रहित, हाथ और पैर से रहित है; जो नित्य, विभु, सर्वगत, अति सूक्ष्म है; वह अव्यय, जिसे धीर पुरुष भूतों का मूल जानकर सर्वत्र देखते हैं।'" },
+    { "ref": "1.1.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'As a spider puts forth and draws in its thread, as plants spring up on the earth, as hair grows from a living person's head and body, so from the imperishable arises everything here.'",
+      "gu": "'જેમ કરોળિયો તાંતણા કાઢે છે અને પાછા ખેંચી લે છે, જેમ પૃથ્વી પર ઔષધિઓ ઊગે છે, જેમ જીવતા પુરુષમાંથી કેશ અને રોમ ઊગે છે, તેમ અક્ષરમાંથી અહીં વિશ્વ ઉત્પન્ન થાય છે.'",
+      "hi": "'जैसे मकड़ी तंतु निकालती है और खींच लेती है, जैसे पृथ्वी पर औषधियाँ उगती हैं, जैसे जीवित पुरुष से केश और रोम उगते हैं, वैसे अक्षर से यहाँ विश्व उत्पन्न होता है।'" },
+    { "ref": "1.1.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Brahman expands by tapas; from it food is born; from food, prana, mind, truth, the worlds, and in actions, immortality.'",
+      "gu": "'બ્રહ્મ તપથી વિસ્તરે છે; તેનાથી અન્ન ઉત્પન્ન થાય છે; અન્નથી પ્રાણ, મન, સત્ય, લોકો, અને કર્મોમાં અમૃત.'",
+      "hi": "'ब्रह्म तप से विस्तृत होता है; उससे अन्न उत्पन्न होता है; अन्न से प्राण, मन, सत्य, लोक, और कर्मों में अमृत।'" },
+    { "ref": "1.1.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He who is all-knowing, all-wise, whose tapas consists of knowledge: from him are born this Brahman, name, form and food.'",
+      "gu": "'જે સર્વજ્ઞ અને સર્વવિદ્ છે, જેનું તપ જ્ઞાનમય છે, તેનાથી આ બ્રહ્મ, નામ, રૂપ અને અન્ન ઉત્પન્ન થાય છે.'",
+      "hi": "'जो सर्वज्ञ और सर्ववित् है, जिसका तप ज्ञानमय है, उससे यह ब्रह्म, नाम, रूप और अन्न उत्पन्न होते हैं।'" }
+  ],
+  "summary": {
+    "gu": "બ્રહ્માથી અથર્વા, અંગિર, ભારદ્વાજ અને અંગિરસ સુધી બ્રહ્મવિદ્યાની પરંપરા કહ્યા પછી શૌનક પૂછે છે કે શું જાણવાથી બધું જણાય. અંગિરસ બે વિદ્યાઓ કહે છે: વેદો અને વેદાંગો અપરા, અને જેનાથી અક્ષર પમાય તે પરા. તે અક્ષર અદૃશ્ય અને સર્વવ્યાપી છે, અને કરોળિયાની જેમ તેનામાંથી વિશ્વ ઉત્પન્ન થાય છે.",
+    "en": "After the line of transmission of Brahman-knowledge from Brahma to Atharva, Angir, Bharadvaja and Angiras, Shaunaka asks what, once known, makes everything known. Angiras names two knowledges: the Vedas and their limbs are the lower, and that by which the imperishable is attained is the higher. That imperishable is unseen and all-pervading, and the universe arises from it as a web from a spider.",
+    "hi": "ब्रह्मा से अथर्वा, अंगिर, भारद्वाज और अंगिरस तक ब्रह्मविद्या की परंपरा बताने के बाद शौनक पूछते हैं कि क्या जानने से सब कुछ जाना जाता है। अंगिरस दो विद्याएँ बताते हैं: वेद और वेदांग अपरा हैं, और जिससे अक्षर प्राप्त होता है वह परा है। वह अक्षर अदृश्य और सर्वव्यापी है, और मकड़ी के जाल की भाँति उससे विश्व उत्पन्न होता है।"
+  },
+  "keyTeaching": {
+    "gu": "વેદો અને શાસ્ત્રો અપરા વિદ્યા છે, અને જેનાથી અદૃશ્ય, સર્વવ્યાપી અક્ષરને પામી શકાય તે પરા વિદ્યા છે, જેમાંથી આખું વિશ્વ ઉદ્ભવે છે.",
+    "en": "The Vedas and their branches are the lower knowledge; the higher knowledge is that by which one attains the unseen, all-pervading imperishable, from which the whole universe arises.",
+    "hi": "वेद और शास्त्र अपरा विद्या हैं, और जिससे अदृश्य, सर्वव्यापी अक्षर को प्राप्त किया जाता है वह परा विद्या है, जिससे सारा विश्व उत्पन्न होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ પ્રમાણે ચાર વેદો પરા વિદ્યા છે.", "en": "According to the text, the four Vedas are the higher knowledge.", "hi": "ग्रंथ के अनुसार चारों वेद परा विद्या हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ઋગ્વેદ આદિ ચાર વેદો અને વેદાંગો અપરા છે; પરા તે છે જેનાથી અક્ષર પમાય.", "en": "The text says the four Vedas and their limbs are the lower; the higher is that by which the imperishable is attained.", "hi": "ग्रंथ कहता है कि चारों वेद और वेदांग अपरा हैं; परा वह है जिससे अक्षर प्राप्त होता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "બ્રહ્માએ બ્રહ્મવિદ્યા પોતાના જ્યેષ્ઠ પુત્ર અથર્વાને કહી.", "en": "Brahma told the knowledge of Brahman to his eldest son Atharva.", "hi": "ब्रह्मा ने ब्रह्मविद्या अपने ज्येष्ठ पुत्र अथर्वा को कही।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે બ્રહ્માએ સર્વ વિદ્યાના આધારરૂપ બ્રહ્મવિદ્યા જ્યેષ્ઠ પુત્ર અથર્વાને કહી.", "en": "The text says Brahma told the foundation of all knowledge to his eldest son Atharva.", "hi": "ग्रंथ कहता है कि ब्रह्मा ने सब विद्याओं की आधार ब्रह्मविद्या ज्येष्ठ पुत्र अथर्वा को कही।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અક્ષરમાંથી વિશ્વ ઉત્પન્ન થાય છે તે સમજાવવા કયું દૃષ્ટાંત આપ્યું નથી?", "en": "Which of these is not given as a comparison for the universe arising from the imperishable?", "hi": "अक्षर से विश्व की उत्पत्ति समझाने के लिए इनमें से कौन-सा दृष्टांत नहीं दिया गया?" },
+      "options": { "gu": ["કરોળિયો", "પૃથ્વી પર ઊગતી ઔષધિઓ", "સમુદ્રમાં ભળતી નદીઓ", "જીવતા પુરુષના કેશ અને રોમ"], "en": ["A spider", "Plants growing on the earth", "Rivers merging into the sea", "Hair on a living person"], "hi": ["मकड़ी", "पृथ्वी पर उगती औषधियाँ", "समुद्र में मिलती नदियाँ", "जीवित पुरुष के केश और रोम"] },
+      "explanation": { "gu": "ગ્રંથમાં કરોળિયો, ઔષધિઓ અને કેશ-રોમનાં દૃષ્ટાંત છે; નદીઓનું દૃષ્ટાંત અહીં નથી.", "en": "The text uses the spider, the plants and the hair; the rivers are not mentioned here.", "hi": "ग्रंथ में मकड़ी, औषधियों और केश-रोम के दृष्टांत हैं; नदियों का दृष्टांत यहाँ नहीं है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "શૌનકે અંગિરસને શું પૂછ્યું?", "en": "What did Shaunaka ask Angiras?", "hi": "शौनक ने अंगिरस से क्या पूछा?" },
+      "options": { "gu": ["શું જાણવાથી આ બધું જાણેલું થાય છે?", "મૃત્યુ પછી શું થાય છે?", "યજ્ઞ કેવી રીતે કરવો?", "પ્રાણ ક્યાંથી જન્મે છે?"], "en": ["By knowing what does all this become known?", "What happens after death?", "How should a sacrifice be performed?", "From where is prana born?"], "hi": ["क्या जानने पर यह सब जाना हुआ हो जाता है?", "मृत्यु के बाद क्या होता है?", "यज्ञ कैसे करना चाहिए?", "प्राण कहाँ से उत्पन्न होता है?"] },
+      "explanation": { "gu": "શૌનકે પૂછ્યું: હે ભગવન્, શું જાણવાથી આ બધું જાણેલું થાય છે?", "en": "Shaunaka asked: venerable sir, by knowing what does all this become known?", "hi": "शौनक ने पूछा: हे भगवन्, क्या जान लेने पर यह सब जाना हुआ हो जाता है?" }
+    }
+  ]
+}

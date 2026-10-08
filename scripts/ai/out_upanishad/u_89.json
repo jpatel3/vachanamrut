@@ -1,0 +1,62 @@
+{
+  "id": 89,
+  "title": { "en": "Brahman, Kshatra, Vish, Shudra and Dharma", "gu": "બ્રહ્મ, ક્ષત્ર, વિશ, શૂદ્ર અને ધર્મ", "hi": "ब्रह्म, क्षत्र, विश, शूद्र और धर्म" },
+  "units": [
+    { "ref": "1.4.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "In the beginning this was Brahman, one only. Being one, it did not flourish. It created a better form, the kshatra: those kshatras among the gods, Indra, Varuna, Soma, Rudra, Parjanya, Yama, Mrityu, Ishana. Therefore there is nothing higher than the kshatra. Therefore at the rajasuya sacrifice the Brahmin sits below the Kshatriya; it is on the kshatra alone that he bestows this glory. This Brahman is the womb of the kshatra. Therefore, even if the king attains the highest place, at the end he takes refuge in Brahman, his own womb. Whoever injures him strikes at his own womb. He becomes worse, as one who has injured a better person.",
+      "gu": "આરંભમાં આ બ્રહ્મ જ હતું, એક જ. એક હોવાથી તે વિકસ્યું નહીં. તેણે શ્રેષ્ઠ રૂપ સર્જ્યું, ક્ષત્ર: દેવોમાં જે આ ક્ષત્રો છે—ઇન્દ્ર, વરુણ, સોમ, રુદ્ર, પર્જન્ય, યમ, મૃત્યુ, ઈશાન. તેથી ક્ષત્રથી પર કંઈ નથી. તેથી રાજસૂયમાં બ્રાહ્મણ ક્ષત્રિયની નીચે બેસીને ઉપાસના કરે છે; તે ક્ષત્રને જ આ યશ અર્પે છે. આ જે બ્રહ્મ છે તે ક્ષત્રની યોનિ છે. તેથી રાજા ભલે પરમ પદ પામે, અંતે તે પોતાની યોનિ બ્રહ્મનો જ આશ્રય લે છે. જે તેની હિંસા કરે છે તે પોતાની યોનિને જ હાનિ કરે છે. તે શ્રેષ્ઠની હિંસા કરનાર જેવો વધુ પાપી થાય છે.",
+      "hi": "आरंभ में यह ब्रह्म ही था, एक ही। एक होने से वह विकसित नहीं हुआ। उसने श्रेष्ठ रूप रचा, क्षत्र: देवों में जो ये क्षत्र हैं—इंद्र, वरुण, सोम, रुद्र, पर्जन्य, यम, मृत्यु, ईशान। इसलिए क्षत्र से परे कुछ नहीं है। इसलिए राजसूय में ब्राह्मण क्षत्रिय के नीचे बैठकर उपासना करता है; वह क्षत्र को ही यह यश प्रदान करता है। यह जो ब्रह्म है, वह क्षत्र की योनि है। इसलिए राजा चाहे परम पद को पहुँच जाए, अंत में वह अपनी योनि ब्रह्म का ही आश्रय लेता है। जो उसकी हिंसा करता है, वह अपनी ही योनि को हानि पहुँचाता है। वह श्रेष्ठ की हिंसा करने वाले के समान अधिक पापी होता है।" },
+    { "ref": "1.4.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "It still did not flourish. It created the vish: those classes of gods who are spoken of in groups, the Vasus, Rudras, Adityas, Vishvedevas and Maruts.",
+      "gu": "તે છતાં તે વિકસ્યું નહીં. તેણે વિશ સર્જ્યો: દેવોની તે જાતિઓ જે ગણ પ્રમાણે કહેવાય છે—વસુઓ, રુદ્રો, આદિત્યો, વિશ્વેદેવો અને મરુતો.",
+      "hi": "फिर भी वह विकसित नहीं हुआ। उसने विश रचा: देवों की वे जातियाँ जो गण के अनुसार कही जाती हैं—वसु, रुद्र, आदित्य, विश्वेदेव और मरुत।" },
+    { "ref": "1.4.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "It still did not flourish. It created the shudra class, Pushan. This earth is Pushan; for she nourishes all this that exists.",
+      "gu": "તે છતાં તે વિકસ્યું નહીં. તેણે શૌદ્ર વર્ણ સર્જ્યો, પૂષા. આ પૃથ્વી જ પૂષા છે; કારણ કે તે આ જે કંઈ છે તે સર્વનું પોષણ કરે છે.",
+      "hi": "फिर भी वह विकसित नहीं हुआ। उसने शौद्र वर्ण रचा, पूषा। यह पृथ्वी ही पूषा है; क्योंकि वह यह जो कुछ है, उस सबका पोषण करती है।" },
+    { "ref": "1.4.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "It still did not flourish. It created a better form still, dharma. This is the kshatra of the kshatra, namely dharma. Therefore there is nothing higher than dharma. Thus the weaker hopes to overcome the stronger through dharma, as through a king. That which is dharma is truth. Therefore they say of one who speaks truth, 'He speaks dharma,' and of one who speaks dharma, 'He speaks truth.' For both of these are this same thing.",
+      "gu": "તે છતાં તે વિકસ્યું નહીં. તેણે વધુ શ્રેષ્ઠ રૂપ સર્જ્યું, ધર્મ. આ ક્ષત્રનું ક્ષત્ર છે, એટલે કે ધર્મ. તેથી ધર્મથી પર કંઈ નથી. તેથી નિર્બળ બળવાન પર ધર્મ વડે વિજયની આશા રાખે છે, જેમ રાજા વડે. જે ધર્મ છે તે જ સત્ય છે. તેથી સત્ય બોલનારને લોકો કહે છે કે 'તે ધર્મ બોલે છે,' અને ધર્મ બોલનારને કહે છે કે 'તે સત્ય બોલે છે.' કારણ કે આ બંને એક જ છે.",
+      "hi": "फिर भी वह विकसित नहीं हुआ। उसने और भी श्रेष्ठ रूप रचा, धर्म। यह क्षत्र का क्षत्र है, अर्थात् धर्म। इसलिए धर्म से परे कुछ नहीं है। इसलिए दुर्बल बलवान पर धर्म के द्वारा विजय की आशा रखता है, जैसे राजा के द्वारा। जो धर्म है, वही सत्य है। इसलिए सत्य बोलने वाले को लोग कहते हैं कि 'वह धर्म बोलता है,' और धर्म बोलने वाले को कहते हैं कि 'वह सत्य बोलता है।' क्योंकि ये दोनों एक ही हैं।" },
+    { "ref": "1.4.15", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "So there are Brahman, kshatra, vish and shudra. Among the gods Brahman came to be through fire alone; among human beings as the Brahmin; as a Kshatriya through the Kshatriya, as a Vaishya through the Vaishya, as a Shudra through the Shudra. Therefore people seek a world among the gods in fire, and among human beings in the Brahmin; for through these two forms Brahman came to be. Now whoever departs from this world without seeing his own world, to him it is unknown and does not feed him, as the Veda unrecited or any other deed undone. Even if one who does not know this performs a great meritorious deed, it is exhausted in the end. One should worship only the Self as one's world. For him who worships only the Self as his world, his deed is not exhausted. From this very Self he creates whatever he desires.",
+      "gu": "આમ બ્રહ્મ, ક્ષત્ર, વિશ અને શૂદ્ર છે. દેવોમાં તે બ્રહ્મ અગ્નિ વડે જ થયું; મનુષ્યોમાં બ્રાહ્મણ વડે; ક્ષત્રિય વડે ક્ષત્રિય, વૈશ્ય વડે વૈશ્ય, શૂદ્ર વડે શૂદ્ર. તેથી દેવોમાં અગ્નિમાં અને મનુષ્યોમાં બ્રાહ્મણમાં લોકની ઇચ્છા રાખે છે; કારણ કે આ બે રૂપ વડે બ્રહ્મ થયું. હવે જે આ લોકમાંથી પોતાના લોકને જોયા વિના જાય છે, તેને તે અજાણ્યો લોક ભોગ આપતો નથી, જેમ અનુવચન ન થયેલો વેદ અથવા ન કરાયેલું બીજું કર્મ. જે આમ ન જાણનાર મોટું પુણ્યકર્મ કરે તોય તેનું અંતે ક્ષીણ થઈ જ જાય છે. આત્માને જ લોક તરીકે ઉપાસવો. જે આત્માને જ લોક તરીકે ઉપાસે છે તેનું કર્મ ક્ષીણ થતું નથી. આ જ આત્મામાંથી તે જે જે ઇચ્છે છે તે તે સર્જે છે.",
+      "hi": "इस प्रकार ब्रह्म, क्षत्र, विश और शूद्र हैं। देवों में वह ब्रह्म अग्नि के द्वारा ही हुआ; मनुष्यों में ब्राह्मण के द्वारा; क्षत्रिय के द्वारा क्षत्रिय, वैश्य के द्वारा वैश्य, शूद्र के द्वारा शूद्र। इसलिए देवों में अग्नि में और मनुष्यों में ब्राह्मण में लोक की इच्छा करते हैं; क्योंकि इन दो रूपों से ब्रह्म हुआ। अब जो इस लोक से अपने लोक को देखे बिना चला जाता है, उसे वह अज्ञात लोक भोग नहीं देता, जैसे अनुच्चारित वेद या न किया गया अन्य कर्म। जो ऐसा न जानने वाला बड़ा पुण्य कर्म करता है, तो भी उसका अंत में क्षय हो ही जाता है। आत्मा को ही लोक के रूप में उपासे। जो आत्मा को ही लोक के रूप में उपासता है, उसका कर्म क्षीण नहीं होता। इसी आत्मा से वह जो-जो चाहता है, वह रचता है।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગમાં બ્રહ્મ એક હોવાથી વિકસ્યું નહીં, તેથી તેણે ક્રમે ક્ષત્ર, વિશ, શૂદ્ર અને અંતે ધર્મ સર્જ્યાં. ધર્મ ક્ષત્રનું ક્ષત્ર છે અને ધર્મ તે જ સત્ય છે. અંતે કહેવાયું છે કે આત્માને જ પોતાનો લોક જાણીને ઉપાસનાર પુરુષનું કર્મ ક્ષીણ થતું નથી.",
+    "en": "Because Brahman, being one, did not flourish, it created in turn the kshatra, the vish, the shudra and finally dharma. Dharma is the kshatra of the kshatra, and dharma is truth. The reading ends by saying that the deed of one who worships only the Self as his world is not exhausted.",
+    "hi": "इस भाग में ब्रह्म एक होने से विकसित नहीं हुआ, इसलिए उसने क्रम से क्षत्र, विश, शूद्र और अंत में धर्म रचा। धर्म क्षत्र का क्षत्र है और धर्म ही सत्य है। अंत में कहा गया है कि जो आत्मा को ही अपना लोक मानकर उपासता है, उसका कर्म क्षीण नहीं होता।"
+  },
+  "keyTeaching": {
+    "gu": "ધર્મ ક્ષત્રનું ક્ષત્ર છે અને તે સત્ય છે; અને આત્માને જ લોક તરીકે ઉપાસનારનું કર્મ ક્ષીણ થતું નથી.",
+    "en": "Dharma is the kshatra of the kshatra and is truth; and the deed of one who worships the Self alone as his world is never exhausted.",
+    "hi": "धर्म क्षत्र का क्षत्र है और वही सत्य है; और आत्मा को ही लोक मानकर उपासने वाले का कर्म कभी क्षीण नहीं होता।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે ધર્મથી શ્રેષ્ઠ ક્ષત્ર છે.", "en": "The text says the kshatra is higher than dharma.", "hi": "ग्रंथ कहता है कि धर्म से श्रेष्ठ क्षत्र है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'ધર્મથી પર કંઈ નથી.'", "en": "It says: 'Therefore there is nothing higher than dharma.'", "hi": "लिखा है: 'इसलिए धर्म से परे कुछ नहीं है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર જે ધર્મ છે તે જ સત્ય છે.", "en": "According to the text, that which is dharma is truth.", "hi": "ग्रंथ के अनुसार जो धर्म है वही सत्य है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'જે ધર્મ છે તે સત્ય છે.'", "en": "It says: 'That which is dharma is truth.'", "hi": "लिखा है: 'जो धर्म है वही सत्य है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગ્રંથ અનુસાર પૂષા કોણ છે?", "en": "According to the text, who is Pushan?", "hi": "ग्रंथ के अनुसार पूषा कौन है?" },
+      "options": { "gu": ["અગ્નિ", "ચંદ્ર", "આ પૃથ્વી", "આકાશ"], "en": ["Fire", "The moon", "This earth", "The sky"], "hi": ["अग्नि", "चंद्र", "यह पृथ्वी", "आकाश"] },
+      "explanation": { "gu": "લખ્યું છે: 'આ પૃથ્વી જ પૂષા છે; કારણ કે તે સર્વનું પોષણ કરે છે.'", "en": "The text says: 'This earth is Pushan; for she nourishes all this.'", "hi": "लिखा है: 'यह पृथ्वी ही पूषा है; क्योंकि वह सबका पोषण करती है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "જેનું કર્મ ક્ષીણ થતું નથી તે કોણ?", "en": "Whose deed is not exhausted?", "hi": "किसका कर्म क्षीण नहीं होता?" },
+      "options": { "gu": ["જે આત્માને જ લોક તરીકે ઉપાસે છે", "જે મોટું પુણ્યકર્મ કરે છે", "જે રાજાને નમે છે", "જે વેદ યાદ રાખે છે"], "en": ["One who worships the Self alone as his world", "One who performs a great meritorious deed", "One who bows to the king", "One who remembers the Veda"], "hi": ["जो आत्मा को ही लोक के रूप में उपासता है", "जो बड़ा पुण्य कर्म करता है", "जो राजा को नमन करता है", "जो वेद याद रखता है"] },
+      "explanation": { "gu": "લખ્યું છે: 'જે આત્માને જ લોક તરીકે ઉપાસે છે તેનું કર્મ ક્ષીણ થતું નથી.'", "en": "The text says: 'For him who worships only the Self as his world, his deed is not exhausted.'", "hi": "लिखा है: 'जो आत्मा को ही लोक के रूप में उपासता है, उसका कर्म क्षीण नहीं होता।'" }
+    }
+  ]
+}

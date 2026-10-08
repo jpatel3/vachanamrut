@@ -1,0 +1,66 @@
+{
+  "id": 98,
+  "title": { "en": "The Sleeper and the Sparks from the Fire", "gu": "સૂતેલો પુરુષ અને અગ્નિના તણખા", "hi": "सोया हुआ पुरुष और अग्नि की चिनगारियाँ" },
+  "units": [
+    { "ref": "2.1.15", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "narrative",
+      "en": "Ajatashatru said: 'This is contrary to the natural order, that a Brahmin should approach a Kshatriya, thinking, \"He will tell me of Brahman.\" Nevertheless I shall make you understand.' Taking him by the hand, he rose. The two came upon a man who was asleep. He addressed him with these names: 'Great one, clad in white, Soma, King.' The man did not rise. He pressed him with his hand and woke him, and he rose.",
+      "gu": "અજાતશત્રુએ કહ્યું: 'આ વિપરીત છે કે બ્રાહ્મણ “તે મને બ્રહ્મ કહેશે” એમ વિચારીને ક્ષત્રિય પાસે આવે. તોપણ હું તને સમજાવીશ.' તેનો હાથ પકડીને તે ઊઠ્યો. બંને એક સૂતેલા પુરુષ પાસે આવ્યા. તેને આ નામોથી બોલાવ્યો: 'હે બૃહન્, શ્વેતવસ્ત્રધારી, સોમ, રાજન્.' તે ઊઠ્યો નહીં. તેને હાથથી દબાવીને જગાડ્યો, અને તે ઊઠ્યો.",
+      "hi": "अजातशत्रु ने कहा: 'यह विपरीत है कि ब्राह्मण \"यह मुझे ब्रह्म बताएगा\" ऐसा सोचकर क्षत्रिय के पास आए। फिर भी मैं तुम्हें समझाऊँगा।' उसका हाथ पकड़कर वह उठा। दोनों एक सोए हुए पुरुष के पास आए। उसे इन नामों से पुकारा: 'हे बृहन्, श्वेतवस्त्रधारी, सोम, राजन्।' वह नहीं उठा। उसे हाथ से दबाकर जगाया, और वह उठ गया।" },
+    { "ref": "2.1.16", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "question",
+      "en": "Ajatashatru said: 'Where was this purusha, made of consciousness, when he was asleep here? Where was he then? From where did he come back?' Gargya did not know this.",
+      "gu": "અજાતશત્રુએ કહ્યું: 'આ વિજ્ઞાનમય પુરુષ જ્યારે અહીં સૂતો હતો ત્યારે તે ક્યાં હતો? ત્યારે તે ક્યાં રહ્યો? આ ક્યાંથી પાછો આવ્યો?' ગાર્ગ્ય આ જાણતો ન હતો.",
+      "hi": "अजातशत्रु ने कहा: 'यह विज्ञानमय पुरुष जब यहाँ सोया हुआ था, तब वह कहाँ था? तब वह कहाँ रहा? यह कहाँ से लौट आया?' गार्ग्य यह नहीं जानता था।" },
+    { "ref": "2.1.17", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "Ajatashatru said: 'When this purusha, made of consciousness, was asleep, he took up the consciousness of these pranas by means of his own consciousness, and lies in the space within the heart. When he draws these in, then the purusha is said to sleep. Then prana is held; speech is held; the eye is held; the ear is held; the mind is held.'",
+      "gu": "અજાતશત્રુએ કહ્યું: 'જ્યારે આ વિજ્ઞાનમય પુરુષ સૂતો હતો, ત્યારે તે આ પ્રાણોના વિજ્ઞાનને પોતાના વિજ્ઞાનથી ગ્રહણ કરીને હૃદયની અંદરના આકાશમાં સૂએ છે. જ્યારે તે તેમને ગ્રહણ કરે છે, ત્યારે પુરુષ “સૂએ છે” એમ કહેવાય છે. ત્યારે પ્રાણ ગ્રહાઈ જાય છે, વાણી ગ્રહાઈ જાય છે, ચક્ષુ ગ્રહાઈ જાય છે, શ્રોત્ર ગ્રહાઈ જાય છે, મન ગ્રહાઈ જાય છે.'",
+      "hi": "अजातशत्रु ने कहा: 'जब यह विज्ञानमय पुरुष सोया था, तब वह इन प्राणों के विज्ञान को अपने विज्ञान से ग्रहण करके हृदय के भीतर के आकाश में सोता है। जब वह उन्हें ग्रहण करता है, तब पुरुष \"सोता है\" कहलाता है। तब प्राण गृहीत हो जाता है, वाणी गृहीत हो जाती है, चक्षु गृहीत हो जाता है, श्रोत्र गृहीत हो जाता है, मन गृहीत हो जाता है।'" },
+    { "ref": "2.1.18", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "'When he moves about in dream, those are his worlds. Then he becomes, as it were, a great king; as it were, a great Brahmin; as it were, he goes to high and low states. As a great king, taking his subjects, moves about in his own country as he pleases, so he, taking the pranas, moves about in his own body as he pleases.'",
+      "gu": "'જ્યારે તે સ્વપ્નમાં વિચરે છે, ત્યારે તે તેના લોકો છે. ત્યારે તે જાણે મહારાજા થાય છે, જાણે મહાબ્રાહ્મણ થાય છે, જાણે ઊંચ-નીચ અવસ્થાઓને પામે છે. જેમ મહારાજા પોતાની પ્રજાને સાથે લઈને પોતાના દેશમાં ઇચ્છા પ્રમાણે ફરે છે, તેમ તે પ્રાણોને ગ્રહણ કરીને પોતાના શરીરમાં ઇચ્છા પ્રમાણે ફરે છે.'",
+      "hi": "'जब वह स्वप्न में विचरता है, तब वे उसके लोक हैं। तब वह मानो महाराजा होता है, मानो महाब्राह्मण होता है, मानो ऊँची-नीची अवस्थाओं को प्राप्त होता है। जैसे महाराजा अपनी प्रजा को साथ लेकर अपने देश में इच्छानुसार घूमता है, वैसे ही वह प्राणों को ग्रहण करके अपने शरीर में इच्छानुसार घूमता है।'" },
+    { "ref": "2.1.19", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "'Then, when he is in deep sleep, when he knows nothing at all, there are the channels called hita, seventy-two thousand of them, going from the heart to the pericardium. Moving back through them, he lies in the pericardium. As a boy, or a great king, or a great Brahmin might lie down having reached the height of bliss, so he lies then.'",
+      "gu": "'પછી જ્યારે તે ગાઢ નિદ્રામાં હોય છે, જ્યારે તે કશું જાણતો નથી, ત્યારે “હિતા” નામની બોંતેર હજાર નાડીઓ હૃદયથી પુરીતત્ (હૃદય-આવરણ) તરફ જાય છે. તેમના વડે પાછો સરકીને તે પુરીતતમાં સૂએ છે. જેમ બાળક, અથવા મહારાજા, અથવા મહાબ્રાહ્મણ આનંદની પરાકાષ્ઠાએ પહોંચીને સૂતો હોય, તેમ તે ત્યારે સૂએ છે.'",
+      "hi": "'फिर जब वह गहरी नींद में होता है, जब वह कुछ भी नहीं जानता, तब \"हिता\" नामक बहत्तर हजार नाड़ियाँ हृदय से पुरीतत् (हृदय-आवरण) की ओर जाती हैं। उनसे लौटकर वह पुरीतत् में सोता है। जैसे बालक, या महाराजा, या महाब्राह्मण आनंद की पराकाष्ठा को पहुँचकर लेटा हो, वैसे ही वह तब सोता है।'" },
+    { "ref": "2.1.20", "speaker": { "en": "Ajatashatru", "gu": "અજાતશત્રુ", "hi": "अजातशत्रु" }, "type": "answer",
+      "en": "'As a spider comes out with its thread, as tiny sparks fly out from a fire, so from this Self all the pranas, all the worlds, all the gods, all beings come forth. Its secret name is: the truth of the true. The pranas are the true; and of them, this is the truth.'",
+      "gu": "'જેમ કરોળિયો પોતાના તંતુ સાથે બહાર નીકળે, જેમ અગ્નિમાંથી નાના તણખા ચારે બાજુ ઊડે, તેમ આ આત્મામાંથી સર્વ પ્રાણો, સર્વ લોકો, સર્વ દેવો, સર્વ ભૂતો બહાર નીકળે છે. તેનું ઉપનિષદ (ગૂઢ નામ) છે: સત્યનું સત્ય. પ્રાણો સત્ય છે, અને તેમનું આ સત્ય છે.'",
+      "hi": "'जैसे मकड़ी अपने तंतु के साथ बाहर निकलती है, जैसे अग्नि से छोटी चिनगारियाँ चारों ओर उड़ती हैं, वैसे ही इस आत्मा से सब प्राण, सब लोक, सब देव, सब भूत निकलते हैं। उसका उपनिषद् (गूढ़ नाम) है: सत्य का सत्य। प्राण सत्य हैं, और उनका यह सत्य है।'" }
+  ],
+  "summary": {
+    "gu": "અજાતશત્રુ ગાર્ગ્યને સૂતેલા પુરુષ પાસે લઈ જઈને પૂછે છે કે સૂતી વખતે વિજ્ઞાનમય પુરુષ ક્યાં હોય છે. ગાર્ગ્ય જાણતો નથી, એટલે તે સમજાવે છે કે સ્વપ્ન અને ગાઢ નિદ્રામાં પુરુષ પ્રાણોને સમેટીને હૃદયના આકાશમાં રહે છે. અંતે તે કહે છે કે જેમ તણખા અગ્નિમાંથી નીકળે તેમ સર્વ આત્મામાંથી નીકળે છે.",
+    "en": "Ajatashatru takes Gargya to a sleeping man and asks where the purusha made of consciousness is while asleep. Gargya does not know, so he explains that in dream and deep sleep the purusha gathers in the pranas and rests in the space of the heart. He ends by saying that all comes forth from the Self as sparks from a fire.",
+    "hi": "अजातशत्रु गार्ग्य को सोए हुए पुरुष के पास ले जाकर पूछते हैं कि सोते समय विज्ञानमय पुरुष कहाँ रहता है। गार्ग्य नहीं जानते, तब वे समझाते हैं कि स्वप्न और गहरी नींद में पुरुष प्राणों को समेटकर हृदय के आकाश में रहता है। अंत में वे कहते हैं कि जैसे अग्नि से चिनगारियाँ निकलती हैं, वैसे ही आत्मा से सब निकलता है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ પ્રાણો, લોકો, દેવો અને ભૂતો આ આત્માથી નીકળે છે, અને તે સત્યનું સત્ય છે.",
+    "en": "All pranas, worlds, gods and beings come forth from this Self, which is the truth of the true.",
+    "hi": "सब प्राण, लोक, देव और भूत इस आत्मा से निकलते हैं, और वह सत्य का सत्य है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગાર્ગ્ય સૂતેલા પુરુષ વિશેનો અજાતશત્રુનો પ્રશ્ન જાણતો ન હતો.", "en": "Gargya did not know the answer to Ajatashatru's question about the sleeper.", "hi": "गार्ग्य सोए हुए पुरुष के विषय में अजातशत्रु के प्रश्न का उत्तर नहीं जानता था।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'ગાર્ગ્ય આ જાણતો ન હતો.'", "en": "The text says: 'Gargya did not know this.'", "hi": "ग्रंथ कहता है: 'गार्ग्य यह नहीं जानता था।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગાઢ નિદ્રામાં પુરુષ ઘણું બધું જાણે છે.", "en": "In deep sleep the purusha knows a great deal.", "hi": "गहरी नींद में पुरुष बहुत कुछ जानता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ગાઢ નિદ્રામાં તે કશું જાણતો નથી.", "en": "The text says that in deep sleep he knows nothing at all.", "hi": "ग्रंथ कहता है कि गहरी नींद में वह कुछ भी नहीं जानता।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગાઢ નિદ્રામાં પુરુષ કઈ નાડીઓ દ્વારા પુરીતત્ તરફ જાય છે?", "en": "Through which channels does the purusha go to the pericardium in deep sleep?", "hi": "गहरी नींद में पुरुष किन नाड़ियों से पुरीतत् की ओर जाता है?" },
+      "options": { "gu": ["ચોસઠ હજાર “સુષુમ્ણા” નાડીઓ", "એક લાખ “પ્રાણ” નાડીઓ", "બોંતેર હજાર “હિતા” નાડીઓ", "સાત “વાયુ” નાડીઓ"], "en": ["Sixty-four thousand called sushumna", "One hundred thousand called prana", "Seventy-two thousand called hita", "Seven called vayu"], "hi": ["चौंसठ हजार \"सुषुम्णा\" नाड़ियाँ", "एक लाख \"प्राण\" नाड़ियाँ", "बहत्तर हजार \"हिता\" नाड़ियाँ", "सात \"वायु\" नाड़ियाँ"] },
+      "explanation": { "gu": "ગ્રંથમાં 'હિતા નામની બોંતેર હજાર નાડીઓ' કહી છે.", "en": "The text speaks of 'channels called hita, seventy-two thousand of them.'", "hi": "ग्रंथ में 'हिता नामक बहत्तर हजार नाड़ियाँ' कही गई हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "સર્વ પ્રાણો અને લોકો આત્મામાંથી કેવી રીતે નીકળે છે તેનાં દૃષ્ટાંતો કયાં છે?", "en": "Which images show how all pranas and worlds come forth from the Self?", "hi": "सब प्राण और लोक आत्मा से कैसे निकलते हैं, इसके दृष्टांत कौन-से हैं?" },
+      "options": { "gu": ["કરોળિયો અને તેનો તંતુ, અગ્નિના તણખા", "નદી અને સમુદ્ર", "વૃક્ષ અને બીજ", "દીવો અને પ્રકાશ"], "en": ["A spider and its thread, sparks from a fire", "A river and the sea", "A tree and its seed", "A lamp and its light"], "hi": ["मकड़ी और उसका तंतु, अग्नि की चिनगारियाँ", "नदी और समुद्र", "वृक्ष और बीज", "दीपक और प्रकाश"] },
+      "explanation": { "gu": "ગ્રંથ કરોળિયાના તંતુ અને અગ્નિના તણખાનું દૃષ્ટાંત આપે છે.", "en": "The text gives the spider's thread and the sparks from a fire.", "hi": "ग्रंथ मकड़ी के तंतु और अग्नि की चिनगारियों का दृष्टांत देता है।" }
+    }
+  ]
+}

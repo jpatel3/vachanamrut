@@ -1,0 +1,82 @@
+{
+  "id": 35,
+  "title": { "en": "Meditating on Om as the Udgitha", "gu": "ઉદ્ગીથ રૂપે ઓમની ઉપાસના", "hi": "उद्गीथ रूप में ओम की उपासना" },
+  "units": [
+    { "ref": "1.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "One should meditate on the syllable Om as the udgitha, for one sings aloud beginning with Om. Here is the explanation of it.",
+      "gu": "ઓમ્ એ અક્ષરને ઉદ્ગીથ તરીકે ઉપાસવો, કેમ કે ઓમ્થી શરૂ કરીને ઉદ્ગાન કરાય છે. તેની વ્યાખ્યા આ છે.",
+      "hi": "ओम् इस अक्षर को उद्गीथ के रूप में उपासना करनी चाहिए, क्योंकि ओम् से आरंभ करके उद्गान किया जाता है। उसकी व्याख्या यह है।" },
+    { "ref": "1.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The earth is the essence of these beings; the waters are the essence of the earth; the plants are the essence of the waters; the person is the essence of the plants; speech is the essence of the person; the Rik is the essence of speech; the Saman is the essence of the Rik; the udgitha is the essence of the Saman.",
+      "gu": "આ ભૂતોનો રસ પૃથ્વી છે; પૃથ્વીનો રસ જળ છે; જળનો રસ ઔષધિઓ છે; ઔષધિઓનો રસ પુરુષ છે; પુરુષનો રસ વાણી છે; વાણીનો રસ ઋક્ છે; ઋક્નો રસ સામ છે; સામનો રસ ઉદ્ગીથ છે.",
+      "hi": "इन भूतों का रस पृथ्वी है; पृथ्वी का रस जल है; जल का रस ओषधियाँ हैं; ओषधियों का रस पुरुष है; पुरुष का रस वाणी है; वाणी का रस ऋक् है; ऋक् का रस साम है; साम का रस उद्गीथ है।" },
+    { "ref": "1.1.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This udgitha is the most essential of essences, the highest, worthy of the highest place, the eighth.",
+      "gu": "આ ઉદ્ગીથ રસોમાં રસતમ છે, પરમ છે, પરાર્ધ્ય છે, આઠમો છે.",
+      "hi": "यह उद्गीथ रसों में रसतम है, परम है, परार्ध्य है, आठवाँ है।" },
+    { "ref": "1.1.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "question",
+      "en": "'Which is the Rik? Which is the Saman? Which is the udgitha?' This is the question to be considered.",
+      "gu": "'કઈ ઋક્? કયું સામ? કયો ઉદ્ગીથ?' આ વિચારવાનો પ્રશ્ન છે.",
+      "hi": "'कौन सी ऋक्? कौन सा साम? कौन सा उद्गीथ?' यह विचारणीय प्रश्न है।" },
+    { "ref": "1.1.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "Speech is the Rik; prana is the Saman; the syllable Om is the udgitha. This is indeed a pair: speech and prana, the Rik and the Saman.",
+      "gu": "વાણી જ ઋક્ છે; પ્રાણ સામ છે; ઓમ્ એ અક્ષર ઉદ્ગીથ છે. આ ખરેખર મિથુન છે: વાણી અને પ્રાણ, ઋક્ અને સામ.",
+      "hi": "वाणी ही ऋक् है; प्राण साम है; ओम् यह अक्षर उद्गीथ है। यह निश्चय ही मिथुन है: वाणी और प्राण, ऋक् और साम।" },
+    { "ref": "1.1.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This pair is joined together in the syllable Om. When a pair come together, they fulfil each other's desire.",
+      "gu": "આ મિથુન ઓમ્ એ અક્ષરમાં જોડાય છે. જ્યારે બે જોડી મળે છે, ત્યારે તેઓ એકબીજાની કામના પૂર્ણ કરે છે.",
+      "hi": "यह मिथुन ओम् इस अक्षर में जुड़ता है। जब दो का जोड़ा मिलता है, तब वे एक-दूसरे की कामना पूर्ण करते हैं।" },
+    { "ref": "1.1.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He becomes a fulfiller of desires who, knowing this, meditates on the syllable as the udgitha.",
+      "gu": "જે આમ જાણીને આ અક્ષરને ઉદ્ગીથ તરીકે ઉપાસે છે, તે કામનાઓ પૂર્ણ કરનાર બને છે.",
+      "hi": "जो ऐसा जानकर इस अक्षर को उद्गीथ के रूप में उपासना करता है, वह कामनाओं को पूर्ण करने वाला बनता है।" },
+    { "ref": "1.1.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is the syllable of assent: whenever one assents to anything, one says just 'Om'. This assent is indeed fulfilment. He becomes a fulfiller of desires who, knowing this, meditates on the syllable as the udgitha.",
+      "gu": "આ અનુજ્ઞાનો અક્ષર છે: જે કંઈ માટે અનુમતિ આપે છે, ત્યારે 'ઓમ્' જ કહે છે. આ અનુજ્ઞા જ સમૃદ્ધિ છે. જે આમ જાણીને આ અક્ષરને ઉદ્ગીથ તરીકે ઉપાસે છે, તે કામનાઓને સમૃદ્ધ કરનાર બને છે.",
+      "hi": "यह अनुज्ञा का अक्षर है: जिस किसी के लिए अनुमति देता है, तब 'ओम्' ही कहता है। यह अनुज्ञा ही समृद्धि है। जो ऐसा जानकर इस अक्षर को उद्गीथ के रूप में उपासना करता है, वह कामनाओं को समृद्ध करने वाला बनता है।" },
+    { "ref": "1.1.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "By it this threefold knowledge proceeds: one says 'Om' and recites; 'Om' and chants the shastra; 'Om' and sings aloud. All this is for the honouring of this very syllable, by its greatness and its essence.",
+      "gu": "તેનાથી આ ત્રયી વિદ્યા ચાલે છે: 'ઓમ્' કહીને સંભળાવે છે; 'ઓમ્' કહીને શસ્ત્ર પઢે છે; 'ઓમ્' કહીને ઉદ્ગાન કરે છે. આ બધું આ જ અક્ષરના સન્માન માટે છે, તેના મહિમા અને રસથી.",
+      "hi": "उसी से यह त्रयी विद्या चलती है: 'ओम्' कहकर सुनाता है; 'ओम्' कहकर शस्त्र पढ़ता है; 'ओम्' कहकर उद्गान करता है। यह सब इसी अक्षर के सम्मान के लिए है, उसकी महिमा और रस से।" },
+    { "ref": "1.1.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "By it both act, he who knows this thus and he who does not. But knowledge and ignorance are different. Whatever one does with knowledge, with faith, with the upanishad, that becomes more potent. This indeed is the explanation of this syllable.",
+      "gu": "તેનાથી બંને કરે છે, જે આમ જાણે છે તે અને જે નથી જાણતો તે. પરંતુ વિદ્યા અને અવિદ્યા જુદી છે. જે કંઈ વિદ્યાથી, શ્રદ્ધાથી, ઉપનિષદથી કરે છે, તે વધુ વીર્યવાન બને છે. આ ખરેખર આ અક્ષરની વ્યાખ્યા છે.",
+      "hi": "उसी से दोनों करते हैं, जो ऐसा जानता है वह और जो नहीं जानता वह। परंतु विद्या और अविद्या भिन्न हैं। जो कुछ विद्या से, श्रद्धा से, उपनिषद से किया जाता है, वह अधिक वीर्यवान होता है। यह निश्चय ही इस अक्षर की व्याख्या है।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ ઓમ્ને ઉદ્ગીથ તરીકે ઉપાસવાનું કહે છે અને રસોની શ્રેણી આપે છે: પૃથ્વી, જળ, ઔષધિ, પુરુષ, વાણી, ઋક્, સામ અને ઉદ્ગીથ, જે સર્વથી રસતમ છે. વાણી ઋક્ અને પ્રાણ સામ છે, જેનું મિથુન ઓમ્માં જોડાય છે, અને ઓમ્ અનુજ્ઞાનો અક્ષર છે. જે વિદ્યા, શ્રદ્ધા અને ઉપનિષદથી કરાય તે વધુ વીર્યવાન બને છે.",
+    "en": "The text bids one meditate on Om as the udgitha and gives the chain of essences: earth, waters, plants, person, speech, Rik, Saman and udgitha, the most essential of all. Speech is the Rik and prana the Saman, a pair joined in Om, and Om is the syllable of assent. What is done with knowledge, faith and the upanishad becomes more potent.",
+    "hi": "ग्रंथ ओम् को उद्गीथ के रूप में उपासना करने को कहता है और रसों की शृंखला देता है: पृथ्वी, जल, ओषधि, पुरुष, वाणी, ऋक्, साम और उद्गीथ, जो सबमें रसतम है। वाणी ऋक् और प्राण साम है, जिनका मिथुन ओम् में जुड़ता है, और ओम् अनुज्ञा का अक्षर है। जो विद्या, श्रद्धा और उपनिषद से किया जाता है, वह अधिक वीर्यवान होता है।"
+  },
+  "keyTeaching": {
+    "gu": "ઓમ્ એ અક્ષર ઉદ્ગીથ છે, સર્વ રસોમાં રસતમ, અને જે તેને જાણીને ઉપાસે છે તે કામનાઓ પૂર્ણ કરનાર બને છે.",
+    "en": "The syllable Om is the udgitha, the most essential of essences, and whoever meditates on it knowing this becomes a fulfiller of desires.",
+    "hi": "ओम् अक्षर उद्गीथ है, सब रसों में रसतम, और जो उसे जानकर उपासना करता है वह कामनाओं को पूर्ण करने वाला बनता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે વાણી ઋક્ છે અને પ્રાણ સામ છે.", "en": "The text says that speech is the Rik and prana is the Saman.", "hi": "ग्रंथ कहता है कि वाणी ऋक् है और प्राण साम है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'વાણી જ ઋક્ છે; પ્રાણ સામ છે.'", "en": "The text says: 'Speech is the Rik; prana is the Saman.'", "hi": "ग्रंथ कहता है: 'वाणी ही ऋक् है; प्राण साम है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર પુરુષ એ ઔષધિઓનો રસ નથી, પણ પૃથ્વીનો રસ છે.", "en": "According to the text, the person is the essence of the earth, not of the plants.", "hi": "ग्रंथ के अनुसार पुरुष ओषधियों का नहीं, पृथ्वी का रस है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'ઔષધિઓનો રસ પુરુષ છે.' પૃથ્વીનો રસ જળ છે.", "en": "The text says: 'The person is the essence of the plants.' The essence of the earth is the waters.", "hi": "ग्रंथ कहता है: 'ओषधियों का रस पुरुष है।' पृथ्वी का रस जल है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ ઉદ્ગીથને કયા ક્રમે ગણાવે છે?", "en": "In which position does the text place the udgitha among the essences?", "hi": "ग्रंथ रसों में उद्गीथ को किस क्रम पर गिनता है?" },
+      "options": { "gu": ["પ્રથમ", "ત્રીજો", "પાંચમો", "આઠમો"], "en": ["First", "Third", "Fifth", "Eighth"], "hi": ["पहला", "तीसरा", "पाँचवाँ", "आठवाँ"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ઉદ્ગીથ રસતમ, પરમ, પરાર્ધ્ય અને આઠમો છે.", "en": "The text says the udgitha is the most essential, highest, worthy of the highest place, and the eighth.", "hi": "ग्रंथ कहता है कि उद्गीथ रसतम, परम, परार्ध्य और आठवाँ है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ઓમ્ કયા અર્થમાં 'અનુજ્ઞાનો અક્ષર' છે?", "en": "In what sense is Om called the syllable of assent?", "hi": "ओम् किस अर्थ में 'अनुज्ञा का अक्षर' है?" },
+      "options": { "gu": ["તે નિષેધ સૂચવે છે", "કોઈ બાબત માટે અનુમતિ આપતાં 'ઓમ્' કહેવાય છે", "તે પ્રશ્ન પૂછવા વપરાય છે", "તે વિદાયનો શબ્દ છે"], "en": ["It signals refusal", "One says 'Om' when assenting to anything", "It is used to ask a question", "It is a word of farewell"], "hi": ["यह निषेध सूचित करता है", "किसी बात की अनुमति देते समय 'ओम्' कहा जाता है", "यह प्रश्न पूछने के लिए प्रयुक्त है", "यह विदाई का शब्द है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જે કંઈ માટે અનુમતિ આપે છે, ત્યારે 'ઓમ્' જ કહે છે.", "en": "The text says that whenever one assents to anything, one says just 'Om'.", "hi": "ग्रंथ कहता है कि जिस किसी के लिए अनुमति देता है, तब 'ओम्' ही कहता है।" }
+    }
+  ]
+}

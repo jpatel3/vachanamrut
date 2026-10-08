@@ -1,0 +1,86 @@
+{
+  "id": 20,
+  "title": { "en": "The Bow of Om and the Light of Lights", "gu": "ઓમ્નું ધનુષ્ય અને તેજોનું તેજ", "hi": "ओम् का धनुष और ज्योतियों की ज्योति" },
+  "units": [
+    { "ref": "2.2.1", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Manifest, near, moving in the cave, called the great abode: in it all this is fixed. Know it as what moves, breathes and blinks; as being and non-being, the most to be desired, beyond the understanding of creatures, the highest.'",
+      "gu": "'પ્રગટ, નજીક, ગુહામાં વિચરતું, 'મહત્ પદ' નામનું: તેમાં આ બધું સમર્પિત છે. જે હાલે છે, શ્વાસ લે છે અને પલક મારે છે, તેને તમે જાણો; તે સત્ અને અસત્ છે, વરેણ્ય છે, પ્રજાઓની સમજથી પર અને સૌથી શ્રેષ્ઠ છે.'",
+      "hi": "'प्रकट, समीप, गुहा में विचरने वाला, 'महत् पद' नामक: उसमें यह सब समर्पित है। जो हिलता है, साँस लेता है और पलक झपकता है, उसे तुम जानो; वह सत् और असत् है, वरेण्य है, प्रजाओं की समझ से परे और सबसे श्रेष्ठ है।'" },
+    { "ref": "2.2.2", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'That which is radiant, which is subtler than the subtle, in which the worlds and their dwellers are set: that is the imperishable Brahman; that is prana, and that is speech and mind. That is the true, that is the immortal. It is to be pierced, dear one; pierce it.'",
+      "gu": "'જે તેજોમય છે, જે અણુઓથી પણ અણુ છે, જેમાં લોકો અને લોકવાસીઓ સ્થિત છે, તે જ આ અક્ષર બ્રહ્મ છે; તે પ્રાણ છે, તે જ વાણી અને મન છે. તે જ સત્ય છે, તે જ અમૃત છે. હે સૌમ્ય, તે વીંધવા યોગ્ય છે; તેને વીંધ.'",
+      "hi": "'जो तेजोमय है, जो अणुओं से भी अणु है, जिसमें लोक और लोकवासी स्थित हैं, वही यह अक्षर ब्रह्म है; वही प्राण है, वही वाणी और मन है। वही सत्य है, वही अमृत है। हे सौम्य, वह वेधने योग्य है; उसे वेध।'" },
+    { "ref": "2.2.3", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Taking up the bow, the great weapon of the Upanishad, one should fit to it an arrow sharpened by meditation. Drawing it with a mind absorbed in that being, know that very imperishable as the target, dear one.'",
+      "gu": "'ઉપનિષદનું મહાન શસ્ત્ર ધનુષ્ય લઈને તેના પર ઉપાસનાથી તીક્ષ્ણ કરેલું બાણ ચડાવવું. તેના ભાવમાં લીન ચિત્ત સાથે તેને ખેંચીને, હે સૌમ્ય, તે જ અક્ષરને લક્ષ્ય જાણ.'",
+      "hi": "'उपनिषद् का महान अस्त्र धनुष लेकर उस पर उपासना से तीक्ष्ण किया हुआ बाण चढ़ाना चाहिए। उसके भाव में लीन चित्त से उसे खींचकर, हे सौम्य, उसी अक्षर को लक्ष्य जान।'" },
+    { "ref": "2.2.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Om is the bow, the Self is the arrow, and Brahman is called the target. It is to be pierced by the one who is not careless; like an arrow, one should become one with it.'",
+      "gu": "'પ્રણવ ધનુષ્ય છે, આત્મા બાણ છે, અને બ્રહ્મ લક્ષ્ય કહેવાય છે. તે અપ્રમત્ત પુરુષે વીંધવા યોગ્ય છે; બાણની જેમ તેમાં તન્મય થવું.'",
+      "hi": "'प्रणव धनुष है, आत्मा बाण है, और ब्रह्म लक्ष्य कहा जाता है। वह अप्रमत्त पुरुष द्वारा वेधने योग्य है; बाण की भाँति उसमें तन्मय हो जाना चाहिए।'" },
+    { "ref": "2.2.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He in whom the sky, the earth and the atmosphere are woven, and the mind together with all the pranas: know that alone as the Self, and leave aside other words. This is the bridge to immortality.'",
+      "gu": "'જેમાં દ્યુલોક, પૃથ્વી અને અંતરિક્ષ ગૂંથાયેલાં છે, અને સર્વ પ્રાણો સાથે મન પણ, તે એકને જ આત્મા જાણો; બીજી વાતો છોડી દો. આ અમૃતનો સેતુ છે.'",
+      "hi": "'जिसमें द्युलोक, पृथ्वी और अंतरिक्ष गुँथे हुए हैं, और सब प्राणों के साथ मन भी, उसी एक को आत्मा जानो; अन्य बातें छोड़ दो। यह अमृत का सेतु है।'" },
+    { "ref": "2.2.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Where the channels are gathered like spokes in the hub of a chariot wheel, within it he moves, taking birth in many ways. Meditate on the Self as Om. May it be well with you in crossing to the farther shore of darkness.'",
+      "gu": "'જ્યાં રથના નાભમાં આરાઓની જેમ નાડીઓ એકઠી થાય છે, તેની અંદર તે અનેક રૂપે જન્મ લઈને વિચરે છે. આત્માનું ઓમ્ રૂપે ધ્યાન કરો. અંધકારના પરલા કિનારે પહોંચવામાં તમારું કલ્યાણ થાઓ.'",
+      "hi": "'जहाँ रथ की नाभि में अरों की भाँति नाड़ियाँ एकत्र होती हैं, उसके भीतर वह अनेक रूपों में जन्म लेकर विचरता है। आत्मा का ओम् रूप में ध्यान करो। अंधकार के उस पार पहुँचने में तुम्हारा कल्याण हो।'" },
+    { "ref": "2.2.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He who is all-knowing, all-wise, whose is this greatness on earth: this Self is established in the divine city of Brahman, in the space of the heart. Made of mind, the leader of the body of breath, he is established in food, having set the heart in place. By knowledge the wise behold that which shines, blissful and immortal.'",
+      "gu": "'જે સર્વજ્ઞ અને સર્વવિદ્ છે, જેનો આ મહિમા પૃથ્વી પર છે, તે આ આત્મા દિવ્ય બ્રહ્મપુરમાં, હૃદયાકાશમાં પ્રતિષ્ઠિત છે. મનોમય, પ્રાણ અને શરીરનો નેતા, તે હૃદયને સ્થિર કરીને અન્નમાં પ્રતિષ્ઠિત છે. જે આનંદરૂપ અને અમૃત રૂપે પ્રકાશે છે, તેને ધીર પુરુષો વિજ્ઞાનથી ચારે બાજુ જુએ છે.'",
+      "hi": "'जो सर्वज्ञ और सर्ववित् है, जिसकी यह महिमा पृथ्वी पर है, वह यह आत्मा दिव्य ब्रह्मपुर में, हृदयाकाश में प्रतिष्ठित है। मनोमय, प्राण और शरीर का नेता, वह हृदय को स्थिर करके अन्न में प्रतिष्ठित है। जो आनंदरूप और अमृत रूप में प्रकाशित होता है, उसे धीर पुरुष विज्ञान से चारों ओर देखते हैं।'" },
+    { "ref": "2.2.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The knot of the heart is broken, all doubts are cut asunder, and his actions are exhausted, when that is seen, the higher and the lower.'",
+      "gu": "'જ્યારે તે પર અને અવરને જોવામાં આવે છે, ત્યારે હૃદયની ગાંઠ ભેદાય છે, બધા સંશયો છેદાય છે, અને તેના કર્મો ક્ષીણ થાય છે.'",
+      "hi": "'जब वह पर और अवर देख लिया जाता है, तब हृदय की गाँठ भिद जाती है, सब संशय कट जाते हैं, और उसके कर्म क्षीण हो जाते हैं।'" },
+    { "ref": "2.2.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'In the supreme golden sheath is Brahman, stainless and without parts. That is pure, the light of lights; that is what the knowers of the Self know.'",
+      "gu": "'હિરણ્મય પરમ કોશમાં નિર્મળ, નિષ્કળ બ્રહ્મ છે. તે શુભ્ર છે, તે તેજોનું તેજ છે; તેને આત્મજ્ઞાનીઓ જાણે છે.'",
+      "hi": "'हिरण्मय परम कोश में निर्मल, निष्कल ब्रह्म है। वह शुभ्र है, वह ज्योतियों की ज्योति है; उसे आत्मज्ञानी जानते हैं।'" },
+    { "ref": "2.2.10", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'There the sun does not shine, nor the moon and stars; these lightnings do not shine, how then this fire? Everything shines after him who shines; by his light all this is illumined.'",
+      "gu": "'ત્યાં સૂર્ય પ્રકાશતો નથી, ચંદ્ર અને તારા પણ નહિ; આ વીજળીઓ પ્રકાશતી નથી, તો આ અગ્નિ ક્યાંથી? તે પ્રકાશે છે ત્યારે જ બધું તેની પાછળ પ્રકાશે છે; તેના પ્રકાશથી આ બધું પ્રકાશિત થાય છે.'",
+      "hi": "'वहाँ सूर्य नहीं चमकता, न चंद्र और तारे; ये बिजलियाँ नहीं चमकतीं, फिर यह अग्नि कहाँ? उसके प्रकाशित होने पर ही सब उसके पीछे प्रकाशित होता है; उसके प्रकाश से यह सब प्रकाशित होता है।'" },
+    { "ref": "2.2.11", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This immortal Brahman is in front, Brahman behind, Brahman to the south and to the north. Below and above it extends: Brahman alone is this universe, this greatest.'",
+      "gu": "'આ અમૃત બ્રહ્મ આગળ છે, બ્રહ્મ પાછળ છે, બ્રહ્મ દક્ષિણે અને ઉત્તરે છે. નીચે અને ઉપર પણ ફેલાયેલું છે: આ વિશ્વ, આ સર્વશ્રેષ્ઠ, બ્રહ્મ જ છે.'",
+      "hi": "'यह अमृत ब्रह्म आगे है, ब्रह्म पीछे है, ब्रह्म दक्षिण और उत्तर में है। नीचे और ऊपर भी फैला हुआ है: यह विश्व, यह सर्वश्रेष्ठ, ब्रह्म ही है।'" }
+  ],
+  "summary": {
+    "gu": "અંગિરસ ગુહામાં રહેલા, અણુથી પણ સૂક્ષ્મ અક્ષર બ્રહ્મને લક્ષ્ય કહે છે, અને ઓમ્ ધનુષ્ય, આત્મા બાણ અને બ્રહ્મ લક્ષ્યનું રૂપક આપે છે જેને અપ્રમત્ત થઈને વીંધવાનું છે. હૃદયાકાશમાં રહેલા આ આત્માને જોવાથી હૃદયની ગાંઠ ભેદાય છે અને સંશયો છેદાય છે. સૂર્ય, ચંદ્ર અને અગ્નિ ત્યાં પ્રકાશતા નથી; તેના પ્રકાશથી જ બધું પ્રકાશે છે, અને આ વિશ્વ બ્રહ્મ જ છે.",
+    "en": "Angiras calls the imperishable Brahman, dwelling in the cave and subtler than the subtle, the target, and gives the image of Om as the bow, the Self as the arrow and Brahman as the target to be pierced without carelessness. Seeing this Self in the space of the heart breaks the knot of the heart and cuts all doubts. The sun, moon and fire do not shine there; all shines by his light, and this universe is Brahman alone.",
+    "hi": "अंगिरस गुहा में स्थित, अणु से भी सूक्ष्म अक्षर ब्रह्म को लक्ष्य कहते हैं, और ओम् धनुष, आत्मा बाण और ब्रह्म लक्ष्य का रूपक देते हैं जिसे अप्रमत्त होकर वेधना है। हृदयाकाश में स्थित इस आत्मा को देखने से हृदय की गाँठ भिद जाती है और संशय कट जाते हैं। सूर्य, चंद्र और अग्नि वहाँ नहीं चमकते; उसी के प्रकाश से सब प्रकाशित होता है, और यह विश्व ब्रह्म ही है।"
+  },
+  "keyTeaching": {
+    "gu": "ઓમ્ના ધનુષ્યથી અપ્રમત્ત થઈને આત્મારૂપી બાણ બ્રહ્મમાં વીંધવું જોઈએ, કેમ કે તેના તેજથી જ બધું પ્રકાશે છે અને આ સમસ્ત વિશ્વ બ્રહ્મ જ છે.",
+    "en": "With the bow of Om one should, without carelessness, send the arrow of the Self into Brahman, for all shines by its light and this entire universe is Brahman alone.",
+    "hi": "ओम् के धनुष से अप्रमत्त होकर आत्मा रूपी बाण को ब्रह्म में बेधना चाहिए, क्योंकि उसी के प्रकाश से सब प्रकाशित है और यह सारा विश्व ब्रह्म ही है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ પ્રમાણે આત્મા ધનુષ્ય છે અને પ્રણવ બાણ છે.", "en": "According to the text, the Self is the bow and Om is the arrow.", "hi": "ग्रंथ के अनुसार आत्मा धनुष है और प्रणव बाण है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પ્રણવ ધનુષ્ય છે, આત્મા બાણ છે, અને બ્રહ્મ લક્ષ્ય કહેવાય છે.", "en": "The text says Om is the bow, the Self is the arrow, and Brahman is called the target.", "hi": "ग्रंथ कहता है कि प्रणव धनुष है, आत्मा बाण है, और ब्रह्म लक्ष्य कहा जाता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે ત્યાં સૂર્ય પ્રકાશતો નથી.", "en": "The text says the sun does not shine there.", "hi": "ग्रंथ कहता है कि वहाँ सूर्य नहीं चमकता।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ત્યાં સૂર્ય, ચંદ્ર, તારા કે વીજળી પ્રકાશતાં નથી; તેના પ્રકાશથી જ બધું પ્રકાશે છે.", "en": "The text says neither sun, moon, stars nor lightning shine there; all shines by his light.", "hi": "ग्रंथ कहता है कि वहाँ सूर्य, चंद्र, तारे या बिजली नहीं चमकते; उसी के प्रकाश से सब चमकता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "નાડીઓ કયા દૃષ્ટાંતથી એકઠી થયેલી કહી છે?", "en": "By what comparison are the channels described as gathered together?", "hi": "नाड़ियों के एकत्र होने को किस दृष्टांत से कहा गया है?" },
+      "options": { "gu": ["રથના નાભમાં આરાઓ", "વૃક્ષ પર પક્ષીઓ", "સમુદ્રમાં નદીઓ", "કમળમાં પાંખડીઓ"], "en": ["Spokes in the hub of a chariot wheel", "Birds on a tree", "Rivers in the sea", "Petals in a lotus"], "hi": ["रथ की नाभि में अरे", "वृक्ष पर पक्षी", "समुद्र में नदियाँ", "कमल में पंखुड़ियाँ"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: જ્યાં રથના નાભમાં આરાઓની જેમ નાડીઓ એકઠી થાય છે.", "en": "The text says: where the channels are gathered like spokes in the hub of a chariot wheel.", "hi": "ग्रंथ कहता है: जहाँ रथ की नाभि में अरों की भाँति नाड़ियाँ एकत्र होती हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "પર અને અવર બ્રહ્મને જોવાથી શું થાય છે?", "en": "What happens when the higher and the lower is seen?", "hi": "पर और अवर को देखने पर क्या होता है?" },
+      "options": { "gu": ["સ્વર્ગ મળે છે", "બધા દેવો પ્રસન્ન થાય છે", "હૃદયની ગાંઠ ભેદાય છે અને સંશયો છેદાય છે", "નવું શરીર મળે છે"], "en": ["Heaven is won", "All the devas are pleased", "The knot of the heart is broken and doubts are cut", "A new body is obtained"], "hi": ["स्वर्ग मिलता है", "सब देव प्रसन्न होते हैं", "हृदय की गाँठ भिद जाती है और संशय कट जाते हैं", "नया शरीर मिलता है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે હૃદયની ગાંઠ ભેદાય છે, બધા સંશયો છેદાય છે અને કર્મો ક્ષીણ થાય છે.", "en": "The text says the knot of the heart is broken, all doubts are cut and actions are exhausted.", "hi": "ग्रंथ कहता है कि हृदय की गाँठ भिद जाती है, सब संशय कट जाते हैं और कर्म क्षीण हो जाते हैं।" }
+    }
+  ]
+}

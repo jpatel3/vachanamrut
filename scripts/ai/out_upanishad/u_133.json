@@ -1,0 +1,66 @@
+{
+  "id": 133,
+  "title": { "en": "The Drum, the Conch and the One Source", "gu": "દુંદુભિ, શંખ અને એક આશ્રય", "hi": "दुंदुभि, शंख और एक आश्रय" },
+  "units": [
+    { "ref": "4.5.7", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The Brahmin class abandons him who knows the Brahmin class as other than the Self. The Kshatriya class abandons him who knows the Kshatriya class as other than the Self. The worlds abandon him who knows the worlds as other than the Self. The gods abandon him who knows the gods as other than the Self. The Vedas abandon him who knows the Vedas as other than the Self. Beings abandon him who knows beings as other than the Self. All abandons him who knows all as other than the Self. This Brahmin class, this Kshatriya class, these worlds, these gods, these Vedas, these beings, this all, is this Self.",
+      "gu": "જે બ્રાહ્મણત્વને આત્માથી અન્યત્ર જાણે છે તેને બ્રાહ્મણત્વ ત્યજી દે છે. જે ક્ષત્રિયત્વને આત્માથી અન્યત્ર જાણે છે તેને ક્ષત્રિયત્વ ત્યજી દે છે. જે લોકોને આત્માથી અન્યત્ર જાણે છે તેને લોકો ત્યજી દે છે. જે દેવોને આત્માથી અન્યત્ર જાણે છે તેને દેવો ત્યજી દે છે. જે વેદોને આત્માથી અન્યત્ર જાણે છે તેને વેદો ત્યજી દે છે. જે ભૂતોને આત્માથી અન્યત્ર જાણે છે તેને ભૂતો ત્યજી દે છે. જે સર્વને આત્માથી અન્યત્ર જાણે છે તેને સર્વ ત્યજી દે છે. આ બ્રાહ્મણત્વ, આ ક્ષત્રિયત્વ, આ લોકો, આ દેવો, આ વેદો, આ ભૂતો, આ સર્વ, એ જે આ આત્મા છે તે જ છે.",
+      "hi": "जो ब्राह्मणत्व को आत्मा से अन्यत्र जानता है, उसे ब्राह्मणत्व त्याग देता है। जो क्षत्रियत्व को आत्मा से अन्यत्र जानता है, उसे क्षत्रियत्व त्याग देता है। जो लोकों को आत्मा से अन्यत्र जानता है, उसे लोक त्याग देते हैं। जो देवों को आत्मा से अन्यत्र जानता है, उसे देव त्याग देते हैं। जो वेदों को आत्मा से अन्यत्र जानता है, उसे वेद त्याग देते हैं। जो भूतों को आत्मा से अन्यत्र जानता है, उसे भूत त्याग देते हैं। जो सबको आत्मा से अन्यत्र जानता है, उसे सब त्याग देता है। यह ब्राह्मणत्व, यह क्षत्रियत्व, ये लोक, ये देव, ये वेद, ये भूत, यह सब, वही है जो यह आत्मा है।" },
+    { "ref": "4.5.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "It is like this: when a drum is being beaten, one cannot grasp its outer sounds; but by grasping the drum, or the striker of the drum, the sound is grasped.",
+      "gu": "જેમ વગાડાતા દુંદુભિના બહારના શબ્દોને પકડી શકાતા નથી, પરંતુ દુંદુભિને પકડવાથી અથવા દુંદુભિ પર ઘા કરનારને પકડવાથી તેનો શબ્દ પકડાઈ જાય છે.",
+      "hi": "जैसे बजाए जाते हुए दुंदुभि के बाहरी शब्दों को पकड़ा नहीं जा सकता, परंतु दुंदुभि को पकड़ लेने से, या दुंदुभि पर आघात करने वाले को पकड़ लेने से, उसका शब्द पकड़ लिया जाता है।" },
+    { "ref": "4.5.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "It is like this: when a conch is being blown, one cannot grasp its outer sounds; but by grasping the conch, or the blower of the conch, the sound is grasped.",
+      "gu": "જેમ ફૂંકાતા શંખના બહારના શબ્દોને પકડી શકાતા નથી, પરંતુ શંખને પકડવાથી અથવા શંખ ફૂંકનારને પકડવાથી તેનો શબ્દ પકડાઈ જાય છે.",
+      "hi": "जैसे फूँके जाते हुए शंख के बाहरी शब्दों को पकड़ा नहीं जा सकता, परंतु शंख को पकड़ लेने से, या शंख फूँकने वाले को पकड़ लेने से, उसका शब्द पकड़ लिया जाता है।" },
+    { "ref": "4.5.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "It is like this: when a lute is being played, one cannot grasp its outer sounds; but by grasping the lute, or the player of the lute, the sound is grasped.",
+      "gu": "જેમ વગાડાતી વીણાના બહારના શબ્દોને પકડી શકાતા નથી, પરંતુ વીણાને પકડવાથી અથવા વીણા વગાડનારને પકડવાથી તેનો શબ્દ પકડાઈ જાય છે.",
+      "hi": "जैसे बजाई जाती हुई वीणा के बाहरी शब्दों को पकड़ा नहीं जा सकता, परंतु वीणा को पकड़ लेने से, या वीणा बजाने वाले को पकड़ लेने से, उसका शब्द पकड़ लिया जाता है।" },
+    { "ref": "4.5.11", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "It is like this: as smoke issues forth separately from a fire laid with damp wood, so, dear one, the Rigveda, the Yajurveda, the Samaveda, the Atharvangirasa hymns, the histories, the old narratives, the sciences, the Upanishads, the verses, the aphorisms, the explanations and commentaries, what is offered in sacrifice, what is poured, what is eaten, what is drunk, this world and the other world, and all beings, are the breath breathed out of this great Being. All these are breathed out of That alone.",
+      "gu": "જેમ ભીનાં લાકડાંથી સળગાવેલા અગ્નિમાંથી ધુમાડા જુદા જુદા નીકળે છે, તેમ, હે પ્રિય, આ મહાન ભૂતનો નિઃશ્વાસ આ છે: ઋગ્વેદ, યજુર્વેદ, સામવેદ, અથર્વાંગિરસ, ઇતિહાસ, પુરાણ, વિદ્યાઓ, ઉપનિષદો, શ્લોકો, સૂત્રો, અનુવ્યાખ્યાનો, વ્યાખ્યાનો, યજ્ઞમાં અર્પેલું, હોમેલું, ખવડાવેલું, પીવડાવેલું, આ લોક, પરલોક અને સર્વ ભૂતો. આ સર્વ એના જ નિઃશ્વાસો છે.",
+      "hi": "जैसे गीली लकड़ी से जलाई गई अग्नि से धुआँ अलग-अलग निकलता है, वैसे ही, हे प्रिय, इस महान भूत का निःश्वास यह है: ऋग्वेद, यजुर्वेद, सामवेद, अथर्वांगिरस, इतिहास, पुराण, विद्याएँ, उपनिषद्, श्लोक, सूत्र, अनुव्याख्यान, व्याख्यान, यज्ञ में अर्पित, हवन किया हुआ, खिलाया हुआ, पिलाया हुआ, यह लोक, परलोक और सब भूत। ये सब इसी के निःश्वास हैं।" },
+    { "ref": "4.5.12", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "It is like this: as the sea is the one meeting-place of all waters, so the skin is the one meeting-place of all touches; the two nostrils of all smells; the tongue of all tastes; the eye of all forms; the ear of all sounds; the mind of all intentions; the heart of all knowledges; the two hands of all actions; the organ of pleasure of all delights; the organ of excretion of all discharges; the two feet of all paths; speech of all the Vedas.",
+      "gu": "જેમ સર્વ જળોનું એક આશ્રયસ્થાન સમુદ્ર છે, તેમ સર્વ સ્પર્શોનું એક આશ્રયસ્થાન ત્વચા છે; સર્વ ગંધોનું બે નાસિકાઓ; સર્વ રસોનું જીભ; સર્વ રૂપોનું ચક્ષુ; સર્વ શબ્દોનું શ્રોત્ર; સર્વ સંકલ્પોનું મન; સર્વ વિદ્યાઓનું હૃદય; સર્વ કર્મોનું બે હાથ; સર્વ આનંદોનું ઉપસ્થ; સર્વ વિસર્ગોનું પાયુ; સર્વ માર્ગોનું બે પગ; સર્વ વેદોનું વાણી.",
+      "hi": "जैसे सब जलों का एक आश्रय समुद्र है, वैसे ही सब स्पर्शों का एक आश्रय त्वचा है; सब गंधों का दोनों नासिकाएँ; सब रसों का जिह्वा; सब रूपों का चक्षु; सब शब्दों का श्रोत्र; सब संकल्पों का मन; सब विद्याओं का हृदय; सब कर्मों का दोनों हाथ; सब आनंदों का उपस्थ; सब विसर्जनों का गुदा; सब मार्गों का दोनों पैर; सब वेदों की वाणी।" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય કહે છે કે જે સર્વને આત્માથી જુદું જાણે છે તેને સર્વ ત્યજી દે છે. દુંદુભિ, શંખ અને વીણાના દૃષ્ટાંતોથી તે બતાવે છે કે બહારના શબ્દો તેમના આશ્રયને પકડવાથી પકડાય છે. વેદો આ મહાન ભૂતના નિઃશ્વાસ છે, અને સમુદ્રની જેમ ઇન્દ્રિયો સર્વ વિષયોનો એક આશ્રય છે.",
+    "en": "Yajnavalkya says that all things abandon one who knows them as apart from the Self. With the drum, the conch and the lute he shows that outer sounds are grasped by grasping their source. The Vedas are the breath of the great Being, and each sense is the one meeting-place of its objects, as the sea is of waters.",
+    "hi": "याज्ञवल्क्य कहते हैं कि जो सबको आत्मा से भिन्न जानता है, उसे सब त्याग देते हैं। दुंदुभि, शंख और वीणा के दृष्टांतों से वे दिखाते हैं कि बाहरी शब्द अपने आश्रय को पकड़ने से पकड़े जाते हैं। वेद इस महान भूत के निःश्वास हैं, और समुद्र की भाँति प्रत्येक इंद्रिय अपने विषयों का एक आश्रय है।"
+  },
+  "keyTeaching": {
+    "gu": "જેમ વાદ્યને પકડવાથી તેનો શબ્દ પકડાય છે, તેમ સર્વના એક આશ્રય આત્માને જાણવાથી સર્વ જણાય છે.",
+    "en": "As the sound is grasped by grasping the instrument, so by knowing the Self, the one source of all, everything is known.",
+    "hi": "जैसे वाद्य को पकड़ने से उसका शब्द पकड़ा जाता है, वैसे ही सबके एक आश्रय आत्मा को जानने से सब जाना जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "જે સર્વને આત્માથી અન્યત્ર જાણે છે તેને સર્વ ત્યજી દે છે.", "en": "All abandons the one who knows all as other than the Self.", "hi": "जो सबको आत्मा से अन्यत्र जानता है, उसे सब त्याग देता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'જે સર્વને આત્માથી અન્યત્ર જાણે છે તેને સર્વ ત્યજી દે છે.'", "en": "The text says: 'All abandons him who knows all as other than the Self.'", "hi": "ग्रंथ में कहा है: 'जो सबको आत्मा से अन्यत्र जानता है, उसे सब त्याग देता है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "વાદ્યના બહારના શબ્દોને વાદ્ય પકડ્યા વિના પકડી શકાય છે.", "en": "The outer sounds of an instrument can be grasped without grasping the instrument.", "hi": "वाद्य के बाहरी शब्दों को वाद्य को पकड़े बिना पकड़ा जा सकता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે બહારના શબ્દોને પકડી શકાતા નથી, પણ વાદ્યને અથવા વગાડનારને પકડવાથી શબ્દ પકડાય છે.", "en": "The text says the outer sounds cannot be grasped, but by grasping the instrument or its player the sound is grasped.", "hi": "ग्रंथ कहता है कि बाहरी शब्दों को पकड़ा नहीं जा सकता, पर वाद्य या बजाने वाले को पकड़ने से शब्द पकड़ा जाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ અનુસાર સર્વ રૂપોનો એક આશ્રય શું છે?", "en": "According to the text, what is the one meeting-place of all forms?", "hi": "ग्रंथ के अनुसार सब रूपों का एक आश्रय क्या है?" },
+      "options": { "gu": ["કાન", "જીભ", "ત્વચા", "ચક્ષુ"], "en": ["The ear", "The tongue", "The skin", "The eye"], "hi": ["कान", "जिह्वा", "त्वचा", "चक्षु"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'સર્વ રૂપોનું ચક્ષુ એક આશ્રય છે.'", "en": "The text says: 'the eye is the one meeting-place of all forms.'", "hi": "ग्रंथ में कहा है: 'सब रूपों का चक्षु एक आश्रय है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર સમુદ્ર કોનો એક આશ્રય છે?", "en": "According to the text, of what is the sea the one meeting-place?", "hi": "ग्रंथ के अनुसार समुद्र किसका एक आश्रय है?" },
+      "options": { "gu": ["સર્વ જળોનો", "સર્વ ગંધોનો", "સર્વ માર્ગોનો", "સર્વ વેદોનો"], "en": ["Of all waters", "Of all smells", "Of all paths", "Of all the Vedas"], "hi": ["सब जलों का", "सब गंधों का", "सब मार्गों का", "सब वेदों का"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'જેમ સર્વ જળોનું એક આશ્રયસ્થાન સમુદ્ર છે.'", "en": "The text says: 'as the sea is the one meeting-place of all waters.'", "hi": "ग्रंथ में कहा है: 'जैसे सब जलों का एक आश्रय समुद्र है।'" }
+    }
+  ]
+}

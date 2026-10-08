@@ -1,0 +1,82 @@
+{
+  "id": 127,
+  "title": { "en": "The One Seer and the Bliss of Brahmaloka", "gu": "એક દ્રષ્ટા અને બ્રહ્મલોકનો આનંદ", "hi": "एक द्रष्टा और ब्रह्मलोक का आनंद" },
+  "units": [
+    { "ref": "4.3.24", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not smell, while smelling it does not smell; for there is no loss of the smeller's smelling, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could smell.",
+      "gu": "તે જે સૂંઘતો નથી, તે સૂંઘતો હોવા છતાં સૂંઘતો નથી; કેમ કે સૂંઘનારની સૂંઘવાની ક્રિયાનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેને તે સૂંઘે.",
+      "hi": "वह जो नहीं सूँघता, वह सूँघते हुए भी नहीं सूँघता; क्योंकि सूँघने वाले की सूँघने की क्रिया का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह सूँघे।" },
+    { "ref": "4.3.25", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not taste, while tasting it does not taste; for there is no loss of the taster's tasting, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could taste.",
+      "gu": "તે જે ચાખતો નથી, તે ચાખતો હોવા છતાં ચાખતો નથી; કેમ કે ચાખનારની ચાખવાની ક્રિયાનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેને તે ચાખે.",
+      "hi": "वह जो नहीं चखता, वह चखते हुए भी नहीं चखता; क्योंकि चखने वाले की चखने की क्रिया का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह चखे।" },
+    { "ref": "4.3.26", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not speak, while speaking it does not speak; for there is no loss of the speaker's speaking, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could speak.",
+      "gu": "તે જે બોલતો નથી, તે બોલતો હોવા છતાં બોલતો નથી; કેમ કે બોલનારની વાણીનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જે તે બોલે.",
+      "hi": "वह जो नहीं बोलता, वह बोलते हुए भी नहीं बोलता; क्योंकि बोलने वाले की वाणी का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह बोले।" },
+    { "ref": "4.3.27", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not hear, while hearing it does not hear; for there is no loss of the hearer's hearing, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could hear.",
+      "gu": "તે જે સાંભળતો નથી, તે સાંભળતો હોવા છતાં સાંભળતો નથી; કેમ કે સાંભળનારના શ્રવણનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેને તે સાંભળે.",
+      "hi": "वह जो नहीं सुनता, वह सुनते हुए भी नहीं सुनता; क्योंकि सुनने वाले के श्रवण का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह सुने।" },
+    { "ref": "4.3.28", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not think, while thinking it does not think; for there is no loss of the thinker's thinking, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could think.",
+      "gu": "તે જે મનન કરતો નથી, તે મનન કરતો હોવા છતાં મનન કરતો નથી; કેમ કે મનન કરનારના મનનનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેનું તે મનન કરે.",
+      "hi": "वह जो मनन नहीं करता, वह मनन करते हुए भी मनन नहीं करता; क्योंकि मनन करने वाले के मनन का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसका वह मनन करे।" },
+    { "ref": "4.3.29", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not touch, while touching it does not touch; for there is no loss of the toucher's touching, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could touch.",
+      "gu": "તે જે સ્પર્શતો નથી, તે સ્પર્શતો હોવા છતાં સ્પર્શતો નથી; કેમ કે સ્પર્શનારના સ્પર્શનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેને તે સ્પર્શે.",
+      "hi": "वह जो स्पर्श नहीं करता, वह स्पर्श करते हुए भी स्पर्श नहीं करता; क्योंकि स्पर्श करने वाले के स्पर्श का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह स्पर्श करे।" },
+    { "ref": "4.3.30", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "That it does not know, while knowing it does not know; for there is no loss of the knower's knowing, because it is imperishable. But there is no second thing, nothing other than it and separate from it, that it could know.",
+      "gu": "તે જે જાણતો નથી, તે જાણતો હોવા છતાં જાણતો નથી; કેમ કે જાણનારના જ્ઞાનનો લોપ થતો નથી, અવિનાશી હોવાથી. પરંતુ તેનાથી બીજું, અન્ય અને અલગ, કંઈ છે જ નહીં જેને તે જાણે.",
+      "hi": "वह जो नहीं जानता, वह जानते हुए भी नहीं जानता; क्योंकि जानने वाले के ज्ञान का लोप नहीं होता, अविनाशी होने से। पर उससे दूसरा, अन्य और पृथक्, कुछ है ही नहीं जिसे वह जाने।" },
+    { "ref": "4.3.31", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Where there is, as it were, another, there one would see another, smell another, taste another, speak to another, hear another, think of another, touch another, know another.",
+      "gu": "જ્યાં જાણે અન્ય હોય, ત્યાં એક બીજાને જુએ, એક બીજાને સૂંઘે, એક બીજાને ચાખે, એક બીજાને કહે, એક બીજાને સાંભળે, એક બીજાનું મનન કરે, એક બીજાને સ્પર્શે, એક બીજાને જાણે.",
+      "hi": "जहाँ मानो दूसरा हो, वहाँ एक दूसरे को देखे, एक दूसरे को सूँघे, एक दूसरे को चखे, एक दूसरे से बोले, एक दूसरे को सुने, एक दूसरे का मनन करे, एक दूसरे को स्पर्श करे, एक दूसरे को जाने।" },
+    { "ref": "4.3.32", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Like water, one, the seer, without duality, he becomes. This is the world of Brahman, O emperor. Thus Yajnavalkya instructed him. This is his highest goal, this is his highest wealth, this is his highest world, this is his highest bliss. On a measure of this very bliss other beings live.",
+      "gu": "જળ જેવો, એક, દ્વૈતરહિત દ્રષ્ટા તે બને છે. હે સમ્રાટ, આ બ્રહ્મલોક છે. આમ યાજ્ઞવલ્ક્યે તેને ઉપદેશ આપ્યો. આ તેની પરમ ગતિ છે, આ તેની પરમ સંપત્તિ છે, આ તેનો પરમ લોક છે, આ તેનો પરમ આનંદ છે. આ જ આનંદની એક માત્રા પર બીજાં ભૂતો જીવે છે.",
+      "hi": "जल जैसा, एक, द्वैतरहित द्रष्टा वह होता है। हे सम्राट, यह ब्रह्मलोक है। इस प्रकार याज्ञवल्क्य ने उसे उपदेश दिया। यह उसकी परम गति है, यह उसकी परम संपत्ति है, यह उसका परम लोक है, यह उसका परम आनंद है। इसी आनंद की एक मात्रा पर दूसरे भूत जीते हैं।" },
+    { "ref": "4.3.33", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Whoever among men is accomplished and prosperous, lord over others, most richly endowed with all human enjoyments, his is the highest bliss of men. Now a hundred of these human blisses are one bliss of the fathers who have won their worlds. A hundred of the blisses of the fathers who have won their worlds are one bliss in the world of the gandharvas. A hundred of the blisses in the world of the gandharvas are one bliss of the gods by action, who attain godhood by action. A hundred of the blisses of the gods by action are one bliss of the gods by birth, and also of one learned in the Veda, free from crookedness and untouched by desire. A hundred of the blisses of the gods by birth are one bliss in the world of Prajapati, and also of one learned in the Veda, free from crookedness and untouched by desire. A hundred of the blisses in the world of Prajapati are one bliss in the world of Brahman, and also of one learned in the Veda, free from crookedness and untouched by desire. Now this is the highest bliss. This is the world of Brahman, O emperor, said Yajnavalkya. 'I give you, venerable sir, a thousand. Speak further, for the sake of liberation alone.' Here Yajnavalkya became afraid: 'The intelligent king has driven me out of all my limits.'",
+      "gu": "માણસોમાં જે સિદ્ધ અને સમૃદ્ધ હોય, બીજાઓનો અધિપતિ હોય, સર્વ માનવીય ભોગોથી અત્યંત સંપન્ન હોય, તે માણસોનો પરમ આનંદ છે. હવે માણસોના આ સો આનંદો એ જીતેલા લોકવાળા પિતૃઓનો એક આનંદ છે. જીતેલા લોકવાળા પિતૃઓના સો આનંદો એ ગંધર્વલોકનો એક આનંદ છે. ગંધર્વલોકના સો આનંદો એ કર્મદેવોનો એક આનંદ છે, જેઓ કર્મથી દેવત્વ પામે છે. કર્મદેવોના સો આનંદો એ આજાનદેવોનો એક આનંદ છે, અને તે વેદજ્ઞ, નિષ્કપટ અને કામનાથી અસ્પૃષ્ટનો પણ છે. આજાનદેવોના સો આનંદો એ પ્રજાપતિલોકનો એક આનંદ છે, અને તે વેદજ્ઞ, નિષ્કપટ અને કામનાથી અસ્પૃષ્ટનો પણ છે. પ્રજાપતિલોકના સો આનંદો એ બ્રહ્મલોકનો એક આનંદ છે, અને તે વેદજ્ઞ, નિષ્કપટ અને કામનાથી અસ્પૃષ્ટનો પણ છે. હવે આ જ પરમ આનંદ છે. હે સમ્રાટ, આ બ્રહ્મલોક છે, એમ યાજ્ઞવલ્ક્યે કહ્યું. 'ભગવન્, હું તમને હજાર આપું છું. આથી આગળ મોક્ષને માટે જ કહો.' અહીં યાજ્ઞવલ્ક્ય ભયભીત થયા: 'બુદ્ધિમાન રાજાએ મને મારી સર્વ મર્યાદાઓમાંથી બહાર કાઢ્યો.'",
+      "hi": "मनुष्यों में जो सिद्ध और समृद्ध हो, दूसरों का अधिपति हो, सब मानवीय भोगों से अत्यंत संपन्न हो, वह मनुष्यों का परम आनंद है। अब मनुष्यों के ये सौ आनंद जीते हुए लोकों वाले पितरों का एक आनंद हैं। जीते हुए लोकों वाले पितरों के सौ आनंद गंधर्वलोक का एक आनंद हैं। गंधर्वलोक के सौ आनंद कर्मदेवों का एक आनंद हैं, जो कर्म से देवत्व प्राप्त करते हैं। कर्मदेवों के सौ आनंद आजानदेवों का एक आनंद हैं, और उस वेदज्ञ, निष्कपट और कामना से अस्पृष्ट का भी। आजानदेवों के सौ आनंद प्रजापतिलोक का एक आनंद हैं, और उस वेदज्ञ, निष्कपट और कामना से अस्पृष्ट का भी। प्रजापतिलोक के सौ आनंद ब्रह्मलोक का एक आनंद हैं, और उस वेदज्ञ, निष्कपट और कामना से अस्पृष्ट का भी। अब यही परम आनंद है। हे सम्राट, यह ब्रह्मलोक है, ऐसा याज्ञवल्क्य ने कहा। 'भगवन्, मैं आपको एक हज़ार देता हूँ। इससे आगे मोक्ष के लिए ही कहिए।' यहाँ याज्ञवल्क्य भयभीत हुए: 'बुद्धिमान राजा ने मुझे मेरी सब मर्यादाओं से बाहर निकाल दिया।'" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય કહે છે કે તે આત્મા જોતો, સૂંઘતો, ચાખતો, બોલતો, સાંભળતો, મનન કરતો, સ્પર્શતો અને જાણતો હોવા છતાં નથી જોતો, કેમ કે દ્રષ્ટાની દૃષ્ટિ અવિનાશી છે અને તેનાથી જુદું કંઈ નથી. જ્યાં દ્વૈત હોય ત્યાં જ એક બીજાને જુએ; દ્વૈતરહિત એક દ્રષ્ટા બ્રહ્મલોક છે. પછી તે માનવ આનંદથી શરૂ કરી સો ગણા વધતા આનંદોનો ક્રમ બ્રહ્મલોક સુધી કહે છે, અને જનક ફરી મોક્ષ વિશે પૂછે છે.",
+    "en": "Yajnavalkya says that the Self, though seeing, smelling, tasting, speaking, hearing, thinking, touching and knowing, does not do so, because the seer's seeing is imperishable and nothing separate from it exists. Only where there is duality does one see another; the one seer without duality is the world of Brahman. He then lists a ladder of blisses, each a hundred times the last, from the human up to Brahmaloka, and Janaka again asks about liberation.",
+    "hi": "याज्ञवल्क्य कहते हैं कि वह आत्मा देखते, सूँघते, चखते, बोलते, सुनते, मनन करते, स्पर्श करते और जानते हुए भी नहीं करता, क्योंकि द्रष्टा की दृष्टि अविनाशी है और उससे अलग कुछ नहीं है। जहाँ द्वैत हो वहीं एक दूसरे को देखे; द्वैतरहित एक द्रष्टा ब्रह्मलोक है। फिर वे मानव आनंद से लेकर सौ-सौ गुने बढ़ते आनंदों का क्रम ब्रह्मलोक तक बताते हैं, और जनक फिर मोक्ष के विषय में पूछते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "જ્યાં બીજું કંઈ નથી ત્યાં દ્વૈતરહિત એક દ્રષ્ટા જ બ્રહ્મલોક છે, અને તે જ પરમ આનંદ છે.",
+    "en": "Where there is no other, the one seer without duality is the world of Brahman, and that is the highest bliss.",
+    "hi": "जहाँ कोई दूसरा नहीं, वहाँ द्वैतरहित एक द्रष्टा ही ब्रह्मलोक है, और वही परम आनंद है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે દ્રષ્ટાની દૃષ્ટિનો લોપ થતો નથી.", "en": "Yajnavalkya said there is no loss of the seer's seeing.", "hi": "याज्ञवल्क्य ने कहा कि द्रष्टा की दृष्टि का लोप नहीं होता।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'દ્રષ્ટાની દૃષ્ટિનો લોપ નથી, અવિનાશી હોવાથી.'", "en": "He said: 'There is no loss of the seer's seeing, because it is imperishable.'", "hi": "उन्होंने कहा: 'द्रष्टा की दृष्टि का लोप नहीं, अविनाशी होने से।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "માનવ આનંદ બ્રહ્મલોકના આનંદથી વધારે છે.", "en": "Human bliss is greater than the bliss of Brahmaloka.", "hi": "मानव आनंद ब्रह्मलोक के आनंद से अधिक है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ક્રમમાં દરેક આનંદ અગાઉના કરતાં સો ગણો છે, અંતે બ્રહ્મલોકનો આનંદ છે.", "en": "In the ladder each bliss is a hundred times the previous one, and the bliss of Brahmaloka comes last.", "hi": "क्रम में हर आनंद पिछले से सौ गुना है, और अंत में ब्रह्मलोक का आनंद है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "માનવ આનંદના સો ગણા આનંદવાળા કોણ છે?", "en": "Whose bliss is a hundred times the highest human bliss?", "hi": "सर्वोच्च मानव आनंद से सौ गुने आनंद वाले कौन हैं?" },
+      "options": { "gu": ["ગંધર્વો", "પ્રજાપતિ", "જીતેલા લોકવાળા પિતૃઓ", "કર્મદેવો"], "en": ["The gandharvas", "Prajapati", "The fathers who have won their worlds", "The gods by action"], "hi": ["गंधर्व", "प्रजापति", "जीते हुए लोकों वाले पितर", "कर्मदेव"] },
+      "explanation": { "gu": "માણસોના સો આનંદો એ જીતેલા લોકવાળા પિતૃઓનો એક આનંદ છે.", "en": "A hundred human blisses are one bliss of the fathers who have won their worlds.", "hi": "मनुष्यों के सौ आनंद जीते हुए लोकों वाले पितरों का एक आनंद हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર બ્રહ્મલોક શું છે?", "en": "What does Yajnavalkya say the world of Brahman is?", "hi": "याज्ञवल्क्य के अनुसार ब्रह्मलोक क्या है?" },
+      "options": { "gu": ["સ્વર્ગનો મહેલ", "સૂર્યનો માર્ગ", "ચંદ્રનો લોક", "જળ જેવો દ્વૈતરહિત એક દ્રષ્ટા"], "en": ["A palace in heaven", "The path of the sun", "The world of the moon", "The one seer, like water, without duality"], "hi": ["स्वर्ग का महल", "सूर्य का मार्ग", "चंद्र का लोक", "जल जैसा द्वैतरहित एक द्रष्टा"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જળ જેવો એક દ્રષ્ટા, દ્વૈતરહિત... આ બ્રહ્મલોક છે.'", "en": "He said: 'Like water, one seer, without duality... this is the world of Brahman.'", "hi": "उन्होंने कहा: 'जल जैसा एक द्रष्टा, द्वैतरहित... यह ब्रह्मलोक है।'" }
+    }
+  ]
+}

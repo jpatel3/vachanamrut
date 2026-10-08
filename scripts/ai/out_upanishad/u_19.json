@@ -1,0 +1,82 @@
+{
+  "id": 19,
+  "title": { "en": "All Things Arise from the Imperishable Person", "gu": "બધું અક્ષર પુરુષમાંથી ઉદ્ભવે છે", "hi": "सब कुछ अक्षर पुरुष से उत्पन्न होता है" },
+  "units": [
+    { "ref": "2.1.1", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This is the truth: as from a blazing fire sparks of the same form fly forth in thousands, so, dear one, from the imperishable manifold beings are born, and into it they go again.'",
+      "gu": "'આ સત્ય છે: જેમ સારી રીતે પ્રજ્વલિત અગ્નિમાંથી તેના જેવા જ સ્વરૂપના હજારો તણખા ઉડે છે, તેમ હે સૌમ્ય, અક્ષરમાંથી અનેક પ્રકારના ભાવો ઉત્પન્ન થાય છે, અને તેમાં જ પાછા જાય છે.'",
+      "hi": "'यह सत्य है: जैसे भली-भाँति प्रज्वलित अग्नि से उसी रूप की हज़ारों चिनगारियाँ निकलती हैं, वैसे हे सौम्य, अक्षर से अनेक प्रकार के भाव उत्पन्न होते हैं, और उसी में फिर लौट जाते हैं।'" },
+    { "ref": "2.1.2", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The person is divine and formless; he is within and without, unborn, without breath, without mind, pure, higher than the highest imperishable.'",
+      "gu": "'તે પુરુષ દિવ્ય અને અમૂર્ત છે; તે બહાર અને અંદર છે, અજન્મા છે, પ્રાણરહિત, મનરહિત, શુભ્ર અને અક્ષરથી પણ પર છે.'",
+      "hi": "'वह पुरुष दिव्य और अमूर्त है; वह बाहर और भीतर है, अजन्मा है, प्राणरहित, मनरहित, शुभ्र और अक्षर से भी पर है।'" },
+    { "ref": "2.1.3", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him are born prana, mind and all the senses; space, air, light, water, and earth, the supporter of all.'",
+      "gu": "'તેનાથી પ્રાણ, મન અને સર્વ ઇન્દ્રિયો ઉત્પન્ન થાય છે; આકાશ, વાયુ, જ્યોતિ, જળ અને વિશ્વને ધારણ કરનારી પૃથ્વી.'",
+      "hi": "'उससे प्राण, मन और सब इन्द्रियाँ उत्पन्न होती हैं; आकाश, वायु, ज्योति, जल और विश्व को धारण करने वाली पृथ्वी।'" },
+    { "ref": "2.1.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Fire is his head; the moon and the sun are his eyes; the quarters are his ears; the revealed Vedas are his speech; air is his breath; the universe is his heart; from his feet came the earth. He is the inner Self of all beings.'",
+      "gu": "'અગ્નિ તેનું મસ્તક છે; ચંદ્ર અને સૂર્ય તેની બે આંખો છે; દિશાઓ તેના બે કાન છે; પ્રગટ થયેલા વેદો તેની વાણી છે; વાયુ તેનો પ્રાણ છે; વિશ્વ તેનું હૃદય છે; તેના પગમાંથી પૃથ્વી થઈ. તે સર્વ ભૂતોનો અંતરાત્મા છે.'",
+      "hi": "'अग्नि उसका मस्तक है; चंद्र और सूर्य उसके नेत्र हैं; दिशाएँ उसके कान हैं; प्रकट हुए वेद उसकी वाणी हैं; वायु उसका प्राण है; विश्व उसका हृदय है; उसके पैरों से पृथ्वी हुई। वह सब भूतों का अंतरात्मा है।'" },
+    { "ref": "2.1.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him comes fire, whose fuel is the sun; from soma comes the rain-cloud, and plants on the earth. The male pours seed into the woman; many creatures are born from the person.'",
+      "gu": "'તેનાથી અગ્નિ થાય છે, જેની સમિધ સૂર્ય છે; સોમથી મેઘ અને પૃથ્વી પર ઔષધિઓ. પુરુષ સ્ત્રીમાં રેતસ્ સિંચે છે; પુરુષમાંથી ઘણી પ્રજાઓ ઉત્પન્ન થઈ છે.'",
+      "hi": "'उससे अग्नि होती है, जिसकी समिधा सूर्य है; सोम से मेघ और पृथ्वी पर औषधियाँ। पुरुष स्त्री में रेतस् सींचता है; पुरुष से बहुत-सी प्रजाएँ उत्पन्न हुई हैं।'" },
+    { "ref": "2.1.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him come the Rig verses, the Saman, the Yajus, initiation, all sacrifices and rites and fees; the year and the sacrificer, and the worlds where the moon purifies and where the sun shines.'",
+      "gu": "'તેનાથી ઋચાઓ, સામ, યજુ, દીક્ષા, બધા યજ્ઞો, ક્રતુઓ અને દક્ષિણાઓ; સંવત્સર અને યજમાન, અને તે લોકો જ્યાં સોમ પાવન કરે છે અને જ્યાં સૂર્ય તપે છે.'",
+      "hi": "'उससे ऋचाएँ, साम, यजुष्, दीक्षा, सब यज्ञ, क्रतु और दक्षिणाएँ; संवत्सर और यजमान, तथा वे लोक जहाँ सोम पवित्र करता है और जहाँ सूर्य तपता है।'" },
+    { "ref": "2.1.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him the devas are born in many ways, the Sadhyas, men, animals, birds; the in-breath and the out-breath, rice and barley, tapas, faith, truth, continence and rule.'",
+      "gu": "'તેનાથી દેવો અનેક રીતે ઉત્પન્ન થયા, સાધ્યો, મનુષ્યો, પશુઓ, પક્ષીઓ; પ્રાણ અને અપાન, ચોખા અને જવ, તપ, શ્રદ્ધા, સત્ય, બ્રહ્મચર્ય અને વિધિ.'",
+      "hi": "'उससे देव अनेक प्रकार से उत्पन्न हुए, साध्य, मनुष्य, पशु, पक्षी; प्राण और अपान, चावल और जौ, तप, श्रद्धा, सत्य, ब्रह्मचर्य और विधि।'" },
+    { "ref": "2.1.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him arise the seven pranas, the seven flames, the seven fuels, the seven offerings, and these seven worlds in which the pranas move, seven and seven, placed in the cave.'",
+      "gu": "'તેનાથી સાત પ્રાણો, સાત જ્વાળાઓ, સાત સમિધો, સાત હોમ ઉત્પન્ન થાય છે; અને આ સાત લોકો જેમાં ગુહામાં રહેલા, મુકાયેલા સાત-સાત પ્રાણો વિચરે છે.'",
+      "hi": "'उससे सात प्राण, सात ज्वालाएँ, सात समिधाएँ, सात होम उत्पन्न होते हैं; और ये सात लोक जिनमें गुहा में स्थित, रखे हुए सात-सात प्राण विचरते हैं।'" },
+    { "ref": "2.1.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'From him come the oceans and all the mountains; from him flow the rivers of every form; from him come all the plants and the sap by which this inner Self remains together with the elements.'",
+      "gu": "'તેનાથી સમુદ્રો અને બધા પર્વતો; તેનાથી સર્વ રૂપની નદીઓ વહે છે; તેનાથી બધી ઔષધિઓ અને રસ, જેના વડે આ અંતરાત્મા ભૂતો સાથે રહે છે.'",
+      "hi": "'उससे समुद्र और सब पर्वत; उससे सब रूपों की नदियाँ बहती हैं; उससे सब औषधियाँ और रस, जिनसे यह अंतरात्मा भूतों के साथ स्थित रहता है।'" },
+    { "ref": "2.1.10", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The person alone is all this: action, tapas, Brahman, the supreme immortal. He who knows this, placed in the cave, he, dear one, here cuts asunder the knot of ignorance.'",
+      "gu": "'આ બધું પુરુષ જ છે: કર્મ, તપ, બ્રહ્મ, પરમ અમૃત. જે આને ગુહામાં રહેલું જાણે છે, તે, હે સૌમ્ય, અહીં જ અવિદ્યાની ગાંઠ તોડી નાખે છે.'",
+      "hi": "'यह सब पुरुष ही है: कर्म, तप, ब्रह्म, परम अमृत। जो इसे गुहा में स्थित जानता है, वह, हे सौम्य, यहीं अविद्या की गाँठ को काट डालता है।'" }
+  ],
+  "summary": {
+    "gu": "અંગિરસ સમજાવે છે કે અગ્નિમાંથી તણખાની જેમ અક્ષરમાંથી સર્વ ભાવો ઉદ્ભવે છે અને તેમાં જ લય પામે છે. તે દિવ્ય, અમૂર્ત, પ્રાણ અને મન વિનાનો પુરુષ છે; તેનામાંથી પ્રાણ, મન, ભૂતો, વેદો, યજ્ઞો, દેવો, મનુષ્યો, સમુદ્રો અને પર્વતો ઉત્પન્ન થાય છે. જે તેને ગુહામાં જાણે છે તે અવિદ્યાની ગાંઠ તોડે છે.",
+    "en": "Angiras explains that from the imperishable all beings arise like sparks from a fire and return into it. This person is divine, formless, without breath or mind; from him come prana, mind, the elements, the Vedas, sacrifices, devas, men, oceans and mountains. One who knows him in the cave cuts the knot of ignorance.",
+    "hi": "अंगिरस समझाते हैं कि अग्नि से चिनगारियों की भाँति अक्षर से सब भाव उत्पन्न होते हैं और उसी में लीन हो जाते हैं। वह पुरुष दिव्य, अमूर्त, प्राण और मन से रहित है; उससे प्राण, मन, भूत, वेद, यज्ञ, देव, मनुष्य, समुद्र और पर्वत उत्पन्न होते हैं। जो उसे गुहा में जानता है वह अविद्या की गाँठ को काट देता है।"
+  },
+  "keyTeaching": {
+    "gu": "આ સમગ્ર વિશ્વ દિવ્ય, અમૂર્ત પુરુષમાંથી ઉદ્ભવે છે, અને ગુહામાં રહેલા તેને જાણનાર અવિદ્યાની ગાંઠ તોડે છે.",
+    "en": "The whole universe arises from the divine, formless person, and one who knows him in the cave cuts the knot of ignorance.",
+    "hi": "यह सारा विश्व दिव्य, अमूर्त पुरुष से उत्पन्न होता है, और गुहा में स्थित उसे जानने वाला अविद्या की गाँठ काट देता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ પ્રમાણે પુરુષ પ્રાણ અને મન વિનાનો છે.", "en": "According to the text, the person is without breath and without mind.", "hi": "ग्रंथ के अनुसार पुरुष प्राण और मन से रहित है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે દિવ્ય, અમૂર્ત, અજન્મા, પ્રાણરહિત, મનરહિત અને શુભ્ર છે.", "en": "The text says he is divine, formless, unborn, without breath, without mind, pure.", "hi": "ग्रंथ कहता है कि वह दिव्य, अमूर्त, अजन्मा, प्राणरहित, मनरहित और शुभ्र है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે વેદો પુરુષથી ઉત્પન્ન થયા નથી.", "en": "The text says that the Vedas were not produced from the person.", "hi": "ग्रंथ कहता है कि वेद पुरुष से उत्पन्न नहीं हुए।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેનાથી ઋચાઓ, સામ, યજુ, દીક્ષા અને બધા યજ્ઞો ઉત્પન્ન થાય છે.", "en": "The text says from him come the Rig verses, Saman, Yajus, initiation and all sacrifices.", "hi": "ग्रंथ कहता है कि उससे ऋचाएँ, साम, यजुष्, दीक्षा और सब यज्ञ उत्पन्न होते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અક્ષરમાંથી ભાવો ઉત્પન્ન થવાનું દૃષ્ટાંત શું છે?", "en": "What is the comparison for beings arising from the imperishable?", "hi": "अक्षर से भावों की उत्पत्ति का दृष्टांत क्या है?" },
+      "options": { "gu": ["નદીઓ સમુદ્રમાંથી વહે છે", "બીજમાંથી વૃક્ષ ઊગે છે", "પ્રજ્વલિત અગ્નિમાંથી તણખા ઊડે છે", "સૂર્યમાંથી કિરણો નીકળે છે"], "en": ["Rivers flowing from the sea", "A tree growing from a seed", "Sparks flying from a blazing fire", "Rays coming from the sun"], "hi": ["नदियाँ समुद्र से बहती हैं", "बीज से वृक्ष उगता है", "प्रज्वलित अग्नि से चिनगारियाँ निकलती हैं", "सूर्य से किरणें निकलती हैं"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જેમ પ્રજ્વલિત અગ્નિમાંથી તેના જેવા હજારો તણખા ઊડે છે, તેમ અક્ષરમાંથી ભાવો ઉત્પન્ન થાય છે.", "en": "The text says that as thousands of sparks of the same form fly from a blazing fire, so beings arise from the imperishable.", "hi": "ग्रंथ कहता है कि जैसे प्रज्वलित अग्नि से उसी रूप की हज़ारों चिनगारियाँ निकलती हैं, वैसे अक्षर से भाव उत्पन्न होते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગુહામાં રહેલા પુરુષને જાણનાર શું કરે છે?", "en": "What does one who knows the person placed in the cave do?", "hi": "गुहा में स्थित पुरुष को जानने वाला क्या करता है?" },
+      "options": { "gu": ["સાત લોક જીતે છે", "સૂર્યને પ્રસન્ન કરે છે", "બધા યજ્ઞો પૂર્ણ કરે છે", "અવિદ્યાની ગાંઠ તોડે છે"], "en": ["Wins the seven worlds", "Pleases the sun", "Completes all sacrifices", "Cuts the knot of ignorance"], "hi": ["सात लोक जीतता है", "सूर्य को प्रसन्न करता है", "सब यज्ञ पूर्ण करता है", "अविद्या की गाँठ काटता है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જે આને ગુહામાં જાણે છે તે અહીં જ અવિદ્યાની ગાંઠ તોડે છે.", "en": "The text says one who knows this in the cave cuts the knot of ignorance here.", "hi": "ग्रंथ कहता है कि जो इसे गुहा में जानता है वह यहीं अविद्या की गाँठ काटता है।" }
+    }
+  ]
+}

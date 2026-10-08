@@ -1,0 +1,70 @@
+{
+  "id": 84,
+  "title": { "en": "Gods and Asuras and the Udgitha", "gu": "દેવો, અસુરો અને ઉદ્ગીથ", "hi": "देव, असुर और उद्गीथ" },
+  "units": [
+    { "ref": "1.3.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Two kinds were the descendants of Prajapati: the gods and the asuras. Of these, the gods were the younger and the asuras the elder. They contended with one another in these worlds. The gods said, 'Come, let us overcome the asuras at the sacrifice by means of the udgitha.'",
+      "gu": "પ્રજાપતિનાં સંતાન બે પ્રકારનાં હતાં: દેવો અને અસુરો. તેમાં દેવો નાના હતા અને અસુરો મોટા. તેઓ આ લોકોમાં એકબીજા સાથે સ્પર્ધા કરતા હતા. દેવોએ કહ્યું, 'ચાલો, યજ્ઞમાં ઉદ્ગીથ વડે અસુરોને ઓળંગી જઈએ.'",
+      "hi": "प्रजापति की संतानें दो प्रकार की थीं: देव और असुर। उनमें देव छोटे थे और असुर बड़े। वे इन लोकों में एक-दूसरे से स्पर्धा करते थे। देवों ने कहा, 'आओ, यज्ञ में उद्गीथ के द्वारा असुरों को लाँघ जाएँ।'" },
+    { "ref": "1.3.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "They said to speech, 'You sing the udgitha for us.' 'So be it,' and speech sang for them. The enjoyment that is in speech, it sang for the gods; the good that one speaks, it kept for itself. They knew, 'Through this singer they will surpass us.' They rushed upon it and pierced it with evil. That evil is this: when one speaks what is improper, that is that evil.",
+      "gu": "તેમણે વાણીને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી વાણીએ તેમને માટે ઉદ્ગાન કર્યું. વાણીમાં જે ભોગ છે તે તેણે દેવોને માટે ગાયો; જે કલ્યાણ બોલે છે તે પોતાના માટે. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેના પર ધસી ગયા અને તેને પાપથી વીંધી નાખી. તે પાપ આ છે: જે અયોગ્ય બોલે છે, તે જ તે પાપ છે.",
+      "hi": "उन्होंने वाणी से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर वाणी ने उनके लिए उद्गान किया। वाणी में जो भोग है वह उसने देवों के लिए गाया; जो कल्याण बोलती है वह अपने लिए। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उस पर टूट पड़े और उसे पाप से बेध दिया। वह पाप यह है: जो अनुचित बोलता है, वही वह पाप है।" },
+    { "ref": "1.3.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they said to the breath, 'You sing the udgitha for us.' 'So be it,' and the breath sang for them. The enjoyment that is in the breath, it sang for the gods; the good that one smells, it kept for itself. They knew, 'Through this singer they will surpass us.' They rushed upon it and pierced it with evil. That evil is this: when one smells what is improper, that is that evil.",
+      "gu": "પછી તેમણે પ્રાણને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી પ્રાણે તેમને માટે ઉદ્ગાન કર્યું. પ્રાણમાં જે ભોગ છે તે તેણે દેવોને માટે ગાયો; જે કલ્યાણ સૂંઘે છે તે પોતાના માટે. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેના પર ધસી ગયા અને તેને પાપથી વીંધી નાખ્યો. તે પાપ આ છે: જે અયોગ્ય સૂંઘે છે, તે જ તે પાપ છે.",
+      "hi": "फिर उन्होंने प्राण से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर प्राण ने उनके लिए उद्गान किया। प्राण में जो भोग है वह उसने देवों के लिए गाया; जो कल्याण सूँघता है वह अपने लिए। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उस पर टूट पड़े और उसे पाप से बेध दिया। वह पाप यह है: जो अनुचित सूँघता है, वही वह पाप है।" },
+    { "ref": "1.3.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they said to the eye, 'You sing the udgitha for us.' 'So be it,' and the eye sang for them. The enjoyment that is in the eye, it sang for the gods; the good that one sees, it kept for itself. They knew, 'Through this singer they will surpass us.' They rushed upon it and pierced it with evil. That evil is this: when one sees what is improper, that is that evil.",
+      "gu": "પછી તેમણે ચક્ષુને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી ચક્ષુએ તેમને માટે ઉદ્ગાન કર્યું. ચક્ષુમાં જે ભોગ છે તે તેણે દેવોને માટે ગાયો; જે કલ્યાણ જુએ છે તે પોતાના માટે. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેના પર ધસી ગયા અને તેને પાપથી વીંધી નાખ્યું. તે પાપ આ છે: જે અયોગ્ય જુએ છે, તે જ તે પાપ છે.",
+      "hi": "फिर उन्होंने चक्षु से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर चक्षु ने उनके लिए उद्गान किया। चक्षु में जो भोग है वह उसने देवों के लिए गाया; जो कल्याण देखता है वह अपने लिए। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उस पर टूट पड़े और उसे पाप से बेध दिया। वह पाप यह है: जो अनुचित देखता है, वही वह पाप है।" },
+    { "ref": "1.3.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they said to the ear, 'You sing the udgitha for us.' 'So be it,' and the ear sang for them. The enjoyment that is in the ear, it sang for the gods; the good that one hears, it kept for itself. They knew, 'Through this singer they will surpass us.' They rushed upon it and pierced it with evil. That evil is this: when one hears what is improper, that is that evil.",
+      "gu": "પછી તેમણે શ્રોત્રને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી શ્રોત્રે તેમને માટે ઉદ્ગાન કર્યું. શ્રોત્રમાં જે ભોગ છે તે તેણે દેવોને માટે ગાયો; જે કલ્યાણ સાંભળે છે તે પોતાના માટે. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેના પર ધસી ગયા અને તેને પાપથી વીંધી નાખ્યું. તે પાપ આ છે: જે અયોગ્ય સાંભળે છે, તે જ તે પાપ છે.",
+      "hi": "फिर उन्होंने श्रोत्र से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर श्रोत्र ने उनके लिए उद्गान किया। श्रोत्र में जो भोग है वह उसने देवों के लिए गाया; जो कल्याण सुनता है वह अपने लिए। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उस पर टूट पड़े और उसे पाप से बेध दिया। वह पाप यह है: जो अनुचित सुनता है, वही वह पाप है।" },
+    { "ref": "1.3.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they said to the mind, 'You sing the udgitha for us.' 'So be it,' and the mind sang for them. The enjoyment that is in the mind, it sang for the gods; the good that one resolves, it kept for itself. They knew, 'Through this singer they will surpass us.' They rushed upon it and pierced it with evil. That evil is this: when one resolves what is improper, that is that evil. Thus indeed they afflicted these deities with evils; thus they pierced them with evil.",
+      "gu": "પછી તેમણે મનને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી મને તેમને માટે ઉદ્ગાન કર્યું. મનમાં જે ભોગ છે તે તેણે દેવોને માટે ગાયો; જે કલ્યાણ સંકલ્પ કરે છે તે પોતાના માટે. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેના પર ધસી ગયા અને તેને પાપથી વીંધી નાખ્યું. તે પાપ આ છે: જે અયોગ્ય સંકલ્પ કરે છે, તે જ તે પાપ છે. આ રીતે જ તેમણે આ દેવતાઓને પાપોથી જોડી દીધા; આ રીતે તેમને પાપથી વીંધી નાખ્યા.",
+      "hi": "फिर उन्होंने मन से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर मन ने उनके लिए उद्गान किया। मन में जो भोग है वह उसने देवों के लिए गाया; जो कल्याण संकल्प करता है वह अपने लिए। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उस पर टूट पड़े और उसे पाप से बेध दिया। वह पाप यह है: जो अनुचित संकल्प करता है, वही वह पाप है। इस प्रकार ही उन्होंने इन देवताओं को पापों से जोड़ दिया; इस प्रकार उन्हें पाप से बेध दिया।" },
+    { "ref": "1.3.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they said to this breath that is in the mouth, 'You sing the udgitha for us.' 'So be it,' and this prana sang for them. They knew, 'Through this singer they will surpass us.' They rushed upon it, wishing to pierce it with evil. As a clod of earth, having struck a stone, is shattered, so they, scattering in every direction, perished. Thereupon the gods prospered and the asuras were defeated. He who knows thus prospers through himself, and the hateful rival is defeated.",
+      "gu": "પછી તેમણે મુખમાંના આ પ્રાણને કહ્યું, 'તું અમારે માટે ઉદ્ગાન કર.' 'ભલે,' એમ કહી આ પ્રાણે તેમને માટે ઉદ્ગાન કર્યું. તેમણે જાણ્યું, 'આ ઉદ્ગાતા વડે તેઓ અમને ઓળંગી જશે.' તેઓ તેને પાપથી વીંધવા ઇચ્છતા તેના પર ધસી ગયા. જેમ માટીનું ઢેફું પથ્થર સાથે અથડાઈને વિખેરાઈ જાય, તેમ તેઓ ચારે દિશામાં વિખેરાઈને નાશ પામ્યા. ત્યારે દેવો ઉન્નત થયા અને અસુરો પરાભવ પામ્યા. જે આ રીતે જાણે છે, તે પોતે ઉન્નત થાય છે, અને દ્વેષ કરનાર શત્રુ પરાભવ પામે છે.",
+      "hi": "फिर उन्होंने मुख में स्थित इस प्राण से कहा, 'तू हमारे लिए उद्गान कर।' 'अच्छा,' कहकर इस प्राण ने उनके लिए उद्गान किया। उन्होंने जाना, 'इस उद्गाता के द्वारा ये हमें लाँघ जाएँगे।' वे उसे पाप से बेधना चाहते हुए उस पर टूट पड़े। जैसे मिट्टी का ढेला पत्थर से टकराकर बिखर जाता है, वैसे ही वे चारों दिशाओं में बिखरकर नष्ट हो गए। तब देव उन्नत हुए और असुर पराभूत हुए। जो इस प्रकार जानता है, वह स्वयं उन्नत होता है, और द्वेष करने वाला शत्रु पराभूत होता है।" }
+  ],
+  "summary": {
+    "gu": "દેવો અને અસુરો લોકોમાં સ્પર્ધા કરતા હતા, અને દેવોએ ઉદ્ગીથ વડે અસુરોને ઓળંગવા વાણી, પ્રાણ, ચક્ષુ, શ્રોત્ર અને મનને ઉદ્ગાન કરવા કહ્યું. દરેકે ભોગ દેવોને માટે ગાયો અને કલ્યાણ પોતાના માટે રાખ્યું, અને અસુરોએ દરેકને અયોગ્ય બોલવા, સૂંઘવા, જોવા, સાંભળવા, સંકલ્પ કરવા રૂપી પાપથી વીંધી નાખ્યું. પણ મુખમાંના પ્રાણને વીંધવા જતાં અસુરો પથ્થર સાથે અથડાયેલા ઢેફાની જેમ વિખેરાઈ ગયા.",
+    "en": "The gods and asuras contended in the worlds, and the gods asked speech, breath, eye, ear and mind in turn to sing the udgitha so as to overcome the asuras. Each sang its enjoyment for the gods and kept the good for itself, and the asuras pierced each one with the evil of improper speaking, smelling, seeing, hearing and resolving. But when they rushed at the prana in the mouth, they were shattered like a clod striking a stone.",
+    "hi": "देव और असुर लोकों में स्पर्धा करते थे, और देवों ने असुरों को लाँघने के लिए वाणी, प्राण, चक्षु, श्रोत्र और मन से क्रमशः उद्गान करने को कहा। प्रत्येक ने भोग देवों के लिए गाया और कल्याण अपने लिए रखा, और असुरों ने प्रत्येक को अनुचित बोलने, सूँघने, देखने, सुनने और संकल्प करने के पाप से बेध दिया। पर मुख के प्राण को बेधने जाने पर असुर पत्थर से टकराए ढेले की तरह बिखर गए।"
+  },
+  "keyTeaching": {
+    "gu": "વાણી, ચક્ષુ, શ્રોત્ર અને મન પાપથી વીંધાઈ શકે છે, પણ મુખમાંના પ્રાણને પાપ અડી શકતું નથી, અને તેને જાણનાર ઉન્નત થાય છે.",
+    "en": "Speech, eye, ear and mind can be pierced by evil, but evil cannot touch the prana in the mouth, and one who knows this prospers.",
+    "hi": "वाणी, चक्षु, श्रोत्र और मन पाप से बेधे जा सकते हैं, पर मुख के प्राण को पाप छू नहीं सकता, और इसे जानने वाला उन्नत होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર દેવો નાના હતા અને અસુરો મોટા.", "en": "According to the text, the gods were the younger and the asuras the elder.", "hi": "ग्रंथ के अनुसार देव छोटे थे और असुर बड़े।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "1.3.1 માં કહ્યું છે કે દેવો કનીયસ, નાના, અને અસુરો જ્યાયસ, મોટા, હતા.", "en": "1.3.1 says that the gods were the younger and the asuras the elder.", "hi": "1.3.1 में कहा है कि देव छोटे और असुर बड़े थे।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અસુરો મુખમાંના પ્રાણને પાપથી વીંધવામાં સફળ થયા.", "en": "The asuras succeeded in piercing the prana in the mouth with evil.", "hi": "असुर मुख के प्राण को पाप से बेधने में सफल हुए।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેઓ ઢેફું પથ્થર સાથે અથડાય તેમ વિખેરાઈને નાશ પામ્યા.", "en": "The text says that they were shattered and perished, like a clod striking a stone.", "hi": "ग्रंथ कहता है कि वे पत्थर से टकराए ढेले की तरह बिखरकर नष्ट हो गए।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "દેવોએ અસુરોને ઓળંગવા શાનો આશ્રય લીધો?", "en": "By what means did the gods seek to overcome the asuras?", "hi": "देवों ने असुरों को लाँघने के लिए किसका आश्रय लिया?" },
+      "options": { "gu": ["શસ્ત્રોનો", "તપનો", "યજ્ઞમાં ઉદ્ગીથનો", "દાનનો"], "en": ["Weapons", "Tapas", "The udgitha at the sacrifice", "Gifts"], "hi": ["शस्त्रों का", "तप का", "यज्ञ में उद्गीथ का", "दान का"] },
+      "explanation": { "gu": "દેવોએ કહ્યું, 'યજ્ઞ ઉદ્ગીથેનાત્યયામ' - યજ્ઞમાં ઉદ્ગીથ વડે અસુરોને ઓળંગીએ.", "en": "The gods said, let us overcome the asuras at the sacrifice by means of the udgitha.", "hi": "देवों ने कहा, यज्ञ में उद्गीथ के द्वारा असुरों को लाँघ जाएँ।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "વાણીમાં અસુરોએ કયું પાપ જોડ્યું?", "en": "What evil did the asuras attach to speech?", "hi": "वाणी में असुरों ने कौन-सा पाप जोड़ा?" },
+      "options": { "gu": ["અયોગ્ય જોવું", "અયોગ્ય સૂંઘવું", "અયોગ્ય સાંભળવું", "અયોગ્ય બોલવું"], "en": ["Seeing what is improper", "Smelling what is improper", "Hearing what is improper", "Speaking what is improper"], "hi": ["अनुचित देखना", "अनुचित सूँघना", "अनुचित सुनना", "अनुचित बोलना"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જે અયોગ્ય બોલે છે તે જ વાણીમાંનું પાપ છે.", "en": "The text says that speaking what is improper is the evil in speech.", "hi": "ग्रंथ कहता है कि जो अनुचित बोलता है वही वाणी का पाप है।" }
+    }
+  ]
+}

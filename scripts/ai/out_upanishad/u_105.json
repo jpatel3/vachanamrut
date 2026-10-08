@@ -1,0 +1,66 @@
+{
+  "id": 105,
+  "title": { "en": "The Self as Honey and Dadhyanch's Teaching", "gu": "આત્મા મધ અને દધ્યંચનો ઉપદેશ", "hi": "आत्मा मधु और दध्यंच का उपदेश" },
+  "units": [
+    { "ref": "2.5.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This Self is honey for all beings, and all beings are honey for this Self. The luminous, immortal purusha who is in this Self, and the luminous, immortal purusha who is this Self: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ આત્મા સર્વ ભૂતોનું મધ છે, અને આ આત્માનાં સર્વ ભૂતો મધ છે. આ આત્મામાં જે તેજોમય, અમૃતમય પુરુષ છે, અને જે આ આત્મા તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह आत्मा सब भूतों का मधु है, और इस आत्मा के सब भूत मधु हैं। इस आत्मा में जो तेजोमय, अमृतमय पुरुष है, और जो यह आत्मा तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.15", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This Self is the overlord of all and the king of all beings. As all the spokes are fixed in the hub and the rim of a chariot wheel, so in this Self all beings, all gods, all worlds, all pranas, all these selves are fixed.",
+      "gu": "આ આત્મા સર્વનો અધિપતિ અને સર્વ ભૂતોનો રાજા છે. જેમ રથના પૈડાની નાભિ અને નેમિમાં સર્વ આરા જડાયેલા હોય છે, તેમ આ આત્મામાં સર્વ ભૂતો, સર્વ દેવો, સર્વ લોકો, સર્વ પ્રાણો અને આ સર્વ આત્માઓ જડાયેલા છે.",
+      "hi": "यह आत्मा सबका अधिपति और सब भूतों का राजा है। जैसे रथ के पहिये की नाभि और नेमि में सब आरे जुड़े होते हैं, वैसे ही इस आत्मा में सब भूत, सब देव, सब लोक, सब प्राण और ये सब आत्माएँ जुड़े हुए हैं।" },
+    { "ref": "2.5.16", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is that honey which Dadhyanch Atharvana told to the Ashvins. Seeing this, the rishi said: 'O heroes, that fierce deed of yours I make manifest for gain, as thunder makes rain manifest: that Dadhyanch Atharvana, by means of a horse's head, spoke to you that honey.'",
+      "gu": "આ તે જ મધ છે જે આથર્વણ દધ્યંચે અશ્વિનોને કહ્યું હતું. તેને જોતાં ઋષિએ કહ્યું: 'હે વીરો, તમારું તે ઉગ્ર કર્મ હું લાભ માટે પ્રગટ કરું છું, જેમ મેઘગર્જના વૃષ્ટિને પ્રગટ કરે છે: કે આથર્વણ દધ્યંચે અશ્વના મસ્તક વડે તમને તે મધ કહ્યું.'",
+      "hi": "यह वही मधु है जो आथर्वण दध्यंच ने अश्विनों से कहा था। उसे देखते हुए ऋषि ने कहा: 'हे वीरो, तुम्हारा वह उग्र कर्म मैं लाभ के लिए प्रकट करता हूँ, जैसे मेघगर्जन वृष्टि को प्रकट करता है: कि आथर्वण दध्यंच ने अश्व के सिर से तुम्हें वह मधु कहा।'" },
+    { "ref": "2.5.17", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is that honey which Dadhyanch Atharvana told to the Ashvins. Seeing this, the rishi said: 'O Ashvins, you set the horse's head upon Dadhyanch Atharvana. Desiring rita, he spoke to you the honey of Tvashtri, which, O Dasras, is your hidden secret.'",
+      "gu": "આ તે જ મધ છે જે આથર્વણ દધ્યંચે અશ્વિનોને કહ્યું હતું. તેને જોતાં ઋષિએ કહ્યું: 'હે અશ્વિનો, તમે આથર્વણ દધ્યંચ પર અશ્વનું મસ્તક પાછું મૂક્યું. ઋતની ઇચ્છાથી તેણે તમને ત્વાષ્ટ્ર મધ કહ્યું, જે, હે દસ્રો, તમારું ગુપ્ત રહસ્ય છે.'",
+      "hi": "यह वही मधु है जो आथर्वण दध्यंच ने अश्विनों से कहा था। उसे देखते हुए ऋषि ने कहा: 'हे अश्विनो, तुमने आथर्वण दध्यंच पर अश्व का सिर फिर से रखा। ऋत की इच्छा से उसने तुम्हें त्वाष्ट्र मधु कहा, जो, हे दस्रो, तुम्हारा गुप्त रहस्य है।'" },
+    { "ref": "2.5.18", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is that honey which Dadhyanch Atharvana told to the Ashvins. Seeing this, the rishi said: 'He made cities with two feet, he made cities with four feet. Having become a bird, he first entered the cities; as purusha he entered the cities.' This purusha is indeed the one who lies in all cities. There is nothing that is not covered by him, nothing that is not pervaded by him.",
+      "gu": "આ તે જ મધ છે જે આથર્વણ દધ્યંચે અશ્વિનોને કહ્યું હતું. તેને જોતાં ઋષિએ કહ્યું: 'તેણે બે પગવાળાં નગરો રચ્યાં, તેણે ચાર પગવાળાં નગરો રચ્યાં. પક્ષી બનીને તે પહેલાં નગરોમાં પ્રવેશ્યો; પુરુષ તરીકે તે નગરોમાં પ્રવેશ્યો.' આ પુરુષ જ સર્વ નગરોમાં શયન કરનાર (પુરિશય) છે. તેનાથી કશું અનાવૃત નથી, તેનાથી કશું અવ્યાપ્ત નથી.",
+      "hi": "यह वही मधु है जो आथर्वण दध्यंच ने अश्विनों से कहा था। उसे देखते हुए ऋषि ने कहा: 'उसने दो पैर वाले नगर रचे, उसने चार पैर वाले नगर रचे। पक्षी बनकर वह पहले नगरों में प्रविष्ट हुआ; पुरुष रूप में वह नगरों में प्रविष्ट हुआ।' यह पुरुष ही सब नगरों में शयन करने वाला (पुरिशय) है। उससे कुछ भी अनावृत नहीं है, उससे कुछ भी अव्याप्त नहीं है।" },
+    { "ref": "2.5.19", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is that honey which Dadhyanch Atharvana told to the Ashvins. Seeing this, the rishi said: 'He became a counterpart to every form; that is his form, for beholding. Indra, through his powers of illusion, moves in many forms; for his horses are yoked, hundreds and tens.' This indeed is the horses; this indeed is the tens and thousands, many and endless. This is Brahman: without before, without after, without within, without outside. This Self is Brahman, the experiencer of all. This is the teaching.",
+      "gu": "આ તે જ મધ છે જે આથર્વણ દધ્યંચે અશ્વિનોને કહ્યું હતું. તેને જોતાં ઋષિએ કહ્યું: 'તે દરેક રૂપનું પ્રતિરૂપ થયો; જોવા માટે તે જ તેનું રૂપ છે. ઇન્દ્ર પોતાની માયાઓ વડે અનેક રૂપે ફરે છે; કેમ કે તેના સો અને દસ અશ્વો જોડાયેલા છે.' આ જ અશ્વો છે; આ જ દસ અને હજારો, અનેક અને અનંત છે. આ બ્રહ્મ છે: જેની પહેલાં કંઈ નથી, પછી કંઈ નથી, અંદર કંઈ નથી, બહાર કંઈ નથી. આ આત્મા બ્રહ્મ છે, સર્વને અનુભવનાર. આ અનુશાસન છે.",
+      "hi": "यह वही मधु है जो आथर्वण दध्यंच ने अश्विनों से कहा था। उसे देखते हुए ऋषि ने कहा: 'वह प्रत्येक रूप का प्रतिरूप हुआ; देखने के लिए वही उसका रूप है। इंद्र अपनी मायाओं से अनेक रूपों में विचरता है; क्योंकि उसके सौ और दस अश्व जुते हुए हैं।' यही अश्व हैं; यही दस और हजारों हैं, अनेक और अनंत। यह ब्रह्म है: जिसके पहले कुछ नहीं, बाद में कुछ नहीं, भीतर कुछ नहीं, बाहर कुछ नहीं। यह आत्मा ब्रह्म है, सबका अनुभव करने वाला। यह अनुशासन है।" }
+  ],
+  "summary": {
+    "gu": "મધુવિદ્યા આત્મા સુધી પહોંચે છે: આત્મા સર્વ ભૂતોનું મધ અને સર્વનો અધિપતિ છે, રથની નાભિમાં આરાની જેમ સર્વ તેમાં જડાયેલું છે. ત્યાર પછી દધ્યંચ અશ્વિનોને મધુવિદ્યા કહે છે તે ઋષિના મંત્રો દ્વારા જણાવાય છે. અંતે કહ્યું છે કે આ આત્મા જ બ્રહ્મ છે, જેની પહેલાં, પછી, અંદર કે બહાર કંઈ નથી.",
+    "en": "The honey teaching reaches the Self: the Self is honey for all beings and the overlord of all, with everything fixed in it like spokes in a hub. Mantras then tell how Dadhyanch spoke this honey to the Ashvins. It ends by saying that this Self is Brahman, with nothing before, after, within or outside it.",
+    "hi": "मधुविद्या आत्मा तक पहुँचती है: आत्मा सब भूतों का मधु और सबका अधिपति है, रथ की नाभि में आरों की तरह सब उसमें जुड़ा है। फिर ऋषि के मंत्रों से बताया गया है कि दध्यंच ने अश्विनों से यह मधुविद्या कही। अंत में कहा गया है कि यह आत्मा ही ब्रह्म है, जिसके पहले, बाद में, भीतर या बाहर कुछ नहीं।"
+  },
+  "keyTeaching": {
+    "gu": "આ આત્મા જ બ્રહ્મ છે, સર્વનો અધિપતિ, જેની પહેલાં, પછી, અંદર કે બહાર કંઈ નથી.",
+    "en": "This Self is Brahman, the overlord of all, with nothing before, after, within or outside it.",
+    "hi": "यह आत्मा ही ब्रह्म है, सबका अधिपति, जिसके पहले, बाद में, भीतर या बाहर कुछ नहीं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર સર્વ ભૂતો આત્મામાં રથના આરાની જેમ જડાયેલા છે.", "en": "According to the text, all beings are fixed in the Self like spokes in a chariot wheel.", "hi": "ग्रंथ के अनुसार सब भूत आत्मा में रथ के आरों की तरह जुड़े हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં રથની નાભિ અને નેમિમાં આરાનું દૃષ્ટાંત છે.", "en": "The text gives the image of spokes fixed in the hub and rim of a chariot wheel.", "hi": "ग्रंथ में रथ की नाभि और नेमि में आरों का दृष्टांत है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "મધુવિદ્યા દધ્યંચે ઇન્દ્રને કહી હતી.", "en": "Dadhyanch told the honey teaching to Indra.", "hi": "दध्यंच ने मधुविद्या इंद्र से कही थी।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે દધ્યંચે તે મધ અશ્વિનોને કહ્યું.", "en": "The text says Dadhyanch told this honey to the Ashvins.", "hi": "ग्रंथ कहता है कि दध्यंच ने वह मधु अश्विनों से कहा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ઋષિના કહેવા મુજબ દધ્યંચે મધ કેવી રીતે કહ્યું?", "en": "By what means, according to the rishi, did Dadhyanch speak the honey?", "hi": "ऋषि के अनुसार दध्यंच ने मधु किस साधन से कहा?" },
+      "options": { "gu": ["અગ્નિ વડે", "વાણી વડે", "અશ્વના મસ્તક વડે", "મન વડે"], "en": ["By means of fire", "By means of speech", "By means of a horse's head", "By means of the mind"], "hi": ["अग्नि से", "वाणी से", "अश्व के सिर से", "मन से"] },
+      "explanation": { "gu": "ઋષિએ કહ્યું: 'અશ્વના મસ્તક વડે તમને તે મધ કહ્યું.'", "en": "The rishi said: 'by means of a horse's head, spoke to you that honey.'", "hi": "ऋषि ने कहा: 'अश्व के सिर से तुम्हें वह मधु कहा।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ આ આત્મા વિશે અંતે શું કહે છે?", "en": "What does the text finally say of this Self?", "hi": "ग्रंथ अंत में इस आत्मा के विषय में क्या कहता है?" },
+      "options": { "gu": ["તે પ્રાણ છે", "તે ચંદ્ર છે", "તે યજ્ઞ છે", "તે બ્રહ્મ છે, સર્વાનુભૂ"], "en": ["It is prana", "It is the moon", "It is sacrifice", "It is Brahman, the experiencer of all"], "hi": ["वह प्राण है", "वह चंद्र है", "वह यज्ञ है", "वह ब्रह्म है, सर्वानुभू"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ આત્મા બ્રહ્મ છે, સર્વને અનુભવનાર.'", "en": "The text says: 'This Self is Brahman, the experiencer of all.'", "hi": "ग्रंथ कहता है: 'यह आत्मा ब्रह्म है, सबका अनुभव करने वाला।'" }
+    }
+  ]
+}

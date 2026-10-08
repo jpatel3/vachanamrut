@@ -1,0 +1,82 @@
+{
+  "id": 142,
+  "title": { "en": "The Contest of the Breaths", "gu": "પ્રાણોની સ્પર્ધા", "hi": "प्राणों की स्पर्धा" },
+  "units": [
+    { "ref": "6.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows the eldest and the best becomes the eldest and the best among his own. Breath is the eldest and the best. He who knows this becomes the eldest and the best among his own, and among those whom he wishes to be so.",
+      "gu": "જે જ્યેષ્ઠ અને શ્રેષ્ઠને જાણે છે તે પોતાનાઓમાં જ્યેષ્ઠ અને શ્રેષ્ઠ થાય છે. પ્રાણ જ જ્યેષ્ઠ અને શ્રેષ્ઠ છે. જે આમ જાણે છે તે પોતાનાઓમાં, અને જેઓમાં તે થવા ઇચ્છે તેમનામાં પણ, જ્યેષ્ઠ અને શ્રેષ્ઠ થાય છે.",
+      "hi": "जो ज्येष्ठ और श्रेष्ठ को जानता है, वह अपनों में ज्येष्ठ और श्रेष्ठ होता है। प्राण ही ज्येष्ठ और श्रेष्ठ है। जो ऐसा जानता है, वह अपनों में, और जिनमें वह होना चाहे उनमें भी, ज्येष्ठ और श्रेष्ठ होता है।" },
+    { "ref": "6.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows the most abiding becomes the most abiding among his own. Speech is the most abiding. He who knows this becomes the most abiding among his own, and among those whom he wishes to be so.",
+      "gu": "જે વસિષ્ઠાને જાણે છે તે પોતાનાઓમાં વસિષ્ઠ થાય છે. વાણી જ વસિષ્ઠા છે. જે આમ જાણે છે તે પોતાનાઓમાં, અને જેઓમાં તે થવા ઇચ્છે તેમનામાં પણ, વસિષ્ઠ થાય છે.",
+      "hi": "जो वसिष्ठा को जानता है, वह अपनों में वसिष्ठ होता है। वाणी ही वसिष्ठा है। जो ऐसा जानता है, वह अपनों में, और जिनमें वह होना चाहे उनमें भी, वसिष्ठ होता है।" },
+    { "ref": "6.1.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows the foundation stands firm on level ground and stands firm on difficult ground. The eye is the foundation, for by the eye one stands firm on level ground and on difficult ground. He who knows this stands firm on level ground and stands firm on difficult ground.",
+      "gu": "જે પ્રતિષ્ઠાને જાણે છે તે સમતલ પર સ્થિર થાય છે અને દુર્ગમ સ્થાને સ્થિર થાય છે. ચક્ષુ જ પ્રતિષ્ઠા છે, કેમ કે ચક્ષુ વડે સમતલ પર અને દુર્ગમ સ્થાને સ્થિર થવાય છે. જે આમ જાણે છે તે સમતલ પર સ્થિર થાય છે અને દુર્ગમ સ્થાને સ્થિર થાય છે.",
+      "hi": "जो प्रतिष्ठा को जानता है, वह समतल पर स्थिर होता है और दुर्गम स्थान पर स्थिर होता है। चक्षु ही प्रतिष्ठा है, क्योंकि चक्षु से समतल पर और दुर्गम स्थान पर स्थिर हुआ जाता है। जो ऐसा जानता है, वह समतल पर स्थिर होता है और दुर्गम स्थान पर स्थिर होता है।" },
+    { "ref": "6.1.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows accomplishment finds accomplished for him whatever desire he desires. The ear is accomplishment, for in the ear all these Vedas are accomplished. Whatever desire he desires is accomplished for him who knows this.",
+      "gu": "જે સંપદ્ને જાણે છે તેને જે કામના તે કરે છે તે સિદ્ધ થાય છે. શ્રોત્ર જ સંપદ્ છે, કેમ કે શ્રોત્રમાં આ સર્વ વેદો સંપન્ન છે. જે આમ જાણે છે તેને જે કામના તે કરે છે તે સિદ્ધ થાય છે.",
+      "hi": "जो संपद् को जानता है, उसके लिए जिस कामना की वह कामना करता है वह सिद्ध होती है। श्रोत्र ही संपद् है, क्योंकि श्रोत्र में ये सब वेद संपन्न हैं। जो ऐसा जानता है, उसके लिए जिस कामना की वह कामना करता है वह सिद्ध होती है।" },
+    { "ref": "6.1.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows the abode becomes the abode of his own and the abode of the people. The mind is the abode. He who knows this becomes the abode of his own and the abode of the people.",
+      "gu": "જે આયતનને જાણે છે તે પોતાનાઓનું આયતન અને લોકોનું આયતન થાય છે. મન જ આયતન છે. જે આમ જાણે છે તે પોતાનાઓનું આયતન અને લોકોનું આયતન થાય છે.",
+      "hi": "जो आयतन को जानता है, वह अपनों का आयतन और लोगों का आयतन होता है। मन ही आयतन है। जो ऐसा जानता है, वह अपनों का आयतन और लोगों का आयतन होता है।" },
+    { "ref": "6.1.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows procreation is enriched with offspring and cattle. Seed is procreation. He who knows this is enriched with offspring and cattle.",
+      "gu": "જે પ્રજાતિને જાણે છે તે સંતતિ અને પશુઓથી સમૃદ્ધ થાય છે. રેતસ્ જ પ્રજાતિ છે. જે આમ જાણે છે તે સંતતિ અને પશુઓથી સમૃદ્ધ થાય છે.",
+      "hi": "जो प्रजाति को जानता है, वह संतान और पशुओं से समृद्ध होता है। रेतस् ही प्रजाति है। जो ऐसा जानता है, वह संतान और पशुओं से समृद्ध होता है।" },
+    { "ref": "6.1.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These breaths, disputing over who was the greatest, went to Brahma. They said: 'Who among us is the most abiding?' He said: 'He on whose departure this body seems to be in the worst state, he is the most abiding among you.'",
+      "gu": "આ પ્રાણો 'હું શ્રેષ્ઠ' એ બાબતે વિવાદ કરતાં બ્રહ્મા પાસે ગયા. તેમણે કહ્યું: 'અમારામાં વસિષ્ઠ કોણ છે?' તેમણે કહ્યું: 'જેના ઉત્ક્રમણથી આ શરીર સૌથી વધુ ખરાબ સ્થિતિમાં લાગે, તે તમારામાં વસિષ્ઠ છે.'",
+      "hi": "ये प्राण 'मैं श्रेष्ठ' इस विषय पर विवाद करते हुए ब्रह्मा के पास गए। उन्होंने कहा: 'हम में वसिष्ठ कौन है?' उन्होंने कहा: 'जिसके उत्क्रमण करने पर यह शरीर सबसे अधिक बुरी दशा में लगे, वह तुम में वसिष्ठ है।'" },
+    { "ref": "6.1.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Speech departed. Having stayed away for a year, she returned and said: 'How were you able to live without me?' They said: 'As the dumb live, not speaking with speech, but breathing with breath, seeing with the eye, hearing with the ear, knowing with the mind, begetting with seed; so we lived.' Speech entered.",
+      "gu": "વાણી ઉત્ક્રમણ કરી ગઈ. એક વર્ષ બહાર રહીને પાછી આવી અને બોલી: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' તેમણે કહ્યું: 'જેમ મૂંગા વાણી વડે બોલતા નથી પણ પ્રાણ વડે શ્વાસ લેતા, ચક્ષુ વડે જોતા, શ્રોત્ર વડે સાંભળતા, મન વડે જાણતા, રેતસ્ વડે સંતાન ઉત્પન્ન કરતા જીવે છે, તેમ અમે જીવ્યા.' વાણી પ્રવેશી.",
+      "hi": "वाणी उत्क्रमण कर गई। एक वर्ष बाहर रहकर वह लौटी और बोली: 'मेरे बिना तुम कैसे जी सके?' उन्होंने कहा: 'जैसे गूँगे वाणी से न बोलते हुए, प्राण से साँस लेते, चक्षु से देखते, श्रोत्र से सुनते, मन से जानते, रेतस् से संतान उत्पन्न करते जीते हैं, वैसे हम जिए।' वाणी ने प्रवेश किया।" },
+    { "ref": "6.1.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The eye departed. Having stayed away for a year, it returned and said: 'How were you able to live without me?' They said: 'As the blind live, not seeing with the eye, but breathing with breath, speaking with speech, hearing with the ear, knowing with the mind, begetting with seed; so we lived.' The eye entered.",
+      "gu": "ચક્ષુ ઉત્ક્રમણ કરી ગયું. એક વર્ષ બહાર રહીને પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' તેમણે કહ્યું: 'જેમ અંધ લોકો ચક્ષુ વડે જોયા વિના પણ પ્રાણ વડે શ્વાસ લેતા, વાણી વડે બોલતા, શ્રોત્ર વડે સાંભળતા, મન વડે જાણતા, રેતસ્ વડે સંતાન ઉત્પન્ન કરતા જીવે છે, તેમ અમે જીવ્યા.' ચક્ષુ પ્રવેશ્યું.",
+      "hi": "चक्षु उत्क्रमण कर गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' उन्होंने कहा: 'जैसे अंधे चक्षु से न देखते हुए, प्राण से साँस लेते, वाणी से बोलते, श्रोत्र से सुनते, मन से जानते, रेतस् से संतान उत्पन्न करते जीते हैं, वैसे हम जिए।' चक्षु ने प्रवेश किया।" },
+    { "ref": "6.1.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The ear departed. Having stayed away for a year, it returned and said: 'How were you able to live without me?' They said: 'As the deaf live, not hearing with the ear, but breathing with breath, speaking with speech, seeing with the eye, knowing with the mind, begetting with seed; so we lived.' The ear entered.",
+      "gu": "શ્રોત્ર ઉત્ક્રમણ કરી ગયું. એક વર્ષ બહાર રહીને પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' તેમણે કહ્યું: 'જેમ બહેરા લોકો શ્રોત્ર વડે સાંભળ્યા વિના પણ પ્રાણ વડે શ્વાસ લેતા, વાણી વડે બોલતા, ચક્ષુ વડે જોતા, મન વડે જાણતા, રેતસ્ વડે સંતાન ઉત્પન્ન કરતા જીવે છે, તેમ અમે જીવ્યા.' શ્રોત્ર પ્રવેશ્યું.",
+      "hi": "श्रोत्र उत्क्रमण कर गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' उन्होंने कहा: 'जैसे बहरे श्रोत्र से न सुनते हुए, प्राण से साँस लेते, वाणी से बोलते, चक्षु से देखते, मन से जानते, रेतस् से संतान उत्पन्न करते जीते हैं, वैसे हम जिए।' श्रोत्र ने प्रवेश किया।" }
+  ],
+  "summary": {
+    "gu": "પ્રાણ જ્યેષ્ઠ અને શ્રેષ્ઠ છે, વાણી વસિષ્ઠા, ચક્ષુ પ્રતિષ્ઠા, શ્રોત્ર સંપદ્, મન આયતન અને રેતસ્ પ્રજાતિ છે, અને તેમને જાણનારને તે તે ફળ મળે છે. પ્રાણો શ્રેષ્ઠતા માટે વિવાદ કરીને બ્રહ્મા પાસે જાય છે. વાણી, ચક્ષુ અને શ્રોત્ર એક વર્ષ માટે ચાલ્યાં જાય છે, પણ બાકીનાં મૂંગા, અંધ અને બહેરાની જેમ જીવી શકે છે.",
+    "en": "Breath is the eldest and best, speech the most abiding, the eye the foundation, the ear accomplishment, the mind the abode and seed procreation, and one who knows each gains its fruit. The breaths dispute over who is greatest and go to Brahma. Speech, the eye and the ear each leave for a year, but the rest live on as the dumb, the blind and the deaf.",
+    "hi": "प्राण ज्येष्ठ और श्रेष्ठ है, वाणी वसिष्ठा, चक्षु प्रतिष्ठा, श्रोत्र संपद्, मन आयतन और रेतस् प्रजाति है, और इन्हें जानने वाले को वह-वह फल मिलता है। प्राण श्रेष्ठता के लिए विवाद करके ब्रह्मा के पास जाते हैं। वाणी, चक्षु और श्रोत्र एक-एक वर्ष के लिए चले जाते हैं, पर शेष गूँगे, अंधे और बहरे की भाँति जी लेते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "દરેક ઇન્દ્રિયનું પોતાનું મહત્ત્વ છે, અને તેને જાણનારને તેનું ફળ મળે છે; પ્રાણ સૌમાં જ્યેષ્ઠ અને શ્રેષ્ઠ છે.",
+    "en": "Each faculty has its own worth and one who knows it gains its fruit, while breath is the eldest and best of all.",
+    "hi": "प्रत्येक इंद्रिय का अपना महत्त्व है और उसे जानने वाले को उसका फल मिलता है; प्राण सबमें ज्येष्ठ और श्रेष्ठ है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર વાણી વસિષ્ઠા છે.", "en": "According to the text, speech is the most abiding.", "hi": "ग्रंथ के अनुसार वाणी वसिष्ठा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'વાણી જ વસિષ્ઠા છે.'", "en": "The text says: 'Speech is the most abiding.'", "hi": "ग्रंथ कहता है: 'वाणी ही वसिष्ठा है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર મન પ્રતિષ્ઠા છે.", "en": "According to the text, the mind is the foundation.", "hi": "ग्रंथ के अनुसार मन प्रतिष्ठा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ચક્ષુ પ્રતિષ્ઠા છે; મન આયતન છે.", "en": "The eye is the foundation; the mind is the abode.", "hi": "चक्षु प्रतिष्ठा है; मन आयतन है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "વિવાદ કરતા પ્રાણો કોની પાસે ગયા?", "en": "To whom did the disputing breaths go?", "hi": "विवाद करते हुए प्राण किसके पास गए?" },
+      "options": { "gu": ["ઇન્દ્ર", "વરુણ", "બ્રહ્મા", "યમ"], "en": ["Indra", "Varuna", "Brahma", "Yama"], "hi": ["इंद्र", "वरुण", "ब्रह्मा", "यम"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે કે તેઓ વિવાદ કરતાં બ્રહ્મા પાસે ગયા.", "en": "The text says that, disputing, they went to Brahma.", "hi": "ग्रंथ में कहा है कि वे विवाद करते हुए ब्रह्मा के पास गए।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ચક્ષુ વિના બાકીના પ્રાણો કોની જેમ જીવ્યા?", "en": "Like whom did the other breaths live without the eye?", "hi": "चक्षु के बिना शेष प्राण किसकी भाँति जिए?" },
+      "options": { "gu": ["મૂંગા", "અંધ", "બહેરા", "નપુંસક"], "en": ["The dumb", "The blind", "The deaf", "The impotent"], "hi": ["गूँगे", "अंधे", "बहरे", "नपुंसक"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જેમ અંધ લોકો ચક્ષુ વડે જોયા વિના જીવે છે, તેમ અમે જીવ્યા.'", "en": "They said: 'As the blind live, not seeing with the eye, so we lived.'", "hi": "उन्होंने कहा: 'जैसे अंधे चक्षु से न देखते हुए जीते हैं, वैसे हम जिए।'" }
+    }
+  ]
+}

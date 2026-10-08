@@ -1,0 +1,378 @@
+{
+ "id": 60,
+ "title": {
+  "en": "Pravahana's Questions and the Five Fires",
+  "gu": "પ્રવાહણના પ્રશ્નો અને પાંચ અગ્નિ",
+  "hi": "प्रवाहण के प्रश्न और पाँच अग्नि"
+ },
+ "units": [
+  {
+   "ref": "5.3.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Shvetaketu Aruneya came to the assembly of the Panchalas. Pravahana Jaivali said to him: 'Boy, has your father instructed you?' 'Indeed, sir.'",
+   "gu": "આરુણેય શ્વેતકેતુ પાંચાલોની સભામાં આવ્યો. પ્રવાહણ જૈવલિએ તેને કહ્યું: 'કુમાર, પિતાએ તને ઉપદેશ આપ્યો છે?' 'હા, ભગવન્.'",
+   "hi": "आरुणेय श्वेतकेतु पाञ्चालों की सभा में आया। प्रवाहण जैवलि ने उससे कहा: 'कुमार, क्या पिता ने तुझे उपदेश दिया है?' 'हाँ, भगवन्।'"
+  },
+  {
+   "ref": "5.3.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "question",
+   "en": "'Do you know where creatures go from here?' 'No, sir.' 'Do you know how they return again?' 'No, sir.' 'Do you know where the path of the gods and the path of the fathers part?' 'No, sir.'",
+   "gu": "'શું તું જાણે છે કે અહીંથી પ્રજાઓ ક્યાં જાય છે?' 'ના, ભગવન્.' 'શું તું જાણે છે કે તેઓ ફરી કેવી રીતે પાછા આવે છે?' 'ના, ભગવન્.' 'શું તું જાણે છે કે દેવયાન અને પિતૃયાન માર્ગો ક્યાં જુદા પડે છે?' 'ના, ભગવન્.'",
+   "hi": "'क्या तू जानता है कि यहाँ से प्रजाएँ कहाँ जाती हैं?' 'नहीं, भगवन्।' 'क्या तू जानता है कि वे फिर कैसे लौटती हैं?' 'नहीं, भगवन्।' 'क्या तू जानता है कि देवयान और पितृयान मार्ग कहाँ अलग होते हैं?' 'नहीं, भगवन्।'"
+  },
+  {
+   "ref": "5.3.3",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "question",
+   "en": "'Do you know how that world is never filled?' 'No, sir.' 'Do you know how in the fifth offering the waters come to be called a person?' 'No indeed, sir.'",
+   "gu": "'શું તું જાણે છે કે તે લોક કેમ ભરાતો નથી?' 'ના, ભગવન્.' 'શું તું જાણે છે કે પાંચમી આહુતિમાં જળ કેવી રીતે પુરુષ નામ પામે છે?' 'ના જ, ભગવન્.'",
+   "hi": "'क्या तू जानता है कि वह लोक कैसे नहीं भरता?' 'नहीं, भगवन्।' 'क्या तू जानता है कि पाँचवीं आहुति में जल कैसे पुरुष नाम वाला हो जाता है?' 'नहीं ही, भगवन्।'"
+  },
+  {
+   "ref": "5.3.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "'Then why did you say you were instructed? How could one who does not know these say he was instructed?' Distressed, he went to his father's place and said to him: 'Without instructing me, you said you had instructed me.'",
+   "gu": "'તો પછી તેં શા માટે કહ્યું કે મને ઉપદેશ મળ્યો છે? જે આ જાણતો નથી તે પોતાને ઉપદિષ્ટ કેમ કહે?' વ્યથિત થઈને તે પિતાના સ્થાને ગયો અને તેને કહ્યું: 'તમે મને ઉપદેશ આપ્યા વિના જ કહ્યું કે મેં તને ઉપદેશ આપ્યો છે.'",
+   "hi": "'तो फिर तूने क्यों कहा कि मुझे उपदेश मिला है? जो इन्हें नहीं जानता वह अपने को उपदिष्ट कैसे कहे?' व्यथित होकर वह पिता के स्थान पर गया और उससे कहा: 'आपने मुझे उपदेश दिए बिना ही कहा कि मैंने तुझे उपदेश दिया है।'"
+  },
+  {
+   "ref": "5.3.5",
+   "speaker": {
+    "en": "Shvetaketu",
+    "gu": "શ્વેતકેતુ",
+    "hi": "श्वेतकेतु"
+   },
+   "type": "question",
+   "en": "'A fellow of the royal class asked me five questions, and I could not answer even one of them.' He said: 'As you have told me, I know not one of them; if I had known them, why would I not have told you?'",
+   "gu": "'એક રાજન્યબંધુએ મને પાંચ પ્રશ્નો પૂછ્યા, અને તેમાંથી એકનો પણ હું ઉત્તર આપી શક્યો નહિ.' તેણે કહ્યું: 'જેમ તેં મને કહ્યું, તેમાંથી હું એકેય જાણતો નથી; જો હું તે જાણતો હોત, તો તને કેમ ન કહેત?'",
+   "hi": "'एक राजन्यबन्धु ने मुझसे पाँच प्रश्न पूछे, और उनमें से एक का भी मैं उत्तर नहीं दे सका।' उसने कहा: 'जैसा तूने मुझे बताया, उनमें से मैं एक भी नहीं जानता; यदि मैं उन्हें जानता, तो तुझे क्यों न बताता?'"
+  },
+  {
+   "ref": "5.3.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Gautama went to the king's place. When he arrived, the king honoured him. In the morning he came to the assembly. The king said to him: 'Revered Gautama, choose a boon of human wealth.' He said: 'The human wealth is yours, O king; tell me the words you spoke in the boy's presence.' The king became distressed.",
+   "gu": "ગૌતમ રાજાના સ્થાને ગયો. તે પહોંચ્યો ત્યારે રાજાએ તેનું સન્માન કર્યું. સવારે તે સભામાં આવ્યો. રાજાએ તેને કહ્યું: 'ભગવન્ ગૌતમ, માનવી ધનનું વરદાન માગો.' તેણે કહ્યું: 'હે રાજન્, માનવી ધન તમારું જ રહો; કુમારની સમક્ષ તમે જે વાણી બોલ્યા તે જ મને કહો.' રાજા વ્યથિત થયો.",
+   "hi": "गौतम राजा के स्थान पर गया। उसके पहुँचने पर राजा ने उसका सत्कार किया। प्रातःकाल वह सभा में आया। राजा ने उससे कहा: 'भगवन् गौतम, मानुष धन का वर माँगिए।' उसने कहा: 'हे राजन्, मानुष धन आपका ही रहे; कुमार के समीप आपने जो वाणी कही वही मुझे बताइए।' राजा व्यथित हो गया।"
+  },
+  {
+   "ref": "5.3.7",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "He commanded him: 'Stay for a long time.' Then he said: 'As you have said to me, Gautama, this knowledge has not before now gone to Brahmins; therefore in all the worlds rule has belonged to the royal class alone.' Then he said to him:",
+   "gu": "તેણે તેને આજ્ઞા આપી: 'લાંબો સમય રહો.' પછી તેણે કહ્યું: 'ગૌતમ, જેમ તમે મને કહ્યું તેમ, આ વિદ્યા તમારી પહેલાં ક્યારેય બ્રાહ્મણો પાસે ગઈ નથી; તેથી સર્વ લોકોમાં શાસન ક્ષત્રિયોનું જ રહ્યું છે.' પછી તેણે તેને કહ્યું:",
+   "hi": "उसने उसे आज्ञा दी: 'दीर्घ काल तक रहिए।' फिर उसने कहा: 'गौतम, जैसा आपने मुझसे कहा, यह विद्या आपसे पहले कभी ब्राह्मणों के पास नहीं गई; इसलिए सब लोकों में शासन क्षत्रियों का ही रहा है।' फिर उसने उससे कहा:"
+  },
+  {
+   "ref": "5.4.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'That world, Gautama, is indeed the fire. Its fuel is the sun, its smoke the rays, its flame the day, its embers the moon, its sparks the stars.'",
+   "gu": "'ગૌતમ, તે લોક જ અગ્નિ છે. તેનું ઇંધણ આદિત્ય છે, ધૂમ્ર કિરણો છે, જ્વાળા દિવસ છે, અંગારા ચંદ્ર છે, તણખા નક્ષત્રો છે.'",
+   "hi": "'गौतम, वह लोक ही अग्नि है। उसका ईंधन आदित्य है, धूम किरणें हैं, ज्वाला दिन है, अंगारे चन्द्रमा हैं, चिनगारियाँ नक्षत्र हैं।'"
+  },
+  {
+   "ref": "5.4.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'In this fire the gods offer faith. From that offering Soma the king arises.'",
+   "gu": "'આ અગ્નિમાં દેવો શ્રદ્ધાની આહુતિ આપે છે. તે આહુતિમાંથી રાજા સોમ ઉત્પન્ન થાય છે.'",
+   "hi": "'इस अग्नि में देव श्रद्धा की आहुति देते हैं। उस आहुति से राजा सोम उत्पन्न होता है।'"
+  },
+  {
+   "ref": "5.5.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'The rain-cloud, Gautama, is indeed the fire. Its fuel is the wind, its smoke the cloud, its flame lightning, its embers the thunderbolt, its sparks the rumblings.'",
+   "gu": "'ગૌતમ, પર્જન્ય જ અગ્નિ છે. તેનું ઇંધણ વાયુ છે, ધૂમ્ર વાદળ છે, જ્વાળા વિદ્યુત છે, અંગારા વજ્ર છે, તણખા ગર્જનાઓ છે.'",
+   "hi": "'गौतम, पर्जन्य ही अग्नि है। उसका ईंधन वायु है, धूम बादल है, ज्वाला विद्युत् है, अंगारे वज्र हैं, चिनगारियाँ गर्जनाएँ हैं।'"
+  },
+  {
+   "ref": "5.5.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'In this fire the gods offer Soma the king. From that offering rain arises.'",
+   "gu": "'આ અગ્નિમાં દેવો રાજા સોમની આહુતિ આપે છે. તે આહુતિમાંથી વર્ષા ઉત્પન્ન થાય છે.'",
+   "hi": "'इस अग्नि में देव राजा सोम की आहुति देते हैं। उस आहुति से वर्षा उत्पन्न होती है।'"
+  },
+  {
+   "ref": "5.6.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'The earth, Gautama, is indeed the fire. Its fuel is the year, its smoke space, its flame the night, its embers the directions, its sparks the intermediate directions.'",
+   "gu": "'ગૌતમ, પૃથ્વી જ અગ્નિ છે. તેનું ઇંધણ સંવત્સર છે, ધૂમ્ર આકાશ છે, જ્વાળા રાત્રિ છે, અંગારા દિશાઓ છે, તણખા અવાંતર દિશાઓ છે.'",
+   "hi": "'गौतम, पृथ्वी ही अग्नि है। उसका ईंधन संवत्सर है, धूम आकाश है, ज्वाला रात्रि है, अंगारे दिशाएँ हैं, चिनगारियाँ अवान्तर दिशाएँ हैं।'"
+  },
+  {
+   "ref": "5.6.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'In this fire the gods offer rain. From that offering food arises.'",
+   "gu": "'આ અગ્નિમાં દેવો વર્ષાની આહુતિ આપે છે. તે આહુતિમાંથી અન્ન ઉત્પન્ન થાય છે.'",
+   "hi": "'इस अग्नि में देव वर्षा की आहुति देते हैं। उस आहुति से अन्न उत्पन्न होता है।'"
+  },
+  {
+   "ref": "5.7.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'The person, Gautama, is indeed the fire. His fuel is speech, his smoke prana, his flame the tongue, his embers the eye, his sparks the ear.'",
+   "gu": "'ગૌતમ, પુરુષ જ અગ્નિ છે. તેનું ઇંધણ વાણી છે, ધૂમ્ર પ્રાણ છે, જ્વાળા જીભ છે, અંગારા ચક્ષુ છે, તણખા શ્રોત્ર છે.'",
+   "hi": "'गौतम, पुरुष ही अग्नि है। उसका ईंधन वाणी है, धूम प्राण है, ज्वाला जिह्वा है, अंगारे चक्षु हैं, चिनगारियाँ श्रोत्र हैं।'"
+  },
+  {
+   "ref": "5.7.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'In this fire the gods offer food. From that offering seed arises.'",
+   "gu": "'આ અગ્નિમાં દેવો અન્નની આહુતિ આપે છે. તે આહુતિમાંથી રેતસ્ ઉત્પન્ન થાય છે.'",
+   "hi": "'इस अग्नि में देव अन्न की आहुति देते हैं। उस आहुति से रेतस् उत्पन्न होता है।'"
+  },
+  {
+   "ref": "5.8.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'The woman, Gautama, is indeed the fire. Her fuel is the lap; what he invites is the smoke; the womb is the flame; what is done within is the embers; the delights are the sparks.'",
+   "gu": "'ગૌતમ, સ્ત્રી જ અગ્નિ છે. તેનું ઇંધણ ઉપસ્થ છે, જે આમંત્રણ કરે છે તે ધૂમ્ર છે, યોનિ જ્વાળા છે, જે અંદર કરે છે તે અંગારા છે, આનંદો તણખા છે.'",
+   "hi": "'गौतम, स्त्री ही अग्नि है। उसका ईंधन उपस्थ है, जो आमन्त्रित करता है वह धूम है, योनि ज्वाला है, जो भीतर किया जाता है वे अंगारे हैं, आनन्द चिनगारियाँ हैं।'"
+  },
+  {
+   "ref": "5.8.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'In this fire the gods offer seed. From that offering the embryo arises.'",
+   "gu": "'આ અગ્નિમાં દેવો રેતસ્ની આહુતિ આપે છે. તે આહુતિમાંથી ગર્ભ ઉત્પન્ન થાય છે.'",
+   "hi": "'इस अग्नि में देव रेतस् की आहुति देते हैं। उस आहुति से गर्भ उत्पन्न होता है।'"
+  },
+  {
+   "ref": "5.9.1",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'Thus in the fifth offering the waters come to be called a person. Enveloped in the membrane, the embryo lies within for ten months or nine, or as long as it may be, and then is born.'",
+   "gu": "'આમ પાંચમી આહુતિમાં જળ પુરુષ નામ પામે છે. ઓળમાં વીંટળાયેલો ગર્ભ દસ કે નવ માસ, અથવા જેટલો સમય હોય તેટલો, અંદર સૂઈને પછી જન્મે છે.'",
+   "hi": "'इस प्रकार पाँचवीं आहुति में जल पुरुष नाम वाला हो जाता है। उल्ब से आवृत गर्भ दस या नौ मास, अथवा जितना समय हो उतना, भीतर सोकर फिर जन्म लेता है।'"
+  },
+  {
+   "ref": "5.9.2",
+   "speaker": {
+    "en": "Pravahana Jaivali",
+    "gu": "પ્રવાહણ જૈવલિ",
+    "hi": "प्रवाहण जैवलि"
+   },
+   "type": "answer",
+   "en": "'Born, he lives as long as his life lasts. When he has died, as appointed, they carry him from here to the very fire from which he came, from which he arose.'",
+   "gu": "'જન્મેલો તે પોતાનું આયુષ્ય જેટલું હોય તેટલું જીવે છે. તે મૃત્યુ પામે ત્યારે નિર્ધારિત રીતે અહીંથી તેને અગ્નિ તરફ જ લઈ જાય છે, જ્યાંથી તે આવ્યો હતો, જ્યાંથી ઉત્પન્ન થયો હતો.'",
+   "hi": "'जन्म लेकर वह जितनी उसकी आयु है उतना जीता है। उसके मरने पर नियत रूप से यहाँ से उसे उसी अग्नि की ओर ले जाते हैं जहाँ से वह आया था, जहाँ से वह उत्पन्न हुआ था।'"
+  }
+ ],
+ "summary": {
+  "gu": "શ્વેતકેતુ રાજા પ્રવાહણના પાંચ પ્રશ્નોનો ઉત્તર આપી શકતો નથી, અને તેના પિતા ગૌતમ પણ નહિ, તેથી ગૌતમ રાજા પાસે જઈને ઉપદેશ માગે છે. રાજા સમજાવે છે કે પરલોક, પર્જન્ય, પૃથ્વી, પુરુષ અને સ્ત્રી દરેક એક અગ્નિ છે, જેમાં દેવો ક્રમશઃ શ્રદ્ધા, સોમ, વર્ષા, અન્ન અને રેતસ્ની આહુતિ આપે છે. પાંચમી આહુતિમાં જળ પુરુષ બને છે, જે જન્મે છે, જીવે છે અને મૃત્યુ પછી એ જ અગ્નિ તરફ લઈ જવાય છે.",
+  "en": "Shvetaketu cannot answer King Pravahana's five questions, and neither can his father Gautama, who then goes to the king and asks to be taught. The king explains that the world beyond, the rain-cloud, the earth, man and woman are each a fire, into which the gods offer faith, Soma, rain, food and seed in turn. In the fifth offering the waters become a person, who is born, lives and, when dead, is carried back to the same fire.",
+  "hi": "श्वेतकेतु राजा प्रवाहण के पाँच प्रश्नों का उत्तर नहीं दे पाता, और उसके पिता गौतम भी नहीं, इसलिए गौतम राजा के पास जाकर उपदेश माँगते हैं। राजा समझाता है कि परलोक, पर्जन्य, पृथ्वी, पुरुष और स्त्री प्रत्येक एक अग्नि है, जिनमें देव क्रमशः श्रद्धा, सोम, वर्षा, अन्न और रेतस् की आहुति देते हैं। पाँचवीं आहुति में जल पुरुष बनता है, जो जन्म लेता है, जीता है और मरने पर उसी अग्नि की ओर ले जाया जाता है।"
+ },
+ "keyTeaching": {
+  "gu": "પ્રજાઓ પાંચ આહુતિઓ દ્વારા ઉત્પન્ન થાય છે, અને તેઓ ક્યાં જાય છે અને કેમ પાછા આવે છે તેનું જ્ઞાન, જે પહેલાં માત્ર શાસકો પાસે હતું, તે હવે બ્રાહ્મણ ગૌતમને અપાય છે.",
+  "en": "Creatures are produced through five offerings, and knowledge of where they go and how they return, once held only by rulers, is now shared with the Brahmin Gautama.",
+  "hi": "प्रजाएँ पाँच आहुतियों से उत्पन्न होती हैं, और वे कहाँ जाती हैं तथा कैसे लौटती हैं इसका ज्ञान, जो पहले केवल शासकों के पास था, अब ब्राह्मण गौतम को दिया जाता है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Shvetaketu answered all five of Pravahana's questions.",
+    "gu": "શ્વેતકેતુએ પ્રવાહણના પાંચેય પ્રશ્નોના ઉત્તર આપ્યા.",
+    "hi": "श्वेतकेतु ने प्रवाहण के पाँचों प्रश्नों के उत्तर दिए।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "He could not answer even one of them.",
+    "gu": "તે એકનો પણ ઉત્તર આપી શક્યો નહિ.",
+    "hi": "वह एक का भी उत्तर नहीं दे सका।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "In the fire of the woman the gods offer seed, and the embryo arises.",
+    "gu": "સ્ત્રીરૂપ અગ્નિમાં દેવો રેતસ્ની આહુતિ આપે છે અને ગર્ભ ઉત્પન્ન થાય છે.",
+    "hi": "स्त्री रूप अग्नि में देव रेतस् की आहुति देते हैं और गर्भ उत्पन्न होता है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says the gods offer seed in this fire and from that offering the embryo arises.",
+    "gu": "ગ્રંથ કહે છે કે દેવો આ અગ્નિમાં રેતસ્ની આહુતિ આપે છે અને તેમાંથી ગર્ભ ઉત્પન્ન થાય છે.",
+    "hi": "ग्रंथ कहता है कि देव इस अग्नि में रेतस् की आहुति देते हैं और उससे गर्भ उत्पन्न होता है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "en": "What do the gods offer in the first fire, the world beyond?",
+    "gu": "પહેલા અગ્નિ, તે લોકમાં, દેવો શાની આહુતિ આપે છે?",
+    "hi": "पहली अग्नि, उस लोक में, देव किसकी आहुति देते हैं?"
+   },
+   "options": {
+    "en": [
+     "Faith",
+     "Rain",
+     "Food",
+     "Seed"
+    ],
+    "gu": [
+     "શ્રદ્ધા",
+     "વર્ષા",
+     "અન્ન",
+     "રેતસ્"
+    ],
+    "hi": [
+     "श्रद्धा",
+     "वर्षा",
+     "अन्न",
+     "रेतस्"
+    ]
+   },
+   "explanation": {
+    "en": "In that fire the gods offer faith, and Soma the king arises.",
+    "gu": "તે અગ્નિમાં દેવો શ્રદ્ધાની આહુતિ આપે છે અને રાજા સોમ ઉત્પન્ન થાય છે.",
+    "hi": "उस अग्नि में देव श्रद्धा की आहुति देते हैं और राजा सोम उत्पन्न होता है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "en": "What is the fuel of the fire that is the earth?",
+    "gu": "પૃથ્વીરૂપ અગ્નિનું ઇંધણ શું છે?",
+    "hi": "पृथ्वी रूप अग्नि का ईंधन क्या है?"
+   },
+   "options": {
+    "en": [
+     "The sun",
+     "The wind",
+     "Speech",
+     "The year"
+    ],
+    "gu": [
+     "આદિત્ય",
+     "વાયુ",
+     "વાણી",
+     "સંવત્સર"
+    ],
+    "hi": [
+     "आदित्य",
+     "वायु",
+     "वाणी",
+     "संवत्सर"
+    ]
+   },
+   "explanation": {
+    "en": "The earth's fuel is the year, its smoke space and its flame the night.",
+    "gu": "પૃથ્વીનું ઇંધણ સંવત્સર છે, ધૂમ્ર આકાશ અને જ્વાળા રાત્રિ.",
+    "hi": "पृथ्वी का ईंधन संवत्सर है, धूम आकाश और ज्वाला रात्रि।"
+   }
+  }
+ ]
+}

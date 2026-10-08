@@ -1,0 +1,90 @@
+{
+  "id": 14,
+  "title": { "en": "The Birth and Fivefold Work of Prana", "gu": "પ્રાણનો જન્મ અને તેનાં પાંચ કાર્યો", "hi": "प्राण का जन्म और उसके पाँच कार्य" },
+  "units": [
+    { "ref": "3.1", "speaker": { "en": "Kausalya Ashvalayana", "gu": "કૌસલ્ય આશ્વલાયન", "hi": "कौसल्य आश्वलायन" }, "type": "question",
+      "en": "Then Kausalya Ashvalayana asked him: 'Venerable sir, from where is this prana born? How does it come into this body? How, having divided itself, does it abide? By what does it depart? How does it support what is outside, and how what is within the self?'",
+      "gu": "પછી કૌસલ્ય આશ્વલાયને તેમને પૂછ્યું: 'હે ભગવન્, આ પ્રાણ ક્યાંથી જન્મે છે? તે આ શરીરમાં કેવી રીતે આવે છે? પોતાને વિભક્ત કરીને તે કેવી રીતે સ્થિત રહે છે? તે કયા માર્ગે ઉત્ક્રમણ કરે છે? તે બાહ્યને કેવી રીતે ધારણ કરે છે, અને અધ્યાત્મને કેવી રીતે?'",
+      "hi": "फिर कौसल्य आश्वलायन ने उनसे पूछा: 'हे भगवन्, यह प्राण कहाँ से उत्पन्न होता है? यह इस शरीर में कैसे आता है? अपने को विभक्त करके कैसे स्थित रहता है? किससे उत्क्रमण करता है? बाह्य को कैसे धारण करता है, और अध्यात्म को कैसे?'" },
+    { "ref": "3.2", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "To him he said: 'You ask questions that go very far; you are devoted to Brahman. Therefore I shall tell you.'",
+      "gu": "તેમને તેમણે કહ્યું: 'તું અતિ ગહન પ્રશ્નો પૂછે છે; તું બ્રહ્મનિષ્ઠ છે. તેથી હું તને કહું છું.'",
+      "hi": "उनसे उन्होंने कहा: 'तुम अति गहन प्रश्न पूछते हो; तुम ब्रह्मनिष्ठ हो। इसलिए मैं तुम्हें बताता हूँ।'" },
+    { "ref": "3.3", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'This prana is born of the Self. As a shadow falls upon a person, so this prana is extended over the Self. It comes into this body through the doing of the mind.'",
+      "gu": "'આ પ્રાણ આત્માથી જન્મે છે. જેમ પુરુષ પર છાયા પથરાયેલી હોય છે, તેમ આ પ્રાણ આત્મા પર પથરાયેલો છે. તે મનના સંકલ્પથી આ શરીરમાં આવે છે.'",
+      "hi": "'यह प्राण आत्मा से उत्पन्न होता है। जैसे पुरुष पर छाया फैली होती है, वैसे यह प्राण आत्मा पर फैला हुआ है। यह मन के संकल्प से इस शरीर में आता है।'" },
+    { "ref": "3.4", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'As an emperor appoints officers, saying: Govern these villages, and those, so this prana assigns the other pranas, each to its own place.'",
+      "gu": "'જેમ સમ્રાટ અધિકારીઓને નિયુક્ત કરે છે, અને કહે છે કે આ ગામોનો અને પેલાં ગામોનો કારભાર સંભાળો, તેમ જ આ પ્રાણ બીજા પ્રાણોને જુદા જુદા સ્થાને નિયુક્ત કરે છે.'",
+      "hi": "'जैसे सम्राट अधिकारियों को नियुक्त करता है और कहता है कि इन गाँवों का और उन गाँवों का शासन सँभालो, वैसे ही यह प्राण अन्य प्राणों को अलग-अलग स्थानों पर नियुक्त करता है।'" },
+    { "ref": "3.5", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Apana is in the organs of excretion and generation. Prana himself abides in the eye and the ear, and in the mouth and the nose. In the middle is samana. It is he who distributes evenly this offered food; from this arise the seven flames.'",
+      "gu": "'અપાન ગુદા અને ઉપસ્થમાં છે. પ્રાણ પોતે ચક્ષુ અને શ્રોત્રમાં, તેમ જ મુખ અને નાસિકામાં સ્થિત છે. મધ્યમાં સમાન છે. તે જ આ હોમાયેલા અન્નને સમાન રીતે વહેંચે છે; તેમાંથી આ સાત જ્વાળાઓ થાય છે.'",
+      "hi": "'अपान गुदा और उपस्थ में है। प्राण स्वयं चक्षु और श्रोत्र में, तथा मुख और नासिका में स्थित है। मध्य में समान है। वही इस होमे हुए अन्न को समान रूप से बाँटता है; उसी से ये सात ज्वालाएँ होती हैं।'" },
+    { "ref": "3.6", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'In the heart is this Self. Here are a hundred and one channels. Of each of them there are a hundred, and each of these has seventy-two thousand branch channels. In these vyana moves.'",
+      "gu": "'આ આત્મા હૃદયમાં છે. અહીં એકસો એક નાડીઓ છે. તેમાંથી દરેકની સો સો શાખાઓ છે, અને તે દરેકની બોતેર બોતેર હજાર પ્રતિશાખા નાડીઓ છે. તેમાં વ્યાન વિચરે છે.'",
+      "hi": "'यह आत्मा हृदय में है। यहाँ एक सौ एक नाड़ियाँ हैं। उनमें से प्रत्येक की सौ-सौ शाखाएँ हैं, और उनमें से प्रत्येक की बहत्तर-बहत्तर हज़ार प्रतिशाखा नाड़ियाँ हैं। इनमें व्यान विचरता है।'" },
+    { "ref": "3.7", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Through one of them udana, going upward, leads by merit to a world of merit, by sin to a world of sin, and by both to the world of men.'",
+      "gu": "'તેમાંથી એક નાડી દ્વારા ઊર્ધ્વગામી ઉદાન પુણ્યથી પુણ્યલોકમાં, પાપથી પાપલોકમાં, અને બંનેથી મનુષ્યલોકમાં લઈ જાય છે.'",
+      "hi": "'उनमें से एक नाड़ी से ऊपर जाने वाला उदान पुण्य से पुण्यलोक में, पाप से पापलोक में, और दोनों से मनुष्यलोक में ले जाता है।'" },
+    { "ref": "3.8", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'The sun rises as the outer prana, for it favors the prana of the eye. The deity that is in the earth supports a person's apana. What lies between, the space, is samana. Air is vyana.'",
+      "gu": "'સૂર્ય બાહ્ય પ્રાણરૂપે ઉદય પામે છે, કેમ કે તે ચક્ષુના પ્રાણ પર અનુગ્રહ કરે છે. પૃથ્વીમાં જે દેવતા છે, તે પુરુષના અપાનને આધાર આપે છે. વચ્ચે જે આકાશ છે તે સમાન છે. વાયુ વ્યાન છે.'",
+      "hi": "'सूर्य बाह्य प्राण के रूप में उदित होता है, क्योंकि वह चक्षु के प्राण पर अनुग्रह करता है। पृथ्वी में जो देवता है, वह पुरुष के अपान को आधार देती है। बीच में जो आकाश है वह समान है। वायु व्यान है।'" },
+    { "ref": "3.9", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Fire is udana. Therefore one whose heat has subsided goes to rebirth, with the senses merged in the mind.'",
+      "gu": "'તેજ જ ઉદાન છે. તેથી જેનું તેજ શાંત થઈ ગયું હોય તે ઇન્દ્રિયો મનમાં લય પામતાં પુનર્જન્મ તરફ જાય છે.'",
+      "hi": "'तेज ही उदान है। इसलिए जिसका तेज शांत हो गया हो वह इन्द्रियों के मन में लीन होने पर पुनर्जन्म को प्राप्त होता है।'" },
+    { "ref": "3.10", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Whatever his thought, with that he comes to prana. Prana, joined with fire and with the self, leads to the world as he has resolved.'",
+      "gu": "'જેવું તેનું ચિત્ત હોય, તેના સાથે તે પ્રાણ પાસે આવે છે. તેજથી અને આત્મા સાથે યુક્ત પ્રાણ, સંકલ્પ કર્યા પ્રમાણેના લોકમાં લઈ જાય છે.'",
+      "hi": "'जैसा उसका चित्त होता है, उसी के साथ वह प्राण के पास आता है। तेज और आत्मा के साथ युक्त प्राण, संकल्प के अनुसार लोक में ले जाता है।'" },
+    { "ref": "3.11", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'The one who, knowing thus, knows prana, his offspring do not perish, and he becomes immortal. On this there is this verse.'",
+      "gu": "'જે આ રીતે જાણનાર પ્રાણને જાણે છે, તેની પ્રજા નાશ પામતી નથી, અને તે અમૃત થાય છે. આ વિષે આ શ્લોક છે.'",
+      "hi": "'जो इस प्रकार जानने वाला प्राण को जानता है, उसकी प्रजा नष्ट नहीं होती, और वह अमृत हो जाता है। इस विषय में यह श्लोक है।'" },
+    { "ref": "3.12", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Having known the origin of prana, its coming, its abode, its fivefold pervasiveness, and its relation to the self, one enjoys immortality; one enjoys immortality.'",
+      "gu": "'પ્રાણની ઉત્પત્તિ, આગમન, સ્થાન, પાંચ પ્રકારનું વિભુત્વ અને અધ્યાત્મ સંબંધ જાણીને માણસ અમૃતત્વનો ઉપભોગ કરે છે; અમૃતત્વનો ઉપભોગ કરે છે.'",
+      "hi": "'प्राण की उत्पत्ति, आगमन, स्थान, पाँच प्रकार की व्यापकता और अध्यात्म संबंध को जानकर मनुष्य अमृतत्व का उपभोग करता है; अमृतत्व का उपभोग करता है।'" }
+  ],
+  "summary": {
+    "gu": "કૌસલ્ય આશ્વલાયનના પ્રશ્નો પર પિપ્પલાદ કહે છે કે પ્રાણ આત્માથી જન્મે છે, જેમ પુરુષથી છાયા, અને મનના સંકલ્પથી શરીરમાં આવે છે. સમ્રાટ જેમ અધિકારીઓ નીમે તેમ તે પ્રાણ, અપાન, સમાન, વ્યાન અને ઉદાનને જુદાં સ્થાનો આપે છે; હૃદયમાંથી નાડીઓ નીકળે છે અને ઉદાન એક નાડીથી ઊર્ધ્વ લઈ જાય છે. પ્રાણને આ રીતે જાણનાર અમૃતત્વ પામે છે.",
+    "en": "To Kausalya Ashvalayana's questions Pippalada replies that prana is born of the Self as a shadow of a person, and comes into the body by the mind's resolve. As an emperor appoints officers, prana assigns apana, samana, vyana and udana to their places; channels spread from the heart, and udana leads upward through one of them. One who knows prana thus attains immortality.",
+    "hi": "कौसल्य आश्वलायन के प्रश्नों पर पिप्पलाद कहते हैं कि प्राण आत्मा से उत्पन्न होता है, जैसे पुरुष से छाया, और मन के संकल्प से शरीर में आता है। जैसे सम्राट अधिकारी नियुक्त करता है, वैसे प्राण अपान, समान, व्यान और उदान को अलग-अलग स्थान देता है; हृदय से नाड़ियाँ निकलती हैं और उदान एक नाड़ी से ऊपर ले जाता है। प्राण को इस प्रकार जानने वाला अमृतत्व पाता है।"
+  },
+  "keyTeaching": {
+    "gu": "પ્રાણ આત્માથી જન્મે છે અને પાંચ રૂપે શરીરને ચલાવે છે; તેની ઉત્પત્તિ, સ્થાન અને વ્યાપકતાને જાણનાર અમૃતત્વ ભોગવે છે.",
+    "en": "Prana is born of the Self and works in the body in five forms; whoever knows its origin, abode and pervasiveness enjoys immortality.",
+    "hi": "प्राण आत्मा से उत्पन्न होता है और पाँच रूपों में शरीर को चलाता है; उसकी उत्पत्ति, स्थान और व्यापकता को जानने वाला अमृतत्व भोगता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે પ્રાણ આકાશમાંથી જન્મે છે.", "en": "The text says that prana is born of space.", "hi": "ग्रंथ कहता है कि प्राण आकाश से उत्पन्न होता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આ પ્રાણ આત્માથી જન્મે છે.", "en": "The text says this prana is born of the Self.", "hi": "ग्रंथ कहता है कि यह प्राण आत्मा से उत्पन्न होता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "હૃદયમાં એકસો એક નાડીઓ છે.", "en": "There are a hundred and one channels in the heart.", "hi": "हृदय में एक सौ एक नाड़ियाँ हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: હૃદયમાં આ આત્મા છે, અને અહીં એકસો એક નાડીઓ છે.", "en": "The text says: in the heart is this Self, and here are a hundred and one channels.", "hi": "ग्रंथ कहता है: हृदय में यह आत्मा है, और यहाँ एक सौ एक नाड़ियाँ हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "પ્રાણ બીજા પ્રાણોને જુદાં સ્થાનોમાં નિયુક્ત કરે છે તે કયા દૃષ્ટાંતથી કહ્યું છે?", "en": "By which comparison is prana's assigning of the other pranas to their places expressed?", "hi": "प्राण द्वारा अन्य प्राणों को अलग स्थानों में नियुक्त करना किस दृष्टांत से कहा गया है?" },
+      "options": { "gu": ["સમ્રાટ અધિકારીઓને ગામો સોંપે છે તેમ", "માતા સંતાનોને ખવડાવે છે તેમ", "નદીઓ સમુદ્રમાં ભળે છે તેમ", "કરોળિયો જાળું બનાવે છે તેમ"], "en": ["An emperor appointing officers over villages", "A mother feeding her children", "Rivers merging into the sea", "A spider spinning its web"], "hi": ["सम्राट अधिकारियों को गाँव सौंपता है वैसे", "माता संतानों को खिलाती है वैसे", "नदियाँ समुद्र में मिलती हैं वैसे", "मकड़ी जाला बनाती है वैसे"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જેમ સમ્રાટ અધિકારીઓને ગામોનો કારભાર સોંપે છે, તેમ પ્રાણ બીજા પ્રાણોને નિયુક્ત કરે છે.", "en": "The text says that as an emperor appoints officers over villages, so prana assigns the other pranas.", "hi": "ग्रंथ कहता है कि जैसे सम्राट अधिकारियों को गाँवों का शासन सौंपता है, वैसे प्राण अन्य प्राणों को नियुक्त करता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ પ્રમાણે ઉદાન પુણ્યથી કયા લોકમાં લઈ જાય છે?", "en": "According to the text, where does udana lead by merit?", "hi": "ग्रंथ के अनुसार उदान पुण्य से किस लोक में ले जाता है?" },
+      "options": { "gu": ["પાપલોકમાં", "મનુષ્યલોકમાં", "સૂર્યમાં", "પુણ્યલોકમાં"], "en": ["To a world of sin", "To the world of men", "To the sun", "To a world of merit"], "hi": ["पापलोक में", "मनुष्यलोक में", "सूर्य में", "पुण्यलोक में"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ઉદાન પુણ્યથી પુણ્યલોકમાં, પાપથી પાપલોકમાં અને બંનેથી મનુષ્યલોકમાં લઈ જાય છે.", "en": "The text says udana leads by merit to a world of merit, by sin to a world of sin, and by both to the world of men.", "hi": "ग्रंथ कहता है कि उदान पुण्य से पुण्यलोक में, पाप से पापलोक में और दोनों से मनुष्यलोक में ले जाता है।" }
+    }
+  ]
+}

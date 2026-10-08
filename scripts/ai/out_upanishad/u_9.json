@@ -1,0 +1,102 @@
+{
+  "id": 9,
+  "title": { "en": "Turning the Senses Inward", "gu": "ઇન્દ્રિયોને અંદર વાળવી", "hi": "इंद्रियों को भीतर मोड़ना" },
+  "units": [
+    { "ref": "2.1.1", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The self-existent pierced the openings of the senses outward; therefore one looks outward and not at the inner self. Some wise one, seeking immortality, turned his eyes back and saw the self within.",
+      "gu": "સ્વયંભૂએ ઇન્દ્રિયોનાં દ્વારોને બહારની તરફ વીંધ્યાં; તેથી મનુષ્ય બહાર જુએ છે, અંતરાત્માને નહિ. કોઈક ધીર પુરુષે અમૃતત્વની ઇચ્છાથી આંખો પાછી વાળીને પ્રત્યગાત્માને જોયો.",
+      "hi": "स्वयंभू ने इंद्रियों के द्वारों को बाहर की ओर बेध दिया; इसीलिए मनुष्य बाहर देखता है, अंतरात्मा को नहीं। किसी धीर पुरुष ने अमृतत्व की इच्छा से आँखें लौटाकर प्रत्यगात्मा को देखा।" },
+    { "ref": "2.1.2", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The childish follow outward desires; they walk into the snare of widespread death. But the wise, knowing immortality, do not seek the stable among unstable things here.",
+      "gu": "બાળબુદ્ધિવાળા બહારની કામનાઓની પાછળ જાય છે; તેઓ ફેલાયેલા મૃત્યુના પાશમાં જાય છે. પણ ધીર પુરુષો અમૃતત્વને જાણીને અહીં અસ્થિર વસ્તુઓમાં સ્થિરને શોધતા નથી.",
+      "hi": "बालबुद्धि वाले बाहरी कामनाओं के पीछे जाते हैं; वे फैले हुए मृत्यु के पाश में पड़ते हैं। पर धीर पुरुष अमृतत्व को जानकर यहाँ अस्थिर वस्तुओं में स्थिर को नहीं खोजते।" },
+    { "ref": "2.1.3", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "That by which one knows form, taste, smell, sounds, touches and pleasures: by this very one knows. What remains here? This, indeed, is That.",
+      "gu": "જેનાથી મનુષ્ય રૂપ, રસ, ગંધ, શબ્દ, સ્પર્શ અને મૈથુનસુખ જાણે છે, તેનાથી જ તે જાણે છે. અહીં શું બાકી રહે છે? આ જ તે છે.",
+      "hi": "जिससे मनुष्य रूप, रस, गंध, शब्द, स्पर्श और मैथुन के सुख जानता है, उसी से वह जानता है। यहाँ क्या शेष रहता है? यही वह है।" },
+    { "ref": "2.1.4", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "That by which one sees both the end of dream and the end of waking: knowing the great, all-pervading Self, the wise do not grieve.",
+      "gu": "જેનાથી મનુષ્ય સ્વપ્ન અને જાગૃતિ બંનેના અંતને જુએ છે, તે મહાન અને વિભુ આત્માને જાણીને ધીર પુરુષ શોક કરતો નથી.",
+      "hi": "जिससे मनुष्य स्वप्न और जागरण दोनों के अंत को देखता है, उस महान और विभु आत्मा को जानकर धीर पुरुष शोक नहीं करता।" },
+    { "ref": "2.1.5", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "One who knows this honey-eater, the self, the living one, as near, the lord of what was and will be, does not shrink from it thereafter. This, indeed, is That.",
+      "gu": "જે આ મધ ભોગવનાર જીવાત્માને નજીકથી જાણે છે, ભૂત અને ભવિષ્યના ઈશ્વરને, તે પછી તેનાથી દૂર ભાગતો નથી. આ જ તે છે.",
+      "hi": "जो इस मधु भोगने वाले जीवात्मा को समीप से जानता है, भूत और भविष्य के ईश्वर को, वह उसके बाद उससे दूर नहीं भागता। यही वह है।" },
+    { "ref": "2.1.6", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "He who was born first of tapas, born before the waters, who stands having entered the cave and looked out through beings: this, indeed, is That.",
+      "gu": "જે તપથી પહેલાં પ્રગટ્યો, જળથી પણ પહેલાં જન્મ્યો, જેણે ગુફામાં પ્રવેશીને ભૂતોની સાથે સ્થિત થઈને જોયું: આ જ તે છે.",
+      "hi": "जो तप से पहले उत्पन्न हुआ, जल से भी पहले उत्पन्न हुआ, जिसने गुहा में प्रवेश करके भूतों के साथ स्थित होकर देखा: यही वह है।" },
+    { "ref": "2.1.7", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Aditi, made of the gods, who arises with prana, who stands having entered the cave and was born through beings: this, indeed, is That.",
+      "gu": "પ્રાણ સાથે પ્રગટ થનારી, દેવતામયી અદિતિ, જે ગુફામાં પ્રવેશીને સ્થિત છે અને ભૂતો સાથે જન્મી છે: આ જ તે છે.",
+      "hi": "प्राण के साथ प्रकट होने वाली, देवतामयी अदिति, जो गुहा में प्रवेश करके स्थित है और भूतों के साथ उत्पन्न हुई: यही वह है।" },
+    { "ref": "2.1.8", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Agni Jatavedas, lodged in the two fire-sticks like a well-borne child in pregnant women, to be praised day after day by wakeful people bearing offerings: this, indeed, is That.",
+      "gu": "બે અરણીઓમાં સ્થિત જાતવેદા અગ્નિ, ગર્ભિણી સ્ત્રીઓ દ્વારા સારી રીતે ધારણ કરેલા ગર્ભની જેમ, હવિ સાથે જાગતા મનુષ્યો દ્વારા દિવસે દિવસે સ્તુતિપાત્ર: આ જ તે છે.",
+      "hi": "दो अरणियों में स्थित जातवेदा अग्नि, गर्भिणी स्त्रियों द्वारा भली-भाँति धारण किए गए गर्भ की भाँति, हवि लिए जागते मनुष्यों द्वारा प्रतिदिन स्तुति-योग्य: यही वह है।" },
+    { "ref": "2.1.9", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "That from which the sun rises and into which it sets, on which all the gods are founded, and which no one passes beyond: this, indeed, is That.",
+      "gu": "જ્યાંથી સૂર્ય ઊગે છે અને જ્યાં અસ્ત પામે છે, જેમાં સર્વ દેવો અર્પિત છે અને જેને કોઈ ઓળંગતું નથી: આ જ તે છે.",
+      "hi": "जहाँ से सूर्य उदित होता है और जहाँ अस्त होता है, जिसमें सब देवता अर्पित हैं और जिसे कोई लाँघता नहीं: यही वह है।" },
+    { "ref": "2.1.10", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "What is here is also there; what is there is also here. He goes from death to death who sees here as if there were many.",
+      "gu": "જે અહીં છે તે જ ત્યાં છે; જે ત્યાં છે તે જ અહીં છે. જે અહીં જાણે અનેક જુદું જુએ છે, તે મૃત્યુમાંથી મૃત્યુને પામે છે.",
+      "hi": "जो यहाँ है वही वहाँ है; जो वहाँ है वही यहाँ है। जो यहाँ मानो नाना देखता है, वह मृत्यु से मृत्यु को प्राप्त होता है।" },
+    { "ref": "2.1.11", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "By the mind alone this is to be attained: there is no plurality here whatever. He goes from death to death who sees here as if there were many.",
+      "gu": "આ મનથી જ પ્રાપ્ત કરવું જોઈએ: અહીં કંઈ પણ અનેકતા નથી. જે અહીં જાણે અનેક જુદું જુએ છે, તે મૃત્યુમાંથી મૃત્યુને પામે છે.",
+      "hi": "यह मन से ही प्राप्त करने योग्य है: यहाँ कुछ भी नानात्व नहीं है। जो यहाँ मानो नाना देखता है, वह मृत्यु से मृत्यु को जाता है।" },
+    { "ref": "2.1.12", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The person of the size of a thumb stands in the middle of the self, lord of what was and will be. One does not shrink from him thereafter. This, indeed, is That.",
+      "gu": "અંગૂઠા જેવડો પુરુષ શરીરની મધ્યમાં રહેલો છે, ભૂત અને ભવિષ્યનો ઈશ્વર. તે પછી મનુષ્ય તેનાથી દૂર ભાગતો નથી. આ જ તે છે.",
+      "hi": "अंगूठे के माप का पुरुष शरीर के मध्य में स्थित है, भूत और भविष्य का ईश्वर। उसके बाद मनुष्य उससे दूर नहीं भागता। यही वह है।" },
+    { "ref": "2.1.13", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The person of the size of a thumb is like a flame without smoke, lord of what was and will be. He is today and he is tomorrow. This, indeed, is That.",
+      "gu": "અંગૂઠા જેવડો પુરુષ ધુમાડા વિનાની જ્યોતિ જેવો છે, ભૂત અને ભવિષ્યનો ઈશ્વર. તે જ આજે છે અને તે જ કાલે છે. આ જ તે છે.",
+      "hi": "अंगूठे के माप का पुरुष धुएँ रहित ज्योति के समान है, भूत और भविष्य का ईश्वर। वही आज है और वही कल है। यही वह है।" },
+    { "ref": "2.1.14", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "As rain fallen on a rugged height runs down among the hills, so one who sees things as separate runs after those very things.",
+      "gu": "જેમ દુર્ગમ ઊંચાઈ પર વરસેલું પાણી પર્વતોમાં ચારે તરફ વહી જાય છે, તેમ ધર્મોને જુદા જોનાર તેમની પાછળ જ દોડે છે.",
+      "hi": "जैसे दुर्गम ऊँचाई पर बरसा जल पर्वतों में चारों ओर बह जाता है, वैसे ही धर्मों को अलग-अलग देखने वाला उन्हीं के पीछे दौड़ता है।" },
+    { "ref": "2.1.15", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "As pure water poured into pure water becomes just like it, so the self of the sage who knows, O Gautama, becomes.",
+      "gu": "જેમ શુદ્ધ જળમાં રેડાયેલું શુદ્ધ જળ તેવું જ થઈ જાય છે, તેમ હે ગૌતમ, જાણનાર મુનિનો આત્મા થાય છે.",
+      "hi": "जैसे शुद्ध जल में डाला हुआ शुद्ध जल वैसा ही हो जाता है, वैसे ही हे गौतम, जानने वाले मुनि का आत्मा हो जाता है।" }
+  ],
+  "summary": {
+    "gu": "યમ કહે છે કે ઇન્દ્રિયો બહાર તરફ ખુલ્લી છે, પણ કોઈ ધીર પુરુષ અમૃતત્વ ઇચ્છીને આંખો પાછી વાળી અંદરના આત્માને જુએ છે. જે બધું જાણે છે તે આત્માથી જ જાણે છે; અંગૂઠા જેવડો પુરુષ ભૂત-ભવિષ્યનો ઈશ્વર છે. અનેકતા જોનાર મૃત્યુમાંથી મૃત્યુને પામે છે, જ્યારે જાણનાર મુનિનો આત્મા શુદ્ધ જળમાં શુદ્ધ જળ જેવો થાય છે.",
+    "en": "Yama says the senses open outward, but some wise one, longing for immortality, turns his eyes back and sees the Self within. Whatever one knows, one knows by that Self; the thumb-sized person is lord of past and future. One who sees plurality goes from death to death, while the sage who knows becomes like pure water poured into pure water.",
+    "hi": "यम कहते हैं कि इंद्रियाँ बाहर की ओर खुली हैं, पर कोई धीर पुरुष अमृतत्व चाहकर आँखें लौटाकर भीतर के आत्मा को देखता है। मनुष्य जो कुछ जानता है वह इसी आत्मा से जानता है; अंगूठे के माप का पुरुष भूत-भविष्य का ईश्वर है। नानात्व देखने वाला मृत्यु से मृत्यु को पाता है, जबकि जानने वाले मुनि का आत्मा शुद्ध जल में शुद्ध जल के समान हो जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "ઇન્દ્રિયોને અંદર વાળીને એક આત્માને જાણનાર મૃત્યુથી પર થાય છે; અનેકતા જોનાર મૃત્યુમાંથી મૃત્યુ પામે છે.",
+    "en": "Turning inward and knowing the one Self frees a person from death, while seeing plurality leads from death to death.",
+    "hi": "इंद्रियों को भीतर मोड़कर एक आत्मा को जानने वाला मृत्यु से परे हो जाता है; नानात्व देखने वाला मृत्यु से मृत्यु को पाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ઉપનિષદ કહે છે કે ઇન્દ્રિયોનાં દ્વાર બહારની તરફ વીંધાયેલાં છે.", "en": "The text says the openings of the senses were pierced outward.", "hi": "उपनिषद् कहता है कि इंद्रियों के द्वार बाहर की ओर बेधे गए हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૨.૧.૧ માં કહ્યું છે કે સ્વયંભૂએ ઇન્દ્રિયોને બહારની તરફ વીંધી.", "en": "Verse 2.1.1 says the self-existent pierced the senses outward.", "hi": "मंत्र २.१.१ में कहा है कि स्वयंभू ने इंद्रियों को बाहर की ओर बेधा।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉપનિષદ પ્રમાણે અનેક જુદું જોનાર મૃત્યુથી મુક્ત થાય છે.", "en": "According to the text, one who sees plurality is freed from death.", "hi": "उपनिषद् के अनुसार नानात्व देखने वाला मृत्यु से मुक्त हो जाता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૨.૧.૧૦ માં કહ્યું છે કે તે મૃત્યુમાંથી મૃત્યુને પામે છે.", "en": "Verse 2.1.10 says he goes from death to death.", "hi": "मंत्र २.१.१० में कहा है कि वह मृत्यु से मृत्यु को पाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "પુરુષનું માપ શું કહ્યું છે?", "en": "What size is the person said to be?", "hi": "पुरुष का माप क्या कहा गया है?" },
+      "options": { "gu": ["અંગૂઠા જેટલું", "હથેળી જેટલું", "સૂર્ય જેટલું", "અણુ જેટલું"], "en": ["The size of a thumb", "The size of a palm", "The size of the sun", "The size of an atom"], "hi": ["अंगूठे के माप का", "हथेली के माप का", "सूर्य के माप का", "अणु के माप का"] },
+      "explanation": { "gu": "મંત્ર ૨.૧.૧૨ માં તેને અંગૂઠા જેવડો કહ્યો છે.", "en": "Verse 2.1.12 calls him thumb-sized.", "hi": "मंत्र २.१.१२ में उसे अंगूठे के माप का कहा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "જાણનાર મુનિના આત્મા માટે કયું દૃષ્ટાંત આપ્યું છે?", "en": "What image describes the self of the knowing sage?", "hi": "जानने वाले मुनि के आत्मा के लिए कौन-सा दृष्टांत दिया गया है?" },
+      "options": { "gu": ["જળમાં તરતું પાંદડું", "સમુદ્રમાં નદી", "શુદ્ધ જળમાં રેડાયેલું શુદ્ધ જળ", "અગ્નિમાં ઘી"], "en": ["A leaf floating on water", "A river in the sea", "Pure water poured into pure water", "Ghee in fire"], "hi": ["जल में तैरता पत्ता", "समुद्र में नदी", "शुद्ध जल में डाला शुद्ध जल", "अग्नि में घी"] },
+      "explanation": { "gu": "મંત્ર ૨.૧.૧૫ માં શુદ્ધ જળમાં શુદ્ધ જળનું દૃષ્ટાંત છે.", "en": "Verse 2.1.15 gives the image of pure water in pure water.", "hi": "मंत्र २.१.१५ में शुद्ध जल में शुद्ध जल का दृष्टांत है।" }
+    }
+  ]
+}

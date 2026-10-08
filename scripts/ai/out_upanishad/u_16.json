@@ -1,0 +1,102 @@
+{
+  "id": 16,
+  "title": { "en": "Om and the Person of Sixteen Parts", "gu": "ઓમ્ અને સોળ કળાવાળો પુરુષ", "hi": "ओम् और सोलह कलाओं वाला पुरुष" },
+  "units": [
+    { "ref": "5.1", "speaker": { "en": "Satyakama Shaibya", "gu": "શૈબ્ય સત્યકામ", "hi": "शैब्य सत्यकाम" }, "type": "question",
+      "en": "Then Shaibya Satyakama asked him: 'Venerable sir, among men, he who until the end of life meditates on Om, which world does he win by it?' To him he said:",
+      "gu": "પછી શૈબ્ય સત્યકામે તેમને પૂછ્યું: 'હે ભગવન્, મનુષ્યોમાં જે જીવનના અંત સુધી ઓમ્નું ધ્યાન કરે, તે તેનાથી કયો લોક જીતે છે?' તેમને તેમણે કહ્યું:",
+      "hi": "फिर शैब्य सत्यकाम ने उनसे पूछा: 'हे भगवन्, मनुष्यों में जो जीवन के अंत तक ओम् का ध्यान करे, वह उससे कौन-सा लोक जीतता है?' उनसे उन्होंने कहा:" },
+    { "ref": "5.2", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'This, O Satyakama, is the higher and the lower Brahman, namely Om. Therefore the knower reaches one or the other by this very support.'",
+      "gu": "'હે સત્યકામ, આ ઓમ્ જ પર અને અપર બ્રહ્મ છે. તેથી જ્ઞાની આ જ આધાર વડે તેમાંથી એકને પામે છે.'",
+      "hi": "'हे सत्यकाम, यह ओम् ही पर और अपर ब्रह्म है। इसलिए ज्ञानी इसी आधार से उनमें से एक को प्राप्त होता है।'" },
+    { "ref": "5.3", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'If he meditates on one measure, enlightened by that alone he quickly reaches the earth. The Rig verses lead him to the world of men. There, endowed with austerity, continence and faith, he experiences greatness.'",
+      "gu": "'જો તે એક માત્રાનું ધ્યાન કરે, તો તેનાથી જ બોધ પામીને તે શીઘ્ર પૃથ્વી પર પહોંચે છે. ઋચાઓ તેને મનુષ્યલોકમાં લઈ જાય છે. ત્યાં તપ, બ્રહ્મચર્ય અને શ્રદ્ધાથી સંપન્ન થઈને તે મહિમાનો અનુભવ કરે છે.'",
+      "hi": "'यदि वह एक मात्रा का ध्यान करे, तो उसी से बोध पाकर वह शीघ्र पृथ्वी पर पहुँचता है। ऋचाएँ उसे मनुष्यलोक में ले जाती हैं। वहाँ तप, ब्रह्मचर्य और श्रद्धा से संपन्न होकर वह महिमा का अनुभव करता है।'" },
+    { "ref": "5.4", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Then if he is united with the mind through two measures, he is led up by the Yajus verses to the atmosphere, to the world of Soma. Having experienced splendor in the world of Soma, he returns again.'",
+      "gu": "'પછી જો તે બે માત્રાથી મનમાં સંપન્ન થાય, તો યજુર્મંત્રો દ્વારા અંતરિક્ષમાં સોમલોકમાં ઊંચે લઈ જવાય છે. સોમલોકમાં વિભૂતિ અનુભવીને તે ફરી પાછો આવે છે.'",
+      "hi": "'फिर यदि वह दो मात्राओं से मन में संपन्न हो, तो यजुर्मंत्रों द्वारा अंतरिक्ष में सोमलोक तक ऊपर ले जाया जाता है। सोमलोक में विभूति का अनुभव करके वह फिर लौट आता है।'" },
+    { "ref": "5.5", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'But he who meditates on the supreme person through the three-measure syllable Om is united with the light, the sun. As a snake is freed from its skin, so is he freed from sin. He is led up by the Saman verses to the world of Brahma, and from this mass of life he beholds the person dwelling in the city, higher than the highest. On this there are these two verses.'",
+      "gu": "'પણ જે ત્રણ માત્રાવાળા ઓમ્ અક્ષર વડે પરમ પુરુષનું ધ્યાન કરે, તે તેજસ્વી સૂર્યમાં સંપન્ન થાય છે. જેમ સાપ કાંચળીથી મુક્ત થાય છે, તેમ તે પાપથી મુક્ત થાય છે. સામમંત્રો દ્વારા તેને બ્રહ્મલોકમાં ઊંચે લઈ જવાય છે, અને આ જીવઘનથી પણ પર જે પુરમાં રહેનાર પુરુષ છે, તેને તે જુએ છે. આ વિષે આ બે શ્લોક છે.'",
+      "hi": "'पर जो तीन मात्राओं वाले ओम् अक्षर से परम पुरुष का ध्यान करे, वह तेजस्वी सूर्य में संपन्न होता है। जैसे साँप केंचुली से मुक्त होता है, वैसे वह पाप से मुक्त होता है। साममंत्रों द्वारा उसे ब्रह्मलोक में ऊपर ले जाया जाता है, और इस जीवघन से भी पर जो पुर में रहने वाला पुरुष है, उसे वह देखता है। इस विषय में ये दो श्लोक हैं।'" },
+    { "ref": "5.6", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'The three measures, if used separately, are subject to death; but when used joined to one another and not apart, in outer, inner and middle actions rightly performed, the knower does not tremble.'",
+      "gu": "'ત્રણ માત્રાઓ જો જુદી જુદી પ્રયોજાય તો મૃત્યુવાળી છે; પણ જ્યારે તે પરસ્પર જોડાયેલી અને અલગ ન પડેલી રીતે બાહ્ય, આભ્યંતર અને મધ્યમ ક્રિયાઓમાં સમ્યક્ રીતે પ્રયોજાય, ત્યારે જ્ઞાની કંપતો નથી.'",
+      "hi": "'तीनों मात्राएँ यदि अलग-अलग प्रयुक्त हों तो मृत्युयुक्त हैं; पर जब वे परस्पर जुड़ी हुई और अविभक्त रूप में बाह्य, आभ्यंतर और मध्यम क्रियाओं में सम्यक् रूप से प्रयुक्त हों, तब ज्ञानी काँपता नहीं।'" },
+    { "ref": "5.7", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'By the Rig verses to this world, by the Yajus verses to the atmosphere, by the Saman verses to that which the seers know. The knower reaches it by Om alone as the support: that which is tranquil, ageless, immortal, fearless, the supreme.'",
+      "gu": "'ઋચાઓથી આ લોક, યજુઓથી અંતરિક્ષ, સામોથી તે જે કવિઓ જાણે છે. જ્ઞાની કેવળ ઓમ્ના આધારથી જ તેને પામે છે, જે શાંત, અજર, અમૃત, અભય અને પર છે.'",
+      "hi": "'ऋचाओं से यह लोक, यजुओं से अंतरिक्ष, सामों से वह जिसे कवि जानते हैं। ज्ञानी केवल ओम् के आधार से ही उसे प्राप्त होता है, जो शांत, अजर, अमृत, अभय और पर है।'" },
+    { "ref": "6.1", "speaker": { "en": "Sukesha Bharadvaja", "gu": "સુકેશા ભારદ્વાજ", "hi": "सुकेशा भारद्वाज" }, "type": "question",
+      "en": "Then Sukesha Bharadvaja asked him: 'Venerable sir, Hiranyanabha, a prince of Kosala, came to me and asked this question: Bharadvaja, do you know the person of sixteen parts? I said to that prince: I do not know him. Had I known him, why would I not have told you? He who speaks untruth withers away to the root; therefore I may not speak untruth. Silently he mounted his chariot and went away. I ask you about him: where is that person?'",
+      "gu": "પછી સુકેશા ભારદ્વાજે તેમને પૂછ્યું: 'હે ભગવન્, કોસલના રાજપુત્ર હિરણ્યનાભ મારી પાસે આવીને આ પ્રશ્ન પૂછ્યો: હે ભારદ્વાજ, તું સોળ કળાવાળા પુરુષને જાણે છે? તે કુમારને મેં કહ્યું: હું તેને જાણતો નથી. જો હું તેને જાણતો હોત, તો તને કેમ ન કહેત? જે અસત્ય બોલે છે તે મૂળ સહિત સુકાઈ જાય છે; તેથી મારાથી અસત્ય બોલાય નહિ. તે મૌન રહીને રથમાં ચડી ચાલ્યો ગયો. તેના વિષે હું તમને પૂછું છું: તે પુરુષ ક્યાં છે?'",
+      "hi": "फिर सुकेशा भारद्वाज ने उनसे पूछा: 'हे भगवन्, कोसल के राजपुत्र हिरण्यनाभ ने मेरे पास आकर यह प्रश्न पूछा: हे भारद्वाज, क्या तुम सोलह कलाओं वाले पुरुष को जानते हो? उस कुमार से मैंने कहा: मैं उसे नहीं जानता। यदि मैं उसे जानता होता, तो तुम्हें क्यों न बताता? जो असत्य बोलता है वह मूल सहित सूख जाता है; इसलिए मैं असत्य नहीं बोल सकता। वह चुपचाप रथ पर चढ़कर चला गया। उसके विषय में मैं आपसे पूछता हूँ: वह पुरुष कहाँ है?'" },
+    { "ref": "6.2", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "To him he said: 'Right here, within the body, dear one, is that person in whom these sixteen parts arise.'",
+      "gu": "તેમને તેમણે કહ્યું: 'હે સૌમ્ય, અહીં જ શરીરની અંદર તે પુરુષ છે, જેમાં આ સોળ કળાઓ ઉત્પન્ન થાય છે.'",
+      "hi": "उनसे उन्होंने कहा: 'हे सौम्य, यहीं शरीर के भीतर वह पुरुष है, जिसमें ये सोलह कलाएँ उत्पन्न होती हैं।'" },
+    { "ref": "6.3", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'He reflected: In whose departing shall I be departed, and in whose being established shall I be established?'",
+      "gu": "'તેણે વિચાર કર્યો: કોના ઉત્ક્રમણથી હું ઉત્ક્રમણ પામીશ, અને કોના પ્રતિષ્ઠિત થવાથી હું પ્રતિષ્ઠિત થઈશ?'",
+      "hi": "'उसने विचार किया: किसके उत्क्रमण करने पर मैं उत्क्रमण करूँगा, और किसके प्रतिष्ठित रहने पर मैं प्रतिष्ठित रहूँगा?'" },
+    { "ref": "6.4", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'He created prana; from prana, faith, space, air, light, water, earth, the senses, mind, food; from food, vigor, austerity, mantras, rites, the worlds, and in the worlds, name.'",
+      "gu": "'તેણે પ્રાણને સર્જ્યો; પ્રાણથી શ્રદ્ધા, આકાશ, વાયુ, જ્યોતિ, જળ, પૃથ્વી, ઇન્દ્રિય, મન, અન્ન; અન્નથી વીર્ય, તપ, મંત્રો, કર્મ, લોકો, અને લોકોમાં નામ.'",
+      "hi": "'उसने प्राण की सृष्टि की; प्राण से श्रद्धा, आकाश, वायु, ज्योति, जल, पृथ्वी, इन्द्रिय, मन, अन्न; अन्न से वीर्य, तप, मंत्र, कर्म, लोक, और लोकों में नाम।'" },
+    { "ref": "6.5", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'As these flowing rivers, moving toward the sea, reach the sea and are lost, their name and form dissolved, and it is simply called the sea, so these sixteen parts of this seer, moving toward the person, reach the person and are lost, their name and form dissolved, and it is simply called the person. He is without parts and immortal. On this there is this verse.'",
+      "gu": "'જેમ વહેતી આ નદીઓ સમુદ્ર તરફ જઈને, સમુદ્રને પામીને અસ્ત પામે છે, તેમનાં નામરૂપ ભેદાઈ જાય છે, અને તે ફક્ત 'સમુદ્ર' કહેવાય છે, તેમ જ આ દ્રષ્ટાની આ સોળ કળાઓ પુરુષ તરફ જઈને, પુરુષને પામીને અસ્ત પામે છે, તેમનાં નામરૂપ ભેદાઈ જાય છે, અને તે ફક્ત 'પુરુષ' કહેવાય છે. તે અકળ અને અમૃત થાય છે. આ વિષે આ શ્લોક છે.'",
+      "hi": "'जैसे बहती हुई ये नदियाँ समुद्र की ओर जाकर, समुद्र को पाकर अस्त हो जाती हैं, उनके नामरूप भिन्न हो जाते हैं, और वह केवल 'समुद्र' कहलाता है, वैसे ही इस द्रष्टा की ये सोलह कलाएँ पुरुष की ओर जाकर, पुरुष को पाकर अस्त हो जाती हैं, उनके नामरूप भिन्न हो जाते हैं, और वह केवल 'पुरुष' कहलाता है। वह अकल और अमृत हो जाता है। इस विषय में यह श्लोक है।'" },
+    { "ref": "6.6", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'He in whom the parts are established like spokes in the hub of a chariot wheel, know that person who is to be known, so that death may not trouble you.'",
+      "gu": "'રથના ચક્રના નાભમાં આરાઓની જેમ જેમાં કળાઓ પ્રતિષ્ઠિત છે, તે જાણવા યોગ્ય પુરુષને જાણો, જેથી મૃત્યુ તમને પીડા ન આપે.'",
+      "hi": "'रथ के चक्र की नाभि में अरों की भाँति जिसमें कलाएँ प्रतिष्ठित हैं, उस जानने योग्य पुरुष को जानो, ताकि मृत्यु तुम्हें व्यथित न करे।'" },
+    { "ref": "6.7", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "He said to them: 'This much alone do I know of that supreme Brahman. There is nothing beyond this.'",
+      "gu": "તેમણે તેમને કહ્યું: 'તે પરમ બ્રહ્મ વિષે હું આટલું જ જાણું છું. આનાથી પર કંઈ નથી.'",
+      "hi": "उन्होंने उनसे कहा: 'उस परम ब्रह्म के विषय में मैं इतना ही जानता हूँ। इससे परे कुछ नहीं है।'" },
+    { "ref": "6.8", "speaker": { "en": "The Seekers", "gu": "જિજ્ઞાસુઓ", "hi": "जिज्ञासु" }, "type": "narrative",
+      "en": "Worshipping him, they said: 'You indeed are our father, who carry us across to the farther shore of ignorance.' Homage to the supreme rishis, homage to the supreme rishis.",
+      "gu": "તેમની પૂજા કરતાં તેમણે કહ્યું: 'તમે જ અમારા પિતા છો, જે અમને અવિદ્યાના પરને પાર ઉતારો છો.' પરમ ઋષિઓને નમસ્કાર, પરમ ઋષિઓને નમસ્કાર.",
+      "hi": "उनका पूजन करते हुए उन्होंने कहा: 'आप ही हमारे पिता हैं, जो हमें अविद्या के पार उस परले किनारे तक पहुँचाते हैं।' परम ऋषियों को नमस्कार, परम ऋषियों को नमस्कार।" }
+  ],
+  "summary": {
+    "gu": "સત્યકામના પ્રશ્ન પર પિપ્પલાદ કહે છે કે ઓમ્ પર અને અપર બ્રહ્મ છે; એક, બે અને ત્રણ માત્રાના ધ્યાનથી અનુક્રમે મનુષ્યલોક, સોમલોક અને બ્રહ્મલોક મળે છે, અને ત્રણ માત્રાનો ઉપાસક પરમ પુરુષને જુએ છે. સુકેશાના પ્રશ્ન પર તે કહે છે કે સોળ કળાવાળો પુરુષ શરીરની અંદર જ છે; તેણે પ્રાણથી સૃષ્ટિ સર્જી, અને નદીઓ સમુદ્રમાં લય પામે તેમ કળાઓ પુરુષમાં લય પામે છે. શિષ્યો તેમને નમસ્કાર કરે છે.",
+    "en": "To Satyakama's question Pippalada says that Om is the higher and the lower Brahman; meditating on one, two or three measures leads to the world of men, the world of Soma and the world of Brahma, and the one who meditates on all three beholds the supreme person. To Sukesha he says the person of sixteen parts is within the body; he created all through prana, and as rivers lose themselves in the sea, the parts are lost in the person. The students bow to him.",
+    "hi": "सत्यकाम के प्रश्न पर पिप्पलाद कहते हैं कि ओम् पर और अपर ब्रह्म है; एक, दो और तीन मात्राओं के ध्यान से क्रमशः मनुष्यलोक, सोमलोक और ब्रह्मलोक मिलते हैं, और तीन मात्राओं का उपासक परम पुरुष को देखता है। सुकेशा के प्रश्न पर वे कहते हैं कि सोलह कलाओं वाला पुरुष शरीर के भीतर ही है; उसने प्राण से सृष्टि रची, और जैसे नदियाँ समुद्र में लीन होती हैं वैसे कलाएँ पुरुष में लीन होती हैं। शिष्य उन्हें नमस्कार करते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "ઓમ્ના ત્રણ માત્રાના ધ્યાનથી પરમ પુરુષને જોવાય છે, અને જેમ નદીઓ સમુદ્રમાં લય પામે છે તેમ બધી કળાઓ નામરૂપ છોડીને અવિભાજ્ય પુરુષમાં લય પામે છે.",
+    "en": "Meditation on the three measures of Om leads to the vision of the supreme person, and as rivers lose name and form in the sea, all the parts dissolve into the partless person.",
+    "hi": "ओम् की तीन मात्राओं के ध्यान से परम पुरुष का दर्शन होता है, और जैसे नदियाँ समुद्र में नामरूप खो देती हैं वैसे सब कलाएँ नामरूप छोड़कर अकल पुरुष में लीन होती हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે ઓમ્ પર અને અપર બંને બ્રહ્મ છે.", "en": "The text says that Om is both the higher and the lower Brahman.", "hi": "ग्रंथ कहता है कि ओम् पर और अपर दोनों ब्रह्म है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: હે સત્યકામ, આ ઓમ્ જ પર અને અપર બ્રહ્મ છે.", "en": "The text says: this, O Satyakama, is the higher and the lower Brahman, namely Om.", "hi": "ग्रंथ कहता है: हे सत्यकाम, यह ओम् ही पर और अपर ब्रह्म है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "સુકેશા ભારદ્વાજે કહ્યું કે તે સોળ કળાવાળા પુરુષને જાણે છે.", "en": "Sukesha Bharadvaja said that he knows the person of sixteen parts.", "hi": "सुकेशा भारद्वाज ने कहा कि वह सोलह कलाओं वाले पुरुष को जानता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું કે હું તેને જાણતો નથી, કેમ કે જે અસત્ય બોલે છે તે મૂળ સહિત સુકાઈ જાય છે.", "en": "He said he did not know him, since one who speaks untruth withers away to the root.", "hi": "उसने कहा कि मैं उसे नहीं जानता, क्योंकि जो असत्य बोलता है वह मूल सहित सूख जाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "બે માત્રાનું ધ્યાન કરનારને કયા લોકમાં લઈ જવાય છે?", "en": "To which world is one who meditates on two measures led?", "hi": "दो मात्राओं का ध्यान करने वाले को किस लोक में ले जाया जाता है?" },
+      "options": { "gu": ["મનુષ્યલોક", "સોમલોક", "બ્રહ્મલોક", "પિતૃલોક"], "en": ["The world of men", "The world of Soma", "The world of Brahma", "The world of the ancestors"], "hi": ["मनुष्यलोक", "सोमलोक", "ब्रह्मलोक", "पितृलोक"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે બે માત્રાથી યજુર્મંત્રો દ્વારા તે અંતરિક્ષમાં સોમલોકમાં લઈ જવાય છે.", "en": "The text says that with two measures he is led up by the Yajus verses to the world of Soma.", "hi": "ग्रंथ कहता है कि दो मात्राओं से वह यजुर्मंत्रों द्वारा अंतरिक्ष में सोमलोक ले जाया जाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "સોળ કળાઓ પુરુષમાં લય પામે છે તે કયા દૃષ્ટાંતથી સમજાવ્યું છે?", "en": "By which comparison is the dissolving of the sixteen parts into the person explained?", "hi": "सोलह कलाओं का पुरुष में लीन होना किस दृष्टांत से समझाया गया है?" },
+      "options": { "gu": ["સૂર્યનાં કિરણો તેજોમંડળમાં એક થાય છે તેમ", "સાપ કાંચળી છોડે છે તેમ", "પક્ષીઓ વૃક્ષ પર બેસે છે તેમ", "નદીઓ સમુદ્રમાં લય પામે છે તેમ"], "en": ["Sun's rays becoming one in its orb", "A snake shedding its skin", "Birds resting on a tree", "Rivers losing themselves in the sea"], "hi": ["सूर्य की किरणें तेजोमंडल में एक होती हैं वैसे", "साँप केंचुली छोड़ता है वैसे", "पक्षी वृक्ष पर बैठते हैं वैसे", "नदियाँ समुद्र में लीन होती हैं वैसे"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે નદીઓ સમુદ્ર પામીને નામરૂપ ગુમાવે છે, તેમ કળાઓ પુરુષને પામીને નામરૂપ ગુમાવે છે.", "en": "The text says that as rivers reaching the sea lose name and form, so the parts reaching the person lose name and form.", "hi": "ग्रंथ कहता है कि जैसे नदियाँ समुद्र को पाकर नामरूप खो देती हैं, वैसे कलाएँ पुरुष को पाकर नामरूप खो देती हैं।" }
+    }
+  ]
+}

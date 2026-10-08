@@ -1,0 +1,74 @@
+{
+  "id": 114,
+  "title": { "en": "Gargi's Two Questions: The Imperishable", "gu": "ગાર્ગીના બે પ્રશ્નો: અક્ષર", "hi": "गार्गी के दो प्रश्न: अक्षर" },
+  "units": [
+    { "ref": "3.8.1", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "question",
+      "en": "Then Vachaknavi said: 'Venerable brahmins, behold, I shall ask him two questions. If he answers them for me, none of you will ever defeat him in a discussion about Brahman.' 'Ask, Gargi.'",
+      "gu": "પછી વાચક્નવીએ કહ્યું: 'પૂજ્ય બ્રાહ્મણો, જુઓ, હું તેમને બે પ્રશ્નો પૂછીશ. જો તેઓ તેનો ઉત્તર મને આપશે, તો તમારામાંથી કોઈ પણ ક્યારેય બ્રહ્મચર્ચામાં તેમને જીતી શકશે નહિ.' 'પૂછ, ગાર્ગી.'",
+      "hi": "फिर वाचक्नवी ने कहा: 'पूज्य ब्राह्मणो, देखिए, मैं इनसे दो प्रश्न पूछूँगी। यदि ये उनका उत्तर मुझे देंगे, तो आप में से कोई भी कभी ब्रह्मचर्चा में इन्हें नहीं जीत सकेगा।' 'पूछो, गार्गी।'" },
+    { "ref": "3.8.2", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "question",
+      "en": "She said: 'Yajnavalkya, as the son of a warrior of Kashi or of Videha, having strung his unstrung bow and taking in hand two enemy-piercing arrows, would rise up, so I rise up against you with two questions. Answer them for me.' 'Ask, Gargi.'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, જેમ કાશી કે વિદેહના કોઈ ઉગ્ર યોદ્ધાનો પુત્ર ચઢાવ્યા વિનાના ધનુષ્ય પર દોરી ચઢાવીને, શત્રુને વીંધનારાં બે બાણ હાથમાં લઈને ઊભો થાય, તેમ હું બે પ્રશ્નો લઈને તમારી સામે ઊભી થઈ છું. તે મને કહો.' 'પૂછ, ગાર્ગી.'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, जैसे काशी या विदेह के किसी उग्र योद्धा का पुत्र बिना चढ़ाए धनुष पर प्रत्यंचा चढ़ाकर, शत्रु को बेधने वाले दो बाण हाथ में लेकर खड़ा हो, वैसे ही मैं दो प्रश्न लेकर आपके सामने खड़ी हुई हूँ। उन्हें मुझे बताइए।' 'पूछो, गार्गी।'" },
+    { "ref": "3.8.3", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "question",
+      "en": "She said: 'Yajnavalkya, that which is above heaven, that which is below the earth, that which is between these two, heaven and earth, that which they call past, present and future: in what is that woven, warp and woof?'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, જે દ્યુલોકની ઉપર છે, જે પૃથ્વીની નીચે છે, જે આ બંને, દ્યુલોક અને પૃથ્વીની વચ્ચે છે, અને જેને ભૂત, વર્તમાન અને ભવિષ્ય કહે છે, તે શામાં તાણાવાણાની જેમ વણાયેલું છે?'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, जो द्युलोक के ऊपर है, जो पृथ्वी के नीचे है, जो इन दोनों, द्युलोक और पृथ्वी, के बीच में है, और जिसे भूत, वर्तमान और भविष्य कहते हैं, वह किसमें ताने-बाने की तरह बुना हुआ है?'" },
+    { "ref": "3.8.4", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He said: 'That which is above heaven, Gargi, that which is below the earth, that which is between these two, heaven and earth, that which they call past, present and future: that is woven, warp and woof, in space.'",
+      "gu": "તેમણે કહ્યું: 'ગાર્ગી, જે દ્યુલોકની ઉપર છે, જે પૃથ્વીની નીચે છે, જે આ બંને, દ્યુલોક અને પૃથ્વીની વચ્ચે છે, અને જેને ભૂત, વર્તમાન અને ભવિષ્ય કહે છે, તે આકાશમાં તાણાવાણાની જેમ વણાયેલું છે.'",
+      "hi": "उन्होंने कहा: 'गार्गी, जो द्युलोक के ऊपर है, जो पृथ्वी के नीचे है, जो इन दोनों, द्युलोक और पृथ्वी, के बीच में है, और जिसे भूत, वर्तमान और भविष्य कहते हैं, वह आकाश में ताने-बाने की तरह बुना हुआ है।'" },
+    { "ref": "3.8.5", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "question",
+      "en": "She said: 'Homage to you, Yajnavalkya, who have answered this for me. Prepare yourself for the other.' 'Ask, Gargi.'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, તમને નમસ્કાર, જેમણે આનો ઉત્તર મને આપ્યો. હવે બીજા માટે તૈયાર થાઓ.' 'પૂછ, ગાર્ગી.'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, आपको नमस्कार, जिन्होंने इसका उत्तर मुझे दिया। अब दूसरे के लिए तैयार हो जाइए।' 'पूछो, गार्गी।'" },
+    { "ref": "3.8.6", "speaker": { "en": "Gargi Vachaknavi", "gu": "ગાર્ગી વાચક્નવી", "hi": "गार्गी वाचक्नवी" }, "type": "question",
+      "en": "She said: 'Yajnavalkya, that which is above heaven, that which is below the earth, that which is between these two, heaven and earth, that which they call past, present and future: in what is that woven, warp and woof?'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, જે દ્યુલોકની ઉપર છે, જે પૃથ્વીની નીચે છે, જે આ બંને, દ્યુલોક અને પૃથ્વીની વચ્ચે છે, અને જેને ભૂત, વર્તમાન અને ભવિષ્ય કહે છે, તે શામાં તાણાવાણાની જેમ વણાયેલું છે?'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, जो द्युलोक के ऊपर है, जो पृथ्वी के नीचे है, जो इन दोनों, द्युलोक और पृथ्वी, के बीच में है, और जिसे भूत, वर्तमान और भविष्य कहते हैं, वह किसमें ताने-बाने की तरह बुना हुआ है?'" },
+    { "ref": "3.8.7", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He said: 'That which is above heaven, Gargi, that which is below the earth, that which is between these two, heaven and earth, that which they call past, present and future: that is woven, warp and woof, in space alone.' 'In what, then, is space woven, warp and woof?'",
+      "gu": "તેમણે કહ્યું: 'ગાર્ગી, જે દ્યુલોકની ઉપર છે, જે પૃથ્વીની નીચે છે, જે આ બંને, દ્યુલોક અને પૃથ્વીની વચ્ચે છે, અને જેને ભૂત, વર્તમાન અને ભવિષ્ય કહે છે, તે આકાશમાં જ તાણાવાણાની જેમ વણાયેલું છે.' 'તો આકાશ શામાં તાણાવાણાની જેમ વણાયેલું છે?'",
+      "hi": "उन्होंने कहा: 'गार्गी, जो द्युलोक के ऊपर है, जो पृथ्वी के नीचे है, जो इन दोनों, द्युलोक और पृथ्वी, के बीच में है, और जिसे भूत, वर्तमान और भविष्य कहते हैं, वह आकाश में ही ताने-बाने की तरह बुना हुआ है।' 'तो आकाश किसमें ताने-बाने की तरह बुना हुआ है?'" },
+    { "ref": "3.8.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He said: 'That, Gargi, is the imperishable, of which brahmins speak: not gross, not fine, not short, not long, not red, not oily, not shadow, not darkness, not wind, not space, unattached, without taste, without smell, without eye, without ear, without speech, without mind, without radiance, without breath, without mouth, without limbs, without inside, without outside. It eats nothing, and nothing eats it.'",
+      "gu": "તેમણે કહ્યું: 'ગાર્ગી, તે એ અક્ષર છે જેના વિશે બ્રાહ્મણો કહે છે: સ્થૂળ નહિ, સૂક્ષ્મ નહિ, ટૂંકું નહિ, લાંબું નહિ, લાલ નહિ, સ્નિગ્ધ નહિ, છાયા નહિ, અંધકાર નહિ, વાયુ નહિ, આકાશ નહિ, અસંગ, રસ વિનાનું, ગંધ વિનાનું, ચક્ષુ વિનાનું, કાન વિનાનું, વાણી વિનાનું, મન વિનાનું, તેજ વિનાનું, પ્રાણ વિનાનું, મુખ વિનાનું, અંગ વિનાનું, અંદર વિનાનું, બહાર વિનાનું. તે કશું ખાતું નથી, અને તેને કોઈ ખાતું નથી.'",
+      "hi": "उन्होंने कहा: 'गार्गी, वह वही अक्षर है जिसके विषय में ब्राह्मण कहते हैं: न स्थूल, न सूक्ष्म, न ह्रस्व, न दीर्घ, न लाल, न स्निग्ध, न छाया, न अंधकार, न वायु, न आकाश, असंग, रसहीन, गंधहीन, नेत्रहीन, कर्णहीन, वाणीहीन, मनहीन, तेजहीन, प्राणहीन, मुखहीन, अंगहीन, भीतर-रहित, बाहर-रहित। वह कुछ नहीं खाता, और उसे कोई नहीं खाता।'" }
+  ],
+  "summary": {
+    "gu": "ગાર્ગી બ્રાહ્મણોને કહે છે કે તે યાજ્ઞવલ્ક્યને બે પ્રશ્નો પૂછશે, અને પોતાને બે બાણ લઈને ઊભેલા યોદ્ધા સાથે સરખાવે છે. તે પૂછે છે કે દ્યુલોકની ઉપર, પૃથ્વીની નીચે અને ભૂત-વર્તમાન-ભવિષ્ય શામાં વણાયેલું છે; ઉત્તર મળે છે કે આકાશમાં. પછી આકાશ શામાં વણાયેલું છે તે પૂછતાં તેમને અક્ષરનું વર્ણન મળે છે, જે સ્થૂળ કે સૂક્ષ્મ નથી અને અંદર-બહારથી રહિત છે.",
+    "en": "Gargi tells the brahmins she will put two questions to Yajnavalkya, likening herself to a warrior with two arrows. She asks in what all that is above heaven, below earth and across past, present and future is woven, and is told: space. When she asks in what space is woven, she receives the description of the imperishable, neither gross nor fine, without inside or outside.",
+    "hi": "गार्गी ब्राह्मणों से कहती है कि वह याज्ञवल्क्य से दो प्रश्न पूछेगी, और अपनी तुलना दो बाण लिए योद्धा से करती है। वह पूछती है कि द्युलोक के ऊपर, पृथ्वी के नीचे और भूत-वर्तमान-भविष्य सब किसमें बुना है; उत्तर मिलता है कि आकाश में। फिर आकाश किसमें बुना है, यह पूछने पर उसे अक्षर का वर्णन मिलता है, जो न स्थूल है न सूक्ष्म और भीतर-बाहर से रहित है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ કશું આકાશમાં વણાયેલું છે, અને આકાશ જેમાં વણાયેલું છે તે અક્ષર સ્થૂળ-સૂક્ષ્મ આદિ સર્વ ગુણોથી રહિત છે.",
+    "en": "All things are woven in space, and the imperishable in which space is woven is free of every such quality, gross or fine.",
+    "hi": "सब कुछ आकाश में बुना हुआ है, और जिसमें आकाश बुना है वह अक्षर स्थूल-सूक्ष्म आदि सब गुणों से रहित है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે ભૂત, વર્તમાન અને ભવિષ્ય જળમાં વણાયેલાં છે.", "en": "Yajnavalkya said that past, present and future are woven in the waters.", "hi": "याज्ञवल्क्य ने कहा कि भूत, वर्तमान और भविष्य जल में बुने हुए हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે તે આકાશમાં વણાયેલું છે.", "en": "He said it is woven in space.", "hi": "उन्होंने कहा कि वह आकाश में बुना हुआ है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગાર્ગીએ પોતાની સરખામણી બે બાણ લઈને ઊભેલા યોદ્ધાના પુત્ર સાથે કરી.", "en": "Gargi compared herself to a warrior's son rising with two arrows.", "hi": "गार्गी ने अपनी तुलना दो बाण लेकर खड़े योद्धा के पुत्र से की।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું કે જેમ યોદ્ધાનો પુત્ર બે બાણ લઈને ઊભો થાય તેમ તે બે પ્રશ્નો લઈને ઊભી થઈ છે.", "en": "She said that as a warrior's son rises with two arrows, so she rises with two questions.", "hi": "उसने कहा कि जैसे योद्धा का पुत्र दो बाण लेकर खड़ा हो, वैसे वह दो प्रश्न लेकर खड़ी हुई है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "અક્ષર વિશે નીચેનામાંથી કયું કહેવામાં આવ્યું છે?", "en": "Which of these is said of the imperishable?", "hi": "अक्षर के विषय में इनमें से क्या कहा गया है?" },
+      "options": { "gu": ["તે કશું ખાતું નથી અને તેને કોઈ ખાતું નથી", "તે લાલ અને સ્નિગ્ધ છે", "તેને મુખ અને ચક્ષુ છે", "તે વાયુ છે"], "en": ["It eats nothing and nothing eats it", "It is red and oily", "It has a mouth and an eye", "It is wind"], "hi": ["वह कुछ नहीं खाता और उसे कोई नहीं खाता", "वह लाल और स्निग्ध है", "उसके मुख और नेत्र हैं", "वह वायु है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તે કશું ખાતું નથી, અને તેને કોઈ ખાતું નથી.'", "en": "The text says: 'It eats nothing, and nothing eats it.'", "hi": "ग्रंथ कहता है: 'वह कुछ नहीं खाता, और उसे कोई नहीं खाता।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગાર્ગીએ પોતાની સરખામણી કયા દેશોના યોદ્ધા સાથે કરી?", "en": "A warrior of which lands did Gargi use in her comparison?", "hi": "गार्गी ने अपनी तुलना किन देशों के योद्धा से की?" },
+      "options": { "gu": ["મદ્ર અથવા કુરુ", "ગાંધાર અથવા સિંધુ", "અંગ અથવા વંગ", "કાશી અથવા વિદેહ"], "en": ["Madra or Kuru", "Gandhara or Sindhu", "Anga or Vanga", "Kashi or Videha"], "hi": ["मद्र या कुरु", "गांधार या सिंधु", "अंग या वंग", "काशी या विदेह"] },
+      "explanation": { "gu": "તેણે કાશી અથવા વિદેહના યોદ્ધાના પુત્રનું ઉદાહરણ આપ્યું.", "en": "She spoke of the son of a warrior of Kashi or of Videha.", "hi": "उसने काशी या विदेह के योद्धा के पुत्र का उदाहरण दिया।" }
+    }
+  ]
+}

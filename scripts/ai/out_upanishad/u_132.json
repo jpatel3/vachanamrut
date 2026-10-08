@@ -1,0 +1,66 @@
+{
+  "id": 132,
+  "title": { "en": "Maitreyi Asks for Immortality", "gu": "મૈત્રેયી અમૃતત્વ માગે છે", "hi": "मैत्रेयी अमृतत्व माँगती हैं" },
+  "units": [
+    { "ref": "4.5.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now Yajnavalkya had two wives, Maitreyi and Katyayani. Of these, Maitreyi was a speaker on Brahman, while Katyayani had only the understanding of women. Now Yajnavalkya, about to enter upon another way of life,",
+      "gu": "હવે યાજ્ઞવલ્ક્યને બે પત્નીઓ હતી, મૈત્રેયી અને કાત્યાયની. તેમાં મૈત્રેયી બ્રહ્મવાદિની હતી, જ્યારે કાત્યાયની સ્ત્રીસહજ પ્રજ્ઞાવાળી જ હતી. હવે યાજ્ઞવલ્ક્ય બીજી જીવનવૃત્તિ અપનાવવા જતા હતા,",
+      "hi": "अब याज्ञवल्क्य की दो पत्नियाँ थीं, मैत्रेयी और कात्यायनी। उनमें मैत्रेयी ब्रह्मवादिनी थीं, जबकि कात्यायनी स्त्रियोचित प्रज्ञा वाली ही थीं। अब याज्ञवल्क्य दूसरी जीवनवृत्ति अपनाने वाले थे," },
+    { "ref": "4.5.2", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Maitreyi,' said Yajnavalkya, 'I am about to go forth from this place. Come, let me make a settlement between you and this Katyayani.'",
+      "gu": "'મૈત્રેયી,' યાજ્ઞવલ્ક્યે કહ્યું, 'હું આ સ્થાનેથી પ્રવ્રજ્યા લેવાનો છું. ચાલ, હું તારી અને આ કાત્યાયની વચ્ચે વ્યવસ્થા કરી દઉં.'",
+      "hi": "'मैत्रेयी,' याज्ञवल्क्य ने कहा, 'मैं इस स्थान से प्रव्रज्या लेने वाला हूँ। चलो, मैं तुम्हारे और इस कात्यायनी के बीच व्यवस्था कर दूँ।'" },
+    { "ref": "4.5.3", "speaker": { "en": "Maitreyi", "gu": "મૈત્રેયી", "hi": "मैत्रेयी" }, "type": "question",
+      "en": "Maitreyi said: 'Venerable sir, if this whole earth, filled with wealth, were mine, should I be immortal through it, or not?' 'No,' said Yajnavalkya. 'As is the life of those who have the means of living, so would your life be. But there is no hope of immortality through wealth.'",
+      "gu": "મૈત્રેયીએ કહ્યું: 'ભગવન્, જો ધનથી પરિપૂર્ણ આ આખી પૃથ્વી મારી હોય, તો શું તેનાથી હું અમર થાઉં કે નહીં?' 'ના,' યાજ્ઞવલ્ક્યે કહ્યું. 'સાધનસંપન્ન લોકોનું જેવું જીવન છે તેવું જ તારું જીવન થાય. પણ ધનથી અમૃતત્વની કોઈ આશા નથી.'",
+      "hi": "मैत्रेयी ने कहा: 'भगवन्, यदि धन से परिपूर्ण यह सारी पृथ्वी मेरी हो, तो क्या मैं उससे अमर हो जाऊँगी या नहीं?' 'नहीं,' याज्ञवल्क्य ने कहा। 'साधन-संपन्न लोगों का जैसा जीवन है वैसा ही तुम्हारा जीवन होगा। पर धन से अमृतत्व की कोई आशा नहीं है।'" },
+    { "ref": "4.5.4", "speaker": { "en": "Maitreyi", "gu": "મૈત્રેયી", "hi": "मैत्रेयी" }, "type": "question",
+      "en": "Maitreyi said: 'What should I do with that through which I would not be immortal? Tell me just what you, venerable sir, know.'",
+      "gu": "મૈત્રેયીએ કહ્યું: 'જેનાથી હું અમર ન થાઉં તેનું હું શું કરું? ભગવન્, જે તમે જાણો છો તે જ મને કહો.'",
+      "hi": "मैत्रेयी ने कहा: 'जिससे मैं अमर न होऊँ उसका मैं क्या करूँ? भगवन्, जो आप जानते हैं वही मुझे बताइए।'" },
+    { "ref": "4.5.5", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Yajnavalkya said: 'You have been dear to us, and being dear you have increased what is dear. Come then, lady; I shall explain this to you. And while I explain, meditate on it.'",
+      "gu": "યાજ્ઞવલ્ક્યે કહ્યું: 'તું અમને પ્રિય હતી, અને પ્રિય હોવાથી તેં પ્રિય વાતને વધારી છે. તો આવ, દેવી; હું તને આ સમજાવીશ. અને હું સમજાવું ત્યારે તું તેનું નિદિધ્યાસન કર.'",
+      "hi": "याज्ञवल्क्य ने कहा: 'तुम हमें प्रिय थीं, और प्रिय होकर तुमने प्रिय बात को बढ़ाया है। तो आओ, देवी; मैं तुम्हें यह समझाऊँगा। और जब मैं समझाऊँ तब तुम उसका निदिध्यासन करो।'" },
+    { "ref": "4.5.6", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He said: 'Indeed, it is not for the husband's sake that the husband is dear, but for the Self's sake the husband is dear. It is not for the wife's sake that the wife is dear, but for the Self's sake the wife is dear. It is not for the sons' sake that sons are dear, but for the Self's sake sons are dear. It is not for wealth's sake that wealth is dear, but for the Self's sake wealth is dear. It is not for the sake of cattle that cattle are dear, but for the Self's sake cattle are dear. It is not for the sake of the Brahmin power that it is dear, but for the Self's sake the Brahmin power is dear. It is not for the sake of the Kshatriya power that it is dear, but for the Self's sake the Kshatriya power is dear. It is not for the sake of the worlds that the worlds are dear, but for the Self's sake the worlds are dear. It is not for the sake of the gods that the gods are dear, but for the Self's sake the gods are dear. It is not for the sake of the Vedas that the Vedas are dear, but for the Self's sake the Vedas are dear. It is not for the sake of beings that beings are dear, but for the Self's sake beings are dear. It is not for the sake of all that all is dear, but for the Self's sake all is dear. The Self, indeed, is to be seen, heard, reflected on and meditated on, Maitreyi. When the Self is seen, heard, reflected on and known, all this is known.'",
+      "gu": "તેણે કહ્યું: 'પતિના કામને માટે પતિ પ્રિય થતો નથી, પરંતુ આત્માના કામને માટે પતિ પ્રિય થાય છે. પત્નીના કામને માટે પત્ની પ્રિય થતી નથી, પરંતુ આત્માના કામને માટે પત્ની પ્રિય થાય છે. પુત્રોના કામને માટે પુત્રો પ્રિય થતા નથી, પરંતુ આત્માના કામને માટે પુત્રો પ્રિય થાય છે. ધનના કામને માટે ધન પ્રિય થતું નથી, પરંતુ આત્માના કામને માટે ધન પ્રિય થાય છે. પશુઓના કામને માટે પશુઓ પ્રિય થતાં નથી, પરંતુ આત્માના કામને માટે પશુઓ પ્રિય થાય છે. બ્રાહ્મણશક્તિના કામને માટે તે પ્રિય થતી નથી, પરંતુ આત્માના કામને માટે બ્રાહ્મણશક્તિ પ્રિય થાય છે. ક્ષત્રશક્તિના કામને માટે તે પ્રિય થતી નથી, પરંતુ આત્માના કામને માટે ક્ષત્રશક્તિ પ્રિય થાય છે. લોકોના કામને માટે લોકો પ્રિય થતા નથી, પરંતુ આત્માના કામને માટે લોકો પ્રિય થાય છે. દેવોના કામને માટે દેવો પ્રિય થતા નથી, પરંતુ આત્માના કામને માટે દેવો પ્રિય થાય છે. વેદોના કામને માટે વેદો પ્રિય થતા નથી, પરંતુ આત્માના કામને માટે વેદો પ્રિય થાય છે. ભૂતોના કામને માટે ભૂતો પ્રિય થતાં નથી, પરંતુ આત્માના કામને માટે ભૂતો પ્રિય થાય છે. સર્વના કામને માટે સર્વ પ્રિય થતું નથી, પરંતુ આત્માના કામને માટે સર્વ પ્રિય થાય છે. હે મૈત્રેયી, આત્મા જ જોવા યોગ્ય, સાંભળવા યોગ્ય, મનન કરવા યોગ્ય અને નિદિધ્યાસન કરવા યોગ્ય છે. આત્મા જોવાતાં, સંભળાતાં, મનન થતાં અને જાણાતાં આ સર્વ જાણી લેવાય છે.'",
+      "hi": "उन्होंने कहा: 'पति की कामना के लिए पति प्रिय नहीं होता, परंतु आत्मा की कामना के लिए पति प्रिय होता है। पत्नी की कामना के लिए पत्नी प्रिय नहीं होती, परंतु आत्मा की कामना के लिए पत्नी प्रिय होती है। पुत्रों की कामना के लिए पुत्र प्रिय नहीं होते, परंतु आत्मा की कामना के लिए पुत्र प्रिय होते हैं। धन की कामना के लिए धन प्रिय नहीं होता, परंतु आत्मा की कामना के लिए धन प्रिय होता है। पशुओं की कामना के लिए पशु प्रिय नहीं होते, परंतु आत्मा की कामना के लिए पशु प्रिय होते हैं। ब्राह्मण-शक्ति की कामना के लिए वह प्रिय नहीं होती, परंतु आत्मा की कामना के लिए ब्राह्मण-शक्ति प्रिय होती है। क्षात्र-शक्ति की कामना के लिए वह प्रिय नहीं होती, परंतु आत्मा की कामना के लिए क्षात्र-शक्ति प्रिय होती है। लोकों की कामना के लिए लोक प्रिय नहीं होते, परंतु आत्मा की कामना के लिए लोक प्रिय होते हैं। देवों की कामना के लिए देव प्रिय नहीं होते, परंतु आत्मा की कामना के लिए देव प्रिय होते हैं। वेदों की कामना के लिए वेद प्रिय नहीं होते, परंतु आत्मा की कामना के लिए वेद प्रिय होते हैं। भूतों की कामना के लिए भूत प्रिय नहीं होते, परंतु आत्मा की कामना के लिए भूत प्रिय होते हैं। सबकी कामना के लिए सब प्रिय नहीं होता, परंतु आत्मा की कामना के लिए सब प्रिय होता है। हे मैत्रेयी, आत्मा ही देखने योग्य, सुनने योग्य, मनन करने योग्य और निदिध्यासन करने योग्य है। आत्मा के देखे, सुने, मनन किए और जाने जाने पर यह सब जान लिया जाता है।'" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય પ્રવ્રજ્યા લેતાં પહેલાં પોતાની બે પત્નીઓ મૈત્રેયી અને કાત્યાયની વચ્ચે વ્યવસ્થા કરવા ઇચ્છે છે. બ્રહ્મવાદિની મૈત્રેયી પૂછે છે કે આખી પૃથ્વીના ધનથી અમૃતત્વ મળે કે નહીં, અને 'ના' સાંભળીને જે તે જાણે છે તે જ માગે છે. યાજ્ઞવલ્ક્ય શીખવે છે કે સર્વ કંઈ આત્માને માટે જ પ્રિય છે, અને આત્માને જાણવાથી સર્વ જાણી લેવાય છે.",
+    "en": "Before going forth, Yajnavalkya wishes to settle matters between his two wives, Maitreyi and Katyayani. Maitreyi, who speaks on Brahman, asks whether the wealth of the whole earth could make her immortal, and on hearing no, asks for what he knows. Yajnavalkya teaches that everything is dear for the sake of the Self, and that knowing the Self all this is known.",
+    "hi": "प्रव्रज्या लेने से पहले याज्ञवल्क्य अपनी दो पत्नियों, मैत्रेयी और कात्यायनी, के बीच व्यवस्था करना चाहते हैं। ब्रह्मवादिनी मैत्रेयी पूछती हैं कि क्या सारी पृथ्वी के धन से अमृतत्व मिल सकता है, और 'नहीं' सुनकर वही माँगती हैं जो वे जानते हैं। याज्ञवल्क्य सिखाते हैं कि सब कुछ आत्मा के लिए ही प्रिय है, और आत्मा को जानने से सब जान लिया जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ કંઈ આત્માને માટે જ પ્રિય છે, અને આત્મા જોવાતાં સર્વ જાણી લેવાય છે.",
+    "en": "Everything is dear for the sake of the Self, and when the Self is seen, all is known.",
+    "hi": "सब कुछ आत्मा के लिए ही प्रिय है, और आत्मा के देखे जाने पर सब जान लिया जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "મૈત્રેયી બ્રહ્મવાદિની હતી.", "en": "Maitreyi was a speaker on Brahman.", "hi": "मैत्रेयी ब्रह्मवादिनी थीं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "કહ્યું છે: 'તેમાં મૈત્રેયી બ્રહ્મવાદિની હતી.'", "en": "It says: 'Of these, Maitreyi was a speaker on Brahman.'", "hi": "कहा गया है: 'उनमें मैत्रेयी ब्रह्मवादिनी थीं।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે ધનથી અમૃતત્વની આશા છે.", "en": "Yajnavalkya said there is hope of immortality through wealth.", "hi": "याज्ञवल्क्य ने कहा कि धन से अमृतत्व की आशा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'ધનથી અમૃતત્વની કોઈ આશા નથી.'", "en": "He said: 'There is no hope of immortality through wealth.'", "hi": "उन्होंने कहा: 'धन से अमृतत्व की कोई आशा नहीं है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "મૈત્રેયીએ ધન અંગે શું કહ્યું?", "en": "What did Maitreyi say about wealth?", "hi": "मैत्रेयी ने धन के विषय में क्या कहा?" },
+      "options": { "gu": ["જેનાથી અમર ન થાઉં તેનું હું શું કરું?", "મને વધુ ધન જોઈએ", "ધન કાત્યાયનીને આપો", "ધન દાનમાં આપી દો"], "en": ["What am I to do with that by which I would not be immortal?", "I want more wealth", "Give the wealth to Katyayani", "Give the wealth away in charity"], "hi": ["जिससे मैं अमर न होऊँ उसका मैं क्या करूँ?", "मुझे और धन चाहिए", "धन कात्यायनी को दे दो", "धन दान में दे दो"] },
+      "explanation": { "gu": "તેણે કહ્યું: 'જેનાથી હું અમર ન થાઉં તેનું હું શું કરું?'", "en": "She said: 'What should I do with that through which I would not be immortal?'", "hi": "उसने कहा: 'जिससे मैं अमर न होऊँ उसका मैं क्या करूँ?'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "આત્માને માટે શું કરવાનું કહ્યું?", "en": "What is to be done with the Self, according to Yajnavalkya?", "hi": "याज्ञवल्क्य के अनुसार आत्मा के विषय में क्या करना चाहिए?" },
+      "options": { "gu": ["તેનું દાન કરવું", "તેને ત્યજી દેવો", "જોવો, સાંભળવો, મનન કરવું અને નિદિધ્યાસન કરવું", "તેનો યજ્ઞ કરવો"], "en": ["Give it away", "Abandon it", "See, hear, reflect on and meditate on it", "Sacrifice it"], "hi": ["उसका दान करना", "उसे त्याग देना", "देखना, सुनना, मनन करना और निदिध्यासन करना", "उसका यज्ञ करना"] },
+      "explanation": { "gu": "કહ્યું છે: 'આત્મા જ જોવા, સાંભળવા, મનન કરવા અને નિદિધ્યાસન કરવા યોગ્ય છે.'", "en": "It says: 'The Self is to be seen, heard, reflected on and meditated on.'", "hi": "कहा गया है: 'आत्मा ही देखने, सुनने, मनन करने और निदिध्यासन करने योग्य है।'" }
+    }
+  ]
+}

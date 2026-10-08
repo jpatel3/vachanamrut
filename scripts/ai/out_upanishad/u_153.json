@@ -1,0 +1,354 @@
+{
+ "id": 153,
+ "title": {
+  "gu": "ધ્યાનયોગ અને સર્વવ્યાપી દેવ",
+  "en": "The Yoga of Meditation and the All-Pervading God",
+  "hi": "ध्यानयोग और सर्वव्यापी देव"
+ },
+ "units": [
+  {
+   "ref": "2.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Yoking first the mind and the thoughts for the sake of the truth, Savitri, having discerned the light of fire, brought it up from the earth.",
+   "gu": "સવિતાએ પ્રથમ મન અને બુદ્ધિઓને તત્ત્વ માટે યોજીને, અગ્નિની જ્યોતિને જોઈને, તેને પૃથ્વીમાંથી ઉપર આણી.",
+   "hi": "सविता ने पहले मन और बुद्धियों को तत्त्व के लिए युक्त करके, अग्नि की ज्योति को देखकर, उसे पृथ्वी से ऊपर लाया।"
+  },
+  {
+   "ref": "2.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "With the mind yoked, in the impulsion of the god Savitri, we are for going to heaven, with all our strength.",
+   "gu": "યોજાયેલા મનથી, દેવ સવિતાની પ્રેરણામાં, અમે શક્તિ પ્રમાણે સ્વર્ગ પ્રતિ જવા માટે છીએ.",
+   "hi": "युक्त मन से, देव सविता की प्रेरणा में, हम शक्ति के अनुसार स्वर्ग की ओर जाने के लिए हैं।"
+  },
+  {
+   "ref": "2.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Having yoked the gods with the mind, with thought, as they go to heaven and are about to make a great light, Savitri impels them.",
+   "gu": "દેવોને મનથી, બુદ્ધિથી યોજીને, સ્વર્ગ પ્રતિ જતા અને મહાન જ્યોતિ કરનારા તેમને સવિતા પ્રેરે છે.",
+   "hi": "देवों को मन से, बुद्धि से युक्त करके, स्वर्ग की ओर जाते और महान् ज्योति करने वाले उन्हें सविता प्रेरित करता है।"
+  },
+  {
+   "ref": "2.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The wise yoke the mind, and they yoke their thoughts, the wise of the great, discerning wise one. He alone, knowing the rites, has arranged the offices of the priests. Great is the praise of the god Savitri.",
+   "gu": "વિપ્રો મનને યોજે છે અને બુદ્ધિઓને યોજે છે, મહાન, વિવેકી વિપ્રના વિપ્રો. કર્મોને જાણનાર એક જ તેણે હોતાઓનાં કર્મો ગોઠવ્યાં. દેવ સવિતાની સ્તુતિ મહાન છે.",
+   "hi": "विप्र मन को युक्त करते हैं और बुद्धियों को युक्त करते हैं, महान्, विवेकी विप्र के विप्र। कर्मों को जानने वाले उस एक ने ही होताओं के कर्म निर्धारित किए। देव सविता की स्तुति महान् है।"
+  },
+  {
+   "ref": "2.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "I yoke your ancient Brahman with homage; let the verse go forth like the path of the wise. Let all the sons of the immortal hear, those who have taken their stand in divine abodes.",
+   "gu": "હું તમારા પુરાતન બ્રહ્મને નમસ્કારોથી યોજું છું; શ્લોક જ્ઞાનીના માર્ગની જેમ આગળ વધો. અમૃતના સર્વ પુત્રો સાંભળો, જેઓ દિવ્ય ધામોમાં સ્થિત થયા છે.",
+   "hi": "मैं तुम्हारे पुरातन ब्रह्म को नमस्कारों से युक्त करता हूँ; श्लोक ज्ञानी के मार्ग के समान आगे बढ़े। अमृत के सब पुत्र सुनें, जो दिव्य धामों में स्थित हुए हैं।"
+  },
+  {
+   "ref": "2.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Where fire is churned out, where the wind is held in check, where soma overflows, there the mind is born.",
+   "gu": "જ્યાં અગ્નિ મથાય છે, જ્યાં વાયુ રોકાય છે, જ્યાં સોમ છલકાય છે, ત્યાં મન ઉત્પન્ન થાય છે.",
+   "hi": "जहाँ अग्नि मथा जाता है, जहाँ वायु रोका जाता है, जहाँ सोम छलकता है, वहाँ मन उत्पन्न होता है।"
+  },
+  {
+   "ref": "2.7",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "With the impulsion of Savitri, one should delight in the ancient Brahman, in which you make your abode; for your fulfilment is not diminished.",
+   "gu": "સવિતાની પ્રેરણાથી પુરાતન બ્રહ્મનું સેવન કરવું, જેમાં તું તારી યોનિ બનાવે છે; કારણ કે તારી પૂર્તિ ક્ષીણ થતી નથી.",
+   "hi": "सविता की प्रेरणा से पुरातन ब्रह्म का सेवन करना चाहिए, जिसमें तू अपनी योनि बनाता है; क्योंकि तेरी पूर्ति क्षीण नहीं होती।"
+  },
+  {
+   "ref": "2.8",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Holding the body even, with its three parts raised, and drawing the senses with the mind into the heart, the wise one should cross all the fearful streams by the raft of Brahman.",
+   "gu": "ત્રણ ભાગ ઊંચા રાખી શરીરને સમાન સ્થિર કરીને, મન સાથે ઇન્દ્રિયોને હૃદયમાં સ્થાપીને, વિદ્વાન બ્રહ્મરૂપ નૌકા વડે સર્વ ભયાનક પ્રવાહો તરી જાય.",
+   "hi": "तीन भाग ऊँचे रखकर शरीर को सम स्थिर करके, मन के साथ इन्द्रियों को हृदय में स्थापित करके, विद्वान् ब्रह्मरूप नौका से सब भयानक प्रवाहों को पार कर जाए।"
+  },
+  {
+   "ref": "2.9",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Having restrained the breaths here, with disciplined effort, let him breathe out through the nostrils when the breath has grown subdued. Like a carriage yoked with unruly horses, the wise one should hold the mind, unwearied.",
+   "gu": "અહીં પ્રાણોને નિયંત્રિત કરીને, સંયમિત ચેષ્ટાવાળો, પ્રાણ ક્ષીણ થતાં નાસિકાથી શ્વાસ બહાર કાઢે. દુષ્ટ અશ્વો જોડેલા રથની જેમ, વિદ્વાન અપ્રમત્ત રહીને મનને ધારણ કરે.",
+   "hi": "यहाँ प्राणों को नियन्त्रित करके, संयमित चेष्टा वाला, प्राण के क्षीण होने पर नासिका से श्वास बाहर निकाले। दुष्ट घोड़े जुते हुए रथ के समान, विद्वान् अप्रमत्त रहकर मन को धारण करे।"
+  },
+  {
+   "ref": "2.10",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "In a level, clean place, free from pebbles, fire and sand, agreeable to the mind through sounds, water and shelter, and not offensive to the eye, in a cave or a place sheltered from the wind, let him practise.",
+   "gu": "સમતલ, શુદ્ધ સ્થાને, કાંકરા, અગ્નિ અને રેતીથી રહિત, શબ્દ, જળ અને આશ્રય આદિથી મનને અનુકૂળ, ચક્ષુને પીડા ન કરનાર, ગુફામાં અથવા વાયુરહિત આશ્રયમાં તે પ્રયોગ કરે.",
+   "hi": "समतल, शुद्ध स्थान में, कंकड़, अग्नि और बालू से रहित, शब्द, जल और आश्रय आदि से मन के अनुकूल, नेत्रों को पीड़ा न देने वाले, गुफा में या वायुरहित आश्रय में वह अभ्यास करे।"
+  },
+  {
+   "ref": "2.11",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Fog, smoke, sun, wind, fire, fireflies, lightning, crystal, moon: these forms, going before, bring about the manifestation of Brahman in yoga.",
+   "gu": "ધુમ્મસ, ધુમાડો, સૂર્ય, વાયુ, અગ્નિ, આગિયા, વીજળી, સ્ફટિક, ચંદ્ર: આ રૂપો આગળ આવીને યોગમાં બ્રહ્મની અભિવ્યક્તિ કરાવનારાં છે.",
+   "hi": "कुहरा, धुआँ, सूर्य, वायु, अग्नि, जुगनू, बिजली, स्फटिक, चन्द्रमा: ये रूप आगे आकर योग में ब्रह्म की अभिव्यक्ति कराने वाले हैं।"
+  },
+  {
+   "ref": "2.12",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "When earth, water, fire, air and space have arisen, and the fivefold quality of yoga has come into play, for one who has attained a body made of the fire of yoga there is no sickness, no old age, no death.",
+   "gu": "પૃથ્વી, જળ, તેજ, વાયુ અને આકાશ ઉદય પામતાં, યોગના પંચાત્મક ગુણો પ્રવૃત્ત થતાં, યોગાગ્નિમય શરીર પામેલાને રોગ નથી, જરા નથી, મૃત્યુ નથી.",
+   "hi": "पृथ्वी, जल, तेज, वायु और आकाश के उदित होने पर, योग के पंचात्मक गुणों के प्रवृत्त होने पर, योगाग्निमय शरीर को पाए हुए को रोग नहीं, जरा नहीं, मृत्यु नहीं।"
+  },
+  {
+   "ref": "2.13",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Lightness, health, freedom from greed, clearness of complexion, pleasantness of voice, a pleasing scent, and little urine and excrement: they say these are the first signs of the progress of yoga.",
+   "gu": "હળવાશ, આરોગ્ય, લોભરહિતતા, વર્ણની પ્રસન્નતા, સ્વરની મધુરતા, શુભ ગંધ, અને અલ્પ મળમૂત્ર: તેમને યોગપ્રવૃત્તિનાં પ્રથમ ચિહ્નો કહે છે.",
+   "hi": "हलकापन, आरोग्य, लोभरहितता, वर्ण की प्रसन्नता, स्वर की मधुरता, शुभ गन्ध, और अल्प मल-मूत्र: इन्हें योग की प्रवृत्ति के प्रथम चिह्न कहते हैं।"
+  },
+  {
+   "ref": "2.14",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Just as a disc smeared with earth shines brilliantly when it is well cleansed, so the embodied one, having seen the truth of the self, becomes one, his purpose fulfilled, free from sorrow.",
+   "gu": "જેમ માટીથી લેપાયેલું બિંબ સારી રીતે સાફ થતાં તેજોમય થઈને ઝળહળે છે, તેમ દેહધારી આત્મતત્ત્વને સારી રીતે જોઈને એક, કૃતાર્થ અને શોકરહિત થાય છે.",
+   "hi": "जैसे मिट्टी से लिपा हुआ बिम्ब भली प्रकार साफ होने पर तेजोमय होकर चमकता है, वैसे ही देहधारी आत्मतत्त्व को भली प्रकार देखकर एक, कृतार्थ और शोकरहित हो जाता है।"
+  },
+  {
+   "ref": "2.15",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "When, by the truth of the self, as if by a lamp, the one who is in yoga beholds here the truth of Brahman, knowing the god who is unborn, steadfast, and pure of all principles, he is freed from all evils.",
+   "gu": "જ્યારે યોગયુક્ત પુરુષ આત્મતત્ત્વરૂપ દીપ વડે અહીં બ્રહ્મતત્ત્વને જુએ છે, ત્યારે અજન્મા, ધ્રુવ, સર્વ તત્ત્વોથી વિશુદ્ધ દેવને જાણીને તે સર્વ પાપોથી મુક્ત થાય છે.",
+   "hi": "जब योगयुक्त पुरुष आत्मतत्त्वरूप दीप से यहाँ ब्रह्मतत्त्व को देखता है, तब अजन्मा, ध्रुव, सब तत्त्वों से विशुद्ध देव को जानकर वह सब पापों से मुक्त हो जाता है।"
+  },
+  {
+   "ref": "2.16",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "This god indeed is in all the directions and intermediate regions; he was born first, and he is within the womb. He himself is born, he is to be born; he stands facing every person, with faces on all sides.",
+   "gu": "આ દેવ સર્વ દિશાઓ અને ઉપદિશાઓમાં છે; તે પ્રથમ જન્મ્યો, અને તે ગર્ભની અંદર છે. તે જ જન્મ્યો છે, તે જ જન્મવાનો છે; તે સર્વ જનોની સામે, સર્વ તરફ મુખવાળો ઊભો છે.",
+   "hi": "यह देव सब दिशाओं और उपदिशाओं में है; वह पहले उत्पन्न हुआ, और वह गर्भ के भीतर है। वही उत्पन्न हुआ है, वही उत्पन्न होने वाला है; वह सब जनों के सामने, सब ओर मुख वाला खड़ा है।"
+  },
+  {
+   "ref": "2.17",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The god who is in the fire, who is in the waters, who has entered the whole world, who is in the plants, who is in the trees: to that god, homage, homage.",
+   "gu": "જે દેવ અગ્નિમાં છે, જે જળમાં છે, જેણે સમસ્ત ભુવનમાં પ્રવેશ કર્યો છે, જે ઔષધિઓમાં છે, જે વનસ્પતિઓમાં છે, તે દેવને નમસ્કાર, નમસ્કાર.",
+   "hi": "जो देव अग्नि में है, जो जल में है, जिसने समस्त भुवन में प्रवेश किया है, जो ओषधियों में है, जो वनस्पतियों में है, उस देव को नमस्कार, नमस्कार।"
+  }
+ ],
+ "summary": {
+  "gu": "આ ભાગ સવિતા દેવની પ્રેરણામાં મન અને બુદ્ધિને યોજવાના મંત્રોથી શરૂ થાય છે. પછી યોગના અભ્યાસ માટે શરીરની સ્થિતિ, પ્રાણનો સંયમ, યોગ્ય સ્થાન, પ્રથમ દેખાતાં રૂપો અને આરોગ્ય જેવાં ચિહ્નો કહ્યાં છે. અંતે આત્મતત્ત્વથી બ્રહ્મને જાણી મુક્ત થવાનું અને અગ્નિ, જળ, વનસ્પતિઓમાં રહેલા સર્વવ્યાપી દેવને નમસ્કાર કહ્યા છે.",
+  "en": "The reading opens with verses on yoking the mind and thoughts under the impulsion of the god Savitri. It then describes the practice of yoga: the posture of the body, control of the breath, a suitable place, the forms that appear first, and the early signs such as health and lightness. It ends with knowing Brahman through the truth of the self and being freed, and with homage to the god who is in fire, water and plants.",
+  "hi": "यह भाग सविता देव की प्रेरणा में मन और बुद्धि को युक्त करने के मन्त्रों से आरम्भ होता है। फिर योगाभ्यास के लिए शरीर की स्थिति, प्राणों का संयम, उचित स्थान, पहले दिखने वाले रूप और आरोग्य जैसे चिह्न बताए गए हैं। अन्त में आत्मतत्त्व से ब्रह्म को जानकर मुक्त होने और अग्नि, जल, वनस्पतियों में स्थित सर्वव्यापी देव को नमस्कार कहा गया है।"
+ },
+ "keyTeaching": {
+  "gu": "મન અને ઇન્દ્રિયોને સંયમી, સ્થિર શરીર અને પ્રાણાયામથી યોગ કરનાર આત્મતત્ત્વ દ્વારા બ્રહ્મને જાણે છે અને શોક તથા પાપથી મુક્ત થાય છે.",
+  "en": "One who yokes the mind and senses with a steady body and controlled breath knows Brahman through the truth of the self and is freed from sorrow and evil.",
+  "hi": "मन और इन्द्रियों को संयमित कर, स्थिर शरीर और प्राण-संयम से योग करने वाला आत्मतत्त्व के द्वारा ब्रह्म को जानता है और शोक तथा पाप से मुक्त होता है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "gu": "ગ્રંથ અનુસાર યોગનું પ્રથમ ચિહ્ન રોગ અને જરા છે.",
+    "en": "According to the text, the first signs of yoga are sickness and old age.",
+    "hi": "ग्रंथ के अनुसार योग के प्रथम चिह्न रोग और जरा हैं।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે કે હળવાશ, આરોગ્ય, લોભરહિતતા જેવાં યોગનાં પ્રથમ ચિહ્નો છે.",
+    "en": "The text says the first signs are lightness, health and freedom from greed.",
+    "hi": "ग्रंथ कहता है कि हलकापन, आरोग्य, लोभरहितता जैसे योग के प्रथम चिह्न हैं।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "gu": "ગ્રંથમાં દેવને અગ્નિ, જળ અને વનસ્પતિઓમાં રહેલો કહ્યો છે.",
+    "en": "The text speaks of the god as being in fire, in the waters and in the trees.",
+    "hi": "ग्रंथ में देव को अग्नि, जल और वनस्पतियों में स्थित कहा गया है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે કે જે દેવ અગ્નિમાં, જળમાં અને વનસ્પતિઓમાં છે તેને નમસ્કાર.",
+    "en": "The text says homage to the god who is in the fire, the waters and the trees.",
+    "hi": "ग्रंथ कहता है कि जो देव अग्नि में, जल में और वनस्पतियों में है उसे नमस्कार।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "gu": "સંસારના ભયાનક પ્રવાહોને તરવા કઈ નૌકા કહી છે?",
+    "en": "What raft is named for crossing the fearful streams?",
+    "hi": "भयानक प्रवाहों को पार करने के लिए कौन-सी नौका बताई गई है?"
+   },
+   "options": {
+    "gu": [
+     "તપની નૌકા",
+     "દાનની નૌકા",
+     "બ્રહ્મરૂપ નૌકા",
+     "જ્ઞાનીની નૌકા"
+    ],
+    "en": [
+     "The raft of austerity",
+     "The raft of giving",
+     "The raft of Brahman",
+     "The raft of the learned"
+    ],
+    "hi": [
+     "तप की नौका",
+     "दान की नौका",
+     "ब्रह्मरूप नौका",
+     "ज्ञानी की नौका"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે: 'બ્રહ્મરૂપ નૌકા વડે સર્વ ભયાનક પ્રવાહો તરે.'",
+    "en": "The text says: 'cross all the fearful streams by the raft of Brahman.'",
+    "hi": "ग्रंथ कहता है: 'ब्रह्मरूप नौका से सब भयानक प्रवाहों को पार करे।'"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "gu": "મન નિયંત્રિત કરવાની તુલના શાની સાથે કરી છે?",
+    "en": "With what is the holding of the mind compared?",
+    "hi": "मन को धारण करने की तुलना किससे की गई है?"
+   },
+   "options": {
+    "gu": [
+     "દુષ્ટ અશ્વો જોડેલા રથને સંભાળવા સાથે",
+     "નદી પાર કરવા સાથે",
+     "દીવો પ્રગટાવવા સાથે",
+     "પર્વત ચડવા સાથે"
+    ],
+    "en": [
+     "Controlling a carriage yoked with unruly horses",
+     "Crossing a river",
+     "Lighting a lamp",
+     "Climbing a mountain"
+    ],
+    "hi": [
+     "दुष्ट घोड़े जुते रथ को सँभालने से",
+     "नदी पार करने से",
+     "दीप जलाने से",
+     "पर्वत चढ़ने से"
+    ]
+   },
+   "explanation": {
+    "gu": "ગ્રંથ કહે છે કે દુષ્ટ અશ્વો જોડેલા રથની જેમ વિદ્વાન મનને ધારણ કરે.",
+    "en": "The text says the wise one should hold the mind like a carriage yoked with unruly horses.",
+    "hi": "ग्रंथ कहता है कि दुष्ट घोड़े जुते रथ के समान विद्वान् मन को धारण करे।"
+   }
+  }
+ ]
+}

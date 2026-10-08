@@ -1,0 +1,98 @@
+{
+  "id": 2,
+  "title": { "en": "The Kena Upanishad: By Whom Is the Mind Sent Forth?", "gu": "કેનોપનિષદ: મન કોનાથી પ્રેરાય છે?", "hi": "केनोपनिषद्: मन किसके द्वारा प्रेरित होता है?" },
+  "units": [
+    { "ref": "1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "question",
+      "en": "Om. By whom willed and directed does the mind fall upon its object? By whom commanded does the first breath move? By whom willed do people utter this speech? What god yokes the eye and the ear?",
+      "gu": "ૐ. કોનાથી ઇચ્છાયેલું અને મોકલાયેલું મન પોતાના વિષય પર પડે છે? કોનાથી જોડાયેલો પ્રથમ પ્રાણ ગતિ કરે છે? કોનાથી ઇચ્છાયેલી આ વાણી લોકો બોલે છે? કયો દેવ આંખ અને કાનને જોડે છે?",
+      "hi": "ॐ। किसके द्वारा इच्छित और भेजा हुआ मन अपने विषय पर गिरता है? किसके द्वारा जोड़ा हुआ प्रथम प्राण गति करता है? किसके द्वारा इच्छित इस वाणी को लोग बोलते हैं? कौन-सा देव आँख और कान को जोड़ता है?" },
+    { "ref": "1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "It is the ear of the ear, the mind of the mind, the speech of speech; it is also the breath of the breath and the eye of the eye. The wise, having let go of this world, become immortal on departing from it.",
+      "gu": "તે કાનનો કાન છે, મનનું મન છે, વાણીની વાણી છે; તે જ પ્રાણનો પ્રાણ અને આંખની આંખ છે. ધીર પુરુષો તેમાંથી મુક્ત થઈને આ લોકમાંથી પ્રયાણ કરી અમર બને છે.",
+      "hi": "वह कान का कान है, मन का मन है, वाणी की वाणी है; वही प्राण का प्राण और आँख की आँख है। धीर पुरुष उसे जानकर, इस लोक से प्रयाण करके अमर हो जाते हैं।" },
+    { "ref": "1.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "The eye does not go there, nor speech, nor the mind. We do not know it; we do not understand how one would teach it.",
+      "gu": "ત્યાં આંખ પહોંચતી નથી, વાણી પહોંચતી નથી, મન પણ પહોંચતું નથી. અમે તેને જાણતા નથી, અમે સમજતા નથી કે તેનો ઉપદેશ કેવી રીતે કરી શકાય.",
+      "hi": "वहाँ आँख नहीं पहुँचती, वाणी नहीं पहुँचती, मन भी नहीं पहुँचता। हम उसे नहीं जानते, हम नहीं समझते कि उसका उपदेश कैसे दिया जाए।" },
+    { "ref": "1.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "It is other than the known, and also above the unknown. So we have heard from the ancients who explained it to us.",
+      "gu": "તે જાણેલાથી જુદું છે, અને અણજાણેલાથી પણ પર છે. જે પૂર્વજોએ અમને તે સમજાવ્યું તેમની પાસેથી અમે એમ સાંભળ્યું છે.",
+      "hi": "वह जाने हुए से भिन्न है, और अनजाने से भी परे है। जिन पूर्वजों ने हमें वह समझाया, उनसे हमने ऐसा सुना है।" },
+    { "ref": "1.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That which is not uttered by speech, by which speech is uttered: know that alone as Brahman, not this which people worship here.",
+      "gu": "જે વાણીથી બોલાતું નથી, જેનાથી વાણી બોલાય છે, તે જ બ્રહ્મ છે એમ તું જાણ; લોકો અહીં જેની ઉપાસના કરે છે તે નહિ.",
+      "hi": "जो वाणी से नहीं बोला जाता, जिससे वाणी बोली जाती है, उसी को तू ब्रह्म जान; इसे नहीं जिसकी लोग यहाँ उपासना करते हैं।" },
+    { "ref": "1.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That which one does not think with the mind, by which they say the mind is thought: know that alone as Brahman, not this which people worship here.",
+      "gu": "જેને મનથી વિચારી શકાતું નથી, જેનાથી મન વિચારાય છે એમ કહે છે, તે જ બ્રહ્મ છે એમ તું જાણ; લોકો અહીં જેની ઉપાસના કરે છે તે નહિ.",
+      "hi": "जिसे मन से नहीं सोचा जा सकता, जिससे मन सोचा जाता है ऐसा वे कहते हैं, उसी को तू ब्रह्म जान; इसे नहीं जिसकी लोग यहाँ उपासना करते हैं।" },
+    { "ref": "1.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That which one does not see with the eye, by which the eyes see: know that alone as Brahman, not this which people worship here.",
+      "gu": "જેને આંખથી જોઈ શકાતું નથી, જેનાથી આંખો જુએ છે, તે જ બ્રહ્મ છે એમ તું જાણ; લોકો અહીં જેની ઉપાસના કરે છે તે નહિ.",
+      "hi": "जिसे आँख से नहीं देखा जा सकता, जिससे आँखें देखती हैं, उसी को तू ब्रह्म जान; इसे नहीं जिसकी लोग यहाँ उपासना करते हैं।" },
+    { "ref": "1.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That which one does not hear with the ear, by which this hearing is heard: know that alone as Brahman, not this which people worship here.",
+      "gu": "જેને કાનથી સાંભળી શકાતું નથી, જેનાથી આ શ્રવણ સંભળાય છે, તે જ બ્રહ્મ છે એમ તું જાણ; લોકો અહીં જેની ઉપાસના કરે છે તે નહિ.",
+      "hi": "जिसे कान से नहीं सुना जा सकता, जिससे यह श्रवण सुना जाता है, उसी को तू ब्रह्म जान; इसे नहीं जिसकी लोग यहाँ उपासना करते हैं।" },
+    { "ref": "1.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That which does not breathe by breath, by which breath is led forth: know that alone as Brahman, not this which people worship here.",
+      "gu": "જે પ્રાણથી શ્વાસ લેતું નથી, જેનાથી પ્રાણ દોરવાય છે, તે જ બ્રહ્મ છે એમ તું જાણ; લોકો અહીં જેની ઉપાસના કરે છે તે નહિ.",
+      "hi": "जो प्राण से साँस नहीं लेता, जिससे प्राण चलाया जाता है, उसी को तू ब्रह्म जान; इसे नहीं जिसकी लोग यहाँ उपासना करते हैं।" },
+    { "ref": "2.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "If you think 'I know it well,' then surely you know only a little of the form of Brahman, what belongs to you and what belongs to the gods. So I think what you must still inquire into is indeed what is known to you.",
+      "gu": "જો તું માને કે 'હું તેને સારી રીતે જાણું છું', તો ખરેખર તું બ્રહ્મના સ્વરૂપને થોડું જ જાણે છે, એટલે કે જે તારામાં છે અને જે દેવોમાં છે તે. તેથી હું માનું છું કે તારે હજી વિચારવા યોગ્ય જ તારું જાણેલું છે.",
+      "hi": "यदि तू मानता है कि 'मैं उसे भली-भाँति जानता हूँ', तो निश्चय ही तू ब्रह्म के स्वरूप को थोड़ा ही जानता है, अर्थात् जो तुझमें है और जो देवताओं में है। इसलिए मैं मानता हूँ कि तेरा जाना हुआ अभी विचार करने योग्य ही है।" },
+    { "ref": "2.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "I do not think 'I know it well,' nor do I think 'I do not know.' I know, and I do not know. Whoever among us knows that, knows it: 'I do not not know, and I know.'",
+      "gu": "હું એમ માનતો નથી કે 'હું તેને સારી રીતે જાણું છું', અને એમ પણ નથી માનતો કે 'હું જાણતો નથી'. હું જાણું છું અને નથી પણ જાણતો. અમારામાંથી જે તે જાણે છે, તે જાણે છે: 'હું નથી જાણતો એમ નથી, અને હું જાણું છું.'",
+      "hi": "मैं नहीं मानता कि 'मैं उसे भली-भाँति जानता हूँ', और यह भी नहीं मानता कि 'मैं नहीं जानता'। मैं जानता हूँ और नहीं भी जानता। हममें से जो उसे जानता है, वही जानता है: 'मैं नहीं जानता ऐसा नहीं, और मैं जानता हूँ।'" },
+    { "ref": "2.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "For whom it is not thought, by him it is thought; whoever thinks he knows it, does not know it. It is unknown to those who know, and known to those who do not know.",
+      "gu": "જેને તે મનથી વિચારાયેલું નથી લાગતું, તેણે તેને જાણ્યું છે; જે માને છે કે મેં તેને જાણ્યું છે, તે તેને જાણતો નથી. જાણનારાઓને તે અવિજ્ઞાત છે, અને ન જાણનારાઓને તે વિજ્ઞાત છે.",
+      "hi": "जिसे वह मन से सोचा हुआ नहीं लगता, उसने उसे जाना है; जो मानता है कि मैंने उसे जाना है, वह उसे नहीं जानता। जानने वालों के लिए वह अविज्ञात है, और न जानने वालों के लिए विज्ञात है।" },
+    { "ref": "2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "It is thought when known in every awareness, for one then finds immortality. Through the Self one finds strength; through vidya one finds the immortal.",
+      "gu": "દરેક બોધમાં જાણાયેલું તે જ ખરેખર માન્ય છે, કેમ કે તેથી અમૃતત્વ મળે છે. આત્મા વડે બળ મળે છે, અને વિદ્યા વડે અમૃત મળે છે.",
+      "hi": "प्रत्येक बोध में जाना हुआ वही वास्तव में माना गया है, क्योंकि उससे अमृतत्व मिलता है। आत्मा से बल मिलता है, और विद्या से अमृत मिलता है।" },
+    { "ref": "2.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "If one knows it here, then there is truth; if one does not know it here, there is great destruction. Having searched it out in every being, the wise become immortal on departing from this world.",
+      "gu": "જો અહીં જ તેને જાણી લે તો સત્ય છે; જો અહીં ન જાણે તો મોટો વિનાશ છે. દરેક ભૂતમાં તેને શોધી લઈને ધીર પુરુષો આ લોકમાંથી પ્રયાણ કરી અમર બને છે.",
+      "hi": "यदि यहीं उसे जान ले तो सत्य है; यदि यहाँ न जाने तो महान विनाश है। प्रत्येक भूत में उसे खोजकर धीर पुरुष इस लोक से प्रयाण करके अमर हो जाते हैं।" }
+  ],
+  "summary": {
+    "gu": "શિષ્ય પૂછે છે કે મન, પ્રાણ, વાણી, આંખ અને કાનને કોણ પ્રેરે છે. ઉત્તરમાં કહેવાય છે કે તે કાનનો કાન અને મનનું મન છે, જે વાણી, મન અને આંખથી પર છે, અને લોકો જેની ઉપાસના કરે છે તે નથી. બીજા ખંડમાં કહ્યું છે કે જે માને છે કે મેં જાણ્યું તે નથી જાણતો, અને તેને અહીં જ જાણનાર અમર બને છે.",
+    "en": "A disciple asks who directs the mind, breath, speech, eye and ear. The answer is that Brahman is the ear of the ear and the mind of the mind, beyond speech, mind and sight, and not what people worship here. The second section says that one who claims to know it does not, and that those who know it here become immortal.",
+    "hi": "शिष्य पूछता है कि मन, प्राण, वाणी, आँख और कान को कौन प्रेरित करता है। उत्तर में कहा गया है कि वह कान का कान और मन का मन है, वाणी, मन और आँख से परे है, और वह नहीं जिसकी लोग उपासना करते हैं। दूसरे खंड में कहा है कि जो मानता है कि मैंने जान लिया वह नहीं जानता, और जो उसे यहीं जान लेता है वह अमर हो जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "બ્રહ્મ વાણી, મન અને આંખથી પર છે, અને તે જ સર્વ ઇન્દ્રિયોનો આધાર છે; તેને અહીં જ જાણનાર અમરત્વ પામે છે.",
+    "en": "Brahman is beyond speech, mind and sight, yet is the ground of all the senses; whoever knows it here attains immortality.",
+    "hi": "ब्रह्म वाणी, मन और आँख से परे है, फिर भी सब इंद्रियों का आधार है; उसे यहीं जानने वाला अमरत्व पाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ઉપનિષદ બ્રહ્મને કાનનો કાન અને મનનું મન કહે છે.", "en": "The text calls Brahman the ear of the ear and the mind of the mind.", "hi": "उपनिषद् ब्रह्म को कान का कान और मन का मन कहता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૨ માં કહ્યું છે કે તે કાનનો કાન, મનનું મન, વાણીની વાણી છે.", "en": "Verse 1.2 says it is the ear of the ear, the mind of the mind, the speech of speech.", "hi": "मंत्र १.२ में कहा है कि वह कान का कान, मन का मन, वाणी की वाणी है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉપનિષદ કહે છે કે લોકો અહીં જેની ઉપાસના કરે છે તે જ બ્રહ્મ છે.", "en": "The text says that what people worship here is Brahman.", "hi": "उपनिषद् कहता है कि लोग यहाँ जिसकी उपासना करते हैं वही ब्रह्म है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "દરેક મંત્રમાં કહ્યું છે: તે જ બ્રહ્મ જાણ, લોકો જેની ઉપાસના કરે છે તે નહિ.", "en": "Each verse says: know that alone as Brahman, not this which people worship.", "hi": "प्रत्येक मंत्र में कहा है: उसी को ब्रह्म जान, इसे नहीं जिसकी लोग उपासना करते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ઉપનિષદ પ્રમાણે જાણનારાઓ માટે બ્રહ્મ કેવું છે?", "en": "According to the text, what is Brahman to those who claim to know it?", "hi": "उपनिषद् के अनुसार जानने वालों के लिए ब्रह्म कैसा है?" },
+      "options": { "gu": ["સહેલાઈથી જાણી શકાય તેવું", "આંખે દેખાય તેવું", "વાણીથી કહી શકાય તેવું", "અવિજ્ઞાત"], "en": ["Easily known", "Visible to the eye", "Expressible in speech", "Unknown"], "hi": ["सरलता से जाना जा सकने वाला", "आँख से दिखने वाला", "वाणी से कहा जा सकने वाला", "अविज्ञात"] },
+      "explanation": { "gu": "મંત્ર ૨.૩ માં કહ્યું છે કે જાણનારાઓને તે અવિજ્ઞાત છે અને ન જાણનારાઓને વિજ્ઞાત છે.", "en": "Verse 2.3 says it is unknown to those who know and known to those who do not know.", "hi": "मंत्र २.३ में कहा है कि जानने वालों के लिए वह अविज्ञात है और न जानने वालों के लिए विज्ञात है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "અહીં જ બ્રહ્મને જાણવાથી શું મળે છે?", "en": "What follows from knowing Brahman here in this life?", "hi": "यहीं ब्रह्म को जानने से क्या मिलता है?" },
+      "options": { "gu": ["સત્ય અને અમૃતત્વ", "ધન અને કીર્તિ", "દીર્ઘ આયુષ્ય માત્ર", "સ્વર્ગનો અધિકાર"], "en": ["Truth and immortality", "Wealth and fame", "Merely a long life", "A claim to heaven"], "hi": ["सत्य और अमृतत्व", "धन और कीर्ति", "केवल दीर्घ आयु", "स्वर्ग का अधिकार"] },
+      "explanation": { "gu": "મંત્ર ૨.૫ માં કહ્યું છે કે અહીં જાણે તો સત્ય છે, અને ધીર પુરુષો અમર બને છે.", "en": "Verse 2.5 says that if one knows here there is truth, and the wise become immortal.", "hi": "मंत्र २.५ में कहा है कि यहाँ जान ले तो सत्य है, और धीर पुरुष अमर हो जाते हैं।" }
+    }
+  ]
+}

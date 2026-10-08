@@ -1,0 +1,270 @@
+{
+ "id": 57,
+ "title": {
+  "en": "Prajapati's Brooding and the Healing of the Sacrifice",
+  "gu": "પ્રજાપતિનું તપન અને યજ્ઞની ચિકિત્સા",
+  "hi": "प्रजापति का तप और यज्ञ की चिकित्सा"
+ },
+ "units": [
+  {
+   "ref": "4.17.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Prajapati brooded over the worlds. From them, as they were brooded over, he drew out their essences: fire from the earth, wind from the atmosphere, the sun from heaven.",
+   "gu": "પ્રજાપતિએ લોકોનું તપન કર્યું. તપેલા તે લોકોમાંથી તેણે રસો ખેંચી કાઢ્યા: પૃથ્વીમાંથી અગ્નિ, અંતરિક્ષમાંથી વાયુ, દ્યુલોકમાંથી આદિત્ય.",
+   "hi": "प्रजापति ने लोकों पर तप किया। तप्त हुए उन लोकों से उसने रस निकाले: पृथ्वी से अग्नि, अन्तरिक्ष से वायु, द्युलोक से आदित्य।"
+  },
+  {
+   "ref": "4.17.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He brooded over these three deities. From them, as they were brooded over, he drew out their essences: the Rik verses from fire, the Yajus formulas from wind, the Saman chants from the sun.",
+   "gu": "તેણે આ ત્રણ દેવતાઓનું તપન કર્યું. તપેલા તેમાંથી તેણે રસો ખેંચી કાઢ્યા: અગ્નિમાંથી ઋચાઓ, વાયુમાંથી યજુષો, આદિત્યમાંથી સામો.",
+   "hi": "उसने इन तीन देवताओं पर तप किया। तप्त हुए उनसे उसने रस निकाले: अग्नि से ऋचाएँ, वायु से यजुष्, आदित्य से साम।"
+  },
+  {
+   "ref": "4.17.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He brooded over this threefold knowledge. From it, as it was brooded over, he drew out its essences: Bhuh from the Rik verses, Bhuvah from the Yajus formulas, Svah from the Saman chants.",
+   "gu": "તેણે આ ત્રયી વિદ્યાનું તપન કર્યું. તપેલી તેમાંથી તેણે રસો ખેંચી કાઢ્યા: ઋચાઓમાંથી ભૂઃ, યજુષોમાંથી ભુવઃ, સામોમાંથી સ્વઃ.",
+   "hi": "उसने इस त्रयी विद्या पर तप किया। तप्त हुई उससे उसने रस निकाले: ऋचाओं से भूः, यजुषों से भुवः, सामों से स्वः।"
+  },
+  {
+   "ref": "4.17.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "So if one is injured through the Rik verses, he should offer in the Garhapatya fire with 'Bhuh, svaha'. By the essence of the Rik verses, by the power of the Rik verses, he mends the injury of the sacrifice that comes from the Rik verses.",
+   "gu": "તેથી જો ઋચાઓની બાજુથી ક્ષતિ થાય, તો 'ભૂઃ સ્વાહા' કહીને ગાર્હપત્યમાં આહુતિ આપવી. ઋચાઓના જ રસથી, ઋચાઓના વીર્યથી તે ઋચાઓ તરફથી થયેલી યજ્ઞની ક્ષતિને સાંધે છે.",
+   "hi": "इसलिए यदि ऋचाओं की ओर से क्षति हो, तो 'भूः स्वाहा' कहकर गार्हपत्य में आहुति देनी चाहिए। ऋचाओं के ही रस से, ऋचाओं के ही वीर्य से वह ऋचाओं की ओर से हुई यज्ञ की क्षति को जोड़ता है।"
+  },
+  {
+   "ref": "4.17.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "If one is injured through the Yajus formulas, he should offer in the southern fire with 'Bhuvah, svaha'. By the essence of the Yajus formulas, by the power of the Yajus formulas, he mends the injury of the sacrifice that comes from the Yajus formulas.",
+   "gu": "જો યજુષોની બાજુથી ક્ષતિ થાય, તો 'ભુવઃ સ્વાહા' કહીને દક્ષિણાગ્નિમાં આહુતિ આપવી. યજુષોના જ રસથી, યજુષોના વીર્યથી તે યજુષો તરફથી થયેલી યજ્ઞની ક્ષતિને સાંધે છે.",
+   "hi": "यदि यजुषों की ओर से क्षति हो, तो 'भुवः स्वाहा' कहकर दक्षिणाग्नि में आहुति देनी चाहिए। यजुषों के ही रस से, यजुषों के ही वीर्य से वह यजुषों की ओर से हुई यज्ञ की क्षति को जोड़ता है।"
+  },
+  {
+   "ref": "4.17.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now if one is injured through the Saman chants, he should offer in the Ahavaniya fire with 'Svah, svaha'. By the essence of the Saman chants, by the power of the Saman chants, he mends the injury of the sacrifice that comes from the Saman chants.",
+   "gu": "હવે જો સામોની બાજુથી ક્ષતિ થાય, તો 'સ્વઃ સ્વાહા' કહીને આહવનીયમાં આહુતિ આપવી. સામોના જ રસથી, સામોના વીર્યથી તે સામો તરફથી થયેલી યજ્ઞની ક્ષતિને સાંધે છે.",
+   "hi": "अब यदि सामों की ओर से क्षति हो, तो 'स्वः स्वाहा' कहकर आहवनीय में आहुति देनी चाहिए। सामों के ही रस से, सामों के ही वीर्य से वह सामों की ओर से हुई यज्ञ की क्षति को जोड़ता है।"
+  },
+  {
+   "ref": "4.17.7",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Just as one joins gold with borax, silver with gold, tin with silver, lead with tin, iron with lead, wood with iron, and wood with leather,",
+   "gu": "જેમ ક્ષાર વડે સોનું સાંધે, સોના વડે ચાંદી, ચાંદી વડે કથીર, કથીર વડે સીસું, સીસા વડે લોખંડ, લોખંડ વડે લાકડું અને ચામડા વડે લાકડું સાંધે,",
+   "hi": "जैसे लवण से सोना जोड़ा जाता है, सोने से चाँदी, चाँदी से रांगा, रांगे से सीसा, सीसे से लोहा, लोहे से काष्ठ और चमड़े से काष्ठ जोड़ा जाता है,"
+  },
+  {
+   "ref": "4.17.8",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "so, by the power of these worlds, of these deities, and of this threefold knowledge, he mends the injury of the sacrifice. That sacrifice is truly healed in which a Brahma priest who knows this presides.",
+   "gu": "તેમ આ લોકોના, આ દેવતાઓના અને આ ત્રયી વિદ્યાના વીર્યથી તે યજ્ઞની ક્ષતિ સાંધે છે. જ્યાં આમ જાણનાર બ્રહ્મા હોય તે યજ્ઞ ખરેખર ઔષધિયુક્ત છે.",
+   "hi": "वैसे ही इन लोकों, इन देवताओं और इस त्रयी विद्या के वीर्य से वह यज्ञ की क्षति को जोड़ता है। वह यज्ञ निश्चय ही चिकित्सायुक्त है जहाँ ऐसा जानने वाला ब्रह्मा होता है।"
+  },
+  {
+   "ref": "4.17.9",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "That sacrifice truly inclines to the north, in which a Brahma priest who knows this presides. There is this verse about such a Brahma priest: 'Wherever it turns, there it goes.'",
+   "gu": "જ્યાં આમ જાણનાર બ્રહ્મા હોય તે યજ્ઞ ખરેખર ઉત્તર તરફ ઢળેલો છે. આમ જાણનાર બ્રહ્મા વિશે આ અનુગાથા છે: 'જ્યાં જ્યાં તે વળે છે, ત્યાં ત્યાં તે જાય છે.'",
+   "hi": "वह यज्ञ निश्चय ही उत्तर की ओर झुका हुआ है जहाँ ऐसा जानने वाला ब्रह्मा होता है। ऐसे ब्रह्मा के विषय में यह अनुगाथा है: 'जहाँ-जहाँ वह मुड़ता है, वहाँ-वहाँ वह जाता है।'"
+  },
+  {
+   "ref": "4.17.10",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The Brahma priest alone, the human one, among the officiants guards the Kurus like a horse. So the Brahma priest who knows this protects the sacrifice, the sacrificer and all the officiants. Therefore one should appoint as Brahma priest one who knows this, and not one who does not know this, not one who does not know this.",
+   "gu": "એકલા માનવ બ્રહ્મા ઋત્વિજોમાં કુરુઓનું અશ્વની જેમ રક્ષણ કરે છે. એમ આમ જાણનાર બ્રહ્મા યજ્ઞ, યજમાન અને સર્વ ઋત્વિજોનું રક્ષણ કરે છે. તેથી આમ જાણનારને જ બ્રહ્મા બનાવવો, ન જાણનારને નહિ, ન જાણનારને નહિ.",
+   "hi": "अकेला मानव ब्रह्मा ऋत्विजों में कुरुओं की अश्व के समान रक्षा करता है। वैसे ही ऐसा जानने वाला ब्रह्मा यज्ञ, यजमान और सब ऋत्विजों की रक्षा करता है। इसलिए ऐसा जानने वाले को ही ब्रह्मा बनाना चाहिए, न जानने वाले को नहीं, न जानने वाले को नहीं।"
+  }
+ ],
+ "summary": {
+  "gu": "પ્રજાપતિએ લોકો, દેવતાઓ અને ત્રયી વિદ્યાનું તપન કર્યું અને અગ્નિ, વાયુ, આદિત્ય, પછી ઋક્, યજુ, સામ અને પછી ભૂઃ, ભુવઃ, સ્વઃ ખેંચી કાઢ્યા. દરેક વેદ તરફથી યજ્ઞમાં થયેલી ક્ષતિ સંબંધિત અગ્નિમાં સંબંધિત શબ્દથી આહુતિ આપીને સંધાય છે. આ જાણનાર બ્રહ્મા યજ્ઞ, યજમાન અને ઋત્વિજોનું રક્ષણ કરે છે.",
+  "en": "Prajapati brooded on the worlds, the deities and the threefold knowledge, drawing out fire, wind and sun, then the Rik, Yajus and Saman, and then Bhuh, Bhuvah and Svah. Injuries to the sacrifice from each Veda are mended by offering with the matching word in the matching fire. A Brahma priest who knows this protects the sacrifice, the sacrificer and the officiants.",
+  "hi": "प्रजापति ने लोकों, देवताओं और त्रयी विद्या पर तप किया और अग्नि, वायु, आदित्य, फिर ऋक्, यजुः, साम और फिर भूः, भुवः, स्वः निकाले। प्रत्येक वेद की ओर से यज्ञ में हुई क्षति सम्बन्धित अग्नि में सम्बन्धित शब्द से आहुति देकर जोड़ी जाती है। यह जानने वाला ब्रह्मा यज्ञ, यजमान और ऋत्विजों की रक्षा करता है।"
+ },
+ "keyTeaching": {
+  "gu": "યજ્ઞની કોઈ પણ ક્ષતિ વેદોના રસ જાણનાર બ્રહ્મા સાંધી શકે છે, તેથી જાણનારને જ નીમવો.",
+  "en": "Any flaw in a sacrifice can be mended by a Brahma priest who knows the essences of the Vedas, and so only a knower should be appointed.",
+  "hi": "यज्ञ की किसी भी क्षति को वेदों के रस जानने वाला ब्रह्मा जोड़ सकता है, इसलिए जानने वाले को ही नियुक्त करना चाहिए।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Injury from the Rik verses is mended with an offering saying 'Svah, svaha'.",
+    "gu": "ઋચાઓ તરફની ક્ષતિ 'સ્વઃ સ્વાહા' કહીને આહુતિથી સંધાય છે.",
+    "hi": "ऋचाओं की ओर की क्षति 'स्वः स्वाहा' कहकर आहुति से जोड़ी जाती है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "For the Rik verses one says 'Bhuh, svaha' in the Garhapatya fire; 'Svah' is for the Saman chants.",
+    "gu": "ઋચાઓ માટે ગાર્હપત્યમાં 'ભૂઃ સ્વાહા' કહેવાય છે; 'સ્વઃ' સામો માટે છે.",
+    "hi": "ऋचाओं के लिए गार्हपत्य में 'भूः स्वाहा' कहा जाता है; 'स्वः' सामों के लिए है।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "The Brahma priest who knows this protects the sacrificer.",
+    "gu": "આ જાણનાર બ્રહ્મા યજમાનનું રક્ષણ કરે છે.",
+    "hi": "यह जानने वाला ब्रह्मा यजमान की रक्षा करता है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says he protects the sacrifice, the sacrificer and all the officiants.",
+    "gu": "ગ્રંથ કહે છે કે તે યજ્ઞ, યજમાન અને સર્વ ઋત્વિજોનું રક્ષણ કરે છે.",
+    "hi": "ग्रंथ कहता है कि वह यज्ञ, यजमान और सब ऋत्विजों की रक्षा करता है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "en": "From which deity were the Saman chants drawn out?",
+    "gu": "સામો કયા દેવતામાંથી ખેંચી કઢાયા?",
+    "hi": "साम किस देवता से निकाले गए?"
+   },
+   "options": {
+    "en": [
+     "Fire",
+     "Wind",
+     "The sun",
+     "The moon"
+    ],
+    "gu": [
+     "અગ્નિ",
+     "વાયુ",
+     "આદિત્ય",
+     "ચંદ્ર"
+    ],
+    "hi": [
+     "अग्नि",
+     "वायु",
+     "आदित्य",
+     "चन्द्र"
+    ]
+   },
+   "explanation": {
+    "en": "The Rik verses came from fire, the Yajus formulas from wind, the Saman chants from the sun.",
+    "gu": "ઋચાઓ અગ્નિમાંથી, યજુષો વાયુમાંથી, સામો આદિત્યમાંથી.",
+    "hi": "ऋचाएँ अग्नि से, यजुष् वायु से, साम आदित्य से।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "en": "In which fire does one offer to mend an injury from the Yajus formulas?",
+    "gu": "યજુષો તરફની ક્ષતિ સાંધવા કયા અગ્નિમાં આહુતિ અપાય છે?",
+    "hi": "यजुषों की ओर की क्षति जोड़ने के लिए किस अग्नि में आहुति दी जाती है?"
+   },
+   "options": {
+    "en": [
+     "The southern fire",
+     "The Garhapatya fire",
+     "The Ahavaniya fire",
+     "The household fire"
+    ],
+    "gu": [
+     "દક્ષિણાગ્નિમાં",
+     "ગાર્હપત્યમાં",
+     "આહવનીયમાં",
+     "ગૃહાગ્નિમાં"
+    ],
+    "hi": [
+     "दक्षिणाग्नि में",
+     "गार्हपत्य में",
+     "आहवनीय में",
+     "गृहाग्नि में"
+    ]
+   },
+   "explanation": {
+    "en": "One offers in the southern fire with 'Bhuvah, svaha'.",
+    "gu": "'ભુવઃ સ્વાહા' કહીને દક્ષિણાગ્નિમાં આહુતિ અપાય છે.",
+    "hi": "'भुवः स्वाहा' कहकर दक्षिणाग्नि में आहुति दी जाती है।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "id": 55,
+ "title": {
+  "en": "Satyakama's Teaching and Upakosala's Fires",
+  "gu": "સત્યકામનો ઉપદેશ અને ઉપકોસલના અગ્નિઓ",
+  "hi": "सत्यकाम का उपदेश और उपकोसल की अग्नियाँ"
+ },
+ "units": [
+  {
+   "ref": "4.9.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He reached the teacher's house. The teacher addressed him: 'Satyakama!' 'Sir,' he answered.",
+   "gu": "તે આચાર્યના ઘેર પહોંચ્યો. આચાર્યે તેને કહ્યું: 'સત્યકામ!' 'ભગવન્,' એમ તેણે ઉત્તર આપ્યો.",
+   "hi": "वह आचार्य के घर पहुँचा। आचार्य ने उससे कहा: 'सत्यकाम!' 'भगवन्,' ऐसा उसने उत्तर दिया।"
+  },
+  {
+   "ref": "4.9.2",
+   "speaker": {
+    "en": "Gautama",
+    "gu": "ગૌતમ",
+    "hi": "गौतम"
+   },
+   "type": "question",
+   "en": "'Dear boy, you shine like one who knows Brahman. Who has instructed you?' 'Others than men,' he declared. 'But let the venerable one himself teach me what I desire.'",
+   "gu": "'સૌમ્ય, તું બ્રહ્મવેત્તા જેવો પ્રકાશે છે. તને કોણે ઉપદેશ આપ્યો?' 'મનુષ્યો સિવાયના બીજાએ,' એમ તેણે કહ્યું. 'પણ ભગવાન જ મને મારી ઇચ્છા પ્રમાણે કહે.'",
+   "hi": "'सौम्य, तू ब्रह्मवेत्ता जैसा प्रकाशित हो रहा है। तुझे किसने उपदेश दिया?' 'मनुष्यों से भिन्न ने,' ऐसा उसने कहा। 'परन्तु भगवान ही मुझे मेरी इच्छा के अनुसार बताएँ।'"
+  },
+  {
+   "ref": "4.9.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "'For I have heard from those like you, venerable one, that knowledge learned from a teacher alone reaches the best.' To him he spoke just that. In it nothing was left out, nothing was left out.",
+   "gu": "'મેં ભગવાન જેવાઓ પાસેથી સાંભળ્યું છે કે આચાર્ય પાસેથી જાણેલી વિદ્યા જ ઉત્તમ સિદ્ધિને પામે છે.' તેને તેણે એ જ કહ્યું. તેમાં કંઈ ઓછું ન રહ્યું, કંઈ ઓછું ન રહ્યું.",
+   "hi": "'मैंने भगवान जैसों से सुना है कि आचार्य से जानी हुई विद्या ही उत्तम सिद्धि को प्राप्त होती है।' उसे उसने वही कहा। उसमें कुछ भी कम नहीं रहा, कुछ भी कम नहीं रहा।"
+  },
+  {
+   "ref": "4.10.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Upakosala Kamalayana lived as a student with Satyakama Jabala. For twelve years he tended the fires. The teacher released his other students to return home, but him he did not release.",
+   "gu": "કમલાપુત્ર ઉપકોસલ સત્યકામ જાબાલ પાસે બ્રહ્મચારી તરીકે રહ્યો. બાર વર્ષ સુધી તેણે અગ્નિઓની સેવા કરી. આચાર્ય બીજા શિષ્યોને ઘેર જવા વિદાય આપતા, પણ તેને વિદાય આપતા નહિ.",
+   "hi": "कमलापुत्र उपकोसल सत्यकाम जाबाल के पास ब्रह्मचारी बनकर रहा। बारह वर्ष तक उसने अग्नियों की सेवा की। आचार्य अन्य शिष्यों को घर लौटने की विदा देते, परन्तु उसे विदा नहीं देते थे।"
+  },
+  {
+   "ref": "4.10.2",
+   "speaker": {
+    "en": "The Teacher's Wife",
+    "gu": "આચાર્યની પત્ની",
+    "hi": "आचार्य की पत्नी"
+   },
+   "type": "answer",
+   "en": "His wife said to him: 'The student has practised austerity and has tended the fires well. Let the fires not instruct him before you; teach him.' But he went away on a journey without teaching him.",
+   "gu": "તેની પત્નીએ તેને કહ્યું: 'બ્રહ્મચારીએ તપ કર્યું છે અને અગ્નિઓની સારી સેવા કરી છે. અગ્નિઓ તમારા પહેલાં તેને ન કહી દે; તેને ઉપદેશ આપો.' પણ તેણે તેને ઉપદેશ આપ્યા વિના જ પ્રવાસ કર્યો.",
+   "hi": "उसकी पत्नी ने उससे कहा: 'ब्रह्मचारी ने तप किया है और अग्नियों की भली-भाँति सेवा की है। अग्नियाँ आपसे पहले उसे न बता दें; उसे उपदेश दीजिए।' परन्तु वह उसे उपदेश दिए बिना ही प्रवास पर चला गया।"
+  },
+  {
+   "ref": "4.10.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Out of sorrow he determined not to eat. The teacher's wife said to him: 'Student, eat. Why do you not eat?' He said: 'There are many desires in this person, pulling in different directions; I am full of sickness. I will not eat.'",
+   "gu": "વ્યથાથી તેણે ન ખાવાનો નિશ્ચય કર્યો. આચાર્યની પત્નીએ તેને કહ્યું: 'બ્રહ્મચારી, ખા. કેમ ખાતો નથી?' તેણે કહ્યું: 'આ પુરુષમાં ઘણી કામનાઓ છે, જે જુદી જુદી દિશામાં ખેંચે છે; હું વ્યાધિઓથી ભરાયેલો છું. હું નહિ ખાઉં.'",
+   "hi": "व्यथा के कारण उसने न खाने का निश्चय किया। आचार्य की पत्नी ने उससे कहा: 'ब्रह्मचारी, खा। क्यों नहीं खाता?' उसने कहा: 'इस पुरुष में बहुत-सी कामनाएँ हैं, जो भिन्न-भिन्न दिशाओं में खींचती हैं; मैं व्याधियों से भरा हूँ। मैं नहीं खाऊँगा।'"
+  },
+  {
+   "ref": "4.10.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then the fires spoke together: 'The student has practised austerity and has served us well. Come, let us teach him.' They said to him:",
+   "gu": "પછી અગ્નિઓએ સાથે કહ્યું: 'બ્રહ્મચારીએ તપ કર્યું છે અને આપણી સારી સેવા કરી છે. ચાલો, તેને ઉપદેશ આપીએ.' તેમણે તેને કહ્યું:",
+   "hi": "तब अग्नियों ने मिलकर कहा: 'ब्रह्मचारी ने तप किया है और हमारी भली-भाँति सेवा की है। आओ, हम उसे उपदेश दें।' उन्होंने उससे कहा:"
+  },
+  {
+   "ref": "4.10.5",
+   "speaker": {
+    "en": "The Fires",
+    "gu": "અગ્નિઓ",
+    "hi": "अग्नियाँ"
+   },
+   "type": "answer",
+   "en": "'Prana is Brahman; Ka is Brahman; Kha is Brahman.' He said: 'I know that prana is Brahman, but I do not know Ka and Kha.' They said: 'What is Ka is Kha; what is Kha is Ka.' And they told him of prana and of space.",
+   "gu": "'પ્રાણ બ્રહ્મ છે, ક બ્રહ્મ છે, ખ બ્રહ્મ છે.' તેણે કહ્યું: 'પ્રાણ બ્રહ્મ છે તે હું જાણું છું, પણ ક અને ખ હું જાણતો નથી.' તેમણે કહ્યું: 'જે ક છે તે જ ખ છે, જે ખ છે તે જ ક છે.' અને તેમણે તેને પ્રાણ અને આકાશ વિશે કહ્યું.",
+   "hi": "'प्राण ब्रह्म है, क ब्रह्म है, ख ब्रह्म है।' उसने कहा: 'प्राण ब्रह्म है यह मैं जानता हूँ, परन्तु क और ख को नहीं जानता।' उन्होंने कहा: 'जो क है वही ख है, जो ख है वही क है।' और उन्होंने उसे प्राण और आकाश के विषय में बताया।"
+  },
+  {
+   "ref": "4.11.1",
+   "speaker": {
+    "en": "The Garhapatya Fire",
+    "gu": "ગાર્હપત્ય અગ્નિ",
+    "hi": "गार्हपत्य अग्नि"
+   },
+   "type": "answer",
+   "en": "Then the Garhapatya fire instructed him: 'The earth, fire, food, the sun. The person who is seen in the sun, that I am; I am that very one.'",
+   "gu": "પછી ગાર્હપત્ય અગ્નિએ તેને ઉપદેશ આપ્યો: 'પૃથ્વી, અગ્નિ, અન્ન, આદિત્ય. જે આ પુરુષ આદિત્યમાં દેખાય છે, તે હું છું; તે જ હું છું.'",
+   "hi": "तब गार्हपत्य अग्नि ने उसे उपदेश दिया: 'पृथ्वी, अग्नि, अन्न, आदित्य। जो यह पुरुष आदित्य में दिखाई देता है, वह मैं हूँ; वही मैं हूँ।'"
+  },
+  {
+   "ref": "4.11.2",
+   "speaker": {
+    "en": "The Garhapatya Fire",
+    "gu": "ગાર્હપત્ય અગ્નિ",
+    "hi": "गार्हपत्य अग्नि"
+   },
+   "type": "answer",
+   "en": "He who, knowing this, meditates on him, destroys evil deeds, becomes possessed of a world, reaches the full span of life, and lives brightly; his descendants do not perish. We serve him in this world and in the other, whoever, knowing this, meditates on him.",
+   "gu": "જે આમ જાણીને તેની ઉપાસના કરે છે, તે પાપકર્મોને દૂર કરે છે, લોકવાળો થાય છે, સંપૂર્ણ આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે; તેના પછીના વંશજો ક્ષીણ થતા નથી. આ લોકમાં અને પરલોકમાં અમે તેની સેવા કરીએ છીએ, જે આમ જાણીને તેની ઉપાસના કરે છે.",
+   "hi": "जो ऐसा जानकर उसकी उपासना करता है, वह पापकर्मों को दूर करता है, लोकवान् होता है, पूर्ण आयु को प्राप्त होता है, तेजस्वी जीवन जीता है; उसके आगे के वंशज क्षीण नहीं होते। इस लोक में और परलोक में हम उसकी सेवा करते हैं, जो ऐसा जानकर उसकी उपासना करता है।"
+  },
+  {
+   "ref": "4.12.1",
+   "speaker": {
+    "en": "The Anvaharyapachana Fire",
+    "gu": "અન્વાહાર્યપચન અગ્નિ",
+    "hi": "अन्वाहार्यपचन अग्नि"
+   },
+   "type": "answer",
+   "en": "Then the Anvaharyapachana fire instructed him: 'The waters, the directions, the stars, the moon. The person who is seen in the moon, that I am; I am that very one.'",
+   "gu": "પછી અન્વાહાર્યપચન અગ્નિએ તેને ઉપદેશ આપ્યો: 'જળ, દિશાઓ, નક્ષત્રો, ચંદ્ર. જે આ પુરુષ ચંદ્રમાં દેખાય છે, તે હું છું; તે જ હું છું.'",
+   "hi": "तब अन्वाहार्यपचन अग्नि ने उसे उपदेश दिया: 'जल, दिशाएँ, नक्षत्र, चन्द्रमा। जो यह पुरुष चन्द्रमा में दिखाई देता है, वह मैं हूँ; वही मैं हूँ।'"
+  },
+  {
+   "ref": "4.12.2",
+   "speaker": {
+    "en": "The Anvaharyapachana Fire",
+    "gu": "અન્વાહાર્યપચન અગ્નિ",
+    "hi": "अन्वाहार्यपचन अग्नि"
+   },
+   "type": "answer",
+   "en": "He who, knowing this, meditates on him, destroys evil deeds, becomes possessed of a world, reaches the full span of life, and lives brightly; his descendants do not perish. We serve him in this world and in the other, whoever, knowing this, meditates on him.",
+   "gu": "જે આમ જાણીને તેની ઉપાસના કરે છે, તે પાપકર્મોને દૂર કરે છે, લોકવાળો થાય છે, સંપૂર્ણ આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે; તેના પછીના વંશજો ક્ષીણ થતા નથી. આ લોકમાં અને પરલોકમાં અમે તેની સેવા કરીએ છીએ, જે આમ જાણીને તેની ઉપાસના કરે છે.",
+   "hi": "जो ऐसा जानकर उसकी उपासना करता है, वह पापकर्मों को दूर करता है, लोकवान् होता है, पूर्ण आयु को प्राप्त होता है, तेजस्वी जीवन जीता है; उसके आगे के वंशज क्षीण नहीं होते। इस लोक में और परलोक में हम उसकी सेवा करते हैं, जो ऐसा जानकर उसकी उपासना करता है।"
+  },
+  {
+   "ref": "4.13.1",
+   "speaker": {
+    "en": "The Ahavaniya Fire",
+    "gu": "આહવનીય અગ્નિ",
+    "hi": "आहवनीय अग्नि"
+   },
+   "type": "answer",
+   "en": "Then the Ahavaniya fire instructed him: 'Prana, space, heaven, lightning. The person who is seen in lightning, that I am; I am that very one.'",
+   "gu": "પછી આહવનીય અગ્નિએ તેને ઉપદેશ આપ્યો: 'પ્રાણ, આકાશ, દ્યુલોક, વિદ્યુત. જે આ પુરુષ વિદ્યુતમાં દેખાય છે, તે હું છું; તે જ હું છું.'",
+   "hi": "तब आहवनीय अग्नि ने उसे उपदेश दिया: 'प्राण, आकाश, द्युलोक, विद्युत्। जो यह पुरुष विद्युत् में दिखाई देता है, वह मैं हूँ; वही मैं हूँ।'"
+  },
+  {
+   "ref": "4.13.2",
+   "speaker": {
+    "en": "The Ahavaniya Fire",
+    "gu": "આહવનીય અગ્નિ",
+    "hi": "आहवनीय अग्नि"
+   },
+   "type": "answer",
+   "en": "He who, knowing this, meditates on him, destroys evil deeds, becomes possessed of a world, reaches the full span of life, and lives brightly; his descendants do not perish. We serve him in this world and in the other, whoever, knowing this, meditates on him.",
+   "gu": "જે આમ જાણીને તેની ઉપાસના કરે છે, તે પાપકર્મોને દૂર કરે છે, લોકવાળો થાય છે, સંપૂર્ણ આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે; તેના પછીના વંશજો ક્ષીણ થતા નથી. આ લોકમાં અને પરલોકમાં અમે તેની સેવા કરીએ છીએ, જે આમ જાણીને તેની ઉપાસના કરે છે.",
+   "hi": "जो ऐसा जानकर उसकी उपासना करता है, वह पापकर्मों को दूर करता है, लोकवान् होता है, पूर्ण आयु को प्राप्त होता है, तेजस्वी जीवन जीता है; उसके आगे के वंशज क्षीण नहीं होते। इस लोक में और परलोक में हम उसकी सेवा करते हैं, जो ऐसा जानकर उसकी उपासना करता है।"
+  }
+ ],
+ "summary": {
+  "gu": "સત્યકામ આચાર્ય પાસે પાછો ફરે છે અને તેને એ જ વિદ્યા કંઈ ઓછું રાખ્યા વિના અપાય છે. તેનો શિષ્ય ઉપકોસલ બાર વર્ષ અગ્નિઓની સેવા કરે છે જ્યારે આચાર્ય ઉપદેશ રોકી રાખે છે, અને વ્યથાથી તે ખાવાનું છોડે છે. ત્યારે ત્રણ અગ્નિઓ તેને શીખવે છે કે પ્રાણ બ્રહ્મ છે અને સૂર્ય, ચંદ્ર તથા વિદ્યુતમાંનો પુરુષ તેમનો જ છે.",
+  "en": "Satyakama returns to his teacher and is taught the same knowledge, with nothing left out. His student Upakosala serves the fires for twelve years while the teacher withholds teaching, and in grief refuses to eat. The three fires then teach him that prana is Brahman and that the person in the sun, the moon and lightning is one with them.",
+  "hi": "सत्यकाम आचार्य के पास लौटता है और उसे वही विद्या बिना कुछ कम किए दी जाती है। उसका शिष्य उपकोसल बारह वर्ष अग्नियों की सेवा करता है जबकि आचार्य उपदेश रोके रखते हैं, और व्यथा से वह भोजन छोड़ देता है। तब तीनों अग्नियाँ उसे सिखाती हैं कि प्राण ब्रह्म है और सूर्य, चन्द्र तथा विद्युत् में स्थित पुरुष उन्हीं का है।"
+ },
+ "keyTeaching": {
+  "gu": "વિદ્યા આચાર્ય પાસેથી મળે ત્યારે જ ઉત્તમ ફળ આપે છે, અને સૂર્ય, ચંદ્ર અને વિદ્યુતમાંના પુરુષને જાણનાર પાપ દૂર કરી પૂર્ણ આયુ જીવે છે.",
+  "en": "Knowledge reaches its best fruit when it is received from a teacher, and one who knows the person in the sun, moon and lightning destroys evil and lives a full life.",
+  "hi": "विद्या आचार्य से मिलने पर ही उत्तम फल देती है, और सूर्य, चन्द्र तथा विद्युत् में स्थित पुरुष को जानने वाला पाप दूर कर पूर्ण आयु जीता है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Upakosala served the fires for six years.",
+    "gu": "ઉપકોસલે છ વર્ષ અગ્નિઓની સેવા કરી.",
+    "hi": "उपकोसल ने छह वर्ष अग्नियों की सेवा की।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says he tended the fires for twelve years.",
+    "gu": "ગ્રંથ કહે છે કે તેણે બાર વર્ષ અગ્નિઓની સેવા કરી.",
+    "hi": "ग्रंथ कहता है कि उसने बारह वर्ष अग्नियों की सेवा की।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "The fires told Upakosala that prana is Brahman.",
+    "gu": "અગ્નિઓએ ઉપકોસલને કહ્યું કે પ્રાણ બ્રહ્મ છે.",
+    "hi": "अग्नियों ने उपकोसल से कहा कि प्राण ब्रह्म है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "They said: 'Prana is Brahman; Ka is Brahman; Kha is Brahman.'",
+    "gu": "તેમણે કહ્યું: 'પ્રાણ બ્રહ્મ છે, ક બ્રહ્મ છે, ખ બ્રહ્મ છે.'",
+    "hi": "उन्होंने कहा: 'प्राण ब्रह्म है, क ब्रह्म है, ख ब्रह्म है।'"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Which fire said that the person seen in the moon is himself?",
+    "gu": "કયા અગ્નિએ કહ્યું કે ચંદ્રમાં દેખાતો પુરુષ તે પોતે છે?",
+    "hi": "किस अग्नि ने कहा कि चन्द्रमा में दिखने वाला पुरुष वह स्वयं है?"
+   },
+   "options": {
+    "en": [
+     "Garhapatya",
+     "Anvaharyapachana",
+     "Ahavaniya",
+     "Vaishvanara"
+    ],
+    "gu": [
+     "ગાર્હપત્ય",
+     "અન્વાહાર્યપચન",
+     "આહવનીય",
+     "વૈશ્વાનર"
+    ],
+    "hi": [
+     "गार्हपत्य",
+     "अन्वाहार्यपचन",
+     "आहवनीय",
+     "वैश्वानर"
+    ]
+   },
+   "explanation": {
+    "en": "The Anvaharyapachana fire spoke of waters, directions, stars and the moon.",
+    "gu": "અન્વાહાર્યપચન અગ્નિએ જળ, દિશાઓ, નક્ષત્રો અને ચંદ્રની વાત કરી.",
+    "hi": "अन्वाहार्यपचन अग्नि ने जल, दिशाओं, नक्षत्रों और चन्द्रमा की बात की।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "en": "Why did Upakosala decide not to eat?",
+    "gu": "ઉપકોસલે ન ખાવાનો નિશ્ચય કેમ કર્યો?",
+    "hi": "उपकोसल ने न खाने का निश्चय क्यों किया?"
+   },
+   "options": {
+    "en": [
+     "He was observing a vow of silence",
+     "He was ill from travel",
+     "He had been punished",
+     "His teacher had left without teaching him and he was distressed"
+    ],
+    "gu": [
+     "તે મૌનવ્રતમાં હતો",
+     "તે પ્રવાસથી બીમાર હતો",
+     "તેને દંડ મળ્યો હતો",
+     "આચાર્ય ઉપદેશ આપ્યા વિના ગયા હતા અને તે વ્યથિત હતો"
+    ],
+    "hi": [
+     "वह मौनव्रत में था",
+     "वह यात्रा से बीमार था",
+     "उसे दण्ड मिला था",
+     "आचार्य उपदेश दिए बिना चले गए थे और वह व्यथित था"
+    ]
+   },
+   "explanation": {
+    "en": "The teacher went away without teaching him, and in sorrow he determined not to eat.",
+    "gu": "આચાર્ય ઉપદેશ આપ્યા વિના ગયા, અને વ્યથાથી તેણે ન ખાવાનો નિશ્ચય કર્યો.",
+    "hi": "आचार्य उपदेश दिए बिना चले गए, और व्यथा से उसने न खाने का निश्चय किया।"
+   }
+  }
+ ]
+}

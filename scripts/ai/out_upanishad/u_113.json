@@ -1,0 +1,98 @@
+{
+  "id": 113,
+  "title": { "en": "The Inner Controller in All Things", "gu": "સર્વમાં રહેલો અંતર્યામી", "hi": "सब में स्थित अंतर्यामी" },
+  "units": [
+    { "ref": "3.7.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the quarters, is within the quarters, whom the quarters do not know, whose body the quarters are, who controls the quarters from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે દિશાઓમાં રહીને દિશાઓની અંદર છે, જેને દિશાઓ જાણતી નથી, દિશાઓ જેનું શરીર છે, જે અંદર રહીને દિશાઓનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो दिशाओं में रहकर दिशाओं के भीतर है, जिसे दिशाएँ नहीं जानतीं, दिशाएँ जिसका शरीर हैं, जो भीतर रहकर दिशाओं का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.11", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the moon and stars, is within the moon and stars, whom the moon and stars do not know, whose body the moon and stars are, who controls the moon and stars from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે ચંદ્ર અને તારાઓમાં રહીને ચંદ્ર અને તારાઓની અંદર છે, જેને ચંદ્ર અને તારાઓ જાણતા નથી, ચંદ્ર અને તારાઓ જેનું શરીર છે, જે અંદર રહીને ચંદ્ર અને તારાઓનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो चंद्र और तारों में रहकर चंद्र और तारों के भीतर है, जिसे चंद्र और तारे नहीं जानते, चंद्र और तारे जिसका शरीर हैं, जो भीतर रहकर चंद्र और तारों का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.12", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in space, is within space, whom space does not know, whose body space is, who controls space from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે આકાશમાં રહીને આકાશની અંદર છે, જેને આકાશ જાણતું નથી, આકાશ જેનું શરીર છે, જે અંદર રહીને આકાશનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो आकाश में रहकर आकाश के भीतर है, जिसे आकाश नहीं जानता, आकाश जिसका शरीर है, जो भीतर रहकर आकाश का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.13", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in darkness, is within the darkness, whom the darkness does not know, whose body the darkness is, who controls the darkness from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે અંધકારમાં રહીને અંધકારની અંદર છે, જેને અંધકાર જાણતો નથી, અંધકાર જેનું શરીર છે, જે અંદર રહીને અંધકારનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो अंधकार में रहकर अंधकार के भीतर है, जिसे अंधकार नहीं जानता, अंधकार जिसका शरीर है, जो भीतर रहकर अंधकार का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.14", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in light, is within the light, whom the light does not know, whose body the light is, who controls the light from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે તેજમાં રહીને તેજની અંદર છે, જેને તેજ જાણતું નથી, તેજ જેનું શરીર છે, જે અંદર રહીને તેજનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो तेज में रहकर तेज के भीतर है, जिसे तेज नहीं जानता, तेज जिसका शरीर है, जो भीतर रहकर तेज का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.15", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Now with regard to beings. He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Self, the inner controller, the immortal. So much with regard to beings.",
+      "gu": "હવે ભૂતોના સંદર્ભમાં. જે સર્વ ભૂતોમાં રહીને સર્વ ભૂતોની અંદર છે, જેને સર્વ ભૂતો જાણતાં નથી, સર્વ ભૂતો જેનું શરીર છે, જે અંદર રહીને સર્વ ભૂતોનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે. આ ભૂતોના સંદર્ભમાં કહ્યું.",
+      "hi": "अब भूतों के संदर्भ में। जो सब भूतों में रहकर सब भूतों के भीतर है, जिसे सब भूत नहीं जानते, सब भूत जिसका शरीर हैं, जो भीतर रहकर सब भूतों का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है। यह भूतों के संदर्भ में कहा।" },
+    { "ref": "3.7.16", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Now with regard to the self. He who, dwelling in prana, is within prana, whom prana does not know, whose body prana is, who controls prana from within, is your Self, the inner controller, the immortal.",
+      "gu": "હવે આત્માના સંદર્ભમાં. જે પ્રાણમાં રહીને પ્રાણની અંદર છે, જેને પ્રાણ જાણતો નથી, પ્રાણ જેનું શરીર છે, જે અંદર રહીને પ્રાણનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "अब आत्मा के संदर्भ में। जो प्राण में रहकर प्राण के भीतर है, जिसे प्राण नहीं जानता, प्राण जिसका शरीर है, जो भीतर रहकर प्राण का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.17", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in speech, is within speech, whom speech does not know, whose body speech is, who controls speech from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે વાણીમાં રહીને વાણીની અંદર છે, જેને વાણી જાણતી નથી, વાણી જેનું શરીર છે, જે અંદર રહીને વાણીનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो वाणी में रहकर वाणी के भीतर है, जिसे वाणी नहीं जानती, वाणी जिसका शरीर है, जो भीतर रहकर वाणी का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.18", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the eye, is within the eye, whom the eye does not know, whose body the eye is, who controls the eye from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે ચક્ષુમાં રહીને ચક્ષુની અંદર છે, જેને ચક્ષુ જાણતું નથી, ચક્ષુ જેનું શરીર છે, જે અંદર રહીને ચક્ષુનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो चक्षु में रहकर चक्षु के भीतर है, जिसे चक्षु नहीं जानता, चक्षु जिसका शरीर है, जो भीतर रहकर चक्षु का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.19", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the ear, is within the ear, whom the ear does not know, whose body the ear is, who controls the ear from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે કાનમાં રહીને કાનની અંદર છે, જેને કાન જાણતો નથી, કાન જેનું શરીર છે, જે અંદર રહીને કાનનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो श्रोत्र में रहकर श्रोत्र के भीतर है, जिसे श्रोत्र नहीं जानता, श्रोत्र जिसका शरीर है, जो भीतर रहकर श्रोत्र का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.20", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the mind, is within the mind, whom the mind does not know, whose body the mind is, who controls the mind from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે મનમાં રહીને મનની અંદર છે, જેને મન જાણતું નથી, મન જેનું શરીર છે, જે અંદર રહીને મનનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो मन में रहकर मन के भीतर है, जिसे मन नहीं जानता, मन जिसका शरीर है, जो भीतर रहकर मन का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.21", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in the skin, is within the skin, whom the skin does not know, whose body the skin is, who controls the skin from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે ત્વચામાં રહીને ત્વચાની અંદર છે, જેને ત્વચા જાણતી નથી, ત્વચા જેનું શરીર છે, જે અંદર રહીને ત્વચાનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो त्वचा में रहकर त्वचा के भीतर है, जिसे त्वचा नहीं जानती, त्वचा जिसका शरीर है, जो भीतर रहकर त्वचा का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.22", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in understanding, is within understanding, whom understanding does not know, whose body understanding is, who controls understanding from within, is your Self, the inner controller, the immortal.",
+      "gu": "જે વિજ્ઞાનમાં રહીને વિજ્ઞાનની અંદર છે, જેને વિજ્ઞાન જાણતું નથી, વિજ્ઞાન જેનું શરીર છે, જે અંદર રહીને વિજ્ઞાનનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે.",
+      "hi": "जो विज्ञान में रहकर विज्ञान के भीतर है, जिसे विज्ञान नहीं जानता, विज्ञान जिसका शरीर है, जो भीतर रहकर विज्ञान का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है।" },
+    { "ref": "3.7.23", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He who, dwelling in semen, is within semen, whom semen does not know, whose body semen is, who controls semen from within, is your Self, the inner controller, the immortal. He is unseen, yet the seer; unheard, yet the hearer; unthought, yet the thinker; unknown, yet the knower. There is no other seer than he; there is no other hearer than he; there is no other thinker than he; there is no other knower than he. This is your Self, the inner controller, the immortal. Everything other than this is subject to suffering. Thereupon Uddalaka Aruni fell silent.",
+      "gu": "જે વીર્યમાં રહીને વીર્યની અંદર છે, જેને વીર્ય જાણતું નથી, વીર્ય જેનું શરીર છે, જે અંદર રહીને વીર્યનું નિયમન કરે છે, તે તારો આત્મા, અંતર્યામી, અમૃત છે. તે અદૃષ્ટ છે છતાં દ્રષ્ટા છે; અશ્રુત છે છતાં શ્રોતા છે; અમત છે છતાં મનન કરનાર છે; અવિજ્ઞાત છે છતાં જ્ઞાતા છે. તેનાથી અન્ય કોઈ દ્રષ્ટા નથી; તેનાથી અન્ય કોઈ શ્રોતા નથી; તેનાથી અન્ય કોઈ મનન કરનાર નથી; તેનાથી અન્ય કોઈ જ્ઞાતા નથી. આ તારો આત્મા, અંતર્યામી, અમૃત છે. આનાથી અન્ય જે છે તે દુઃખથી ગ્રસ્ત છે. ત્યારે ઉદ્દાલક આરુણિ મૌન થઈ ગયા.",
+      "hi": "जो वीर्य में रहकर वीर्य के भीतर है, जिसे वीर्य नहीं जानता, वीर्य जिसका शरीर है, जो भीतर रहकर वीर्य का नियमन करता है, वह तुम्हारा आत्मा, अंतर्यामी, अमृत है। वह अदृष्ट है फिर भी द्रष्टा है; अश्रुत है फिर भी श्रोता है; अमत है फिर भी मनन करने वाला है; अविज्ञात है फिर भी विज्ञाता है। उससे अन्य कोई द्रष्टा नहीं है; उससे अन्य कोई श्रोता नहीं है; उससे अन्य कोई मनन करने वाला नहीं है; उससे अन्य कोई विज्ञाता नहीं है। यह तुम्हारा आत्मा, अंतर्यामी, अमृत है। इससे अन्य जो है वह दुःख से ग्रस्त है। तब उद्दालक आरुणि मौन हो गए." }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય અંતર્યામીની વાત આગળ ચલાવે છે: દિશાઓ, ચંદ્ર-તારાઓ, આકાશ, અંધકાર અને તેજમાં, પછી સર્વ ભૂતોમાં, અને પછી પ્રાણ, વાણી, ચક્ષુ, કાન, મન, ત્વચા, વિજ્ઞાન અને વીર્યમાં તે રહે છે. તેને તેઓ જાણતાં નથી, તેઓ તેનું શરીર છે, અને તે અંદર રહીને તેમનું નિયમન કરે છે. તે અદૃષ્ટ દ્રષ્ટા અને અવિજ્ઞાત જ્ઞાતા છે, અને તેનાથી અન્ય કોઈ દ્રષ્ટા કે જ્ઞાતા નથી.",
+    "en": "Yajnavalkya continues on the inner controller: he dwells in the quarters, moon and stars, space, darkness and light, then in all beings, then in prana, speech, eye, ear, mind, skin, understanding and semen. They do not know him, they are his body, and from within he controls them. He is the unseen seer and the unknown knower, and there is no other seer or knower than he.",
+    "hi": "याज्ञवल्क्य अंतर्यामी की बात आगे बढ़ाते हैं: वह दिशाओं, चंद्र-तारों, आकाश, अंधकार और तेज में, फिर सब भूतों में, और फिर प्राण, वाणी, चक्षु, श्रोत्र, मन, त्वचा, विज्ञान और वीर्य में रहता है। वे उसे नहीं जानते, वे उसका शरीर हैं, और वह भीतर रहकर उनका नियमन करता है। वह अदृष्ट द्रष्टा और अविज्ञात विज्ञाता है, और उससे अन्य कोई द्रष्टा या विज्ञाता नहीं है।"
+  },
+  "keyTeaching": {
+    "gu": "અમૃત અંતર્યામી આત્મા સર્વ પદાર્થો અને ઇન્દ્રિયોની અંદર રહે છે, અને તે અદૃષ્ટ દ્રષ્ટા અને અવિજ્ઞાત જ્ઞાતા છે.",
+    "en": "The immortal inner controller dwells within all things and all organs, the unseen seer and the unknown knower.",
+    "hi": "अमृत अंतर्यामी आत्मा सब पदार्थों और इंद्रियों के भीतर रहता है, और वह अदृष्ट द्रष्टा तथा अविज्ञात विज्ञाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે ચક્ષુ અંતર્યામીને જાણે છે.", "en": "The text says that the eye knows the inner controller.", "hi": "ग्रंथ कहता है कि चक्षु अंतर्यामी को जानता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'જેને ચક્ષુ જાણતું નથી.'", "en": "The text says: 'whom the eye does not know.'", "hi": "ग्रंथ कहता है: 'जिसे चक्षु नहीं जानता।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર અંતર્યામીથી અન્ય કોઈ દ્રષ્ટા નથી.", "en": "According to the text, there is no seer other than the inner controller.", "hi": "ग्रंथ के अनुसार अंतर्यामी से अन्य कोई द्रष्टा नहीं है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તેનાથી અન્ય કોઈ દ્રષ્ટા નથી.'", "en": "The text says: 'There is no other seer than he.'", "hi": "ग्रंथ कहता है: 'उससे अन्य कोई द्रष्टा नहीं है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "અંતર્યામીને કયું વિશેષણ લાગુ પડે છે?", "en": "Which description is given of the inner controller?", "hi": "अंतर्यामी के लिए कौन-सा वर्णन दिया गया है?" },
+      "options": { "gu": ["દ્રષ્ટ છતાં અંધ", "શ્રુત છતાં બહેરો", "મૃત્યુશીલ", "અદૃષ્ટ છતાં દ્રષ્ટા"], "en": ["Seen, yet blind", "Heard, yet deaf", "Mortal", "Unseen, yet the seer"], "hi": ["दृष्ट फिर भी अंधा", "श्रुत फिर भी बहरा", "मरणशील", "अदृष्ट फिर भी द्रष्टा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તે અદૃષ્ટ છે છતાં દ્રષ્ટા છે.'", "en": "The text says: 'He is unseen, yet the seer.'", "hi": "ग्रंथ कहता है: 'वह अदृष्ट है फिर भी द्रष्टा है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અંતર્યામી વિશે ઉત્તર સાંભળ્યા પછી કોણ મૌન થઈ ગયું?", "en": "Who fell silent after hearing the answer on the inner controller?", "hi": "अंतर्यामी के विषय में उत्तर सुनकर कौन मौन हो गया?" },
+      "options": { "gu": ["ગાર્ગી", "કહોલ", "ઉદ્દાલક આરુણિ", "ઉષસ્ત"], "en": ["Gargi", "Kahola", "Uddalaka Aruni", "Ushasta"], "hi": ["गार्गी", "कहोल", "उद्दालक आरुणि", "उषस्त"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'ત્યારે ઉદ્દાલક આરુણિ મૌન થઈ ગયા.'", "en": "The text says: 'Thereupon Uddalaka Aruni fell silent.'", "hi": "ग्रंथ कहता है: 'तब उद्दालक आरुणि मौन हो गए।'" }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": 108,
+  "title": { "en": "Ashvala's Questions on the Priests and the Offerings", "gu": "ઋત્વિજો અને આહુતિઓ વિશે અશ્વલના પ્રશ્નો", "hi": "ऋत्विजों और आहुतियों पर अश्वल के प्रश्न" },
+  "units": [
+    { "ref": "3.1.6", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'since this atmosphere is, as it were, without support, by what ascent does the sacrificer climb to the heavenly world?' 'By the brahma priest, by the mind, by the moon. The mind indeed is the brahma of the sacrifice. This mind is that moon; it is the brahma; it is freedom, it is complete freedom.' These are the releases. Now the attainments.",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આ અંતરિક્ષ જાણે આધાર વિનાનું છે; તો યજમાન કયા આરોહણ વડે સ્વર્ગલોકમાં ચડે છે?' 'બ્રહ્મા ઋત્વિજ વડે, મન વડે, ચંદ્ર વડે. મન જ યજ્ઞનો બ્રહ્મા છે. આ જે મન છે તે પેલો ચંદ્ર છે, તે બ્રહ્મા છે, તે મુક્તિ છે, તે અતિમુક્તિ છે.' આ અતિમોક્ષો છે. હવે સંપદાઓ.",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'यह अंतरिक्ष मानो आधार रहित है; तो यजमान किस आरोहण से स्वर्गलोक पर चढ़ता है?' 'ब्रह्मा ऋत्विज के द्वारा, मन के द्वारा, चंद्र के द्वारा। मन ही यज्ञ का ब्रह्मा है। यह जो मन है वही वह चंद्र है, वही ब्रह्मा है, वही मुक्ति है, वही अतिमुक्ति है।' ये अतिमोक्ष हैं। अब संपदाएँ।" },
+    { "ref": "3.1.7", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'with how many rik verses will the hotri priest perform in this sacrifice today?' 'With three.' 'Which are those three?' 'The invitatory verse, the offering verse, and the praise verse as the third.' 'What does he win by them?' 'Whatever here has breath.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આજે આ યજ્ઞમાં હોતા કેટલી ઋચાઓ વડે કર્મ કરશે?' 'ત્રણ વડે.' 'તે ત્રણ કઈ?' 'પુરોનુવાક્યા, યાજ્યા અને ત્રીજી શસ્ય.' 'તેમના વડે તે શું જીતે છે?' 'જે કંઈ આ પ્રાણધારી છે તે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'आज इस यज्ञ में होता कितनी ऋचाओं से कर्म करेगा?' 'तीन से।' 'वे तीन कौन-सी हैं?' 'पुरोनुवाक्या, याज्या और तीसरी शस्या।' 'उनसे वह क्या जीतता है?' 'जो कुछ यह प्राणधारी है, वह।'" },
+    { "ref": "3.1.8", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'how many offerings will the adhvaryu priest make in this sacrifice today?' 'Three.' 'Which are those three?' 'Those that, when offered, flare up; those that, when offered, make a loud sound; those that, when offered, sink down.' 'What does he win by them?' 'By those that flare up when offered he wins the world of the gods, for the world of the gods blazes, as it were. By those that make a loud sound when offered he wins the world of the fathers, for the world of the fathers is exceedingly loud. By those that sink down when offered he wins the world of humans, for the world of humans is, as it were, below.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આજે આ યજ્ઞમાં અધ્વર્યુ કેટલી આહુતિઓ હોમશે?' 'ત્રણ.' 'તે ત્રણ કઈ?' 'જે હોમાયેલી ભભૂકી ઊઠે છે, જે હોમાયેલી ખૂબ અવાજ કરે છે, જે હોમાયેલી નીચે બેસી જાય છે.' 'તેમના વડે તે શું જીતે છે?' 'જે હોમાયેલી ભભૂકી ઊઠે છે તેમના વડે તે દેવલોક જ જીતે છે; કેમ કે દેવલોક જાણે પ્રજ્વલિત છે. જે હોમાયેલી ખૂબ અવાજ કરે છે તેમના વડે તે પિતૃલોક જ જીતે છે; કેમ કે પિતૃલોક અતિશય અવાજવાળો છે. જે હોમાયેલી નીચે બેસી જાય છે તેમના વડે તે મનુષ્યલોક જ જીતે છે; કેમ કે મનુષ્યલોક જાણે નીચે છે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'आज इस यज्ञ में अध्वर्यु कितनी आहुतियाँ होमेगा?' 'तीन।' 'वे तीन कौन-सी हैं?' 'जो होमी जाने पर भभक उठती हैं, जो होमी जाने पर बहुत शब्द करती हैं, जो होमी जाने पर नीचे बैठ जाती हैं।' 'उनसे वह क्या जीतता है?' 'जो होमी जाने पर भभक उठती हैं, उनसे वह देवलोक ही जीतता है; क्योंकि देवलोक मानो प्रज्वलित है। जो होमी जाने पर बहुत शब्द करती हैं, उनसे वह पितृलोक ही जीतता है; क्योंकि पितृलोक अत्यंत शब्दवान है। जो होमी जाने पर नीचे बैठ जाती हैं, उनसे वह मनुष्यलोक ही जीतता है; क्योंकि मनुष्यलोक मानो नीचे है।'" },
+    { "ref": "3.1.9", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'with how many deities does the brahma priest, seated on the south, protect the sacrifice today?' 'With one.' 'Which is that one?' 'The mind alone. Endless indeed is the mind; endless are the Vishvedevas. By it he wins the endless world.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આજે બ્રહ્મા દક્ષિણ તરફ બેસીને કેટલા દેવતાઓ વડે યજ્ઞનું રક્ષણ કરે છે?' 'એક વડે.' 'તે એક કયો?' 'મન જ. મન અનંત છે; વિશ્વેદેવો અનંત છે. તેના વડે તે અનંત લોક જીતે છે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'आज ब्रह्मा दक्षिण में बैठकर कितने देवताओं से यज्ञ की रक्षा करता है?' 'एक से।' 'वह एक कौन है?' 'मन ही। मन अनंत है; विश्वेदेव अनंत हैं। उससे वह अनंत लोक जीतता है।'" },
+    { "ref": "3.1.10", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'how many stotriya hymns will the udgatri priest sing in this sacrifice today?' 'Three.' 'Which are those three?' 'The invitatory verse, the offering verse, and the praise verse as the third.' 'Which are those with regard to the self?' 'Prana is the invitatory verse, apana the offering verse, vyana the praise verse.' 'What does he win by them?' 'By the invitatory verse he wins the world of the earth, by the offering verse the world of the atmosphere, by the praise verse the world of heaven.' Thereupon Ashvala the hotri fell silent.",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આજે આ યજ્ઞમાં ઉદ્ગાતા કેટલાં સ્તોત્રિય ગાશે?' 'ત્રણ.' 'તે ત્રણ કઈ?' 'પુરોનુવાક્યા, યાજ્યા અને ત્રીજી શસ્ય.' 'અધ્યાત્મમાં તે કઈ છે?' 'પ્રાણ જ પુરોનુવાક્યા છે, અપાન યાજ્યા છે, વ્યાન શસ્ય છે.' 'તેમના વડે તે શું જીતે છે?' 'પુરોનુવાક્યા વડે તે પૃથ્વીલોક જીતે છે, યાજ્યા વડે અંતરિક્ષલોક, શસ્ય વડે દ્યુલોક.' ત્યારે હોતા અશ્વલ શાંત થઈ ગયો.",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'आज इस यज्ञ में उद्गाता कितने स्तोत्रिय गाएगा?' 'तीन।' 'वे तीन कौन-से हैं?' 'पुरोनुवाक्या, याज्या और तीसरी शस्या।' 'अध्यात्म में वे कौन-से हैं?' 'प्राण ही पुरोनुवाक्या है, अपान याज्या है, व्यान शस्या है।' 'उनसे वह क्या जीतता है?' 'पुरोनुवाक्या से वह पृथ्वीलोक जीतता है, याज्या से अंतरिक्षलोक, शस्या से द्युलोक।' तब होता अश्वल चुप हो गया।" }
+  ],
+  "summary": {
+    "gu": "અશ્વલ યાજ્ઞવલ્ક્યને પૂછે છે કે યજમાન અંતરિક્ષમાં કેવી રીતે ચડે છે, અને ઉત્તરમાં ચંદ્ર, મન અને બ્રહ્મા ઋત્વિજનું નામ આવે છે. પછી તે હોતાની ઋચાઓ, અધ્વર્યુની ત્રણ આહુતિઓ, બ્રહ્માનો એક દેવ મન અને ઉદ્ગાતાનાં ત્રણ સ્તોત્રિય વિશે પૂછે છે, અને દરેક વડે જિતાતા લોકો જાણે છે. અંતે અશ્વલ શાંત થઈ જાય છે.",
+    "en": "Ashvala asks Yajnavalkya how the sacrificer climbs through the empty atmosphere, and the answer names the moon, the mind and the brahma priest. He then asks about the hotri's verses, the adhvaryu's three offerings, the brahma priest's one deity, the mind, and the udgatri's three hymns, learning which worlds each wins. At the end Ashvala falls silent.",
+    "hi": "अश्वल याज्ञवल्क्य से पूछते हैं कि यजमान आधार रहित अंतरिक्ष में कैसे चढ़ता है, और उत्तर में चंद्र, मन और ब्रह्मा ऋत्विज का नाम आता है। फिर वे होता की ऋचाओं, अध्वर्यु की तीन आहुतियों, ब्रह्मा के एक देव मन और उद्गाता के तीन स्तोत्रियों के विषय में पूछते हैं, और जानते हैं कि प्रत्येक से कौन-से लोक जीते जाते हैं। अंत में अश्वल चुप हो जाते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "મન-ચંદ્ર-બ્રહ્મા વડે યજમાન સ્વર્ગલોકમાં ચડે છે, અને યજ્ઞના દરેક અંગ વડે અલગ અલગ લોક જિતાય છે.",
+    "en": "By the mind, the moon and the brahma priest the sacrificer climbs to the heavenly world, and each part of the sacrifice wins a different world.",
+    "hi": "मन-चंद्र-ब्रह्मा के द्वारा यजमान स्वर्गलोक पर चढ़ता है, और यज्ञ के प्रत्येक अंग से अलग-अलग लोक जीते जाते हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર મન યજ્ઞનો બ્રહ્મા છે.", "en": "According to Yajnavalkya, the mind is the brahma of the sacrifice.", "hi": "याज्ञवल्क्य के अनुसार मन यज्ञ का ब्रह्मा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'મન જ યજ્ઞનો બ્રહ્મા છે.'", "en": "He said: 'The mind indeed is the brahma of the sacrifice.'", "hi": "उन्होंने कहा: 'मन ही यज्ञ का ब्रह्मा है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર બ્રહ્મા ઋત્વિજ ત્રણ દેવતાઓ વડે યજ્ઞનું રક્ષણ કરે છે.", "en": "According to the text, the brahma priest protects the sacrifice with three deities.", "hi": "ग्रंथ के अनुसार ब्रह्मा ऋत्विज तीन देवताओं से यज्ञ की रक्षा करता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે એક વડે, એટલે કે મન વડે, રક્ષણ કરે છે.", "en": "The text says he does so with one, namely the mind.", "hi": "ग्रंथ कहता है कि वह एक से, अर्थात् मन से, रक्षा करता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "જે આહુતિઓ હોમાતાં ભભૂકી ઊઠે છે તેમના વડે કયો લોક જિતાય છે?", "en": "Which world is won by the offerings that flare up when offered?", "hi": "जो आहुतियाँ होमे जाने पर भभक उठती हैं, उनसे कौन-सा लोक जीता जाता है?" },
+      "options": { "gu": ["દેવલોક", "પિતૃલોક", "મનુષ્યલોક", "પૃથ્વીલોક"], "en": ["The world of the gods", "The world of the fathers", "The world of humans", "The world of the earth"], "hi": ["देवलोक", "पितृलोक", "मनुष्यलोक", "पृथ्वीलोक"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'જે હોમાયેલી ભભૂકી ઊઠે છે તેમના વડે તે દેવલોક જ જીતે છે.'", "en": "The text says: 'By those that flare up when offered he wins the world of the gods.'", "hi": "ग्रंथ कहता है: 'जो होमी जाने पर भभक उठती हैं, उनसे वह देवलोक ही जीतता है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અધ્યાત્મમાં વ્યાન શું છે?", "en": "With regard to the self, what is vyana?", "hi": "अध्यात्म में व्यान क्या है?" },
+      "options": { "gu": ["પુરોનુવાક્યા", "યાજ્યા", "શસ્ય", "બ્રહ્મા"], "en": ["The invitatory verse", "The offering verse", "The praise verse", "The brahma priest"], "hi": ["पुरोनुवाक्या", "याज्या", "शस्या", "ब्रह्मा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'પ્રાણ પુરોનુવાક્યા, અપાન યાજ્યા, વ્યાન શસ્ય.'", "en": "The text says: 'Prana is the invitatory verse, apana the offering verse, vyana the praise verse.'", "hi": "ग्रंथ कहता है: 'प्राण पुरोनुवाक्या, अपान याज्या, व्यान शस्या।'" }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+ "id": 53,
+ "title": {
+  "en": "The Two Absorbers and Satyakama Jabala",
+  "gu": "બે સંવર્ગ અને સત્યકામ જાબાલ",
+  "hi": "दो संवर्ग और सत्यकाम जाबाल"
+ },
+ "units": [
+  {
+   "ref": "4.3.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Wind is indeed the absorber. When fire goes out, it goes into the wind. When the sun sets, it goes into the wind. When the moon sets, it goes into the wind.",
+   "gu": "વાયુ જ સંવર્ગ છે. જ્યારે અગ્નિ બુઝાય છે, ત્યારે તે વાયુમાં જ જાય છે. જ્યારે સૂર્ય અસ્ત પામે છે, ત્યારે તે વાયુમાં જ જાય છે. જ્યારે ચંદ્ર અસ્ત પામે છે, ત્યારે તે વાયુમાં જ જાય છે.",
+   "hi": "वायु ही संवर्ग है। जब अग्नि बुझता है, तब वह वायु में ही जाता है। जब सूर्य अस्त होता है, तब वह वायु में ही जाता है। जब चन्द्रमा अस्त होता है, तब वह वायु में ही जाता है।"
+  },
+  {
+   "ref": "4.3.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "When the waters dry up, they go into the wind; for the wind absorbs all these. This is with regard to the deities.",
+   "gu": "જ્યારે જળ સુકાય છે, ત્યારે તે વાયુમાં જ જાય છે; કેમ કે વાયુ આ સર્વને પોતાનામાં સમાવી લે છે. આ અધિદૈવત છે.",
+   "hi": "जब जल सूखता है, तब वह वायु में ही जाता है; क्योंकि वायु इन सबको अपने में समा लेता है। यह अधिदैवत है।"
+  },
+  {
+   "ref": "4.3.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now with regard to the self: prana is indeed the absorber. When one sleeps, speech goes into prana, the eye into prana, the ear into prana, the mind into prana; for prana absorbs all these.",
+   "gu": "હવે અધ્યાત્મ: પ્રાણ જ સંવર્ગ છે. જ્યારે તે સૂએ છે, ત્યારે વાણી પ્રાણમાં જ જાય છે, ચક્ષુ પ્રાણમાં, શ્રોત્ર પ્રાણમાં, મન પ્રાણમાં; કેમ કે પ્રાણ આ સર્વને પોતાનામાં સમાવી લે છે.",
+   "hi": "अब अध्यात्म: प्राण ही संवर्ग है। जब वह सोता है, तब वाणी प्राण में ही जाती है, चक्षु प्राण में, श्रोत्र प्राण में, मन प्राण में; क्योंकि प्राण इन सबको अपने में समा लेता है।"
+  },
+  {
+   "ref": "4.3.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "These are the two absorbers: wind among the deities, and prana among the pranas.",
+   "gu": "આ બે સંવર્ગ છે: દેવોમાં વાયુ અને પ્રાણોમાં પ્રાણ.",
+   "hi": "ये दो संवर्ग हैं: देवों में वायु और प्राणों में प्राण।"
+  },
+  {
+   "ref": "4.3.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Once, as Shaunaka Kapeya and Abhipratarin Kakshaseni were being served food, a student begged of them. They gave him nothing.",
+   "gu": "એક વાર શૌનક કાપેય અને અભિપ્રતારી કાક્ષસેનિને ભોજન પીરસાતું હતું ત્યારે એક બ્રહ્મચારીએ ભિક્ષા માગી. તેમણે તેને કંઈ આપ્યું નહિ.",
+   "hi": "एक बार जब शौनक कापेय और अभिप्रतारी काक्षसेनि को भोजन परोसा जा रहा था, तब एक ब्रह्मचारी ने भिक्षा माँगी। उन्होंने उसे कुछ नहीं दिया।"
+  },
+  {
+   "ref": "4.3.6",
+   "speaker": {
+    "en": "The Student",
+    "gu": "બ્રહ્મચારી",
+    "hi": "ब्रह्मचारी"
+   },
+   "type": "question",
+   "en": "He said: 'One god has swallowed four great ones. Who is he, the guardian of the world? O Kapeya, mortals do not see him, who dwells in many forms; O Abhipratarin, to whom indeed this food has not been given.'",
+   "gu": "તેણે કહ્યું: 'એક દેવે ચાર મહાત્માઓને ગળી લીધા છે. તે કોણ છે, જે ભુવનનો રક્ષક છે? હે કાપેય, ઘણા રૂપે વસતા તેને મર્ત્યો જોતા નથી; હે અભિપ્રતારી, જેને આ અન્ન અપાયું નથી તેને.'",
+   "hi": "उसने कहा: 'एक देव ने चार महात्माओं को निगल लिया है। वह कौन है, जो भुवन का रक्षक है? हे कापेय, अनेक रूपों में रहने वाले उसे मर्त्य नहीं देखते; हे अभिप्रतारी, जिसे यह अन्न नहीं दिया गया।'"
+  },
+  {
+   "ref": "4.3.7",
+   "speaker": {
+    "en": "Shaunaka Kapeya",
+    "gu": "શૌનક કાપેય",
+    "hi": "शौनक कापेय"
+   },
+   "type": "answer",
+   "en": "Reflecting on this, Shaunaka Kapeya came back to him: 'The self of the gods, the begetter of creatures, golden-toothed, devourer, not foolish: they say his greatness is great, since he eats what is not eaten. This, O student, is what we meditate on. Give him alms.'",
+   "gu": "આનો વિચાર કરીને શૌનક કાપેય તેની પાસે પાછો ગયો: 'દેવોનો આત્મા, પ્રજાઓનો જનક, સોનેરી દાંતવાળો, ભક્ષક, અમૂઢ: તેની મહિમા મોટી કહેવાય છે, કેમ કે તે ન ખવાયેલું ખાય છે. હે બ્રહ્મચારી, આને જ અમે ઉપાસીએ છીએ. આને ભિક્ષા આપો.'",
+   "hi": "इस पर विचार करके शौनक कापेय उसके पास लौट आया: 'देवों का आत्मा, प्रजाओं का जनक, स्वर्णदन्त, भक्षक, अमूढ: उसकी महिमा महान कही जाती है, क्योंकि वह बिना खाए जाने वाले को भी खाता है। हे ब्रह्मचारी, इसी की हम उपासना करते हैं। इसे भिक्षा दो।'"
+  },
+  {
+   "ref": "4.3.8",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "They gave him food. These five and those other five make ten, and that is the krita throw. Therefore in all directions the ten are food, the krita throw. This is the Virat, the eater of food; by it all this is seen. He who knows this sees all this, and becomes an eater of food; he who knows this.",
+   "gu": "તેમણે તેને ભિક્ષા આપી. આ પાંચ અને પેલા બીજા પાંચ મળીને દશ થાય છે, અને તે કૃત છે. તેથી સર્વ દિશાઓમાં દશ અન્ન જ છે, કૃત છે. તે આ અન્ન ખાનાર વિરાટ છે; તેના વડે આ સર્વ જોવાય છે. જે આમ જાણે છે તે આ સર્વને જુએ છે અને અન્ન ખાનાર થાય છે; જે આમ જાણે છે.",
+   "hi": "उन्होंने उसे भिक्षा दी। ये पाँच और वे दूसरे पाँच मिलकर दस होते हैं, और वह कृत है। इसलिए सब दिशाओं में दस अन्न ही हैं, कृत हैं। वह यह अन्न खाने वाला विराट् है; उसके द्वारा यह सब देखा जाता है। जो ऐसा जानता है, वह इस सबको देखता है और अन्न का भोक्ता होता है; जो ऐसा जानता है।"
+  },
+  {
+   "ref": "4.4.1",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "question",
+   "en": "Satyakama Jabala addressed his mother Jabala: 'Mother, I wish to live as a student of sacred knowledge. Of what family am I?'",
+   "gu": "સત્યકામ જાબાલે પોતાની માતા જબાલાને કહ્યું: 'માતા, હું બ્રહ્મચર્ય પાળવા માગું છું. હું કયા ગોત્રનો છું?'",
+   "hi": "सत्यकाम जाबाल ने अपनी माता जबाला से कहा: 'माता, मैं ब्रह्मचर्य धारण करना चाहता हूँ। मैं किस गोत्र का हूँ?'"
+  },
+  {
+   "ref": "4.4.2",
+   "speaker": {
+    "en": "Jabala",
+    "gu": "જબાલા",
+    "hi": "जबाला"
+   },
+   "type": "answer",
+   "en": "She said to him: 'Child, I do not know of what family you are. In my youth, moving about much as a servant, I conceived you. So I do not know of what family you are. But I am named Jabala, and you are named Satyakama. So say that you are Satyakama Jabala.'",
+   "gu": "તેણે તેને કહ્યું: 'બેટા, તું કયા ગોત્રનો છે તે હું જાણતી નથી. યુવાનીમાં ઘણું ફરતાં સેવા કરતાં મને તું મળ્યો. તેથી તું કયા ગોત્રનો છે તે હું જાણતી નથી. પણ મારું નામ જબાલા છે અને તારું નામ સત્યકામ છે. તેથી તું કહેજે કે હું સત્યકામ જાબાલ છું.'",
+   "hi": "उसने उससे कहा: 'बेटा, तू किस गोत्र का है यह मैं नहीं जानती। युवावस्था में बहुत घूमती हुई सेवा करते समय मैंने तुझे पाया। इसलिए तू किस गोत्र का है यह मैं नहीं जानती। परन्तु मेरा नाम जबाला है और तेरा नाम सत्यकाम है। इसलिए तू कहना कि मैं सत्यकाम जाबाल हूँ।'"
+  },
+  {
+   "ref": "4.4.3",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "question",
+   "en": "He went to Gautama, the son of Haridrumata, and said: 'Sir, I will live with you as a student of sacred knowledge; may I come to you, sir?'",
+   "gu": "તે હારિદ્રુમત ગૌતમ પાસે જઈને બોલ્યો: 'ભગવન્, હું તમારી પાસે બ્રહ્મચર્ય પાળીશ; હું આપની પાસે આવું?'",
+   "hi": "वह हारिद्रुमत गौतम के पास जाकर बोला: 'भगवन्, मैं आपके पास ब्रह्मचर्य धारण करूँगा; क्या मैं आपके पास आऊँ?'"
+  },
+  {
+   "ref": "4.4.4",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "Gautama said to him: 'Dear boy, of what family are you?' He said: 'Sir, I do not know of what family I am. I asked my mother, and she answered me: In my youth, moving about much as a servant, I conceived you; so I do not know of what family you are. But I am named Jabala, and you are named Satyakama. So I am Satyakama Jabala, sir.'",
+   "gu": "તેણે તેને કહ્યું: 'સૌમ્ય, તું કયા ગોત્રનો છે?' તેણે કહ્યું: 'ભગવન્, હું કયા ગોત્રનો છું તે હું જાણતો નથી. મેં માતાને પૂછ્યું, તેણે મને ઉત્તર આપ્યો: યુવાનીમાં ઘણું ફરતાં સેવા કરતાં મને તું મળ્યો; તેથી તું કયા ગોત્રનો છે તે હું જાણતી નથી; પણ મારું નામ જબાલા છે અને તારું નામ સત્યકામ છે. તે હું સત્યકામ જાબાલ છું, ભગવન્.'",
+   "hi": "उसने उससे कहा: 'सौम्य, तू किस गोत्र का है?' उसने कहा: 'भगवन्, मैं किस गोत्र का हूँ यह मैं नहीं जानता। मैंने माता से पूछा, उसने मुझे उत्तर दिया: युवावस्था में बहुत घूमती हुई सेवा करते समय मैंने तुझे पाया; इसलिए तू किस गोत्र का है यह मैं नहीं जानती; परन्तु मेरा नाम जबाला है और तेरा नाम सत्यकाम है। वह मैं सत्यकाम जाबाल हूँ, भगवन्।'"
+  },
+  {
+   "ref": "4.4.5",
+   "speaker": {
+    "en": "Gautama",
+    "gu": "ગૌતમ",
+    "hi": "गौतम"
+   },
+   "type": "answer",
+   "en": "He said to him: 'None but a Brahmin could speak thus. Bring fuel, dear boy; I shall initiate you, for you have not departed from truth.' Having initiated him, he separated out four hundred lean and weak cows and said: 'Dear boy, follow these.' As he drove them out he said: 'I shall not return without a thousand.' He lived away for years, until they had become a thousand.",
+   "gu": "તેણે તેને કહ્યું: 'અબ્રાહ્મણ આ કહી શકે નહિ. સૌમ્ય, સમિધ લાવ; હું તને ઉપનયન આપીશ, કેમ કે તું સત્યથી ચળ્યો નથી.' તેને ઉપનયન આપીને તેણે ચારસો કૃશ અને દુર્બળ ગાયોને અલગ કરીને કહ્યું: 'સૌમ્ય, આમની પાછળ જા.' તેમને આગળ હાંકતાં તેણે કહ્યું: 'હજાર થયા વિના હું પાછો નહિ ફરું.' તે ઘણાં વર્ષ દૂર રહ્યો, જ્યાં સુધી તે હજાર થઈ ગઈ.",
+   "hi": "उसने उससे कहा: 'अब्राह्मण यह नहीं कह सकता। सौम्य, समिधा ले आ; मैं तेरा उपनयन करूँगा, क्योंकि तू सत्य से नहीं डिगा।' उसका उपनयन करके उसने चार सौ दुबली और कमज़ोर गायें अलग कीं और कहा: 'सौम्य, इनके पीछे जा।' उन्हें आगे हाँकते हुए उसने कहा: 'हज़ार हुए बिना मैं नहीं लौटूँगा।' वह अनेक वर्ष दूर रहा, जब तक वे हज़ार हो गईं।"
+  }
+ ],
+ "summary": {
+  "gu": "વાયુ દેવોમાં અગ્નિ, સૂર્ય, ચંદ્ર અને જળને, અને પ્રાણ નિદ્રામાં વાણી, ચક્ષુ, શ્રોત્ર અને મનને પોતાનામાં સમાવે છે એમ બતાવ્યું છે. ભિક્ષા ન આપનાર બે જણને એક બ્રહ્મચારી કોયડો પૂછે છે, અને શૌનક તે સમજીને તેને ભોજન અપાવે છે. સત્યકામ પોતાનું ગોત્ર ન જાણતો હોવાથી ગૌતમ સામે પોતાના જન્મનું સત્ય કહે છે; ગૌતમ તેનો સ્વીકાર કરે છે અને ચારસો ગાયો સાથે મોકલે છે.",
+  "en": "Wind is shown to absorb fire, sun, moon and waters among the deities, and prana to absorb speech, eye, ear and mind in sleep. A student puts a riddle to two men who refused him alms, and Shaunaka Kapeya, understanding it, has him given food. Satyakama, not knowing his family, tells the truth about his birth to Gautama, who accepts him as a student and sends him to tend four hundred cows.",
+  "hi": "वायु देवों में अग्नि, सूर्य, चन्द्र और जल को, और प्राण निद्रा में वाणी, चक्षु, श्रोत्र और मन को अपने में समा लेता है, यह दिखाया गया है। भिक्षा न देने वाले दो जनों से एक ब्रह्मचारी पहेली पूछता है, और शौनक उसे समझकर उसे भोजन दिलाता है। सत्यकाम अपना गोत्र न जानने के कारण गौतम के सामने अपने जन्म का सत्य कहता है; गौतम उसे स्वीकार करते हैं और चार सौ गायों के साथ भेजते हैं।"
+ },
+ "keyTeaching": {
+  "gu": "વાયુ અને પ્રાણ સર્વના સંવર્ગ છે, અને જે સત્યથી ચળતો નથી તે વિદ્યા પામવાને યોગ્ય છે.",
+  "en": "Wind and prana are the absorbers of all, and one who does not depart from truth is fit to receive sacred knowledge.",
+  "hi": "वायु और प्राण सबके संवर्ग हैं, और जो सत्य से नहीं डिगता वह विद्या पाने के योग्य है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Satyakama told Gautama the name of his father's family.",
+    "gu": "સત્યકામે ગૌતમને પોતાના પિતાના કુળનું નામ કહ્યું.",
+    "hi": "सत्यकाम ने गौतम को अपने पिता के कुल का नाम बताया।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "He said he did not know his family; his mother told him to say he was Satyakama Jabala.",
+    "gu": "તેણે કહ્યું કે તે પોતાનું ગોત્ર જાણતો નથી; માતાએ તેને સત્યકામ જાબાલ કહેવા કહ્યું હતું.",
+    "hi": "उसने कहा कि वह अपना गोत्र नहीं जानता; माता ने उसे सत्यकाम जाबाल कहने को कहा था।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "In sleep, speech, eye, ear and mind go into prana.",
+    "gu": "નિદ્રામાં વાણી, ચક્ષુ, શ્રોત્ર અને મન પ્રાણમાં જાય છે.",
+    "hi": "निद्रा में वाणी, चक्षु, श्रोत्र और मन प्राण में जाते हैं।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says prana is the absorber of speech, eye, ear and mind when one sleeps.",
+    "gu": "ગ્રંથ કહે છે કે સૂતી વખતે પ્રાણ વાણી, ચક્ષુ, શ્રોત્ર અને મનને પોતાનામાં સમાવે છે.",
+    "hi": "ग्रंथ कहता है कि सोते समय प्राण वाणी, चक्षु, श्रोत्र और मन को अपने में समा लेता है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Into what do fire, sun and moon go when they go out or set?",
+    "gu": "અગ્નિ, સૂર્ય અને ચંદ્ર બુઝાય કે અસ્ત થાય ત્યારે શામાં જાય છે?",
+    "hi": "अग्नि, सूर्य और चन्द्र बुझने या अस्त होने पर किसमें जाते हैं?"
+   },
+   "options": {
+    "en": [
+     "Wind",
+     "Water",
+     "Earth",
+     "Space"
+    ],
+    "gu": [
+     "વાયુમાં",
+     "જળમાં",
+     "પૃથ્વીમાં",
+     "આકાશમાં"
+    ],
+    "hi": [
+     "वायु में",
+     "जल में",
+     "पृथ्वी में",
+     "आकाश में"
+    ]
+   },
+   "explanation": {
+    "en": "Each of them goes into the wind, which is the absorber.",
+    "gu": "તેમાંથી દરેક વાયુમાં જ જાય છે, જે સંવર્ગ છે.",
+    "hi": "उनमें से प्रत्येक वायु में ही जाता है, जो संवर्ग है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "en": "How many cows did Gautama give Satyakama to tend?",
+    "gu": "ગૌતમે સત્યકામને સંભાળવા કેટલી ગાયો આપી?",
+    "hi": "गौतम ने सत्यकाम को चराने के लिए कितनी गायें दीं?"
+   },
+   "options": {
+    "en": [
+     "One hundred",
+     "Two hundred",
+     "Four hundred",
+     "One thousand"
+    ],
+    "gu": [
+     "સો",
+     "બસો",
+     "ચારસો",
+     "હજાર"
+    ],
+    "hi": [
+     "सौ",
+     "दो सौ",
+     "चार सौ",
+     "हज़ार"
+    ]
+   },
+   "explanation": {
+    "en": "He separated out four hundred lean and weak cows; Satyakama was to return only when they were a thousand.",
+    "gu": "તેણે ચારસો કૃશ અને દુર્બળ ગાયો અલગ કરી; તે હજાર થાય ત્યારે જ સત્યકામ પાછો ફરવાનો હતો.",
+    "hi": "उसने चार सौ दुबली और कमज़ोर गायें अलग कीं; सत्यकाम को तभी लौटना था जब वे हज़ार हो जाएँ।"
+   }
+  }
+ ]
+}

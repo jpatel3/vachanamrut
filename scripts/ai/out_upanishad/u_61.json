@@ -1,0 +1,82 @@
+{
+  "id": 61,
+  "title": { "en": "The Two Paths and the Return", "gu": "બે માર્ગો અને પુનરાગમન", "hi": "दो मार्ग और पुनरागमन" },
+  "units": [
+    { "ref": "5.10.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, those who know this in this way, and those in the forest who worship with 'faith is tapas', go to the flame; from the flame to the day; from the day to the half-month of the waxing moon; from the waxing half-month to the six months in which the sun moves north.",
+      "gu": "હવે, જેઓ આને આ રીતે જાણે છે, અને જેઓ અરણ્યમાં 'શ્રદ્ધા એ જ તપ છે' એમ ઉપાસના કરે છે, તેઓ અર્ચિને પ્રાપ્ત થાય છે; અર્ચિમાંથી દિવસને; દિવસમાંથી શુક્લ પક્ષને; શુક્લ પક્ષમાંથી જે છ માસમાં સૂર્ય ઉત્તર તરફ જાય છે તેમને.",
+      "hi": "अब, जो इसे इस प्रकार जानते हैं, और जो वन में 'श्रद्धा ही तप है' ऐसी उपासना करते हैं, वे अर्चि को प्राप्त होते हैं; अर्चि से दिन को; दिन से शुक्ल पक्ष को; शुक्ल पक्ष से उन छह मासों को जिनमें सूर्य उत्तर की ओर जाता है।" },
+    { "ref": "5.10.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "From the months to the year; from the year to the sun; from the sun to the moon; from the moon to lightning. There a person who is not human leads them to Brahman. This is the path of the devas.",
+      "gu": "માસોમાંથી સંવત્સરને; સંવત્સરમાંથી સૂર્યને; સૂર્યમાંથી ચંદ્રને; ચંદ્રમાંથી વિદ્યુતને. ત્યાં જે અમાનવ પુરુષ છે તે તેમને બ્રહ્મ પાસે લઈ જાય છે. આ દેવયાન માર્ગ છે.",
+      "hi": "मासों से संवत्सर को; संवत्सर से सूर्य को; सूर्य से चंद्रमा को; चंद्रमा से विद्युत को। वहाँ जो अमानव पुरुष है, वह उन्हें ब्रह्म तक पहुँचाता है। यह देवयान मार्ग है।" },
+    { "ref": "5.10.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "But those in the village who worship with 'sacrifice, charity and gifts' go to smoke; from smoke to night; from night to the waning half-month; from the waning half-month to the six months in which the sun moves south. These do not reach the year.",
+      "gu": "પરંતુ જેઓ ગામમાં 'ઇષ્ટ, પૂર્ત અને દાન' એમ ઉપાસના કરે છે, તેઓ ધૂમને પ્રાપ્ત થાય છે; ધૂમમાંથી રાત્રિને; રાત્રિમાંથી કૃષ્ણ પક્ષને; કૃષ્ણ પક્ષમાંથી જે છ માસમાં સૂર્ય દક્ષિણ તરફ જાય છે તેમને. તેઓ સંવત્સરને પામતા નથી.",
+      "hi": "परंतु जो गाँव में 'इष्ट, पूर्त और दान' इस प्रकार उपासना करते हैं, वे धूम को प्राप्त होते हैं; धूम से रात्रि को; रात्रि से कृष्ण पक्ष को; कृष्ण पक्ष से उन छह मासों को जिनमें सूर्य दक्षिण की ओर जाता है। वे संवत्सर तक नहीं पहुँचते।" },
+    { "ref": "5.10.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "From the months they go to the world of the fathers; from the world of the fathers to space; from space to the moon. This is king Soma; he is the food of the devas, and the devas eat him.",
+      "gu": "માસોમાંથી પિતૃલોકને; પિતૃલોકમાંથી આકાશને; આકાશમાંથી ચંદ્રને. આ સોમ રાજા છે; તે દેવોનું અન્ન છે, દેવો તેનું ભક્ષણ કરે છે.",
+      "hi": "मासों से पितृलोक को; पितृलोक से आकाश को; आकाश से चंद्रमा को। यह सोम राजा है; वह देवों का अन्न है, देव उसका भक्षण करते हैं।" },
+    { "ref": "5.10.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Having stayed there as long as their works last, they return again by the same path by which they went: to space, from space to wind; having become wind, they become smoke; having become smoke, they become mist.",
+      "gu": "ત્યાં કર્મનો ક્ષય થાય ત્યાં સુધી રહીને, તેઓ જે માર્ગે ગયા હતા તે જ માર્ગે ફરી પાછા ફરે છે: આકાશમાં, આકાશમાંથી વાયુમાં; વાયુ થઈને ધૂમ બને છે; ધૂમ થઈને અભ્ર બને છે.",
+      "hi": "वहाँ कर्म के क्षय तक रहकर, वे जिस मार्ग से गए थे उसी मार्ग से फिर लौटते हैं: आकाश में, आकाश से वायु में; वायु होकर धूम बनते हैं; धूम होकर अभ्र बनते हैं।" },
+    { "ref": "5.10.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Having become mist, they become cloud; having become cloud, they rain down. They are born here as rice and barley, herbs and trees, sesame and beans. From this, indeed, it is very hard to get out; for whoever eats the food, whoever sheds the seed, he becomes that again.",
+      "gu": "અભ્ર થઈને મેઘ બને છે; મેઘ થઈને વરસે છે. તેઓ અહીં ડાંગર અને જવ, ઔષધિ અને વનસ્પતિ, તલ અને અડદ રૂપે જન્મે છે. ત્યાંથી નીકળવું ખરેખર અતિ કઠિન છે; કેમ કે જે જે તે અન્ન ખાય છે અને જે રેત સિંચે છે, તે ફરી તે જ બને છે.",
+      "hi": "अभ्र होकर मेघ बनते हैं; मेघ होकर बरसते हैं। वे यहाँ धान और जौ, औषधि और वनस्पति, तिल और उड़द के रूप में जन्म लेते हैं। वहाँ से निकलना सचमुच अत्यंत कठिन है; क्योंकि जो-जो उस अन्न को खाता है और जो रेत सींचता है, वह फिर वही बन जाता है।" },
+    { "ref": "5.10.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Among them, those whose conduct here was pleasant will quickly attain a pleasant womb: the womb of a brahmin, or of a kshatriya, or of a vaishya. But those whose conduct here was foul will quickly attain a foul womb: the womb of a dog, or of a pig, or of a chandala.",
+      "gu": "તેમાં જેમનું આચરણ અહીં રમણીય હતું, તેઓ શીઘ્ર રમણીય યોનિને પામે છે: બ્રાહ્મણની યોનિ, અથવા ક્ષત્રિયની યોનિ, અથવા વૈશ્યની યોનિ. અને જેમનું આચરણ અહીં કુત્સિત હતું, તેઓ શીઘ્ર કુત્સિત યોનિને પામે છે: કૂતરાની યોનિ, અથવા સૂવરની યોનિ, અથવા ચંડાલની યોનિ.",
+      "hi": "उनमें जिनका आचरण यहाँ रमणीय था, वे शीघ्र रमणीय योनि को प्राप्त होते हैं: ब्राह्मण की योनि, या क्षत्रिय की योनि, या वैश्य की योनि। और जिनका आचरण यहाँ कुत्सित था, वे शीघ्र कुत्सित योनि को प्राप्त होते हैं: कुत्ते की योनि, या सूअर की योनि, या चांडाल की योनि।" },
+    { "ref": "5.10.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then, by neither of these two paths go those small creatures that keep returning, 'be born and die'; this is the third state. Therefore that world is never filled. So one should be wary of this. On this there is this verse.",
+      "gu": "પછી આ બે માર્ગોમાંથી એક પર પણ તે ક્ષુદ્ર જીવો જતા નથી જે વારંવાર આવ્યા કરે છે, 'જન્મ અને મર' એ ત્રીજું સ્થાન છે. તેથી તે લોક ભરાતો નથી. માટે તેનાથી જુગુપ્સા રાખવી. તે વિશે આ શ્લોક છે.",
+      "hi": "फिर इन दोनों मार्गों में से किसी पर भी वे क्षुद्र प्राणी नहीं जाते जो बार-बार आते रहते हैं, 'जन्मो और मरो'; यह तीसरा स्थान है। इसीलिए वह लोक भरता नहीं। अतः इससे जुगुप्सा रखनी चाहिए। इस विषय में यह श्लोक है।" },
+    { "ref": "5.10.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "One who steals gold, one who drinks liquor, one who defiles his teacher's bed, one who kills a brahmin: these four fall, and the fifth is one who associates with them.",
+      "gu": "સોનાનો ચોર, સુરા પીનાર, ગુરુની શય્યાને અપવિત્ર કરનાર અને બ્રહ્મહત્યારો: આ ચાર પતન પામે છે, અને પાંચમો તે જે તેમની સાથે આચરણ કરે છે.",
+      "hi": "सोने का चोर, सुरा पीने वाला, गुरु की शय्या को दूषित करने वाला और ब्रह्महत्यारा: ये चार पतित होते हैं, और पाँचवाँ वह जो इनके साथ आचरण करता है।" },
+    { "ref": "5.10.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "But he who knows these five fires in this way is not stained by evil even if he associates with them. He becomes pure, cleansed, one who has the world of merit; he who knows thus, he who knows thus.",
+      "gu": "પરંતુ જે આ પાંચ અગ્નિઓને આ રીતે જાણે છે, તે તેમની સાથે આચરણ કરે તો પણ પાપથી લેપાતો નથી. તે શુદ્ધ, પવિત્ર અને પુણ્યલોકવાળો બને છે; જે આમ જાણે છે, જે આમ જાણે છે.",
+      "hi": "परंतु जो इन पाँच अग्नियों को इस प्रकार जानता है, वह उनके साथ आचरण करे तो भी पाप से लिप्त नहीं होता। वह शुद्ध, पवित्र और पुण्यलोक वाला होता है; जो ऐसा जानता है, जो ऐसा जानता है।" }
+  ],
+  "summary": {
+    "gu": "જેઓ પંચાગ્નિવિદ્યા જાણે છે અને અરણ્યમાં શ્રદ્ધા-તપની ઉપાસના કરે છે તેઓ અર્ચિ, દિવસ, શુક્લ પક્ષ વગેરે માર્ગે બ્રહ્મ સુધી પહોંચે છે. ગામમાં યજ્ઞ અને દાન કરનારા ધૂમ, રાત્રિ, કૃષ્ણ પક્ષના માર્ગે ચંદ્રલોકમાં જાય છે અને કર્મ ક્ષીણ થતાં આકાશ, વાયુ, મેઘ અને અન્ન દ્વારા ફરી જન્મે છે. આચરણ પ્રમાણે શુભ કે અશુભ યોનિ મળે છે, અને જે આ વિદ્યા જાણે છે તે પાપથી લેપાતો નથી.",
+    "en": "Those who know the five fires and worship faith and tapas in the forest go by the flame, the day and the bright half-month to Brahman. Those who perform sacrifice and charity in the village go by smoke, night and the dark half-month to the moon, and when their works are spent they return through space, wind, cloud and food. They obtain a pleasant or foul womb according to their conduct, and one who knows this is not stained by evil.",
+    "hi": "जो पंचाग्नि विद्या जानते हैं और वन में श्रद्धा-तप की उपासना करते हैं, वे अर्चि, दिन, शुक्ल पक्ष आदि के मार्ग से ब्रह्म तक पहुँचते हैं। गाँव में यज्ञ और दान करने वाले धूम, रात्रि, कृष्ण पक्ष के मार्ग से चंद्रलोक जाते हैं और कर्म क्षीण होने पर आकाश, वायु, मेघ और अन्न के द्वारा फिर जन्म लेते हैं। आचरण के अनुसार शुभ या अशुभ योनि मिलती है, और जो यह विद्या जानता है वह पाप से लिप्त नहीं होता।"
+  },
+  "keyTeaching": {
+    "gu": "દેવયાન માર્ગ બ્રહ્મ તરફ લઈ જાય છે, જ્યારે કર્મફળથી ગયેલા પાછા ફરે છે; જે આ વિદ્યા જાણે છે તે શુદ્ધ અને પુણ્યલોકવાળો બને છે.",
+    "en": "The path of the devas leads to Brahman while those who go by the fruit of works return; one who knows this vidya becomes pure and attains the world of merit.",
+    "hi": "देवयान मार्ग ब्रह्म की ओर ले जाता है, जबकि कर्मफल से गए हुए लौट आते हैं; जो यह विद्या जानता है वह शुद्ध और पुण्यलोक वाला होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગામમાં યજ્ઞ અને દાન કરનારા ધૂમના માર્ગે જઈને સંવત્સરને પ્રાપ્ત થાય છે.", "en": "Those who perform sacrifice and charity in the village go by smoke and reach the year.", "hi": "गाँव में यज्ञ और दान करने वाले धूम के मार्ग से जाकर संवत्सर को प्राप्त होते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેઓ સંવત્સરને પામતા નથી; તેઓ પિતૃલોક અને ચંદ્રમાં જાય છે.", "en": "The text says these do not reach the year; they go to the world of the fathers and the moon.", "hi": "ग्रंथ कहता है कि वे संवत्सर तक नहीं पहुँचते; वे पितृलोक और चंद्रमा को जाते हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ચંદ્રમાંથી પાછા ફરનારા આકાશ, વાયુ, ધૂમ, અભ્ર અને મેઘ થઈને વરસે છે.", "en": "Those returning from the moon become space, wind, smoke, mist and cloud, and then rain down.", "hi": "चंद्रमा से लौटने वाले आकाश, वायु, धूम, अभ्र और मेघ होकर बरसते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં આ ક્રમ આપ્યો છે અને પછી તેઓ ડાંગર, જવ વગેરે રૂપે જન્મે છે.", "en": "The text gives this sequence, and afterwards they are born as rice, barley and so on.", "hi": "ग्रंथ में यही क्रम दिया है और फिर वे धान, जौ आदि के रूप में जन्म लेते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "દેવયાન માર્ગે વિદ્યુતમાંથી કોણ જીવોને બ્રહ્મ પાસે લઈ જાય છે?", "en": "On the path of the devas, who leads them from lightning to Brahman?", "hi": "देवयान मार्ग में विद्युत से जीवों को ब्रह्म तक कौन ले जाता है?" },
+      "options": { "gu": ["ચંદ્ર", "સૂર્ય", "અમાનવ પુરુષ", "પિતૃઓ"], "en": ["The moon", "The sun", "The person who is not human", "The fathers"], "hi": ["चंद्रमा", "सूर्य", "अमानव पुरुष", "पितर"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ત્યાં જે અમાનવ પુરુષ છે તે તેમને બ્રહ્મ પાસે લઈ જાય છે.", "en": "The text says the person who is not human there leads them to Brahman.", "hi": "ग्रंथ कहता है कि वहाँ जो अमानव पुरुष है वह उन्हें ब्रह्म तक पहुँचाता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ઉપરના બે માર્ગોમાંથી એક પર પણ ન જનારા ક્ષુદ્ર જીવોને શું કહેવામાં આવે છે?", "en": "What is said to the small creatures that go by neither of the two paths?", "hi": "दोनों मार्गों में से किसी पर भी न जाने वाले क्षुद्र प्राणियों से क्या कहा जाता है?" },
+      "options": { "gu": ["બ્રહ્મને પામ", "જન્મ અને મર", "ચંદ્રમાં જા", "યજ્ઞ કર"], "en": ["Reach Brahman", "Be born and die", "Go to the moon", "Perform sacrifice"], "hi": ["ब्रह्म को प्राप्त हो", "जन्मो और मरो", "चंद्रमा को जा", "यज्ञ कर"] },
+      "explanation": { "gu": "ત્રીજા સ્થાન વિશે કહ્યું છે: 'જન્મ અને મર', અને તેથી પરલોક ભરાતો નથી.", "en": "Of the third state it says 'be born and die', and so that world is never filled.", "hi": "तीसरे स्थान के विषय में कहा है: 'जन्मो और मरो', और इसलिए वह लोक भरता नहीं।" }
+    }
+  ]
+}

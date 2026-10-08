@@ -1,0 +1,70 @@
+{
+  "id": 125,
+  "title": { "en": "The Dream State and the Unattached Person", "gu": "સ્વપ્નાવસ્થા અને અસંગ પુરુષ", "hi": "स्वप्नावस्था और असंग पुरुष" },
+  "units": [
+    { "ref": "4.3.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "There are no chariots there, no yokings of chariots, no roads; but he creates chariots, yokings of chariots and roads. There are no joys, delights or ecstasies there; but he creates joys, delights and ecstasies. There are no pools, lotus ponds or flowing rivers there; but he creates pools, lotus ponds and flowing rivers. For he is the maker.",
+      "gu": "ત્યાં રથો નથી, રથનાં જોડાણો નથી, માર્ગો નથી; પણ તે રથો, રથનાં જોડાણો અને માર્ગો સર્જે છે. ત્યાં આનંદો, હર્ષો અને ઉલ્લાસો નથી; પણ તે આનંદો, હર્ષો અને ઉલ્લાસો સર્જે છે. ત્યાં સરોવરો, કમળતળાવો અને વહેતી નદીઓ નથી; પણ તે સરોવરો, કમળતળાવો અને વહેતી નદીઓ સર્જે છે. કેમ કે તે જ કર્તા છે.",
+      "hi": "वहाँ रथ नहीं हैं, रथों के जोड़ नहीं हैं, मार्ग नहीं हैं; पर वह रथों, रथों के जोड़ों और मार्गों की सृष्टि करता है। वहाँ आनंद, हर्ष और उल्लास नहीं हैं; पर वह आनंदों, हर्षों और उल्लासों की सृष्टि करता है। वहाँ सरोवर, कमल-तालाब और बहती नदियाँ नहीं हैं; पर वह सरोवरों, कमल-तालाबों और बहती नदियों की सृष्टि करता है। क्योंकि वही कर्ता है।" },
+    { "ref": "4.3.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "On this there are these verses: Having struck down the bodily by sleep, himself unsleeping he looks down on the sleeping ones. Taking the radiant, he returns again to his place, the golden person, the single swan.",
+      "gu": "આ વિશે આ શ્લોકો છે: સ્વપ્ન વડે શારીરિક ભાવને હણીને, પોતે અસુપ્ત રહીને તે સુતેલાઓને નિહાળે છે. તેજને લઈને ફરી પોતાના સ્થાને આવે છે, તે હિરણ્મય પુરુષ, એકહંસ.",
+      "hi": "इस विषय में ये श्लोक हैं: स्वप्न द्वारा शारीरिक भाव को हनन करके, स्वयं असुप्त रहकर वह सोए हुओं को निहारता है। तेज को लेकर वह फिर अपने स्थान पर आता है, वह हिरण्मय पुरुष, एकहंस।" },
+    { "ref": "4.3.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Guarding the lower nest with the breath, the immortal moves about outside the nest. The immortal goes wherever he wishes, the golden person, the single swan.",
+      "gu": "પ્રાણ વડે નીચલા માળાનું રક્ષણ કરતો, અમર માળાની બહાર વિચરે છે. તે અમર, હિરણ્મય પુરુષ, એકહંસ, જ્યાં ઇચ્છે ત્યાં જાય છે.",
+      "hi": "प्राण से निचले नीड़ की रक्षा करता हुआ, अमर नीड़ के बाहर विचरता है। वह अमर, हिरण्मय पुरुष, एकहंस, जहाँ इच्छा हो वहाँ जाता है।" },
+    { "ref": "4.3.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "In the realm of dream, going high and low, the god makes many forms: as if delighting with women, as if laughing, or as if seeing fearful things.",
+      "gu": "સ્વપ્નના પ્રદેશમાં ઊંચા-નીચા જતો દેવ ઘણાં રૂપો રચે છે: જાણે સ્ત્રીઓ સાથે આનંદ કરતો, જાણે હસતો, અથવા જાણે ભયો જોતો.",
+      "hi": "स्वप्न के प्रदेश में ऊँचे-नीचे जाता हुआ देव अनेक रूप रचता है: मानो स्त्रियों के साथ आनंद करता हुआ, मानो हँसता हुआ, अथवा मानो भयों को देखता हुआ।" },
+    { "ref": "4.3.14", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "They see his pleasure-garden; him no one sees. Therefore they say, one should not wake him suddenly. It is hard to cure him if he does not find his way back. And others say that this is simply his place of waking, for what he sees when awake, those same things he sees when asleep. Here this person becomes self-luminous. 'I give you, venerable sir, a thousand. Speak further, for the sake of liberation.'",
+      "gu": "લોકો તેનું ઉદ્યાન જુએ છે; તેને કોઈ જોતું નથી. તેથી તેઓ કહે છે કે તેને અચાનક જગાડવો નહીં. જેને તે પાછો ન મળે તેને માટે ઉપચાર કઠિન થાય છે. અને બીજા કહે છે કે આ તો તેનું જાગૃતિનું સ્થાન જ છે, કેમ કે જે તે જાગ્રતમાં જુએ છે તે જ તે સ્વપ્નમાં જુએ છે. અહીં આ પુરુષ સ્વયંજ્યોતિ બને છે. 'ભગવન્, હું તમને હજાર આપું છું. આથી આગળ મોક્ષને માટે કહો.'",
+      "hi": "लोग उसका उद्यान देखते हैं; उसे कोई नहीं देखता। इसलिए वे कहते हैं कि उसे अचानक नहीं जगाना चाहिए। जिसे वह लौटकर नहीं मिलता उसके लिए उपचार कठिन हो जाता है। और दूसरे कहते हैं कि यह तो उसका जागरण का ही स्थान है, क्योंकि जो वह जागते हुए देखता है वही सोते हुए देखता है। यहाँ यह पुरुष स्वयंज्योति होता है। 'भगवन्, मैं आपको एक हज़ार देता हूँ। इससे आगे मोक्ष के लिए कहिए।'" },
+    { "ref": "4.3.15", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This person, having delighted and roamed in this state of deep serenity and having seen both good and evil, runs back again by the same way, to the place from which he came, to dream. Whatever he sees there, he is not followed by it, for this person is unattached. 'So it is, Yajnavalkya. I give you, venerable sir, a thousand. Speak further, for the sake of liberation alone.'",
+      "gu": "આ પુરુષ આ ગાઢ પ્રસન્નતાની અવસ્થામાં રમીને, વિચરીને અને પુણ્ય તથા પાપ બન્ને જોઈને, ફરી તે જ માર્ગે, જ્યાંથી આવ્યો હતો તે સ્થાને, સ્વપ્ન તરફ જ દોડી જાય છે. ત્યાં તે જે કંઈ જુએ છે તેનાથી તે અનુસરાતો નથી, કેમ કે આ પુરુષ અસંગ છે. 'યાજ્ઞવલ્ક્ય, એમ જ છે. ભગવન્, હું તમને હજાર આપું છું. આથી આગળ મોક્ષને માટે જ કહો.'",
+      "hi": "यह पुरुष इस गहन प्रसन्नता की अवस्था में रमण करके, विचरण करके और पुण्य तथा पाप दोनों को देखकर, फिर उसी मार्ग से, जहाँ से आया था उस स्थान की ओर, स्वप्न की ओर ही दौड़ जाता है। वहाँ वह जो कुछ देखता है उससे वह अनुसरित नहीं होता, क्योंकि यह पुरुष असंग है। 'याज्ञवल्क्य, ऐसा ही है। भगवन्, मैं आपको एक हज़ार देता हूँ। इससे आगे मोक्ष के लिए ही कहिए।'" },
+    { "ref": "4.3.16", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This person, having delighted and roamed in this dream and having seen both good and evil, runs back again by the same way, to the place from which he came, to the end of waking. Whatever he sees there, he is not followed by it, for this person is unattached. 'So it is, Yajnavalkya. I give you, venerable sir, a thousand. Speak further, for the sake of liberation alone.'",
+      "gu": "આ પુરુષ આ સ્વપ્નમાં રમીને, વિચરીને અને પુણ્ય તથા પાપ બન્ને જોઈને, ફરી તે જ માર્ગે, જ્યાંથી આવ્યો હતો તે સ્થાને, જાગૃતિના અંત તરફ જ દોડી જાય છે. ત્યાં તે જે કંઈ જુએ છે તેનાથી તે અનુસરાતો નથી, કેમ કે આ પુરુષ અસંગ છે. 'યાજ્ઞવલ્ક્ય, એમ જ છે. ભગવન્, હું તમને હજાર આપું છું. આથી આગળ મોક્ષને માટે જ કહો.'",
+      "hi": "यह पुरुष इस स्वप्न में रमण करके, विचरण करके और पुण्य तथा पाप दोनों को देखकर, फिर उसी मार्ग से, जहाँ से आया था उस स्थान की ओर, जागरण के अंत की ओर ही दौड़ जाता है। वहाँ वह जो कुछ देखता है उससे वह अनुसरित नहीं होता, क्योंकि यह पुरुष असंग है। 'याज्ञवल्क्य, ऐसा ही है। भगवन्, मैं आपको एक हज़ार देता हूँ। इससे आगे मोक्ष के लिए ही कहिए।'" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય સમજાવે છે કે સ્વપ્નમાં પુરુષ પોતે રથો, માર્ગો, આનંદો અને સરોવરો સર્જે છે, કેમ કે તે જ કર્તા છે. શ્લોકો તેને હિરણ્મય એકહંસ કહે છે જે અસુપ્ત રહીને સુતેલાઓને નિહાળે છે. તે ગાઢ નિદ્રા, સ્વપ્ન અને જાગૃતિ વચ્ચે ફરે છે, છતાં જે જુએ છે તેનાથી અનુસરાતો નથી, કેમ કે તે અસંગ છે; જનક દર વખતે મોક્ષ વિશે આગળ કહેવા વિનંતી કરે છે.",
+    "en": "Yajnavalkya explains that in dream the person himself creates chariots, roads, joys and pools, since he is the maker. The verses call him the golden single swan who looks down on the sleeping while himself awake. He moves between deep sleep, dream and waking without being followed by what he sees, for he is unattached, and each time Janaka asks him to go on toward liberation.",
+    "hi": "याज्ञवल्क्य समझाते हैं कि स्वप्न में पुरुष स्वयं रथों, मार्गों, आनंदों और सरोवरों की सृष्टि करता है, क्योंकि वही कर्ता है। श्लोक उसे हिरण्मय एकहंस कहते हैं जो असुप्त रहकर सोए हुओं को निहारता है। वह गहन निद्रा, स्वप्न और जागरण के बीच घूमता है, फिर भी जो देखता है उससे अनुसरित नहीं होता, क्योंकि वह असंग है; जनक हर बार मोक्ष के विषय में आगे कहने की प्रार्थना करते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "સ્વપ્નમાં પુરુષ સ્વયંજ્યોતિ છે અને જે કંઈ જુએ છે તેનાથી અસંગ રહે છે.",
+    "en": "In dream the person is self-luminous and remains unattached to whatever he sees.",
+    "hi": "स्वप्न में पुरुष स्वयंज्योति है और जो कुछ देखता है उससे असंग रहता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર સ્વપ્નમાં સાચા રથો અને માર્ગો હોય છે.", "en": "According to Yajnavalkya, there are real chariots and roads in dream.", "hi": "याज्ञवल्क्य के अनुसार स्वप्न में वास्तविक रथ और मार्ग होते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'ત્યાં રથો નથી... પણ તે રથો... સર્જે છે.'", "en": "He said: 'There are no chariots there... but he creates chariots.'", "hi": "उन्होंने कहा: 'वहाँ रथ नहीं हैं... पर वह रथों की सृष्टि करता है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "શ્લોકોમાં પુરુષને હિરણ્મય એકહંસ કહ્યો છે.", "en": "The verses call the person the golden single swan.", "hi": "श्लोकों में पुरुष को हिरण्मय एकहंस कहा गया है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "શ્લોકોમાં 'હિરણ્મય પુરુષ, એકહંસ' શબ્દો આવે છે.", "en": "The verses use the words 'the golden person, the single swan'.", "hi": "श्लोकों में 'हिरण्मय पुरुष, एकहंस' शब्द आते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "સ્વપ્નમાં જે કંઈ જુએ છે તેનાથી પુરુષ કેમ અનુસરાતો નથી?", "en": "Why is the person not followed by what he sees in dream?", "hi": "स्वप्न में जो कुछ देखता है उससे पुरुष अनुसरित क्यों नहीं होता?" },
+      "options": { "gu": ["કેમ કે તે ભૂલી જાય છે", "કેમ કે તે ગાઢ નિદ્રામાં છે", "કેમ કે આ પુરુષ અસંગ છે", "કેમ કે તે ભયભીત છે"], "en": ["Because he forgets", "Because he is in deep sleep", "Because this person is unattached", "Because he is afraid"], "hi": ["क्योंकि वह भूल जाता है", "क्योंकि वह गहरी नींद में है", "क्योंकि यह पुरुष असंग है", "क्योंकि वह भयभीत है"] },
+      "explanation": { "gu": "કહ્યું છે: 'કેમ કે આ પુરુષ અસંગ છે.'", "en": "The text says: 'for this person is unattached.'", "hi": "कहा गया है: 'क्योंकि यह पुरुष असंग है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "જનક દરેક વખતે યાજ્ઞવલ્ક્યને શું આપવાનું કહે છે?", "en": "What does Janaka offer Yajnavalkya each time?", "hi": "जनक हर बार याज्ञवल्क्य को क्या देने को कहते हैं?" },
+      "options": { "gu": ["સો ગામ", "હજાર", "પોતાનું રાજ્ય", "રથ અને ઘોડા"], "en": ["A hundred villages", "A thousand", "His kingdom", "Chariots and horses"], "hi": ["सौ गाँव", "एक हज़ार", "अपना राज्य", "रथ और घोड़े"] },
+      "explanation": { "gu": "તે કહે છે: 'ભગવન્, હું તમને હજાર આપું છું.'", "en": "He says: 'I give you, venerable sir, a thousand.'", "hi": "वे कहते हैं: 'भगवन्, मैं आपको एक हज़ार देता हूँ।'" }
+    }
+  ]
+}

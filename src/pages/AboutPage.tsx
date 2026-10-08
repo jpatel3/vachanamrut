@@ -104,6 +104,25 @@ export function AboutPage() {
         </div>
       </Card>
 
+      {/* Sources & credits (required by the CC BY-SA / CC BY-NC-SA source licenses) */}
+      <Card>
+        <p className="text-xs font-semibold text-accent uppercase tracking-wide mb-2">
+          Sources & Credits
+        </p>
+        <ul className="space-y-1.5 text-xs text-text-muted dark:text-text-muted-dark">
+          <li>Vachanamrut: original Gujarati text from anirdesh.com.</li>
+          <li>Bhagavad Gita: Sanskrit text from github.com/gita/gita (public domain).</li>
+          <li>
+            Upanishads: Sanskrit text from Sanskrit Wikisource (CC BY-SA 4.0); Brihadaranyaka Upanishad
+            from GRETIL, University of Göttingen (CC BY-NC-SA 4.0).
+          </li>
+          <li>
+            English, Gujarati and Hindi translations, summaries and quizzes are AI-assisted. The Sanskrit
+            texts are shared under the same licenses as their sources.
+          </li>
+        </ul>
+      </Card>
+
       <AppDownloadBanner />
 
       <div className="text-center py-4">

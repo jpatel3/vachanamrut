@@ -1,0 +1,354 @@
+{
+  "id": 8,
+  "title": {
+    "en": "The Chariot and the Path Beyond",
+    "gu": "રથ અને પરમ પદનો માર્ગ",
+    "hi": "रथ और परम पद का मार्ग"
+  },
+  "units": [
+    {
+      "ref": "1.3.1",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Two who drink the rita in the world of right action, who have entered the cave, in the highest region of the supreme: the knowers of Brahman call them shade and light, as do the keepers of the five fires and those who have thrice kindled the Nachiketa fire.",
+      "gu": "સુકૃતના લોકમાં ઋતનું પાન કરનારા બે, જેઓ પરમ પરાર્ધની ગુફામાં પ્રવેશ્યા છે, તેમને બ્રહ્મવેત્તાઓ છાયા અને તડકો કહે છે; પંચાગ્નિ સેવનારા અને ત્રણ વાર નાચિકેત અગ્નિ ચયન કરનારા પણ એમ જ કહે છે.",
+      "hi": "सुकृत के लोक में ऋत का पान करने वाले दो, जो परम परार्ध की गुहा में प्रविष्ट हैं, उन्हें ब्रह्मवेत्ता छाया और धूप कहते हैं; पंचाग्नि सेवन करने वाले और तीन बार नाचिकेत अग्नि का चयन करने वाले भी ऐसा ही कहते हैं।"
+    },
+    {
+      "ref": "1.3.2",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "May we be able to master the Nachiketa fire, which is the bridge for those who perform sacrifice, and the imperishable highest Brahman for those who wish to cross over to the fearless shore.",
+      "gu": "યજ્ઞ કરનારાઓ માટે જે સેતુ છે, અને ભયરહિત પાર જવા ઇચ્છનારાઓ માટે જે અવિનાશી પરમ બ્રહ્મ છે, તે નાચિકેત અગ્નિને અમે સાધી શકીએ.",
+      "hi": "यज्ञ करने वालों के लिए जो सेतु है, और अभय पार जाने के इच्छुकों के लिए जो अविनाशी परम ब्रह्म है, उस नाचिकेत अग्नि को हम साध सकें।"
+    },
+    {
+      "ref": "1.3.3",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Know the self as the rider of the chariot, and the body as the chariot. Know the intellect as the charioteer, and the mind as the reins.",
+      "gu": "આત્માને રથમાં બેસનાર જાણ, અને શરીરને રથ જાણ. બુદ્ધિને સારથિ જાણ, અને મનને લગામ જાણ.",
+      "hi": "आत्मा को रथ में बैठने वाला जान, और शरीर को रथ जान। बुद्धि को सारथी जान, और मन को लगाम जान।"
+    },
+    {
+      "ref": "1.3.4",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "The senses, they say, are the horses, and the objects are the paths they range over. The self joined with senses and mind: the thoughtful call it the enjoyer.",
+      "gu": "ઇન્દ્રિયોને ઘોડા કહે છે, અને વિષયોને તેમના ચરવાના માર્ગ કહે છે. ઇન્દ્રિયો અને મન સાથે જોડાયેલા આત્માને મનીષીઓ ભોક્તા કહે છે.",
+      "hi": "इंद्रियों को घोड़े कहते हैं, और विषयों को उनके विचरण के मार्ग। इंद्रियों और मन से युक्त आत्मा को मनीषी भोक्ता कहते हैं।"
+    },
+    {
+      "ref": "1.3.5",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "One who is without discernment and whose mind is always unrestrained: his senses are unmanageable, like the bad horses of a charioteer.",
+      "gu": "જે વિવેકહીન છે અને જેનું મન સદા અસંયમી છે, તેની ઇન્દ્રિયો સારથિના દુષ્ટ ઘોડાઓની જેમ વશમાં રહેતી નથી.",
+      "hi": "जो विवेकहीन है और जिसका मन सदा असंयमी है, उसकी इंद्रियाँ सारथी के दुष्ट घोड़ों की भाँति वश में नहीं रहतीं।"
+    },
+    {
+      "ref": "1.3.6",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "But one who has discernment and whose mind is always restrained: his senses are manageable, like the good horses of a charioteer.",
+      "gu": "પણ જે વિવેકવાન છે અને જેનું મન સદા સંયમી છે, તેની ઇન્દ્રિયો સારથિના સારા ઘોડાઓની જેમ વશમાં રહે છે.",
+      "hi": "पर जो विवेकवान है और जिसका मन सदा संयमी है, उसकी इंद्रियाँ सारथी के अच्छे घोड़ों की भाँति वश में रहती हैं।"
+    },
+    {
+      "ref": "1.3.7",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "But one who is without discernment, thoughtless and always impure, does not reach that state, and goes on to samsara.",
+      "gu": "પણ જે વિવેકહીન, વિચારહીન અને સદા અશુદ્ધ છે, તે તે પદને પામતો નથી, અને સંસારમાં જ જાય છે.",
+      "hi": "पर जो विवेकहीन, विचारहीन और सदा अशुद्ध है, वह उस पद को नहीं पाता, और संसार में ही जाता है।"
+    },
+    {
+      "ref": "1.3.8",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "But one who has discernment, is thoughtful and always pure, reaches that state from which he is not born again.",
+      "gu": "પણ જે વિવેકવાન, વિચારશીલ અને સદા શુદ્ધ છે, તે તે પદને પામે છે જ્યાંથી તે ફરી જન્મતો નથી.",
+      "hi": "पर जो विवेकवान, विचारशील और सदा शुद्ध है, वह उस पद को पाता है जहाँ से वह फिर जन्म नहीं लेता।"
+    },
+    {
+      "ref": "1.3.9",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "The man whose charioteer is discernment and who holds the reins of the mind reaches the end of the road, the supreme abode of Vishnu.",
+      "gu": "જેનો સારથિ વિવેક છે અને જેણે મનની લગામ પકડી છે, તે માણસ માર્ગનો અંત પામે છે, એટલે વિષ્ણુનું તે પરમ પદ.",
+      "hi": "जिसका सारथी विवेक है और जिसने मन की लगाम थामी है, वह मनुष्य मार्ग के पार पहुँचता है, अर्थात् विष्णु के उस परम पद को।"
+    },
+    {
+      "ref": "1.3.10",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Beyond the senses are the objects, and beyond the objects is the mind. Beyond the mind is the intellect, and beyond the intellect is the great self.",
+      "gu": "ઇન્દ્રિયોથી પર વિષયો છે, અને વિષયોથી પર મન છે. મનથી પર બુદ્ધિ છે, અને બુદ્ધિથી પર મહાન આત્મા છે.",
+      "hi": "इंद्रियों से परे विषय हैं, और विषयों से परे मन है। मन से परे बुद्धि है, और बुद्धि से परे महान आत्मा है।"
+    },
+    {
+      "ref": "1.3.11",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Beyond the great is the unmanifest, and beyond the unmanifest is the purusha. Beyond the purusha there is nothing; that is the goal, that is the highest end.",
+      "gu": "મહાનથી પર અવ્યક્ત છે, અને અવ્યક્તથી પર પુરુષ છે. પુરુષથી પર કંઈ નથી; તે અંતિમ સીમા છે, તે પરમ ગતિ છે.",
+      "hi": "महान से परे अव्यक्त है, और अव्यक्त से परे पुरुष है। पुरुष से परे कुछ नहीं है; वही अंतिम सीमा है, वही परम गति है।"
+    },
+    {
+      "ref": "1.3.12",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "This Self, hidden in all beings, does not shine forth. It is seen by those who see the subtle, with a sharp and subtle intellect.",
+      "gu": "સર્વ ભૂતોમાં ગૂઢ રહેલો આ આત્મા પ્રકાશતો નથી. તે સૂક્ષ્મ જોનારાઓ દ્વારા તીક્ષ્ણ અને સૂક્ષ્મ બુદ્ધિથી જોવાય છે.",
+      "hi": "सब भूतों में गूढ़ रहा हुआ यह आत्मा प्रकाशित नहीं होता। वह सूक्ष्म देखने वालों द्वारा तीक्ष्ण और सूक्ष्म बुद्धि से देखा जाता है।"
+    },
+    {
+      "ref": "1.3.13",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "The wise should restrain speech and mind in knowledge; knowledge he should restrain in the great self; and that he should restrain in the peaceful self.",
+      "gu": "પ્રાજ્ઞ પુરુષ વાણી અને મનને જ્ઞાનસ્વરૂપ આત્મામાં સંયમિત કરે; જ્ઞાનને મહાન આત્મામાં સંયમિત કરે; અને તેને શાંત આત્મામાં સંયમિત કરે.",
+      "hi": "प्राज्ञ पुरुष वाणी और मन को ज्ञानस्वरूप आत्मा में संयमित करे; ज्ञान को महान आत्मा में संयमित करे; और उसे शांत आत्मा में संयमित करे।"
+    },
+    {
+      "ref": "1.3.14",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Arise, awake; having approached the excellent ones, understand. The sharp edge of a razor is hard to cross; the wise say that path is difficult to tread.",
+      "gu": "ઊઠો, જાગો; શ્રેષ્ઠ પુરુષોને પામીને બોધ પામો. અસ્ત્રાની તીક્ષ્ણ ધાર ઓળંગવી કઠિન છે; કવિઓ કહે છે કે તે માર્ગ દુર્ગમ છે.",
+      "hi": "उठो, जागो; श्रेष्ठ पुरुषों को पाकर बोध प्राप्त करो। छुरे की तीक्ष्ण धार को पार करना कठिन है; कवि कहते हैं कि वह मार्ग दुर्गम है।"
+    },
+    {
+      "ref": "1.3.15",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "That which is without sound, touch, form, decay, also without taste, eternal, without smell, without beginning or end, beyond the great, fixed: having beheld it, one is freed from the mouth of death.",
+      "gu": "જે શબ્દ, સ્પર્શ, રૂપ વિનાનું, અવિનાશી, તેમજ રસ વિનાનું, નિત્ય અને ગંધ વિનાનું છે, અનાદિ, અનંત, મહાનથી પર અને ધ્રુવ છે, તેને જાણીને મનુષ્ય મૃત્યુના મુખમાંથી છૂટે છે.",
+      "hi": "जो शब्द, स्पर्श, रूप से रहित, अविनाशी, तथा रस से रहित, नित्य और गंध से रहित है, अनादि, अनंत, महान से परे और ध्रुव है, उसे जानकर मनुष्य मृत्यु के मुख से छूट जाता है।"
+    },
+    {
+      "ref": "1.3.16",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "The intelligent person who tells and hears this ancient account of Nachiketa, spoken by Death, is honored in the world of Brahman.",
+      "gu": "મૃત્યુએ કહેલું આ સનાતન નાચિકેત ઉપાખ્યાન કહીને અને સાંભળીને બુદ્ધિમાન પુરુષ બ્રહ્મલોકમાં પૂજાય છે.",
+      "hi": "मृत्यु द्वारा कहे गए इस सनातन नाचिकेत उपाख्यान को कहकर और सुनकर बुद्धिमान पुरुष ब्रह्मलोक में पूजित होता है।"
+    },
+    {
+      "ref": "1.3.17",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Whoever recites this supreme secret to an assembly of the learned, or, with purity, at the time of the ancestral offering, it leads to endless fruit; it leads to endless fruit.",
+      "gu": "જે આ પરમ ગુહ્ય બ્રહ્મજ્ઞોની સભામાં, અથવા શુદ્ધ થઈને શ્રાદ્ધ સમયે સંભળાવે છે, તે અનંત ફળ માટે થાય છે; તે અનંત ફળ માટે થાય છે.",
+      "hi": "जो इस परम गुह्य को ब्रह्मवेत्ताओं की सभा में, अथवा शुद्ध होकर श्राद्ध के समय सुनाता है, वह अनंत फल के लिए होता है; वह अनंत फल के लिए होता है।"
+    }
+  ],
+  "summary": {
+    "gu": "યમ આત્માને રથમાં બેસનાર, શરીરને રથ, બુદ્ધિને સારથિ, મનને લગામ અને ઇન્દ્રિયોને ઘોડા કહે છે. સંયમી મન અને વિવેકવાળો પરમ પદ પામે છે, અસંયમી સંસારમાં ફરે છે. ઇન્દ્રિયોથી પર ક્રમશઃ વિષય, મન, બુદ્ધિ, મહાન આત્મા, અવ્યક્ત અને પુરુષ છે, અને તે જાણવાનો માર્ગ અસ્ત્રાની ધાર જેવો કઠિન છે.",
+    "en": "Yama likens the self to the rider of a chariot, the body to the chariot, the intellect to the charioteer, the mind to the reins and the senses to horses. One with discernment and a restrained mind reaches the highest abode; the unrestrained wander in samsara. Beyond the senses stand in order the objects, mind, intellect, great self, unmanifest and purusha, and the path is as hard as a razor's edge.",
+    "hi": "यम आत्मा को रथ में बैठने वाला, शरीर को रथ, बुद्धि को सारथी, मन को लगाम और इंद्रियों को घोड़े बताते हैं। विवेकवान और संयमी मन वाला परम पद पाता है, असंयमी संसार में भटकता है। इंद्रियों से परे क्रमशः विषय, मन, बुद्धि, महान आत्मा, अव्यक्त और पुरुष हैं, और वह मार्ग छुरे की धार जैसा कठिन है।"
+  },
+  "keyTeaching": {
+    "gu": "જે વિવેકરૂપી સારથિથી મન અને ઇન્દ્રિયોને સંયમમાં રાખે છે, તે જન્મ-મરણના માર્ગને પાર કરી પરમ પદને પામે છે.",
+    "en": "One who keeps mind and senses in check with discernment as charioteer crosses the road of birth and death and reaches the highest abode.",
+    "hi": "जो विवेकरूपी सारथी से मन और इंद्रियों को संयम में रखता है, वह जन्म-मरण के मार्ग को पार करके परम पद को पाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "રથના દૃષ્ટાંતમાં બુદ્ધિને સારથિ કહી છે.",
+        "en": "In the chariot image, the intellect is called the charioteer.",
+        "hi": "रथ के दृष्टांत में बुद्धि को सारथी कहा गया है।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૧.૩.૩ માં બુદ્ધિને સારથિ કહી છે.",
+        "en": "Verse 1.3.3 calls the intellect the charioteer.",
+        "hi": "मंत्र १.३.३ में बुद्धि को सारथी कहा है।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "ઉપનિષદ કહે છે કે પરમ પદનો માર્ગ સહેલો અને સરળ છે.",
+        "en": "The text says the path to the highest abode is easy and smooth.",
+        "hi": "उपनिषद् कहता है कि परम पद का मार्ग सरल और सुगम है।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૧.૩.૧૪ માં તેને અસ્ત્રાની તીક્ષ્ણ ધાર જેવો દુર્ગમ કહ્યો છે.",
+        "en": "Verse 1.3.14 compares it to a razor's sharp edge, hard to tread.",
+        "hi": "मंत्र १.३.१४ में उसे छुरे की तीक्ष्ण धार जैसा दुर्गम कहा है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 3,
+      "question": {
+        "gu": "મંત્ર ૧.૩.૧૧ પ્રમાણે પુરુષથી પર શું છે?",
+        "en": "According to verse 1.3.11, what is beyond the purusha?",
+        "hi": "मंत्र १.३.११ के अनुसार पुरुष से परे क्या है?"
+      },
+      "options": {
+        "gu": [
+          "અવ્યક્ત",
+          "બુદ્ધિ",
+          "મન",
+          "કંઈ નથી"
+        ],
+        "en": [
+          "The unmanifest",
+          "The intellect",
+          "The mind",
+          "Nothing"
+        ],
+        "hi": [
+          "अव्यक्त",
+          "बुद्धि",
+          "मन",
+          "कुछ नहीं"
+        ]
+      },
+      "explanation": {
+        "gu": "કહ્યું છે કે પુરુષથી પર કંઈ નથી; તે અંતિમ સીમા અને પરમ ગતિ છે.",
+        "en": "It says nothing is beyond the purusha; that is the goal and highest end.",
+        "hi": "कहा है कि पुरुष से परे कुछ नहीं है; वही अंतिम सीमा और परम गति है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "રથના દૃષ્ટાંતમાં ઇન્દ્રિયોને શું કહી છે?",
+        "en": "In the chariot image, what are the senses called?",
+        "hi": "रथ के दृष्टांत में इंद्रियों को क्या कहा गया है?"
+      },
+      "options": {
+        "gu": [
+          "લગામ",
+          "ઘોડા",
+          "રથ",
+          "સારથિ"
+        ],
+        "en": [
+          "The reins",
+          "The horses",
+          "The chariot",
+          "The charioteer"
+        ],
+        "hi": [
+          "लगाम",
+          "घोड़े",
+          "रथ",
+          "सारथी"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૧.૩.૪ માં ઇન્દ્રિયોને ઘોડા કહી છે.",
+        "en": "Verse 1.3.4 calls the senses the horses.",
+        "hi": "मंत्र १.३.४ में इंद्रियों को घोड़े कहा है।"
+      }
+    }
+  ]
+}

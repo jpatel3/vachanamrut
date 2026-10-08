@@ -1,0 +1,98 @@
+{
+  "id": 36,
+  "title": { "en": "Gods and Asuras Meditate on the Udgitha", "gu": "દેવ-અસુરોની ઉદ્ગીથ ઉપાસના", "hi": "देव-असुरों की उद्गीथ उपासना" },
+  "units": [
+    { "ref": "1.2.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "When the gods and the asuras, both descended from Prajapati, were in conflict, the gods took up the udgitha, thinking: 'With this we shall overcome them.'",
+      "gu": "જ્યારે પ્રજાપતિના સંતાન દેવો અને અસુરો બંને યુદ્ધમાં હતા, ત્યારે દેવોએ ઉદ્ગીથ ગ્રહણ કર્યો, એમ વિચારીને: 'આનાથી અમે તેમને હરાવીશું.'",
+      "hi": "जब प्रजापति की संतान देव और असुर दोनों संघर्ष में थे, तब देवों ने उद्गीथ को ग्रहण किया, यह सोचकर: 'इससे हम इन्हें पराजित करेंगे।'" },
+    { "ref": "1.2.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "They meditated on the udgitha as the prana in the nose. The asuras pierced it with evil. Therefore one smells with it both the fragrant and the foul, for it is pierced by evil.",
+      "gu": "તેઓએ નાકમાંના પ્રાણને ઉદ્ગીથ તરીકે ઉપાસ્યો. અસુરોએ તેને પાપથી વીંધ્યો. તેથી તેનાથી સુગંધ અને દુર્ગંધ બંને સૂંઘાય છે, કેમ કે તે પાપથી વીંધાયેલો છે.",
+      "hi": "उन्होंने नासिका के प्राण को उद्गीथ के रूप में उपासना की। असुरों ने उसे पाप से बींध दिया। इसीलिए उससे सुगंध और दुर्गंध दोनों सूँघी जाती हैं, क्योंकि वह पाप से बिंधा हुआ है।" },
+    { "ref": "1.2.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they meditated on the udgitha as speech. The asuras pierced it with evil. Therefore one speaks with it both truth and untruth, for it is pierced by evil.",
+      "gu": "પછી તેઓએ વાણીને ઉદ્ગીથ તરીકે ઉપાસી. અસુરોએ તેને પાપથી વીંધી. તેથી તેનાથી સત્ય અને અસત્ય બંને બોલાય છે, કેમ કે તે પાપથી વીંધાયેલી છે.",
+      "hi": "फिर उन्होंने वाणी को उद्गीथ के रूप में उपासना की। असुरों ने उसे पाप से बींध दिया। इसीलिए उससे सत्य और असत्य दोनों बोले जाते हैं, क्योंकि वह पाप से बिंधी हुई है।" },
+    { "ref": "1.2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they meditated on the udgitha as the eye. The asuras pierced it with evil. Therefore one sees with it both the worth seeing and the unworthy of sight, for it is pierced by evil.",
+      "gu": "પછી તેઓએ ચક્ષુને ઉદ્ગીથ તરીકે ઉપાસ્યું. અસુરોએ તેને પાપથી વીંધ્યું. તેથી તેનાથી જોવા યોગ્ય અને ન જોવા યોગ્ય બંને જોવાય છે, કેમ કે તે પાપથી વીંધાયેલું છે.",
+      "hi": "फिर उन्होंने चक्षु को उद्गीथ के रूप में उपासना की। असुरों ने उसे पाप से बींध दिया। इसीलिए उससे देखने योग्य और न देखने योग्य दोनों देखे जाते हैं, क्योंकि वह पाप से बिंधा हुआ है।" },
+    { "ref": "1.2.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they meditated on the udgitha as the ear. The asuras pierced it with evil. Therefore one hears with it both the worth hearing and the unworthy of hearing, for it is pierced by evil.",
+      "gu": "પછી તેઓએ શ્રોત્રને ઉદ્ગીથ તરીકે ઉપાસ્યું. અસુરોએ તેને પાપથી વીંધ્યું. તેથી તેનાથી સાંભળવા યોગ્ય અને ન સાંભળવા યોગ્ય બંને સંભળાય છે, કેમ કે તે પાપથી વીંધાયેલું છે.",
+      "hi": "फिर उन्होंने श्रोत्र को उद्गीथ के रूप में उपासना की। असुरों ने उसे पाप से बींध दिया। इसीलिए उससे सुनने योग्य और न सुनने योग्य दोनों सुने जाते हैं, क्योंकि वह पाप से बिंधा हुआ है।" },
+    { "ref": "1.2.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they meditated on the udgitha as the mind. The asuras pierced it with evil. Therefore one intends with it both the fit to be intended and the unfit to be intended, for it is pierced by evil.",
+      "gu": "પછી તેઓએ મનને ઉદ્ગીથ તરીકે ઉપાસ્યું. અસુરોએ તેને પાપથી વીંધ્યું. તેથી તેનાથી સંકલ્પ કરવા યોગ્ય અને ન કરવા યોગ્ય બંને સંકલ્પ કરાય છે, કેમ કે તે પાપથી વીંધાયેલું છે.",
+      "hi": "फिर उन्होंने मन को उद्गीथ के रूप में उपासना की। असुरों ने उसे पाप से बींध दिया। इसीलिए उससे संकल्प करने योग्य और न करने योग्य दोनों संकल्प किए जाते हैं, क्योंकि वह पाप से बिंधा हुआ है।" },
+    { "ref": "1.2.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then they meditated on the udgitha as this chief prana, the one in the mouth. The asuras, rushing at it, were shattered, as a clod of earth is shattered on striking a solid stone.",
+      "gu": "પછી તેઓએ આ મુખ્ય પ્રાણને ઉદ્ગીથ તરીકે ઉપાસ્યો. અસુરો તેની પાસે દોડીને વિખેરાઈ ગયા, જેમ માટીનું ઢેફું ખડક સાથે અથડાઈને વિખેરાઈ જાય.",
+      "hi": "फिर उन्होंने इस मुख्य प्राण को उद्गीथ के रूप में उपासना की। असुर उसके पास दौड़कर बिखर गए, जैसे मिट्टी का ढेला चट्टान से टकराकर बिखर जाता है।" },
+    { "ref": "1.2.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "As a clod of earth is shattered on striking a solid stone, so is he shattered who desires evil for one who knows thus, and who injures him; for this is the solid stone.",
+      "gu": "જેમ માટીનું ઢેફું ખડક સાથે અથડાઈને વિખેરાઈ જાય, તેમ જે આમ જાણનાર માટે પાપ ઇચ્છે છે અને જે તેને હાનિ પહોંચાડવા ઇચ્છે છે, તે વિખેરાઈ જાય છે; કેમ કે આ જ તે ખડક છે.",
+      "hi": "जैसे मिट्टी का ढेला चट्टान से टकराकर बिखर जाता है, वैसे ही जो ऐसा जानने वाले के लिए पाप चाहता है और जो उसे हानि पहुँचाना चाहता है, वह बिखर जाता है; क्योंकि यही वह चट्टान है।" },
+    { "ref": "1.2.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "With this one knows neither the fragrant nor the foul, for it is free from evil. What one eats and what one drinks, by that it sustains the other breaths. Not finding this one at the last, one departs; at the last, indeed, the mouth opens wide.",
+      "gu": "તેનાથી સુગંધ કે દુર્ગંધ જણાતી નથી, કેમ કે તે પાપથી મુક્ત છે. જે ખાય છે અને જે પીએ છે, તેનાથી તે બીજા પ્રાણોને ટકાવે છે. અંતે આને ન પામતાં જીવ ઉત્ક્રમણ કરે છે; અંતે મુખ ખુલ્લું રહી જાય છે.",
+      "hi": "उससे सुगंध या दुर्गंध नहीं जानी जाती, क्योंकि वह पाप से मुक्त है। जो खाता है और जो पीता है, उससे वह अन्य प्राणों को बनाए रखता है। अंत में इसे न पाकर जीव उत्क्रमण करता है; अंत में मुख खुला रह जाता है।" },
+    { "ref": "1.2.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Angiras meditated on the udgitha as this. They regard this as Angirasa, for it is the essence of the limbs.",
+      "gu": "અંગિરાએ તેને ઉદ્ગીથ તરીકે ઉપાસ્યો. તેને જ અંગિરસ માને છે, કેમ કે તે અંગોનો રસ છે.",
+      "hi": "अंगिरा ने उसे उद्गीथ के रूप में उपासना की। इसी को आंगिरस मानते हैं, क्योंकि वह अंगों का रस है।" },
+    { "ref": "1.2.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Therefore Brihaspati meditated on the udgitha as this. They regard this as Brihaspati, for speech is brihati, and he is its lord.",
+      "gu": "તેથી બૃહસ્પતિએ તેને ઉદ્ગીથ તરીકે ઉપાસ્યો. તેને જ બૃહસ્પતિ માને છે, કેમ કે વાણી બૃહતી છે અને તે તેનો પતિ છે.",
+      "hi": "इसलिए बृहस्पति ने उसे उद्गीथ के रूप में उपासना की। इसी को बृहस्पति मानते हैं, क्योंकि वाणी बृहती है और वह उसका पति है।" },
+    { "ref": "1.2.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Therefore Ayasya meditated on the udgitha as this. They regard this as Ayasya, for it comes forth from the mouth.",
+      "gu": "તેથી આયાસ્યે તેને ઉદ્ગીથ તરીકે ઉપાસ્યો. તેને જ આયાસ્ય માને છે, કેમ કે તે મુખમાંથી નીકળે છે.",
+      "hi": "इसलिए आयास्य ने उसे उद्गीथ के रूप में उपासना की। इसी को आयास्य मानते हैं, क्योंकि वह मुख से निकलता है।" },
+    { "ref": "1.2.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Through this Baka Dalbhya came to know it. He became the udgatri of the people of Naimisha, and he sang forth desires for them.",
+      "gu": "તેનાથી બક દાલ્ભ્યે તે જાણ્યો. તે નૈમિષીયોનો ઉદ્ગાતા થયો, અને તેણે તેમના માટે કામનાઓનું ગાન કર્યું.",
+      "hi": "उसी से बक दाल्भ्य ने उसे जाना। वह नैमिषीयों का उद्गाता हुआ, और उसने उनके लिए कामनाओं का गान किया।" },
+    { "ref": "1.2.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He becomes a singer-forth of desires who, knowing this, meditates on the syllable as the udgitha. This is with regard to the self.",
+      "gu": "જે આમ જાણીને આ અક્ષરને ઉદ્ગીથ તરીકે ઉપાસે છે, તે કામનાઓનો ગાન કરનાર બને છે. આ અધ્યાત્મ છે.",
+      "hi": "जो ऐसा जानकर इस अक्षर को उद्गीथ के रूप में उपासना करता है, वह कामनाओं का गान करने वाला बनता है। यह अध्यात्म है।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ કહે છે કે દેવોએ અસુરોને હરાવવા નાક, વાણી, ચક્ષુ, શ્રોત્ર અને મનને ઉદ્ગીથ તરીકે ઉપાસ્યાં, પણ અસુરોએ તે બધાંને પાપથી વીંધ્યાં. મુખ્ય પ્રાણની ઉપાસના કરતાં અસુરો ખડક સાથે ઢેફાની જેમ વિખેરાઈ ગયા. પછી અંગિરા, બૃહસ્પતિ, આયાસ્ય અને બક દાલ્ભ્યની ઉપાસનાનો ઉલ્લેખ છે.",
+    "en": "The text says that to overcome the asuras the gods meditated on the nose, speech, eye, ear and mind as the udgitha, but the asuras pierced each with evil. When they meditated on the chief prana, the asuras were shattered like a clod on a stone. The meditations of Angiras, Brihaspati, Ayasya and Baka Dalbhya are then named.",
+    "hi": "ग्रंथ कहता है कि असुरों को हराने के लिए देवों ने नासिका, वाणी, चक्षु, श्रोत्र और मन को उद्गीथ के रूप में उपासना की, पर असुरों ने सबको पाप से बींध दिया। मुख्य प्राण की उपासना करने पर असुर चट्टान से ढेले की भाँति बिखर गए। फिर अंगिरा, बृहस्पति, आयास्य और बक दाल्भ्य की उपासना का उल्लेख है।"
+  },
+  "keyTeaching": {
+    "gu": "નાક, વાણી, ચક્ષુ, શ્રોત્ર અને મન પાપથી વીંધાઈ શકે છે, પણ મુખ્ય પ્રાણ પાપથી મુક્ત છે અને તેને કોઈ હરાવી શકતું નથી.",
+    "en": "The nose, speech, eye, ear and mind can be pierced by evil, but the chief prana is free from evil and no one can overcome it.",
+    "hi": "नासिका, वाणी, चक्षु, श्रोत्र और मन पाप से बिंध सकते हैं, पर मुख्य प्राण पाप से मुक्त है और उसे कोई पराजित नहीं कर सकता।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અસુરોએ મુખ્ય પ્રાણને પાપથી વીંધી નાખ્યો.", "en": "The asuras pierced the chief prana with evil.", "hi": "असुरों ने मुख्य प्राण को पाप से बींध दिया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે મુખ્ય પ્રાણ પાસે દોડીને અસુરો ખડક સાથે ઢેફાની જેમ વિખેરાઈ ગયા.", "en": "The text says the asuras rushing at the chief prana were shattered like a clod on a stone.", "hi": "ग्रंथ कहता है कि मुख्य प्राण के पास दौड़कर असुर चट्टान से ढेले की भाँति बिखर गए।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "વાણી પાપથી વીંધાયેલી હોવાથી તેનાથી સત્ય અને અસત્ય બંને બોલાય છે.", "en": "Because speech is pierced by evil, both truth and untruth are spoken with it.", "hi": "वाणी पाप से बिंधी होने के कारण उससे सत्य और असत्य दोनों बोले जाते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તેનાથી સત્ય અને અસત્ય બંને બોલાય છે, કેમ કે તે પાપથી વીંધાયેલી છે.'", "en": "The text says: 'One speaks with it both truth and untruth, for it is pierced by evil.'", "hi": "ग्रंथ कहता है: 'उससे सत्य और असत्य दोनों बोले जाते हैं, क्योंकि वह पाप से बिंधी हुई है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "નાકમાંના પ્રાણને પાપથી વીંધાયેલો હોવાથી તેનાથી શું સૂંઘાય છે?", "en": "Since the prana in the nose is pierced by evil, what does one smell with it?", "hi": "नासिका का प्राण पाप से बिंधा होने के कारण उससे क्या सूँघा जाता है?" },
+      "options": { "gu": ["માત્ર સુગંધ", "માત્ર દુર્ગંધ", "સુગંધ અને દુર્ગંધ બંને", "કંઈ નહીં"], "en": ["Only the fragrant", "Only the foul", "Both the fragrant and the foul", "Nothing"], "hi": ["केवल सुगंध", "केवल दुर्गंध", "सुगंध और दुर्गंध दोनों", "कुछ नहीं"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તેનાથી સુગંધ અને દુર્ગંધ બંને સૂંઘાય છે.'", "en": "The text says: 'One smells with it both the fragrant and the foul.'", "hi": "ग्रंथ कहता है: 'उससे सुगंध और दुर्गंध दोनों सूँघी जाती हैं।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "નૈમિષીયોનો ઉદ્ગાતા કોણ થયો?", "en": "Who became the udgatri of the people of Naimisha?", "hi": "नैमिषीयों का उद्गाता कौन हुआ?" },
+      "options": { "gu": ["બક દાલ્ભ્ય", "આયાસ્ય", "બૃહસ્પતિ", "અંગિરા"], "en": ["Baka Dalbhya", "Ayasya", "Brihaspati", "Angiras"], "hi": ["बक दाल्भ्य", "आयास्य", "बृहस्पति", "अंगिरा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે બક દાલ્ભ્ય નૈમિષીયોનો ઉદ્ગાતા થયો.", "en": "The text says Baka Dalbhya became the udgatri of the people of Naimisha.", "hi": "ग्रंथ कहता है कि बक दाल्भ्य नैमिषीयों का उद्गाता हुआ।" }
+    }
+  ]
+}

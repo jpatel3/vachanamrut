@@ -1,0 +1,58 @@
+{
+  "id": 135,
+  "title": { "en": "The Lineage and the Full", "gu": "વંશ અને પૂર્ણ", "hi": "वंश और पूर्ण" },
+  "units": [
+    { "ref": "4.6.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the lineage. Pautimashya from Gaupavana. Gaupavana from Pautimashya. Pautimashya from Gaupavana. Gaupavana from Kaushika. Kaushika from Kaundinya. Kaundinya from Shandilya. Shandilya from Kaushika and from Gautama. Gautama from",
+      "gu": "હવે વંશ. પૌતિમાષ્ય ગૌપવનથી. ગૌપવન પૌતિમાષ્યથી. પૌતિમાષ્ય ગૌપવનથી. ગૌપવન કૌશિકથી. કૌશિક કૌણ્ડિન્યથી. કૌણ્ડિન્ય શાણ્ડિલ્યથી. શાણ્ડિલ્ય કૌશિકથી અને ગૌતમથી. ગૌતમ",
+      "hi": "अब वंश। पौतिमाष्य गौपवन से। गौपवन पौतिमाष्य से। पौतिमाष्य गौपवन से। गौपवन कौशिक से। कौशिक कौण्डिन्य से। कौण्डिन्य शाण्डिल्य से। शाण्डिल्य कौशिक से और गौतम से। गौतम" },
+    { "ref": "4.6.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "from Agniveshya. Agniveshya from Gargya. Gargya from Gargya. Gargya from Gautama. Gautama from Saitava. Saitava from Parasharyayana. Parasharyayana from Gargyayana. Gargyayana from Uddalakayana. Uddalakayana from Jabalayana. Jabalayana from Madhyandinayana. Madhyandinayana from Saukarayana. Saukarayana from Kashayana. Kashayana from Sayakayana. Sayakayana from Kaushikayani. Kaushikayani from",
+      "gu": "અગ્નિવેશ્યથી. અગ્નિવેશ્ય ગાર્ગ્યથી. ગાર્ગ્ય ગાર્ગ્યથી. ગાર્ગ્ય ગૌતમથી. ગૌતમ સૈતવથી. સૈતવ પારાશર્યાયણથી. પારાશર્યાયણ ગાર્ગ્યાયણથી. ગાર્ગ્યાયણ ઉદ્દાલકાયનથી. ઉદ્દાલકાયન જાબાલાયનથી. જાબાલાયન માધ્યન્દિનાયનથી. માધ્યન્દિનાયન સૌકરાયણથી. સૌકરાયણ કાષાયણથી. કાષાયણ સાયકાયનથી. સાયકાયન કૌશિકાયનિથી. કૌશિકાયનિ",
+      "hi": "अग्निवेश्य से। अग्निवेश्य गार्ग्य से। गार्ग्य गार्ग्य से। गार्ग्य गौतम से। गौतम सैतव से। सैतव पाराशर्यायण से। पाराशर्यायण गार्ग्यायण से। गार्ग्यायण उद्दालकायन से। उद्दालकायन जाबालायन से। जाबालायन माध्यन्दिनायन से। माध्यन्दिनायन सौकरायण से। सौकरायण काषायण से। काषायण सायकायन से। सायकायन कौशिकायनि से। कौशिकायनि" },
+    { "ref": "4.6.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "from Ghritakaushika. Ghritakaushika from Parasharya. Parasharya from Parasharya. Parasharya from Jatukarnya. Jatukarnya from Asurayana and from Yaska. Asurayana from Traivani. Traivani from Aupajandhani. Aupajandhani from Asuri. Asuri from Bharadvaja. Bharadvaja from Atreya. Atreya from Manti. Manti from Gautama. Gautama from Gautama. Gautama from Vatsya. Vatsya from Shandilya. Shandilya from Kaishorya Kapya. Kaishorya Kapya from Kumaraharita. Kumaraharita from Galava. Galava from Vidarbhikaundinya. Vidarbhikaundinya from Vatsanapat Babhrava. Vatsanapat Babhrava from Pathin Saubhara. Pathin Saubhara from Ayasya Angirasa. Ayasya Angirasa from Abhuti Tvashtra. Abhuti Tvashtra from Vishvarupa Tvashtra. Vishvarupa Tvashtra from the two Ashvins. The Ashvins from Dadhyanch Atharvana. Dadhyanch Atharvana from Atharvan Daiva. Atharvan Daiva from Mrityu Pradhvamsana. Mrityu Pradhvamsana from Pradhvamsana. Pradhvamsana from Ekarshi. Ekarshi from Viprajitti. Viprajitti from Vyashti. Vyashti from Sanaru. Sanaru from Sanatana. Sanatana from Sanaga. Sanaga from Parameshthin. Parameshthin from Brahman. Brahman is the Self-existent. Salutation to Brahman.",
+      "gu": "ઘૃતકૌશિકથી. ઘૃતકૌશિક પારાશર્યથી. પારાશર્ય પારાશર્યથી. પારાશર્ય જાતુકર્ણ્યથી. જાતુકર્ણ્ય આસુરાયણથી અને યાસ્કથી. આસુરાયણ ત્રૈવણિથી. ત્રૈવણિ ઔપજન્ધનિથી. ઔપજન્ધનિ આસુરિથી. આસુરિ ભારદ્વાજથી. ભારદ્વાજ આત્રેયથી. આત્રેય માણ્ટિથી. માણ્ટિ ગૌતમથી. ગૌતમ ગૌતમથી. ગૌતમ વાત્સ્યથી. વાત્સ્ય શાણ્ડિલ્યથી. શાણ્ડિલ્ય કૈશોર્ય કાપ્યથી. કૈશોર્ય કાપ્ય કુમારહરિતથી. કુમારહરિત ગાલવથી. ગાલવ વિદર્ભીકૌણ્ડિન્યથી. વિદર્ભીકૌણ્ડિન્ય વત્સનપાત્ બાભ્રવથી. વત્સનપાત્ બાભ્રવ પથિન્ સૌભરથી. પથિન્ સૌભર અયાસ્ય આંગિરસથી. અયાસ્ય આંગિરસ આભૂતિ ત્વાષ્ટ્રથી. આભૂતિ ત્વાષ્ટ્ર વિશ્વરૂપ ત્વાષ્ટ્રથી. વિશ્વરૂપ ત્વાષ્ટ્ર બે અશ્વિનોથી. અશ્વિનો દધ્યંચ આથર્વણથી. દધ્યંચ આથર્વણ અથર્વા દૈવથી. અથર્વા દૈવ મૃત્યુ પ્રાધ્વંસનથી. મૃત્યુ પ્રાધ્વંસન પ્રાધ્વંસનથી. પ્રાધ્વંસન એકર્ષિથી. એકર્ષિ વિપ્રજિત્તિથી. વિપ્રજિત્તિ વ્યષ્ટિથી. વ્યષ્ટિ સનારુથી. સનારુ સનાતનથી. સનાતન સનગથી. સનગ પરમેષ્ઠીથી. પરમેષ્ઠી બ્રહ્મથી. બ્રહ્મ સ્વયંભૂ છે. બ્રહ્મને નમસ્કાર.",
+      "hi": "घृतकौशिक से। घृतकौशिक पाराशर्य से। पाराशर्य पाराशर्य से। पाराशर्य जातुकर्ण्य से। जातुकर्ण्य आसुरायण से और यास्क से। आसुरायण त्रैवणि से। त्रैवणि औपजन्धनि से। औपजन्धनि आसुरि से। आसुरि भारद्वाज से। भारद्वाज आत्रेय से। आत्रेय माण्टि से। माण्टि गौतम से। गौतम गौतम से। गौतम वात्स्य से। वात्स्य शाण्डिल्य से। शाण्डिल्य कैशोर्य काप्य से। कैशोर्य काप्य कुमारहरित से। कुमारहरित गालव से। गालव विदर्भीकौण्डिन्य से। विदर्भीकौण्डिन्य वत्सनपात् बाभ्रव से। वत्सनपात् बाभ्रव पथिन् सौभर से। पथिन् सौभर अयास्य आंगिरस से। अयास्य आंगिरस आभूति त्वाष्ट्र से। आभूति त्वाष्ट्र विश्वरूप त्वाष्ट्र से। विश्वरूप त्वाष्ट्र दोनों अश्विनों से। अश्विन दध्यंच आथर्वण से। दध्यंच आथर्वण अथर्वा दैव से। अथर्वा दैव मृत्यु प्राध्वंसन से। मृत्यु प्राध्वंसन प्राध्वंसन से। प्राध्वंसन एकर्षि से। एकर्षि विप्रजित्ति से। विप्रजित्ति व्यष्टि से। व्यष्टि सनारु से। सनारु सनातन से। सनातन सनग से। सनग परमेष्ठी से। परमेष्ठी ब्रह्म से। ब्रह्म स्वयंभू है। ब्रह्म को नमस्कार।" },
+    { "ref": "5.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "That is full; this is full; from the full the full comes forth. Taking the full from the full, the full alone remains. Brahman is space. Ancient is space. Space is the airy. So said the son of Kauravyayani. This is the Veda, the Brahmins know; by it one knows whatever is to be known.",
+      "gu": "તે પૂર્ણ છે; આ પૂર્ણ છે; પૂર્ણમાંથી પૂર્ણ ઉદ્ભવે છે. પૂર્ણમાંથી પૂર્ણ લઈ લેતાં પૂર્ણ જ બાકી રહે છે. ખ બ્રહ્મ છે. ખ પુરાણ છે. ખ વાયુયુક્ત છે. એમ કૌરવ્યાયણીના પુત્રે કહ્યું. આ વેદ છે, બ્રાહ્મણો જાણે છે; આના વડે જે જાણવા યોગ્ય છે તે જાણી લેવાય છે.",
+      "hi": "वह पूर्ण है; यह पूर्ण है; पूर्ण से पूर्ण उत्पन्न होता है। पूर्ण से पूर्ण लेने पर पूर्ण ही शेष रहता है। ख ब्रह्म है। ख पुराण है। ख वायुयुक्त है। ऐसा कौरव्यायणी के पुत्र ने कहा। यह वेद है, ब्राह्मण जानते हैं; इससे जो जानने योग्य है वह जान लिया जाता है।" }
+  ],
+  "summary": {
+    "gu": "ચોથા અધ્યાયના અંતે ગુરુ-શિષ્ય પરંપરાની લાંબી યાદી આવે છે, જે પૌતિમાષ્યથી શરૂ થઈ સ્વયંભૂ બ્રહ્મ સુધી પહોંચે છે અને બ્રહ્મને નમસ્કારથી પૂરી થાય છે. પાંચમા અધ્યાયનો આરંભ પૂર્ણના મંત્રથી થાય છે, જેમાં પૂર્ણમાંથી પૂર્ણ લેવા છતાં પૂર્ણ જ બાકી રહે છે. ખ એટલે બ્રહ્મ એમ પણ કહેવાયું છે.",
+    "en": "The fourth chapter closes with a long list of teachers and pupils, running from Pautimashya up to the self-existent Brahman and ending with a salutation to Brahman. The fifth chapter opens with the verse of the full, where taking the full from the full leaves the full. Brahman is also called space.",
+    "hi": "चौथे अध्याय के अंत में गुरु-शिष्य परंपरा की लंबी सूची है, जो पौतिमाष्य से आरंभ होकर स्वयंभू ब्रह्म तक जाती है और ब्रह्म को नमस्कार से समाप्त होती है। पाँचवें अध्याय का आरंभ पूर्ण के मंत्र से होता है, जिसमें पूर्ण से पूर्ण लेने पर भी पूर्ण ही शेष रहता है। ख को ब्रह्म भी कहा गया है।"
+  },
+  "keyTeaching": {
+    "gu": "પૂર્ણમાંથી પૂર્ણ લઈ લેવા છતાં પૂર્ણ જ બાકી રહે છે, અને આ પરંપરા અંતે સ્વયંભૂ બ્રહ્મ સુધી પહોંચે છે.",
+    "en": "Though the full is taken from the full, the full alone remains, and the line of teachers leads back to the self-existent Brahman.",
+    "hi": "पूर्ण से पूर्ण लेने पर भी पूर्ण ही शेष रहता है, और यह परंपरा अंत में स्वयंभू ब्रह्म तक पहुँचती है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "પૂર્ણમાંથી પૂર્ણ લઈ લેતાં પૂર્ણ જ બાકી રહે છે.", "en": "When the full is taken from the full, the full alone remains.", "hi": "पूर्ण से पूर्ण लेने पर पूर्ण ही शेष रहता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'પૂર્ણમાંથી પૂર્ણ લઈ લેતાં પૂર્ણ જ બાકી રહે છે.'", "en": "The text says: 'Taking the full from the full, the full alone remains.'", "hi": "ग्रंथ कहता है: 'पूर्ण से पूर्ण लेने पर पूर्ण ही शेष रहता है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "વંશની યાદી યાજ્ઞવલ્ક્યના નામથી પૂરી થાય છે.", "en": "The list of the lineage ends with the name of Yajnavalkya.", "hi": "वंश की सूची याज्ञवल्क्य के नाम पर समाप्त होती है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "યાદી પરમેષ્ઠી, બ્રહ્મ અને સ્વયંભૂ સુધી પહોંચે છે અને 'બ્રહ્મને નમસ્કાર' સાથે પૂરી થાય છે.", "en": "The list reaches Parameshthin, Brahman and the Self-existent, and ends with 'Salutation to Brahman.'", "hi": "सूची परमेष्ठी, ब्रह्म और स्वयंभू तक पहुँचती है और 'ब्रह्म को नमस्कार' पर समाप्त होती है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગ્રંથ અનુસાર પરમેષ્ઠી કોની પાસેથી પ્રાપ્ત કરે છે?", "en": "According to the text, from whom does Parameshthin receive?", "hi": "ग्रंथ के अनुसार परमेष्ठी किससे प्राप्त करता है?" },
+      "options": { "gu": ["સનગથી", "અશ્વિનોથી", "બ્રહ્મથી", "મૃત્યુથી"], "en": ["From Sanaga", "From the Ashvins", "From Brahman", "From Mrityu"], "hi": ["सनग से", "अश्विनों से", "ब्रह्म से", "मृत्यु से"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'પરમેષ્ઠી બ્રહ્મથી.'", "en": "The text says: 'Parameshthin from Brahman.'", "hi": "ग्रंथ में कहा है: 'परमेष्ठी ब्रह्म से।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "પાંચમા અધ્યાયના આરંભે 'ખ' વિશે શું કહ્યું છે?", "en": "What is said about 'kham' at the opening of the fifth chapter?", "hi": "पाँचवें अध्याय के आरंभ में 'ख' के विषय में क्या कहा गया है?" },
+      "options": { "gu": ["ખ નાશવંત છે", "ખ મૃત્યુ છે", "ખ ધન છે", "ખ બ્રહ્મ છે"], "en": ["Kham is perishable", "Kham is death", "Kham is wealth", "Kham is Brahman"], "hi": ["ख नाशवान है", "ख मृत्यु है", "ख धन है", "ख ब्रह्म है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'ખ બ્રહ્મ છે. ખ પુરાણ છે.'", "en": "The text says: 'Brahman is space. Ancient is space.'", "hi": "ग्रंथ कहता है: 'ख ब्रह्म है। ख पुराण है।'" }
+    }
+  ]
+}

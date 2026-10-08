@@ -1,0 +1,70 @@
+{
+  "id": 83,
+  "title": { "en": "Death, Hunger and the Making of the Self", "gu": "મૃત્યુ, ક્ષુધા અને આત્માની રચના", "hi": "मृत्यु, क्षुधा और आत्मा की रचना" },
+  "units": [
+    { "ref": "1.2.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "In the beginning there was nothing here at all. This was covered by death alone, by hunger; for hunger is death. He made up his mind, 'Let me have a self.' He went about worshipping. As he worshipped, the waters arose. 'While I worshipped, delight arose for me,' he thought; that is the arka-ness of the fire called arka. Delight comes to him who knows thus the arka-ness of arka.",
+      "gu": "આરંભમાં અહીં કંઈ જ નહોતું. આ સર્વ મૃત્યુથી જ, ક્ષુધાથી, ઢંકાયેલું હતું; કેમ કે ક્ષુધા જ મૃત્યુ છે. તેણે મન કર્યું, 'મને આત્મા હોય.' તે અર્ચના કરતો ફર્યો. અર્ચના કરતા તેનાથી જળ ઉત્પન્ન થયું. 'અર્ચના કરતાં મને સુખ થયું,' એમ તેણે વિચાર્યું; એ જ અર્ક્યનું અર્કપણું છે. જે આ રીતે અર્ક્યના અર્કપણાને જાણે છે, તેને સુખ થાય છે.",
+      "hi": "आरंभ में यहाँ कुछ भी नहीं था। यह सब मृत्यु से ही, क्षुधा से, ढका हुआ था; क्योंकि क्षुधा ही मृत्यु है। उसने मन किया, 'मुझे आत्मा हो।' वह अर्चना करता हुआ विचरा। अर्चना करते हुए उससे जल उत्पन्न हुआ। 'अर्चना करते हुए मुझे सुख हुआ,' ऐसा उसने सोचा; वही अर्क्य का अर्कत्व है। जो इस प्रकार अर्क्य के अर्कत्व को जानता है, उसे सुख होता है।" },
+    { "ref": "1.2.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The waters are arka. What was the froth of the waters thickened and became the earth. On it he exerted himself. From him, wearied and heated, the essence of heat came forth: fire.",
+      "gu": "જળ અર્ક છે. જળનો જે ફીણ હતો તે ઘટ્ટ થયો; તે પૃથ્વી બન્યો. તેના પર તેણે શ્રમ કર્યો. તે શ્રાંત અને તપ્ત થયેલામાંથી તેજનો રસ, અગ્નિ, પ્રગટ્યો.",
+      "hi": "जल अर्क है। जल का जो फेन था वह घना हुआ; वह पृथ्वी बनी। उस पर उसने श्रम किया। उस श्रांत और तप्त से तेज का रस, अग्नि, प्रकट हुआ।" },
+    { "ref": "1.2.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He divided himself threefold: the sun a third, the wind a third. This prana is thus divided in three. The eastern direction is his head, and these two are his shoulders. Then the western direction is his tail, and these two are his hips. The south and the north are his flanks. Heaven is his back, the atmosphere his belly, this earth his chest. He is established in the waters. Wherever he goes, he stands firm there; so he who knows thus.",
+      "gu": "તેણે પોતાને ત્રણ ભાગમાં વહેંચ્યો: ત્રીજો ભાગ આદિત્ય, ત્રીજો ભાગ વાયુ. આ પ્રાણ આ રીતે ત્રણ પ્રકારે વિહિત છે. તેનું માથું પૂર્વ દિશા છે, અને પેલી અને પેલી બે તેના ખભા છે. પછી તેનું પૂંછડું પશ્ચિમ દિશા છે, અને પેલી અને પેલી બે તેની સાથળો છે. દક્ષિણ અને ઉત્તર તેની બાજુઓ છે. દ્યુલોક પીઠ છે, અંતરિક્ષ પેટ છે, આ પૃથ્વી છાતી છે. તે જળમાં પ્રતિષ્ઠિત છે. જ્યાં ક્યાંય તે જાય છે, ત્યાં જ તે પ્રતિષ્ઠિત થાય છે; એમ જ આ રીતે જાણનાર.",
+      "hi": "उसने अपने को तीन भागों में बाँटा: तीसरा भाग आदित्य, तीसरा भाग वायु। यह प्राण इस प्रकार तीन प्रकार से विहित है। उसका सिर पूर्व दिशा है, और वह और वह दो उसके कंधे हैं। फिर उसकी पूँछ पश्चिम दिशा है, और वह और वह दो उसकी जाँघें हैं। दक्षिण और उत्तर उसकी पार्श्व हैं। द्युलोक पीठ है, अंतरिक्ष पेट है, यह पृथ्वी छाती है। वह जल में प्रतिष्ठित है। जहाँ कहीं वह जाता है, वहीं प्रतिष्ठित होता है; वैसे ही इस प्रकार जानने वाला।" },
+    { "ref": "1.2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He desired, 'Let a second self be born to me.' By mind he united with speech: hunger, death. What was the seed became the year. Before that there had been no year. He bore him for as long as a year, and after that length of time he sent him forth. When he was born, he opened his mouth toward him. He cried 'bhan'; that became speech.",
+      "gu": "તેણે ઇચ્છ્યું, 'મારો બીજો આત્મા ઉત્પન્ન થાય.' તે મન વડે વાણી સાથે જોડાયો: ક્ષુધા, મૃત્યુ. જે રેતસ્ હતું તે સંવત્સર બન્યું. તે પહેલાં સંવત્સર નહોતો. તેણે જેટલો સંવત્સર હોય તેટલો કાળ તેને ધારણ કર્યો. તેટલા કાળ પછી તેણે તેને સર્જ્યો. તે જન્મતાં તેની તરફ તેણે મુખ ફાડ્યું. તેણે 'ભાણ્' એવો અવાજ કર્યો; તે જ વાણી બની.",
+      "hi": "उसने इच्छा की, 'मेरा दूसरा आत्मा उत्पन्न हो।' वह मन से वाणी के साथ संयुक्त हुआ: क्षुधा, मृत्यु। जो रेतस् था वह संवत्सर बना। उससे पहले संवत्सर नहीं था। उसने जितना संवत्सर होता है उतने काल तक उसे धारण किया। उतने काल के बाद उसने उसे रचा। उसके जन्म लेते ही उसकी ओर उसने मुख फाड़ा। उसने 'भाण्' ऐसा शब्द किया; वही वाणी बनी।" },
+    { "ref": "1.2.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He thought, 'If I kill him, I shall make very little food.' With that speech, with that self, he created all this, whatever there is: the rik verses, the yajus formulas, the saman chants, the metres, the sacrifices, creatures and animals. Whatever he created, he began to eat. 'He eats everything,' so it is the aditi-ness of Aditi. He becomes the eater of everything, and everything becomes his food, who thus knows the aditi-ness of Aditi.",
+      "gu": "તેણે વિચાર્યું, 'જો હું આને હણીશ, તો ખૂબ ઓછું અન્ન બનાવીશ.' તે વાણી વડે, તે આત્મા વડે, તેણે આ સર્વ સર્જ્યું, જે કંઈ આ છે: ઋચાઓ, યજુષ્, સામ, છંદો, યજ્ઞો, પ્રજા, પશુઓ. જે જે તેણે સર્જ્યું, તે તે ખાવા તેણે માંડ્યું. 'તે સર્વ ખાય છે,' તે જ અદિતિનું અદિતિપણું છે. જે આ રીતે અદિતિના અદિતિપણાને જાણે છે, તે સર્વનો ભોક્તા બને છે, અને સર્વ તેનું અન્ન બને છે.",
+      "hi": "उसने सोचा, 'यदि मैं इसे मारूँगा, तो बहुत थोड़ा अन्न बनाऊँगा।' उस वाणी से, उस आत्मा से, उसने यह सब रचा, जो कुछ यह है: ऋचाएँ, यजुष्, साम, छंद, यज्ञ, प्रजा, पशु। जो-जो उसने रचा, उसे उसने खाना आरंभ किया। 'वह सब खाता है,' यही अदिति का अदितित्व है। जो इस प्रकार अदिति के अदितित्व को जानता है, वह सबका भोक्ता होता है, और सब उसका अन्न होता है।" },
+    { "ref": "1.2.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He desired, 'Let me sacrifice again with a greater sacrifice.' He wearied himself; he performed tapas. From him, wearied and heated, glory and vigour departed. The pranas are glory and vigour. When the pranas had departed, his body began to swell. His mind was in the body alone.",
+      "gu": "તેણે ઇચ્છ્યું, 'હું મોટા યજ્ઞ વડે ફરી યજન કરું.' તેણે શ્રમ કર્યો; તેણે તપ કર્યું. તે શ્રાંત અને તપ્ત થયેલામાંથી યશ અને વીર્ય નીકળી ગયાં. પ્રાણો જ યશ અને વીર્ય છે. પ્રાણો નીકળી જતાં શરીર ફૂલવા લાગ્યું. તેનું મન શરીરમાં જ હતું.",
+      "hi": "उसने इच्छा की, 'मैं बड़े यज्ञ से फिर यजन करूँ।' उसने श्रम किया; उसने तप किया। उस श्रांत और तप्त से यश और वीर्य निकल गए। प्राण ही यश और वीर्य हैं। प्राणों के निकल जाने पर शरीर फूलने लगा। उसका मन शरीर में ही था।" },
+    { "ref": "1.2.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He desired, 'Let this of mine be fit for sacrifice; let me have a self through it.' Then a horse came into being. Because it swelled, it became fit for sacrifice; that is the ashvamedha-ness of the ashvamedha. He indeed knows the ashvamedha who knows it thus. Without having obtained it, he thought of it as his own. After a year he gave it to himself, and the other animals he handed over to the deities. Therefore they offer the consecrated victim, belonging to all the deities, as Prajapati's. This indeed is the ashvamedha, he who gives heat. His self is the year. This fire is arka; these worlds are his selves. These two are the arka and the ashvamedha. They again become one deity, death alone. He wins over death again; death does not reach him; death becomes his self; he attains the full span of life; he becomes one of these deities.",
+      "gu": "તેણે ઇચ્છ્યું, 'આ મારું યજ્ઞયોગ્ય થાય; તેના વડે મને આત્મા હોય.' ત્યારે અશ્વ ઉત્પન્ન થયો. તે ફૂલ્યો, તેથી યજ્ઞયોગ્ય બન્યો; એ જ અશ્વમેધનું અશ્વમેધપણું છે. જે આને આ રીતે જાણે છે, તે જ અશ્વમેધને જાણે છે. તેને મેળવ્યા વિના જ તેણે તેને પોતાનો માન્યો. એક વર્ષ પછી તેણે તેને પોતાને માટે અર્પ્યો, અને બીજાં પશુઓ દેવતાઓને સોંપ્યાં. તેથી સર્વ દેવતાઓના, અભિષિક્ત પ્રાજાપત્ય પશુને યજ્ઞમાં અર્પે છે. આ જે તપે છે તે જ ખરેખર અશ્વમેધ છે. તેનો આત્મા સંવત્સર છે. આ અગ્નિ અર્ક છે; આ લોકો તેના આત્માઓ છે. તે આ બે અર્ક અને અશ્વમેધ છે. તે ફરી એક જ દેવતા બને છે, મૃત્યુ જ. તે ફરી મૃત્યુને જીતે છે; મૃત્યુ તેને પામતું નથી; મૃત્યુ તેનો આત્મા બને છે; તે સંપૂર્ણ આયુષ્યને પામે છે; તે આ દેવતાઓમાંનો એક બને છે.",
+      "hi": "उसने इच्छा की, 'यह मेरा यज्ञ के योग्य हो; इससे मुझे आत्मा हो।' तब अश्व उत्पन्न हुआ। वह फूला, इसलिए यज्ञ के योग्य बना; यही अश्वमेध का अश्वमेधत्व है। जो इसे इस प्रकार जानता है, वही अश्वमेध को जानता है। उसे प्राप्त किए बिना ही उसने उसे अपना माना। एक वर्ष के बाद उसने उसे अपने लिए अर्पित किया, और दूसरे पशुओं को देवताओं को सौंपा। इसीलिए सब देवताओं के, अभिषिक्त प्राजापत्य पशु को यज्ञ में अर्पित करते हैं। यह जो तपता है वही निश्चय ही अश्वमेध है। उसका आत्मा संवत्सर है। यह अग्नि अर्क है; ये लोक उसके आत्मा हैं। वे ये दो अर्क और अश्वमेध हैं। वे फिर एक ही देवता होते हैं, मृत्यु ही। वह पुनर्मृत्यु को जीतता है; मृत्यु उसे नहीं पाती; मृत्यु उसका आत्मा बनती है; वह पूर्ण आयु को प्राप्त होता है; वह इन देवताओं में से एक होता है।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ કહે છે કે આરંભમાં સર્વ મૃત્યુ, એટલે ક્ષુધા, વડે ઢંકાયેલું હતું, અને તેણે આત્મા ઇચ્છીને જળ, પૃથ્વી અને અગ્નિ ઉત્પન્ન કર્યાં. તેણે પોતાને આદિત્ય, વાયુ અને અગ્નિ રૂપે ત્રણ ભાગમાં વહેંચ્યો, અને વાણી તથા સંવત્સર ઉત્પન્ન કર્યાં, અને પછી સર્વ સર્જન ખાવા માંડ્યું. શ્રમ અને તપ પછી તેનામાંથી પ્રાણ નીકળતાં અશ્વ ઉત્પન્ન થયો, અને અશ્વમેધને જાણનાર મૃત્યુને જીતે છે.",
+    "en": "The text says that in the beginning all was covered by death, which is hunger, and that, desiring a self, he brought forth water, earth and fire. He divided himself threefold as sun, wind and fire, produced speech and the year, and then began to eat all he had made. After toil and tapas the breaths left him and a horse came into being; one who knows the ashvamedha conquers death.",
+    "hi": "ग्रंथ कहता है कि आरंभ में सब मृत्यु, अर्थात क्षुधा, से ढका था, और आत्मा की इच्छा करके उसने जल, पृथ्वी और अग्नि उत्पन्न किए। उसने अपने को आदित्य, वायु और अग्नि के रूप में तीन भागों में बाँटा, और वाणी तथा संवत्सर उत्पन्न किए, और फिर सारी रचना को खाना आरंभ किया। श्रम और तप के बाद उससे प्राण निकलने पर अश्व उत्पन्न हुआ, और अश्वमेध को जानने वाला मृत्यु को जीतता है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્જનના આરંભમાં મૃત્યુ, ક્ષુધા, હતું; અશ્વમેધ અને અર્કને જાણનાર ફરી મૃત્યુને જીતે છે.",
+    "en": "At the beginning of creation there was death, which is hunger; one who knows the ashvamedha and arka conquers death again.",
+    "hi": "सृष्टि के आरंभ में मृत्यु, अर्थात क्षुधा, थी; अश्वमेध और अर्क को जानने वाला पुनः मृत्यु को जीतता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે આરંભમાં અહીં જળ જ હતું.", "en": "The text says that in the beginning there was only water here.", "hi": "ग्रंथ कहता है कि आरंभ में यहाँ केवल जल ही था।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આરંભમાં અહીં કંઈ જ નહોતું, સર્વ મૃત્યુથી ઢંકાયેલું હતું.", "en": "The text says that in the beginning nothing was here, and all was covered by death.", "hi": "ग्रंथ कहता है कि आरंभ में यहाँ कुछ भी नहीं था, सब मृत्यु से ढका था।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથમાં ક્ષુધાને મૃત્યુ કહી છે.", "en": "The text says that hunger is death.", "hi": "ग्रंथ में क्षुधा को मृत्यु कहा गया है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "1.2.1 માં કહ્યું છે: 'અશનાયા હિ મૃત્યુઃ' - ક્ષુધા જ મૃત્યુ છે.", "en": "1.2.1 says that hunger is indeed death.", "hi": "1.2.1 में कहा है कि क्षुधा ही मृत्यु है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "જળનો ફીણ ઘટ્ટ થઈને શું બન્યો?", "en": "What did the froth of the waters become when it thickened?", "hi": "जल का फेन घना होकर क्या बना?" },
+      "options": { "gu": ["આકાશ", "સૂર્ય", "પૃથ્વી", "વાયુ"], "en": ["Space", "The sun", "The earth", "The wind"], "hi": ["आकाश", "सूर्य", "पृथ्वी", "वायु"] },
+      "explanation": { "gu": "જળનો જે ફીણ હતો તે ઘટ્ટ થયો અને પૃથ્વી બન્યો.", "en": "The froth of the waters thickened and became the earth.", "hi": "जल का जो फेन था वह घना हुआ और पृथ्वी बना।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "અશ્વ કેવી રીતે ઉત્પન્ન થયો?", "en": "How did the horse come into being?", "hi": "अश्व कैसे उत्पन्न हुआ?" },
+      "options": { "gu": ["જળમાંથી સીધો", "વાણીના અવાજથી", "પૃથ્વીમાંથી", "શરીર ફૂલવાથી, પ્રાણો નીકળી ગયા પછી"], "en": ["Directly from the waters", "From the sound of speech", "From the earth", "From the swelling of the body after the breaths had departed"], "hi": ["सीधे जल से", "वाणी के शब्द से", "पृथ्वी से", "प्राणों के निकल जाने के बाद शरीर के फूलने से"] },
+      "explanation": { "gu": "પ્રાણો નીકળી જતાં શરીર ફૂલવા લાગ્યું, અને ત્યારે તેમાંથી અશ્વ ઉત્પન્ન થયો.", "en": "When the breaths departed the body began to swell, and then a horse came into being.", "hi": "प्राणों के निकल जाने पर शरीर फूलने लगा, और तब उससे अश्व उत्पन्न हुआ।" }
+    }
+  ]
+}

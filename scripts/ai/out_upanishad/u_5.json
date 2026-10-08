@@ -1,0 +1,94 @@
+{
+  "id": 5,
+  "title": { "en": "Nachiketa Refuses Every Temptation", "gu": "નચિકેતા દરેક પ્રલોભનને નકારે છે", "hi": "नचिकेता हर प्रलोभन को ठुकराता है" },
+  "units": [
+    { "ref": "1.1.17", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "One who has kindled the Nachiketa fire three times, joined with the three, and performed the three works, crosses beyond birth and death. Knowing the adorable god born of Brahman, and beholding him, he attains utter peace.",
+      "gu": "ત્રણ વાર નાચિકેત અગ્નિ ચયન કરનાર, ત્રણ સાથે જોડાઈને ત્રણ કર્મો કરનાર, જન્મ અને મૃત્યુને તરી જાય છે. બ્રહ્મમાંથી પ્રગટેલા સ્તુતિપાત્ર દેવને જાણીને અને જોઈને તે અત્યંત શાંતિ પામે છે.",
+      "hi": "तीन बार नाचिकेत अग्नि का चयन करने वाला, तीनों से जुड़कर तीन कर्म करने वाला, जन्म और मृत्यु को पार कर जाता है। ब्रह्म से उत्पन्न स्तुति-योग्य देव को जानकर और देखकर वह अत्यंत शांति को प्राप्त होता है।" },
+    { "ref": "1.1.18", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "One who has known these three, the Triple Nachiketa, and who knowing thus builds the Nachiketa fire, throws off the snares of death before him, passes beyond sorrow, and rejoices in the world of heaven.",
+      "gu": "ત્રિણાચિકેત આ ત્રણને જાણીને, જે આમ જાણનાર નાચિકેત અગ્નિનું ચયન કરે છે, તે મૃત્યુના પાશને પહેલેથી જ દૂર ફેંકીને, શોકથી પર થઈને સ્વર્ગલોકમાં આનંદ પામે છે.",
+      "hi": "त्रिणाचिकेत इन तीनों को जानकर, जो इस प्रकार जानने वाला नाचिकेत अग्नि का चयन करता है, वह मृत्यु के पाशों को पहले ही दूर फेंककर, शोक से परे होकर स्वर्गलोक में आनंद पाता है।" },
+    { "ref": "1.1.19", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This is your fire of heaven, Nachiketa, which you chose as your second boon. People will call this fire yours alone. Choose the third boon, Nachiketa.",
+      "gu": "હે નચિકેતા, આ તારો સ્વર્ગ આપનાર અગ્નિ છે, જે તેં બીજા વરદાન તરીકે માગ્યો. લોકો આ અગ્નિને તારા જ નામે ઓળખશે. હે નચિકેતા, ત્રીજું વરદાન માગ.",
+      "hi": "हे नचिकेता, यह तेरा स्वर्ग देने वाला अग्नि है, जिसे तूने दूसरे वरदान के रूप में माँगा। लोग इस अग्नि को तेरे ही नाम से कहेंगे। हे नचिकेता, तीसरा वरदान माँग।" },
+    { "ref": "1.1.20", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "question",
+      "en": "This doubt that there is about a man who has departed: some say 'he is,' others say 'he is not.' Taught by you, I would know this. This is the third of the boons.",
+      "gu": "મરેલા મનુષ્ય વિશે આ જે સંશય છે, કોઈ કહે છે 'તે છે', અને કોઈ કહે છે 'તે નથી'. તમારાથી ઉપદેશ પામીને હું આ જાણું; વરદાનોમાં આ ત્રીજું વરદાન છે.",
+      "hi": "मरे हुए मनुष्य के विषय में जो यह संशय है, कोई कहते हैं 'वह है', और कोई कहते हैं 'वह नहीं है'। आपसे उपदेश पाकर मैं इसे जानूँ; वरदानों में यह तीसरा वरदान है।" },
+    { "ref": "1.1.21", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Even the gods once had doubt about this; it is not easy to understand, for this matter is subtle. Choose another boon, Nachiketa. Do not press me; release me from this.",
+      "gu": "આ વિષયમાં પૂર્વે દેવોને પણ સંશય થયો હતો; તે સહેલાઈથી જાણી શકાતું નથી, કેમ કે આ ધર્મ સૂક્ષ્મ છે. હે નચિકેતા, બીજું વરદાન માગ; મને દબાવ નહિ, આને છોડી દે.",
+      "hi": "इस विषय में पहले देवताओं को भी संशय हुआ था; यह सरलता से जाना नहीं जा सकता, क्योंकि यह धर्म सूक्ष्म है। हे नचिकेता, दूसरा वरदान माँग; मुझे विवश मत कर, इसे छोड़ दे।" },
+    { "ref": "1.1.22", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "answer",
+      "en": "Even the gods had doubt about this, you say, O Death, and it is not easy to know. But no other teacher like you can be found to speak of it, and no other boon equals this.",
+      "gu": "હે મૃત્યુ, તમે કહો છો કે આ વિષયમાં દેવોને પણ સંશય થયો હતો અને તે સહેલાઈથી જાણી શકાતું નથી. પણ તેને કહેનાર તમારા જેવો બીજો મળી શકે તેમ નથી, અને આના જેવું બીજું કોઈ વરદાન નથી.",
+      "hi": "हे मृत्यु, आप कहते हैं कि इस विषय में देवताओं को भी संशय हुआ था और यह सरलता से जाना नहीं जा सकता। पर इसे कहने वाला आपके समान दूसरा नहीं मिल सकता, और इसके तुल्य दूसरा कोई वरदान नहीं है।" },
+    { "ref": "1.1.23", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Choose sons and grandsons who live a hundred years, many cattle, elephants, gold and horses. Choose a vast domain of earth, and live yourself as many autumns as you wish.",
+      "gu": "સો વર્ષ જીવનારા પુત્રો અને પૌત્રો માગ, ઘણાં પશુઓ, હાથી, સોનું અને ઘોડા માગ. પૃથ્વીનો વિશાળ વિસ્તાર માગ, અને તું પોતે જેટલાં વર્ષ ઇચ્છે તેટલાં જીવ.",
+      "hi": "सौ वर्ष जीने वाले पुत्र और पौत्र माँग, बहुत पशु, हाथी, सोना और घोड़े माँग। पृथ्वी का विशाल विस्तार माँग, और स्वयं जितने वर्ष चाहे उतने जी।" },
+    { "ref": "1.1.24", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "If you think this an equal boon, choose wealth and long life. Be, Nachiketa, lord over a great land; I make you an enjoyer of desires.",
+      "gu": "જો તું આને સમાન વરદાન માને, તો ધન અને દીર્ઘ જીવન માગ. હે નચિકેતા, તું વિશાળ ભૂમિનો સ્વામી થા; હું તને કામનાઓનો ભોક્તા બનાવું છું.",
+      "hi": "यदि तू इसे समान वरदान माने, तो धन और दीर्घ जीवन माँग। हे नचिकेता, तू विशाल भूमि का स्वामी हो; मैं तुझे कामनाओं का भोक्ता बनाता हूँ।" },
+    { "ref": "1.1.25", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Whatever desires are hard to win in the world of mortals, ask for all of them as you please. These maidens with chariots and musical instruments, such as men cannot obtain, I give you; be served by them. Nachiketa, do not ask about death.",
+      "gu": "મર્ત્યલોકમાં જે જે કામનાઓ દુર્લભ છે, તે સર્વ ઇચ્છા પ્રમાણે માગ. રથ અને વાજિંત્રો સાથેની આ સ્ત્રીઓ, જે મનુષ્યોને મળી શકે તેમ નથી, તે મારા તરફથી તને આપેલી છે; તેમની સેવા લે. હે નચિકેતા, મરણ વિશે ન પૂછ.",
+      "hi": "मर्त्यलोक में जो-जो कामनाएँ दुर्लभ हैं, उन सबको इच्छानुसार माँग। रथों और वाद्यों सहित ये स्त्रियाँ, जो मनुष्यों को नहीं मिल सकतीं, मैं तुझे देता हूँ; इनसे सेवा करा। हे नचिकेता, मरण के विषय में मत पूछ।" },
+    { "ref": "1.1.26", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "answer",
+      "en": "These things last only till tomorrow, O Ender; they wear away the vigor of all the senses. Even a whole life is short. Keep your horses, your dance and song.",
+      "gu": "હે અંતક, આ ભોગો આવતી કાલ સુધી જ ટકનારા છે; તે સર્વ ઇન્દ્રિયોના તેજને ક્ષીણ કરે છે. આખું જીવન પણ અલ્પ જ છે. તમારા જ વાહનો અને તમારાં જ નૃત્યગીત રહો.",
+      "hi": "हे अंतक, ये भोग कल तक ही टिकने वाले हैं; ये सब इंद्रियों के तेज को क्षीण करते हैं। पूरा जीवन भी अल्प ही है। आपके ही वाहन और आपके ही नृत्य-गीत आपके पास रहें।" },
+    { "ref": "1.1.27", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "answer",
+      "en": "A man is not to be satisfied with wealth. We shall get wealth, now that we have seen you. We shall live as long as you rule. But the boon I must choose is that one alone.",
+      "gu": "મનુષ્ય ધનથી તૃપ્ત થતો નથી. તમને જોયા પછી અમે ધન તો મેળવીશું જ. તમે જ્યાં સુધી શાસન કરશો ત્યાં સુધી અમે જીવીશું. પણ મારે જે વરદાન માગવાનું છે તે તો એ જ છે.",
+      "hi": "मनुष्य धन से तृप्त नहीं होता। आपको देख लेने के बाद हम धन तो पा ही लेंगे। जब तक आप शासन करेंगे तब तक हम जिएँगे। पर मुझे जो वरदान माँगना है, वह तो वही है।" },
+    { "ref": "1.1.28", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "answer",
+      "en": "Having approached the undecaying immortals, what decaying mortal living below, who understands, who reflects on the pleasures of beauty and delight, would rejoice in a very long life?",
+      "gu": "ક્ષય ન પામતા અમરોની પાસે પહોંચીને, નીચે રહેતો, જાણનાર ક્ષય પામતો મર્ત્ય, રૂપ અને રતિના આનંદોનું ચિંતન કરતો, અતિ લાંબા જીવનમાં કોણ રમે?",
+      "hi": "क्षय न पाने वाले अमरों के पास पहुँचकर, नीचे रहने वाला, जानने वाला क्षयशील मर्त्य, रूप और रति के आनंदों का चिंतन करता हुआ, अति दीर्घ जीवन में कौन रमेगा?" },
+    { "ref": "1.1.29", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "question",
+      "en": "Tell us, O Death, that about which they doubt, what concerns the great passage beyond. Nachiketa chooses no other boon than this one that has entered into the hidden.",
+      "gu": "હે મૃત્યુ, જેના વિશે લોકો સંશય કરે છે, જે મહાન પરલોક વિશે છે, તે અમને કહો. ગૂઢમાં પ્રવેશેલા આ વરદાન સિવાય નચિકેતા બીજું કંઈ માગતો નથી.",
+      "hi": "हे मृत्यु, जिसके विषय में लोग संशय करते हैं, जो महान परलोक के विषय में है, वह हमें बताइए। गूढ़ में प्रविष्ट इस वरदान के सिवा नचिकेता दूसरा कुछ नहीं माँगता।" }
+  ],
+  "summary": {
+    "gu": "યમ નાચિકેત અગ્નિના ફળ કહે છે અને બીજું વરદાન પૂર્ણ કરે છે. ત્રીજા વરદાનમાં નચિકેતા મૃત્યુ પછી મનુષ્યનું શું થાય છે તે પૂછે છે. યમ તેને પુત્રો, ધન, લાંબું આયુષ્ય અને ભોગોના પ્રલોભન આપે છે, પણ નચિકેતા તે સર્વને અલ્પ અને ક્ષણિક કહી નકારે છે.",
+    "en": "Yama describes the fruit of the Nachiketa fire and completes the second boon. For the third boon Nachiketa asks what becomes of a person after death. Yama offers sons, wealth, long life and pleasures, but Nachiketa rejects them all as brief and fleeting.",
+    "hi": "यम नाचिकेत अग्नि के फल बताते हैं और दूसरा वरदान पूर्ण करते हैं। तीसरे वरदान में नचिकेता पूछता है कि मृत्यु के बाद मनुष्य का क्या होता है। यम उसे पुत्र, धन, दीर्घ आयु और भोगों का प्रलोभन देते हैं, पर नचिकेता उन सबको अल्प और क्षणिक कहकर ठुकरा देता है।"
+  },
+  "keyTeaching": {
+    "gu": "ધન, આયુષ્ય અને ભોગો ક્ષણિક છે અને ઇન્દ્રિયોનું તેજ ઘટાડે છે; સાચો જિજ્ઞાસુ તેને બદલે આત્મજ્ઞાનનું વરદાન જ માગે છે.",
+    "en": "Wealth, long life and pleasures are fleeting and wear down the senses; the true seeker asks instead for knowledge of what lies beyond death.",
+    "hi": "धन, आयु और भोग क्षणिक हैं और इंद्रियों का तेज घटाते हैं; सच्चा जिज्ञासु उनके बदले आत्मज्ञान का ही वरदान माँगता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "નચિકેતાએ ત્રીજા વરદાનમાં મૃત્યુ પછીના રહસ્ય વિશે પૂછ્યું.", "en": "For the third boon Nachiketa asked about what lies beyond death.", "hi": "नचिकेता ने तीसरे वरदान में मृत्यु के बाद के रहस्य के विषय में पूछा।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૧.૨૦ માં તેણે મરેલા મનુષ્ય વિશેનો સંશય પૂછ્યો.", "en": "In 1.1.20 he asked about the doubt concerning a man who has departed.", "hi": "मंत्र १.१.२० में उसने मरे हुए मनुष्य के विषय का संशय पूछा।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "નચિકેતાએ યમે આપેલાં ધન અને લાંબા આયુષ્યના પ્રલોભન સ્વીકાર્યાં.", "en": "Nachiketa accepted the wealth and long life that Yama offered.", "hi": "नचिकेता ने यम द्वारा दिए धन और दीर्घ आयु के प्रलोभन स्वीकार कर लिए।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું કે મનુષ્ય ધનથી તૃપ્ત થતો નથી અને પોતાનું વરદાન જ માગ્યું.", "en": "He said a man is not satisfied with wealth and held to his own boon.", "hi": "उसने कहा कि मनुष्य धन से तृप्त नहीं होता और अपने ही वरदान पर अडिग रहा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "યમે કહ્યું કે આ વિષયમાં પૂર્વે કોને સંશય થયો હતો?", "en": "According to Yama, who had doubted this matter in the past?", "hi": "यम ने कहा कि इस विषय में पहले किसे संशय हुआ था?" },
+      "options": { "gu": ["ઋષિઓને", "દેવોને", "અસુરોને", "રાજાઓને"], "en": ["The rishis", "The gods", "The asuras", "Kings"], "hi": ["ऋषियों को", "देवताओं को", "असुरों को", "राजाओं को"] },
+      "explanation": { "gu": "મંત્ર ૧.૧.૨૧ માં કહ્યું છે કે દેવોને પણ અહીં સંશય થયો હતો.", "en": "Verse 1.1.21 says even the gods doubted here.", "hi": "मंत्र १.१.२१ में कहा है कि देवताओं को भी यहाँ संशय हुआ था।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "નચિકેતાએ ભોગોને શું કહ્યું?", "en": "What did Nachiketa say about the pleasures offered?", "hi": "नचिकेता ने दिए गए भोगों के बारे में क्या कहा?" },
+      "options": { "gu": ["તે શાશ્વત છે", "તે ધર્મ આપે છે", "તે આવતી કાલ સુધી જ ટકે છે અને ઇન્દ્રિયોનું તેજ ક્ષીણ કરે છે", "તે દેવોને જ મળે છે"], "en": ["They are eternal", "They bestow dharma", "They last only till tomorrow and wear away the vigor of the senses", "They are given only to gods"], "hi": ["वे शाश्वत हैं", "वे धर्म देते हैं", "वे कल तक ही टिकते हैं और इंद्रियों का तेज क्षीण करते हैं", "वे केवल देवताओं को मिलते हैं"] },
+      "explanation": { "gu": "મંત્ર ૧.૧.૨૬ માં આ કહ્યું છે.", "en": "Verse 1.1.26 says this.", "hi": "मंत्र १.१.२६ में यह कहा है।" }
+    }
+  ]
+}

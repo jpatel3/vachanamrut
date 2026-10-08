@@ -1,0 +1,90 @@
+{
+  "id": 49,
+  "title": { "en": "The Five Gatekeepers and Shandilya's Meditation", "gu": "પાંચ દ્વારપાળો અને શાંડિલ્યની ઉપાસના", "hi": "पाँच द्वारपाल और शाण्डिल्य की उपासना" },
+  "units": [
+    { "ref": "3.13.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Of this heart there are five openings belonging to the deities. The eastern opening is prana; it is the eye; it is the sun. One should meditate on this as radiance and the eating of food. He who knows this becomes radiant and an eater of food.",
+      "gu": "આ હૃદયનાં દેવતાઓનાં પાંચ છિદ્રો છે. તેનું પૂર્વ તરફનું છિદ્ર પ્રાણ છે, તે ચક્ષુ છે, તે આદિત્ય છે. તેને તેજ અને અન્નાદ્ય રૂપે ઉપાસવું. જે આમ જાણે છે તે તેજસ્વી અને અન્ન ખાનાર થાય છે.",
+      "hi": "इस हृदय के देवताओं के पाँच छिद्र हैं। उसका पूर्व की ओर का छिद्र प्राण है, वह चक्षु है, वह आदित्य है। उसकी तेज और अन्नाद्य के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह तेजस्वी और अन्न का भोक्ता होता है।" },
+    { "ref": "3.13.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the southern opening of it is vyana; it is the ear; it is the moon. One should meditate on this as splendour and fame. He who knows this becomes splendid and famous.",
+      "gu": "હવે તેનું દક્ષિણ તરફનું છિદ્ર વ્યાન છે, તે શ્રોત્ર છે, તે ચંદ્ર છે. તેને શ્રી અને યશ રૂપે ઉપાસવું. જે આમ જાણે છે તે શ્રીમાન અને યશસ્વી થાય છે.",
+      "hi": "अब उसका दक्षिण की ओर का छिद्र व्यान है, वह श्रोत्र है, वह चन्द्रमा है। उसकी श्री और यश के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह श्रीमान और यशस्वी होता है।" },
+    { "ref": "3.13.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the western opening of it is apana; it is speech; it is fire. One should meditate on this as the radiance of Brahman and the eating of food. He who knows this becomes possessed of the radiance of Brahman and an eater of food.",
+      "gu": "હવે તેનું પશ્ચિમ તરફનું છિદ્ર અપાન છે, તે વાણી છે, તે અગ્નિ છે. તેને બ્રહ્મવર્ચસ અને અન્નાદ્ય રૂપે ઉપાસવું. જે આમ જાણે છે તે બ્રહ્મવર્ચસવાળો અને અન્ન ખાનાર થાય છે.",
+      "hi": "अब उसका पश्चिम की ओर का छिद्र अपान है, वह वाणी है, वह अग्नि है। उसकी ब्रह्मवर्चस और अन्नाद्य के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह ब्रह्मवर्चस वाला और अन्न का भोक्ता होता है।" },
+    { "ref": "3.13.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the northern opening of it is samana; it is the mind; it is the rain-cloud. One should meditate on this as renown and beauty. He who knows this becomes renowned and beautiful.",
+      "gu": "હવે તેનું ઉત્તર તરફનું છિદ્ર સમાન છે, તે મન છે, તે પર્જન્ય છે. તેને કીર્તિ અને વ્યુષ્ટિ રૂપે ઉપાસવું. જે આમ જાણે છે તે કીર્તિમાન અને વ્યુષ્ટિમાન થાય છે.",
+      "hi": "अब उसका उत्तर की ओर का छिद्र समान है, वह मन है, वह पर्जन्य है। उसकी कीर्ति और व्युष्टि के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह कीर्तिमान और व्युष्टिमान होता है।" },
+    { "ref": "3.13.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the upper opening of it is udana; it is the wind; it is space. One should meditate on this as vigour and greatness. He who knows this becomes vigorous and great.",
+      "gu": "હવે તેનું ઊર્ધ્વ છિદ્ર ઉદાન છે, તે વાયુ છે, તે આકાશ છે. તેને ઓજ અને મહસ્ રૂપે ઉપાસવું. જે આમ જાણે છે તે ઓજસ્વી અને મહાન થાય છે.",
+      "hi": "अब उसका ऊर्ध्व छिद्र उदान है, वह वायु है, वह आकाश है। उसकी ओज और महस् के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह ओजस्वी और महान होता है।" },
+    { "ref": "3.13.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These are the five persons of Brahman, the gatekeepers of the world of heaven. He who thus knows these five persons of Brahman as the gatekeepers of the world of heaven, in his family a hero is born; he attains the world of heaven. He who thus knows these five persons of Brahman as the gatekeepers of the world of heaven.",
+      "gu": "આ પાંચ બ્રહ્મપુરુષો સ્વર્ગલોકના દ્વારપાળો છે. જે આ પાંચ બ્રહ્મપુરુષોને સ્વર્ગલોકના દ્વારપાળો તરીકે આમ જાણે છે, તેના કુળમાં વીર જન્મે છે અને તે સ્વર્ગલોકને પામે છે; જે આ પાંચ બ્રહ્મપુરુષોને સ્વર્ગલોકના દ્વારપાળો તરીકે આમ જાણે છે.",
+      "hi": "ये पाँच ब्रह्मपुरुष स्वर्गलोक के द्वारपाल हैं। जो इन पाँच ब्रह्मपुरुषों को स्वर्गलोक के द्वारपाल के रूप में इस प्रकार जानता है, उसके कुल में वीर उत्पन्न होता है और वह स्वर्गलोक को प्राप्त होता है; जो इन पाँच ब्रह्मपुरुषों को स्वर्गलोक के द्वारपाल के रूप में इस प्रकार जानता है।" },
+    { "ref": "3.13.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the light that shines beyond this heaven, on the backs of all, on the backs of everything, in the highest worlds beyond which there are none higher, that is indeed this very light that is within the person here. Of this there is this proof.",
+      "gu": "હવે આ દ્યુલોકથી પર જે જ્યોતિ સર્વત્ર પૃષ્ઠો પર, સર્વના પૃષ્ઠો પર, જેનાથી ઉત્તમ કોઈ નથી એવા ઉત્તમ લોકોમાં પ્રકાશે છે, તે ખરેખર એ જ છે જે આ પુરુષની અંદર જ્યોતિ છે. તેનો આ પુરાવો છે.",
+      "hi": "अब इस द्युलोक से परे जो ज्योति सब ओर पृष्ठों पर, सबके पृष्ठों पर, जिनसे उत्तम कोई नहीं ऐसे उत्तम लोकों में प्रकाशित होती है, वह निश्चय ही वही है जो इस पुरुष के भीतर ज्योति है। उसका यह प्रमाण है।" },
+    { "ref": "3.13.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Of it this is the seeing: when one perceives warmth in this body by touch. Of it this is the hearing: when, closing the ears, one hears a sound like a rumbling, like a roaring, like a blazing fire. One should meditate on this as the seen and the heard. He who knows this becomes one pleasing to the eye and renowned for hearing; he who knows this.",
+      "gu": "તેનું આ દર્શન છે: જ્યારે આ શરીરમાં સ્પર્શથી ઉષ્ણતાને જાણે છે. તેનું આ શ્રવણ છે: જ્યારે કાન બંધ કરીને ગડગડાટ જેવો, ગર્જના જેવો, બળતા અગ્નિ જેવો ધ્વનિ સંભળાય છે. તેને દૃષ્ટ અને શ્રુત રૂપે ઉપાસવું. જે આમ જાણે છે તે ચક્ષુને પ્રિય અને શ્રુત થાય છે; જે આમ જાણે છે.",
+      "hi": "उसका यह दर्शन है: जब इस शरीर में स्पर्श से उष्णता को जानता है। उसका यह श्रवण है: जब कान बंद करके गड़गड़ाहट जैसा, गर्जना जैसा, जलती हुई अग्नि जैसा शब्द सुनाई देता है। उसकी दृष्ट और श्रुत के रूप में उपासना करनी चाहिए। जो ऐसा जानता है, वह दर्शनीय और विख्यात होता है; जो ऐसा जानता है।" },
+    { "ref": "3.14.1", "speaker": { "en": "Shandilya", "gu": "શાંડિલ્ય", "hi": "शाण्डिल्य" }, "type": "answer",
+      "en": "All this is indeed Brahman; from it it is born, in it it dissolves, in it it breathes. So, calm, one should meditate. Now, a person is made of resolve; as a person resolves in this world, so he becomes on departing from here. Let him therefore form a resolve.",
+      "gu": "આ સર્વ ખરેખર બ્રહ્મ છે; તેમાંથી જન્મે છે, તેમાં લય પામે છે, તેમાં શ્વાસ લે છે; એમ શાંત થઈને ઉપાસવું. હવે પુરુષ સંકલ્પમય છે; આ લોકમાં પુરુષ જેવો સંકલ્પ કરે છે, તેવો અહીંથી પ્રયાણ કર્યા પછી થાય છે. તેથી તેણે સંકલ્પ કરવો.",
+      "hi": "यह सब निश्चय ही ब्रह्म है; उसी से उत्पन्न होता है, उसी में लीन होता है, उसी में श्वास लेता है; इस प्रकार शान्त होकर उपासना करनी चाहिए। अब पुरुष संकल्पमय है; इस लोक में पुरुष जैसा संकल्प करता है, वैसा ही यहाँ से प्रयाण करने पर होता है। इसलिए उसे संकल्प करना चाहिए।" },
+    { "ref": "3.14.2", "speaker": { "en": "Shandilya", "gu": "શાંડિલ્ય", "hi": "शाण्डिल्य" }, "type": "answer",
+      "en": "Made of mind, with prana as his body, of the form of light, true in resolve, with space as his self, containing all actions, all desires, all odours, all tastes, encompassing all this, without speech, without longing.",
+      "gu": "મનોમય, પ્રાણ જેનું શરીર છે, પ્રકાશ જેનું રૂપ છે, સત્ય સંકલ્પવાળો, આકાશ જેનો આત્મા છે, સર્વકર્મા, સર્વકામ, સર્વગંધ, સર્વરસ, આ સર્વને વ્યાપનાર, વાણી વિનાનો, આદર વિનાનો.",
+      "hi": "मनोमय, प्राण जिसका शरीर है, प्रकाश जिसका रूप है, सत्य संकल्प वाला, आकाश जिसका आत्मा है, सर्वकर्मा, सर्वकाम, सर्वगन्ध, सर्वरस, इस सबको व्याप्त करने वाला, वाणी रहित, आदर की अपेक्षा से रहित।" },
+    { "ref": "3.14.3", "speaker": { "en": "Shandilya", "gu": "શાંડિલ્ય", "hi": "शाण्डिल्य" }, "type": "answer",
+      "en": "This is my self within the heart, smaller than a grain of rice, or barley, or mustard seed, or millet, or the kernel of a millet grain. This is my self within the heart, greater than the earth, greater than the atmosphere, greater than heaven, greater than these worlds.",
+      "gu": "આ મારો આત્મા હૃદયની અંદર ચોખાથી, જવથી, રાઈથી, સામાથી કે સામાના દાણાથી પણ નાનો છે. આ મારો આત્મા હૃદયની અંદર પૃથ્વીથી મોટો, અંતરિક્ષથી મોટો, દ્યુલોકથી મોટો, આ સર્વ લોકોથી મોટો છે.",
+      "hi": "यह मेरा आत्मा हृदय के भीतर चावल से, जौ से, सरसों से, श्यामाक से या श्यामाक के दाने से भी छोटा है। यह मेरा आत्मा हृदय के भीतर पृथ्वी से बड़ा, अन्तरिक्ष से बड़ा, द्युलोक से बड़ा, इन सब लोकों से बड़ा है।" },
+    { "ref": "3.14.4", "speaker": { "en": "Shandilya", "gu": "શાંડિલ્ય", "hi": "शाण्डिल्य" }, "type": "answer",
+      "en": "Containing all actions, all desires, all odours, all tastes, encompassing all this, without speech, without longing, this is my self within the heart; this is Brahman. 'On departing from here I shall attain this' — he who has this, who has no doubt: so said Shandilya, so said Shandilya.",
+      "gu": "સર્વકર્મા, સર્વકામ, સર્વગંધ, સર્વરસ, આ સર્વને વ્યાપનાર, વાણી વિનાનો, આદર વિનાનો, તે આ મારો આત્મા હૃદયની અંદર છે; આ બ્રહ્મ છે. 'અહીંથી પ્રયાણ કરીને હું આને પામીશ' એવો જેને નિશ્ચય હોય, જેને શંકા ન હોય, એમ શાંડિલ્યે કહ્યું, શાંડિલ્યે કહ્યું.",
+      "hi": "सर्वकर्मा, सर्वकाम, सर्वगन्ध, सर्वरस, इस सबको व्याप्त करने वाला, वाणी रहित, आदर की अपेक्षा से रहित, वह यह मेरा आत्मा हृदय के भीतर है; यह ब्रह्म है। 'यहाँ से प्रयाण करके मैं इसे प्राप्त होऊँगा' ऐसा जिसे निश्चय हो, जिसे संदेह न हो, ऐसा शाण्डिल्य ने कहा, शाण्डिल्य ने कहा।" }
+  ],
+  "summary": {
+    "gu": "આ વાચનમાં હૃદયનાં પાંચ છિદ્રોને પ્રાણ, વ્યાન, અપાન, સમાન અને ઉદાન તથા તેમના દેવતાઓ સાથે જોડીને સ્વર્ગલોકના દ્વારપાળો તરીકે ઉપાસવાનું કહ્યું છે. પછી શાંડિલ્ય શીખવે છે કે સર્વ બ્રહ્મ છે અને પુરુષ સંકલ્પમય છે. હૃદયમાંનો આત્મા રાઈથી નાનો અને પૃથ્વીથી મોટો છે, અને તે જ બ્રહ્મ છે.",
+    "en": "The reading teaches meditation on the five openings of the heart, linked with the five pranas and their deities, as gatekeepers of heaven. Then Shandilya teaches that all this is Brahman and that a person is made of resolve. The self in the heart is smaller than a mustard seed and greater than the earth, and it is Brahman.",
+    "hi": "इस वाचन में हृदय के पाँच छिद्रों को प्राण, व्यान, अपान, समान और उदान तथा उनके देवताओं से जोड़कर स्वर्गलोक के द्वारपालों के रूप में उपासना करने को कहा गया है। फिर शाण्डिल्य सिखाते हैं कि सब कुछ ब्रह्म है और पुरुष संकल्पमय है। हृदय में स्थित आत्मा सरसों से छोटा और पृथ्वी से बड़ा है, और वही ब्रह्म है।"
+  },
+  "keyTeaching": {
+    "gu": "આ સર્વ બ્રહ્મ છે, અને હૃદયમાંનો સૂક્ષ્મ અને મહાન આત્મા જ બ્રહ્મ છે; પુરુષ જેવો સંકલ્પ કરે છે તેવો થાય છે.",
+    "en": "All this is Brahman, and the self in the heart, both subtle and vast, is Brahman; a person becomes what he resolves.",
+    "hi": "यह सब ब्रह्म है, और हृदय में स्थित सूक्ष्म तथा महान आत्मा ही ब्रह्म है; पुरुष जैसा संकल्प करता है वैसा बनता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "હૃદયનું પૂર્વ તરફનું છિદ્ર અપાન છે અને તે અગ્નિ છે.", "en": "The eastern opening of the heart is apana and it is fire.", "hi": "हृदय का पूर्व की ओर का छिद्र अपान है और वह अग्नि है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પૂર્વનું છિદ્ર પ્રાણ છે, ચક્ષુ છે અને આદિત્ય છે; અપાન પશ્ચિમનું છે.", "en": "The text says the eastern opening is prana, the eye and the sun; apana is the western one.", "hi": "ग्रंथ कहता है कि पूर्व का छिद्र प्राण, चक्षु और आदित्य है; अपान पश्चिम का है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "શાંડિલ્ય અનુસાર હૃદયમાંનો આત્મા સરસવથી પણ નાનો છે.", "en": "According to Shandilya, the self in the heart is smaller even than a mustard seed.", "hi": "शाण्डिल्य के अनुसार हृदय में स्थित आत्मा सरसों से भी छोटा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે ચોખા, જવ, રાઈ, સામા કરતાં નાનો અને પૃથ્વી કરતાં મોટો છે.", "en": "The text says it is smaller than rice, barley, mustard or millet and greater than the earth.", "hi": "ग्रंथ कहता है कि वह चावल, जौ, सरसों, श्यामाक से छोटा और पृथ्वी से बड़ा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "પાંચ બ્રહ્મપુરુષોને શાના દ્વારપાળો કહ્યા છે?", "en": "Of what are the five persons of Brahman called the gatekeepers?", "hi": "पाँच ब्रह्मपुरुषों को किसके द्वारपाल कहा गया है?" },
+      "options": { "gu": ["યજ્ઞશાળાના", "વેદના", "સ્વર્ગલોકના", "પૃથ્વીના"], "en": ["The sacrificial hall", "The Veda", "The world of heaven", "The earth"], "hi": ["यज्ञशाला के", "वेद के", "स्वर्गलोक के", "पृथ्वी के"] },
+      "explanation": { "gu": "તેમને સ્વર્ગલોકના દ્વારપાળો કહ્યા છે.", "en": "They are called the gatekeepers of the world of heaven.", "hi": "उन्हें स्वर्गलोक के द्वारपाल कहा गया है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "શાંડિલ્ય અનુસાર પુરુષ શેનાથી બનેલો છે?", "en": "According to Shandilya, what is a person made of?", "hi": "शाण्डिल्य के अनुसार पुरुष किससे बना है?" },
+      "options": { "gu": ["અન્નમય", "સંકલ્પમય", "તેજમય", "જળમય"], "en": ["Food", "Resolve", "Radiance", "Water"], "hi": ["अन्नमय", "संकल्पमय", "तेजोमय", "जलमय"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પુરુષ સંકલ્પમય છે; જેવો સંકલ્પ કરે તેવો થાય છે.", "en": "The text says a person is made of resolve; he becomes as he resolves.", "hi": "ग्रंथ कहता है कि पुरुष संकल्पमय है; जैसा संकल्प करता है वैसा होता है।" }
+    }
+  ]
+}

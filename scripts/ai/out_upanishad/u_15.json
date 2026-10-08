@@ -1,0 +1,86 @@
+{
+  "id": 15,
+  "title": { "en": "Sleep, Dream and the Imperishable Self", "gu": "નિદ્રા, સ્વપ્ન અને અક્ષર આત્મા", "hi": "निद्रा, स्वप्न और अक्षर आत्मा" },
+  "units": [
+    { "ref": "4.1", "speaker": { "en": "Sauryayani Gargya", "gu": "સૌર્યાયણિ ગાર્ગ્ય", "hi": "सौर्यायणि गार्ग्य" }, "type": "question",
+      "en": "Then Sauryayani Gargya asked him: 'Venerable sir, in this person, what sleeps, and what keeps awake? Which deva sees dreams? To whom does this happiness belong? And in what are all of them established?'",
+      "gu": "પછી સૌર્યાયણિ ગાર્ગ્યે તેમને પૂછ્યું: 'હે ભગવન્, આ પુરુષમાં કયા સૂઈ જાય છે, અને કયા જાગે છે? કયો દેવ સ્વપ્નો જુએ છે? આ સુખ કોને થાય છે? અને બધા શેમાં પ્રતિષ્ઠિત થાય છે?'",
+      "hi": "फिर सौर्यायणि गार्ग्य ने उनसे पूछा: 'हे भगवन्, इस पुरुष में कौन सोते हैं, और कौन जागते हैं? कौन देव स्वप्न देखता है? यह सुख किसे होता है? और सब किसमें प्रतिष्ठित होते हैं?'" },
+    { "ref": "4.2", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "To him he said: 'O Gargya, as the rays of the setting sun all become one in this orb of light, and go forth again and again as it rises, so all this becomes one in the supreme deva, the mind. Then this person does not hear, does not see, does not smell, does not taste, does not touch, does not speak, does not take, does not delight, does not release, does not move about; they say: he sleeps.'",
+      "gu": "તેમને તેમણે કહ્યું: 'હે ગાર્ગ્ય, જેમ અસ્ત પામતા સૂર્યનાં બધાં કિરણો આ તેજોમંડળમાં એક થઈ જાય છે, અને તે ફરી ફરી ઉદય પામે ત્યારે ફેલાય છે, તેમ જ આ બધું પરમ દેવ મનમાં એક થઈ જાય છે. ત્યારે આ પુરુષ સાંભળતો નથી, જોતો નથી, સૂંઘતો નથી, ચાખતો નથી, સ્પર્શતો નથી, બોલતો નથી, લેતો નથી, આનંદ પામતો નથી, ત્યાગ કરતો નથી, હરતો-ફરતો નથી; તેને 'સૂએ છે' એમ કહે છે.'",
+      "hi": "उनसे उन्होंने कहा: 'हे गार्ग्य, जैसे अस्त होते सूर्य की सब किरणें इस तेजोमंडल में एक हो जाती हैं, और उसके बार-बार उदय होने पर फैलती हैं, वैसे ही यह सब परम देव मन में एक हो जाता है। तब यह पुरुष न सुनता है, न देखता है, न सूँघता है, न चखता है, न स्पर्श करता है, न बोलता है, न लेता है, न आनंद पाता है, न त्याग करता है, न चलता-फिरता है; उसे कहते हैं कि वह सोता है।'" },
+    { "ref": "4.3", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Only the fires of prana keep awake in this city. Apana is the householder's fire, vyana is the southern fire; and since the offering fire is led forth from the householder's fire, prana is the offering fire, because it is led forth.'",
+      "gu": "'આ પુરમાં કેવળ પ્રાણાગ્નિઓ જ જાગે છે. અપાન ગાર્હપત્ય અગ્નિ છે, વ્યાન અન્વાહાર્યપચન છે; અને ગાર્હપત્યમાંથી આહવનીય અગ્નિ પ્રણીત થાય છે, તેથી પ્રણયનને કારણે પ્રાણ આહવનીય છે.'",
+      "hi": "'इस पुर में केवल प्राणाग्नियाँ ही जागती हैं। अपान गार्हपत्य अग्नि है, व्यान अन्वाहार्यपचन है; और गार्हपत्य से आहवनीय अग्नि प्रणीत होती है, इसलिए प्रणयन के कारण प्राण आहवनीय है।'" },
+    { "ref": "4.4", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Because it leads these two offerings, the in-breath and the out-breath, evenly, it is samana. The mind is the sacrificer. Udana is the fruit of the sacrifice; day after day it leads this sacrificer to Brahman.'",
+      "gu": "'કેમ કે તે ઉચ્છ્વાસ અને નિઃશ્વાસ, આ બે આહુતિઓને સમાન રીતે લઈ જાય છે, તેથી તે સમાન છે. મન જ યજમાન છે. ઉદાન ઇષ્ટફળ છે; તે આ યજમાનને દરરોજ બ્રહ્મ પાસે લઈ જાય છે.'",
+      "hi": "'क्योंकि वह उच्छ्वास और निःश्वास, इन दो आहुतियों को समान रूप से ले जाता है, इसलिए वह समान है। मन ही यजमान है। उदान इष्टफल है; वह इस यजमान को प्रतिदिन ब्रह्म के पास ले जाता है।'" },
+    { "ref": "4.5", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Here in sleep this deva experiences greatness. What was seen, he sees again; what was heard, he hears again as the same thing; what was experienced in various places and directions, he experiences again and again. Seen and unseen, heard and unheard, experienced and unexperienced, real and unreal, he sees all; being all, he sees.'",
+      "gu": "'અહીં સ્વપ્નમાં આ દેવ મહિમાનો અનુભવ કરે છે. જે જોયેલું છે તેને ફરી જુએ છે; જે સાંભળેલું છે તે જ વિષયને ફરી સાંભળે છે; જુદા જુદા દેશો અને દિશાઓમાં જે અનુભવ્યું છે તેનો ફરી ફરી અનુભવ કરે છે. જોયેલું અને ન જોયેલું, સાંભળેલું અને ન સાંભળેલું, અનુભવેલું અને ન અનુભવેલું, સત્ અને અસત્, બધું તે જુએ છે; સર્વરૂપ થઈને તે જુએ છે.'",
+      "hi": "'यहाँ स्वप्न में यह देव महिमा का अनुभव करता है। जो देखा हुआ है उसे फिर देखता है; जो सुना हुआ है उसी विषय को फिर सुनता है; भिन्न-भिन्न देशों और दिशाओं में जो अनुभव किया है उसका बार-बार अनुभव करता है। देखा और अनदेखा, सुना और अनसुना, अनुभव किया और बिना अनुभव किया, सत् और असत्, सब कुछ वह देखता है; सर्वरूप होकर वह देखता है।'" },
+    { "ref": "4.6", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'When he is overcome by light, then this deva sees no dreams, and then in this body this happiness arises.'",
+      "gu": "'જ્યારે તે તેજથી અભિભૂત થાય છે, ત્યારે આ દેવ સ્વપ્નો જોતો નથી, અને ત્યારે આ શરીરમાં આ સુખ થાય છે.'",
+      "hi": "'जब वह तेज से अभिभूत हो जाता है, तब यह देव स्वप्न नहीं देखता, और तब इस शरीर में यह सुख होता है।'" },
+    { "ref": "4.7", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'As birds, dear one, resort to a tree to rest, so indeed all this is established in the supreme Self.'",
+      "gu": "'હે સૌમ્ય, જેમ પક્ષીઓ વિશ્રામ માટે વૃક્ષ પાસે જાય છે, તેમ જ આ બધું પરમ આત્મામાં પ્રતિષ્ઠિત થાય છે.'",
+      "hi": "'हे सौम्य, जैसे पक्षी विश्राम के लिए वृक्ष के पास जाते हैं, वैसे ही यह सब परम आत्मा में प्रतिष्ठित होता है।'" },
+    { "ref": "4.8", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'Earth and the subtle element of earth, water and the subtle element of water, fire and the subtle element of fire, air and the subtle element of air, space and the subtle element of space; the eye and what is to be seen, the ear and what is to be heard, the nose and what is to be smelled, taste and what is to be tasted, the skin and what is to be touched, speech and what is to be spoken, the hands and what is to be taken, the organ of delight and what is to be enjoyed, the organ of excretion and what is to be released, the feet and what is to be walked; the mind and what is to be thought, the intellect and what is to be understood, the sense of I and what is to be claimed as I, the thinking faculty and what is to be thought upon; radiance and what is to be illumined, and prana and what is to be sustained.'",
+      "gu": "'પૃથ્વી અને પૃથ્વીમાત્રા, જળ અને જળમાત્રા, તેજ અને તેજમાત્રા, વાયુ અને વાયુમાત્રા, આકાશ અને આકાશમાત્રા; ચક્ષુ અને જોવા યોગ્ય, શ્રોત્ર અને સાંભળવા યોગ્ય, ઘ્રાણ અને સૂંઘવા યોગ્ય, રસ અને ચાખવા યોગ્ય, ત્વચા અને સ્પર્શવા યોગ્ય, વાણી અને બોલવા યોગ્ય, બે હાથ અને લેવા યોગ્ય, ઉપસ્થ અને આનંદ લેવા યોગ્ય, ગુદા અને ત્યાગવા યોગ્ય, બે પગ અને ચાલવા યોગ્ય; મન અને મનન કરવા યોગ્ય, બુદ્ધિ અને સમજવા યોગ્ય, અહંકાર અને અહંભાવ કરવા યોગ્ય, ચિત્ત અને ચિંતન કરવા યોગ્ય; તેજ અને પ્રકાશિત કરવા યોગ્ય, અને પ્રાણ અને ધારણ કરવા યોગ્ય.'",
+      "hi": "'पृथ्वी और पृथ्वीमात्रा, जल और जलमात्रा, तेज और तेजमात्रा, वायु और वायुमात्रा, आकाश और आकाशमात्रा; चक्षु और देखने योग्य, श्रोत्र और सुनने योग्य, घ्राण और सूँघने योग्य, रस और चखने योग्य, त्वचा और स्पर्श करने योग्य, वाणी और बोलने योग्य, दोनों हाथ और लेने योग्य, उपस्थ और आनंद लेने योग्य, गुदा और त्यागने योग्य, दोनों पैर और चलने योग्य; मन और मनन करने योग्य, बुद्धि और समझने योग्य, अहंकार और अहंभाव करने योग्य, चित्त और चिंतन करने योग्य; तेज और प्रकाशित करने योग्य, और प्राण और धारण करने योग्य।'" },
+    { "ref": "4.9", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'For this one is the seer, the toucher, the hearer, the smeller, the taster, the thinker, the knower, the doer, the person who is the self of knowing. He is established in the supreme imperishable Self.'",
+      "gu": "'કેમ કે આ જ દ્રષ્ટા, સ્પર્શ કરનાર, શ્રોતા, સૂંઘનાર, ચાખનાર, મનન કરનાર, જાણનાર, કર્તા, વિજ્ઞાનાત્મા પુરુષ છે. તે પરમ અક્ષર આત્મામાં પ્રતિષ્ઠિત થાય છે.'",
+      "hi": "'क्योंकि यही द्रष्टा, स्पर्श करने वाला, श्रोता, सूँघने वाला, चखने वाला, मनन करने वाला, जानने वाला, कर्ता, विज्ञानात्मा पुरुष है। वह परम अक्षर आत्मा में प्रतिष्ठित होता है।'" },
+    { "ref": "4.10", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'He attains the supreme imperishable itself. He who knows that shadowless, bodiless, colorless, radiant imperishable, he, dear one, becomes all-knowing, becomes all. On this there is this verse.'",
+      "gu": "'તે પરમ અક્ષરને જ પામે છે. જે તે છાયારહિત, શરીરરહિત, રંગરહિત, શુભ્ર અક્ષરને જાણે છે, તે, હે સૌમ્ય, સર્વજ્ઞ થાય છે, સર્વરૂપ થાય છે. આ વિષે આ શ્લોક છે.'",
+      "hi": "'वह परम अक्षर को ही प्राप्त करता है। जो उस छायारहित, शरीररहित, रंगरहित, शुभ्र अक्षर को जानता है, वह, हे सौम्य, सर्वज्ञ होता है, सर्वरूप होता है। इस विषय में यह श्लोक है।'" },
+    { "ref": "4.11", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "'He who knows that imperishable in which the self of knowing, together with all the devas, the pranas and the elements, is established, he, dear one, is all-knowing and has entered into all.'",
+      "gu": "'જેમાં વિજ્ઞાનાત્મા સર્વ દેવો, પ્રાણો અને ભૂતો સહિત પ્રતિષ્ઠિત છે, તે અક્ષરને જે જાણે છે, તે, હે સૌમ્ય, સર્વજ્ઞ છે અને સર્વમાં જ પ્રવેશ્યો છે.'",
+      "hi": "'जिसमें विज्ञानात्मा सब देवों, प्राणों और भूतों सहित प्रतिष्ठित है, उस अक्षर को जो जानता है, वह, हे सौम्य, सर्वज्ञ है और सर्व में ही प्रविष्ट हुआ है।'" }
+  ],
+  "summary": {
+    "gu": "ગાર્ગ્યના પ્રશ્ન પર પિપ્પલાદ સમજાવે છે કે નિદ્રામાં બધી ઇન્દ્રિયો સૂર્યનાં કિરણોની જેમ મનમાં એક થઈ જાય છે, જ્યારે પ્રાણના અગ્નિઓ જાગતા રહે છે. સ્વપ્નમાં દેવ જોયેલું અને ન જોયેલું બધું જુએ છે, અને ગાઢ નિદ્રામાં તે તેજથી અભિભૂત થઈને સુખ અનુભવે છે. બધું વૃક્ષ પર પક્ષીઓની જેમ પરમ અક્ષર આત્મામાં પ્રતિષ્ઠિત છે, અને તેને જાણનાર સર્વજ્ઞ થાય છે.",
+    "en": "To Gargya's question Pippalada explains that in sleep all the senses become one in the mind like the sun's rays, while the fires of prana stay awake. In dream the deva sees all, seen and unseen, and in deep sleep he is overcome by light and knows happiness. Everything is established in the supreme imperishable Self as birds in a tree, and one who knows it becomes all-knowing.",
+    "hi": "गार्ग्य के प्रश्न पर पिप्पलाद समझाते हैं कि निद्रा में सब इन्द्रियाँ सूर्य की किरणों की भाँति मन में एक हो जाती हैं, जबकि प्राण की अग्नियाँ जागती रहती हैं। स्वप्न में देव देखा और अनदेखा सब देखता है, और गाढ़ निद्रा में वह तेज से अभिभूत होकर सुख अनुभव करता है। वृक्ष में पक्षियों की भाँति सब कुछ परम अक्षर आत्मा में प्रतिष्ठित है, और उसे जानने वाला सर्वज्ञ होता है।"
+  },
+  "keyTeaching": {
+    "gu": "જાગ્રત, સ્વપ્ન અને સુષુપ્તિમાં જે અનુભવ કરે છે તે વિજ્ઞાનાત્મા પુરુષ પરમ અક્ષર આત્મામાં પ્રતિષ્ઠિત છે, અને તે અક્ષરને જાણનાર સર્વજ્ઞ થાય છે.",
+    "en": "The person who experiences waking, dream and deep sleep is established in the supreme imperishable Self, and whoever knows that imperishable becomes all-knowing.",
+    "hi": "जाग्रत, स्वप्न और सुषुप्ति में जो अनुभव करता है वह विज्ञानात्मा पुरुष परम अक्षर आत्मा में प्रतिष्ठित है, और उस अक्षर को जानने वाला सर्वज्ञ होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ પ્રમાણે નિદ્રામાં પ્રાણાગ્નિઓ જાગતા રહે છે.", "en": "According to the text, the fires of prana keep awake during sleep.", "hi": "ग्रंथ के अनुसार निद्रा में प्राणाग्नियाँ जागती रहती हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આ પુરમાં કેવળ પ્રાણાગ્નિઓ જ જાગે છે.", "en": "The text says that only the fires of prana keep awake in this city.", "hi": "ग्रंथ कहता है कि इस पुर में केवल प्राणाग्नियाँ ही जागती हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "સ્વપ્નમાં દેવ ફક્ત તે જ જુએ છે જે તેણે પહેલાં ક્યારેય જોયું નથી.", "en": "In dream the deva sees only what he has never seen before.", "hi": "स्वप्न में देव केवल वही देखता है जो उसने पहले कभी नहीं देखा।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે જોયેલું ફરી જુએ છે, અને જોયેલું તથા ન જોયેલું બધું જુએ છે.", "en": "The text says he sees again what was seen, and sees all, both seen and unseen.", "hi": "ग्रंथ कहता है कि वह देखे हुए को फिर देखता है, और देखा तथा अनदेखा सब देखता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "નિદ્રામાં બધું મનમાં એક થઈ જાય છે તે કયા દૃષ્ટાંતથી સમજાવ્યું છે?", "en": "By which comparison is it explained that everything becomes one in the mind during sleep?", "hi": "निद्रा में सब कुछ मन में एक हो जाता है, यह किस दृष्टांत से समझाया गया है?" },
+      "options": { "gu": ["નદીઓ સમુદ્રમાં ભળે છે તેમ", "અસ્ત પામતા સૂર્યનાં કિરણો તેજોમંડળમાં એક થાય છે તેમ", "દીવામાંથી દીવો પ્રગટે છે તેમ", "બીજમાંથી વૃક્ષ ઊગે છે તેમ"], "en": ["Rivers merging into the sea", "The rays of the setting sun becoming one in its orb of light", "One lamp being lit from another", "A tree growing from a seed"], "hi": ["नदियाँ समुद्र में मिलती हैं वैसे", "अस्त होते सूर्य की किरणें तेजोमंडल में एक होती हैं वैसे", "दीपक से दीपक जलता है वैसे", "बीज से वृक्ष उगता है वैसे"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે અસ્ત પામતા સૂર્યનાં કિરણો જેમ તેજોમંડળમાં એક થાય છે, તેમ બધું મનમાં એક થાય છે.", "en": "The text says that as the rays of the setting sun become one in its orb of light, so all becomes one in the mind.", "hi": "ग्रंथ कहता है कि जैसे अस्त होते सूर्य की किरणें तेजोमंडल में एक होती हैं, वैसे सब कुछ मन में एक होता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગ્રંથમાં યજમાન કોને કહ્યો છે?", "en": "Whom does the text call the sacrificer?", "hi": "ग्रंथ में यजमान किसे कहा गया है?" },
+      "options": { "gu": ["પ્રાણ", "ઉદાન", "મન", "અપાન"], "en": ["Prana", "Udana", "The mind", "Apana"], "hi": ["प्राण", "उदान", "मन", "अपान"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે મન જ યજમાન છે, અને ઉદાન ઇષ્ટફળ છે.", "en": "The text says the mind is the sacrificer, and udana is the fruit of the sacrifice.", "hi": "ग्रंथ कहता है कि मन ही यजमान है, और उदान इष्टफल है।" }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": 7,
+  "title": { "en": "Om and the Unborn Self", "gu": "ૐ અને અજન્મા આત્મા", "hi": "ॐ और अजन्मा आत्मा" },
+  "units": [
+    { "ref": "1.2.13", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Having heard this and grasped it well, having drawn out this subtle and righteous one and attained it, a mortal rejoices, for he has obtained what is to be rejoiced in. I think the house stands open for Nachiketa.",
+      "gu": "આ સાંભળીને અને સારી રીતે ગ્રહણ કરીને, આ ધર્મયુક્ત સૂક્ષ્મને જુદો તારવીને પામીને, મનુષ્ય આનંદ પામે છે, કેમ કે તેણે આનંદ આપનાર તત્ત્વ મેળવ્યું છે. હું માનું છું કે નચિકેતા માટે ધામ ખુલ્લું છે.",
+      "hi": "इसे सुनकर और भली-भाँति ग्रहण करके, इस धर्ममय सूक्ष्म को अलग करके पाकर मनुष्य आनंदित होता है, क्योंकि उसने आनंद देने योग्य तत्त्व पा लिया है। मैं मानता हूँ कि नचिकेता के लिए धाम खुल गया है।" },
+    { "ref": "1.2.14", "speaker": { "en": "Nachiketa", "gu": "નચિકેતા", "hi": "नचिकेता" }, "type": "question",
+      "en": "Apart from dharma, apart from adharma, apart from this done and undone, apart from past and future: tell me that which you see.",
+      "gu": "ધર્મથી જુદું, અધર્મથી જુદું, આ કરેલા અને ન કરેલાથી જુદું, ભૂત અને ભવિષ્યથી જુદું, જે તમે જુઓ છો તે મને કહો.",
+      "hi": "धर्म से भिन्न, अधर्म से भिन्न, इस किए और न किए से भिन्न, भूत और भविष्य से भिन्न, जिसे आप देखते हैं वह मुझे बताइए।" },
+    { "ref": "1.2.15", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The word that all the Vedas declare, that all austerities proclaim, desiring which people live the life of a student of Brahman: that word I tell you in brief. It is Om.",
+      "gu": "જે પદને સર્વ વેદો કહે છે, જેને સર્વ તપો કહે છે, જેને ઇચ્છીને લોકો બ્રહ્મચર્ય પાળે છે, તે પદ હું તને સંક્ષેપમાં કહું છું: તે ૐ છે.",
+      "hi": "जिस पद का सब वेद वर्णन करते हैं, जिसे सब तप बताते हैं, जिसे चाहकर लोग ब्रह्मचर्य का पालन करते हैं, वह पद मैं तुझे संक्षेप में कहता हूँ: वह ॐ है।" },
+    { "ref": "1.2.16", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This syllable is indeed Brahman; this syllable is indeed the highest. Knowing this syllable, whoever desires anything obtains it.",
+      "gu": "આ અક્ષર જ બ્રહ્મ છે, આ અક્ષર જ પરમ છે. આ અક્ષરને જાણીને જે જે ઇચ્છે છે તે તેને મળે છે.",
+      "hi": "यह अक्षर ही ब्रह्म है, यह अक्षर ही परम है। इस अक्षर को जानकर जो जो चाहता है वह उसे मिलता है।" },
+    { "ref": "1.2.17", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This support is the best; this support is the highest. Knowing this support, one is honored in the world of Brahman.",
+      "gu": "આ આલંબન શ્રેષ્ઠ છે, આ આલંબન પરમ છે. આ આલંબનને જાણીને બ્રહ્મલોકમાં પૂજાય છે.",
+      "hi": "यह आलंबन श्रेष्ठ है, यह आलंबन परम है। इस आलंबन को जानकर मनुष्य ब्रह्मलोक में पूजित होता है।" },
+    { "ref": "1.2.18", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The knowing Self is not born and does not die. It did not come from anywhere, nor did anything come from it. Unborn, constant, eternal, ancient, it is not slain when the body is slain.",
+      "gu": "જ્ઞાનસ્વરૂપ આત્મા જન્મતો નથી કે મરતો નથી. તે ક્યાંયથી આવ્યો નથી, કોઈ તેનાથી થયું નથી. તે અજન્મા, નિત્ય, શાશ્વત અને પુરાણ છે; શરીર હણાય છતાં તે હણાતો નથી.",
+      "hi": "ज्ञानस्वरूप आत्मा न जन्मता है, न मरता है। वह कहीं से नहीं आया, और न उससे कुछ हुआ। वह अजन्मा, नित्य, शाश्वत और पुरातन है; शरीर के मारे जाने पर भी वह नहीं मारा जाता।" },
+    { "ref": "1.2.19", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "If the slayer thinks he slays, and if the slain thinks he is slain, both of them do not understand: this one neither slays nor is slain.",
+      "gu": "જો હણનાર માને કે હું હણું છું, અને હણાયેલો માને કે હું હણાયો, તો તે બંને જાણતા નથી; આ ન હણે છે, ન હણાય છે.",
+      "hi": "यदि मारने वाला माने कि मैं मारता हूँ, और मारा गया माने कि मैं मारा गया, तो वे दोनों नहीं जानते; यह न मारता है, न मारा जाता है।" },
+    { "ref": "1.2.20", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Smaller than the small, greater than the great, the Self is set in the cave of this creature. One free from desire and free from sorrow sees the greatness of the Self through the clarity of the elements.",
+      "gu": "અણુથી પણ અણુ, મહાનથી પણ મહાન આત્મા આ જીવની ગુફામાં રહેલો છે. કામનારહિત અને શોકરહિત પુરુષ ધાતુઓની પ્રસન્નતાથી આત્માના મહિમાને જુએ છે.",
+      "hi": "अणु से भी अणु, महान से भी महान आत्मा इस प्राणी की गुहा में स्थित है। कामनारहित और शोकरहित पुरुष धातुओं की प्रसन्नता से आत्मा की महिमा को देखता है।" },
+    { "ref": "1.2.21", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Seated, it travels far; lying down, it goes everywhere. Who but I can know that god who is both rejoicing and not rejoicing?",
+      "gu": "બેઠેલો તે દૂર જાય છે, સૂતેલો તે સર્વત્ર જાય છે. તે મદવાળા અને મદ વિનાના દેવને મારા સિવાય બીજો કોણ જાણવા યોગ્ય છે?",
+      "hi": "बैठा हुआ वह दूर जाता है, सोया हुआ वह सर्वत्र जाता है। उस मदवाले और मदरहित देव को मेरे सिवा दूसरा कौन जानने योग्य है?" },
+    { "ref": "1.2.22", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Bodiless within bodies, stable within the unstable: having known the great, all-pervading Self, the wise do not grieve.",
+      "gu": "અસ્થિર શરીરોમાં સ્થિત, શરીરરહિત, મહાન અને વિભુ આત્માને જાણીને ધીર પુરુષ શોક કરતો નથી.",
+      "hi": "अस्थिर शरीरों में स्थित, शरीररहित, महान और विभु आत्मा को जानकर धीर पुरुष शोक नहीं करता।" },
+    { "ref": "1.2.23", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This Self is not won by teaching, nor by intelligence, nor by much learning. He whom it chooses, by him it is won; to him this Self reveals its own form.",
+      "gu": "આ આત્મા પ્રવચનથી મળતો નથી, બુદ્ધિથી નહિ, બહુ સાંભળવાથી પણ નહિ. આ આત્મા જેનું વરણ કરે છે, તેનાથી જ તે પ્રાપ્ત થાય છે; તેને આ આત્મા પોતાનું સ્વરૂપ પ્રગટ કરે છે.",
+      "hi": "यह आत्मा प्रवचन से नहीं मिलता, बुद्धि से नहीं, बहुत सुनने से भी नहीं। यह जिसका वरण करता है, उसी से यह प्राप्त होता है; उसके लिए यह आत्मा अपना स्वरूप प्रकट करता है।" },
+    { "ref": "1.2.24", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "One who has not turned away from wrongdoing, who is not calm, not collected, or whose mind is not at peace, cannot reach this by knowledge.",
+      "gu": "જે દુરાચારથી નિવૃત્ત થયો નથી, જે અશાંત છે, જે એકાગ્ર નથી, અથવા જેનું મન શાંત નથી, તે પ્રજ્ઞાનથી પણ આને પામી શકતો નથી.",
+      "hi": "जो दुराचार से निवृत्त नहीं हुआ, जो अशांत है, जो एकाग्र नहीं है, अथवा जिसका मन शांत नहीं है, वह प्रज्ञान से भी इसे नहीं पा सकता।" },
+    { "ref": "1.2.25", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "He for whom the priestly and the warrior orders are both as food, and death as the seasoning: who truly knows where he is?",
+      "gu": "જેને માટે બ્રાહ્મણ અને ક્ષત્રિય બંને ભોજન છે અને મૃત્યુ જેનું ઉપસેચન છે, તે ક્યાં છે એમ આવી રીતે કોણ જાણે?",
+      "hi": "जिसके लिए ब्राह्मण और क्षत्रिय दोनों भोजन हैं और मृत्यु जिसका उपसेचन है, वह कहाँ है, इस प्रकार कौन जानता है?" }
+  ],
+  "summary": {
+    "gu": "નચિકેતા ધર્મ-અધર્મથી પર તત્ત્વ વિશે પૂછે છે, અને યમ ૐ ને બ્રહ્મ અને પરમ આલંબન કહે છે. આત્મા અજન્મા, નિત્ય, અણુથી અણુ અને મહાનથી મહાન છે, તે હણતો નથી કે હણાતો નથી. તે પ્રવચન કે બુદ્ધિથી નહિ, પણ શાંત અને સંયમી મનથી અને તેની કૃપાથી પમાય છે.",
+    "en": "Nachiketa asks about that which lies beyond dharma and adharma, and Yama names Om as Brahman and the highest support. The Self is unborn, eternal, smaller than the small and greater than the great; it neither slays nor is slain. It is reached not by teaching or intellect but by a calm, restrained mind and by its own choosing.",
+    "hi": "नचिकेता धर्म और अधर्म से परे तत्त्व के विषय में पूछता है, और यम ॐ को ब्रह्म और परम आलंबन बताते हैं। आत्मा अजन्मा, नित्य, अणु से अणु और महान से महान है, वह न मारता है न मारा जाता है। वह प्रवचन या बुद्धि से नहीं, शांत और संयमी मन से तथा उसके स्वयं वरण करने से प्राप्त होता है।"
+  },
+  "keyTeaching": {
+    "gu": "આત્મા અજન્મા અને અવિનાશી છે; તે વાણી કે બુદ્ધિથી નહિ, પણ શાંત, સંયમી મન અને તેની કૃપાથી પમાય છે.",
+    "en": "The Self is unborn and indestructible; it is gained not by words or intellect but by a calm, disciplined mind and by its own grace.",
+    "hi": "आत्मा अजन्मा और अविनाशी है; वह वाणी या बुद्धि से नहीं, शांत और संयमी मन तथा उसकी कृपा से प्राप्त होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યમ કહે છે કે જે પદને સર્વ વેદો કહે છે તે ૐ છે.", "en": "Yama says the word that all the Vedas declare is Om.", "hi": "यम कहते हैं कि जिस पद का सब वेद वर्णन करते हैं वह ॐ है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૧૫ માં કહ્યું છે: તે પદ ૐ છે.", "en": "Verse 1.2.15 says: that word is Om.", "hi": "मंत्र १.२.१५ में कहा है: वह पद ॐ है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉપનિષદ કહે છે કે આત્મા શરીર હણાય ત્યારે હણાય છે.", "en": "The text says the Self is slain when the body is slain.", "hi": "उपनिषद् कहता है कि शरीर के मारे जाने पर आत्मा मारा जाता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૧૮ માં કહ્યું છે કે શરીર હણાય છતાં આત્મા હણાતો નથી.", "en": "Verse 1.2.18 says the Self is not slain when the body is slain.", "hi": "मंत्र १.२.१८ में कहा है कि शरीर के मारे जाने पर भी आत्मा नहीं मारा जाता।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "આત્મા કોને પોતાનું સ્વરૂપ પ્રગટ કરે છે?", "en": "To whom does the Self reveal its own form?", "hi": "आत्मा किसके लिए अपना स्वरूप प्रकट करता है?" },
+      "options": { "gu": ["જે બહુ સાંભળે છે તેને", "જે તર્ક કરે છે તેને", "જેનું તે વરણ કરે છે તેને", "જે યજ્ઞ કરે છે તેને"], "en": ["One who hears much", "One who argues", "One whom it chooses", "One who performs sacrifice"], "hi": ["जो बहुत सुनता है उसके लिए", "जो तर्क करता है उसके लिए", "जिसका वह वरण करता है उसके लिए", "जो यज्ञ करता है उसके लिए"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૨૩ માં કહ્યું છે કે આત્મા જેનું વરણ કરે છે તેને સ્વરૂપ પ્રગટ કરે છે.", "en": "Verse 1.2.23 says it reveals its form to the one it chooses.", "hi": "मंत्र १.२.२३ में कहा है कि वह जिसका वरण करता है उसके लिए स्वरूप प्रकट करता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "આત્મા ક્યાં સ્થિત કહેવાયો છે?", "en": "Where is the Self said to be set?", "hi": "आत्मा कहाँ स्थित कहा गया है?" },
+      "options": { "gu": ["સૂર્યમાં", "જીવની ગુફામાં", "સ્વર્ગમાં", "અગ્નિમાં"], "en": ["In the sun", "In the cave of the creature", "In heaven", "In fire"], "hi": ["सूर्य में", "प्राणी की गुहा में", "स्वर्ग में", "अग्नि में"] },
+      "explanation": { "gu": "મંત્ર ૧.૨.૨૦ માં કહ્યું છે કે આત્મા જીવની ગુફામાં રહેલો છે.", "en": "Verse 1.2.20 says the Self is set in the cave of the creature.", "hi": "मंत्र १.२.२० में कहा है कि आत्मा प्राणी की गुहा में स्थित है।" }
+    }
+  ]
+}

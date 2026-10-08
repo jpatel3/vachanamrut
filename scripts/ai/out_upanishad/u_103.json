@@ -1,0 +1,70 @@
+{
+  "id": 103,
+  "title": { "en": "The Honey Teaching: Earth to Moon", "gu": "મધુવિદ્યા: પૃથ્વીથી ચંદ્ર સુધી", "hi": "मधुविद्या: पृथ्वी से चंद्र तक" },
+  "units": [
+    { "ref": "2.5.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This earth is honey for all beings, and all beings are honey for this earth. The luminous, immortal purusha who is in this earth, and the luminous, immortal purusha who is in the self, the bodily one: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ પૃથ્વી સર્વ ભૂતોનું મધ છે, અને આ પૃથ્વીનાં સર્વ ભૂતો મધ છે. આ પૃથ્વીમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે શારીર, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह पृथ्वी सब भूतों का मधु है, और इस पृथ्वी के सब भूत मधु हैं। इस पृथ्वी में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो शारीर, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "These waters are honey for all beings, and all beings are honey for these waters. The luminous, immortal purusha who is in these waters, and the luminous, immortal purusha who is in the self, the one made of seed: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ જળ સર્વ ભૂતોનું મધ છે, અને આ જળનાં સર્વ ભૂતો મધ છે. આ જળમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે રેતસ્મય, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह जल सब भूतों का मधु है, और इस जल के सब भूत मधु हैं। इस जल में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो रेतस्मय, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This fire is honey for all beings, and all beings are honey for this fire. The luminous, immortal purusha who is in this fire, and the luminous, immortal purusha who is in the self, the one made of speech: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ અગ્નિ સર્વ ભૂતોનું મધ છે, અને આ અગ્નિનાં સર્વ ભૂતો મધ છે. આ અગ્નિમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે વાઙ્મય, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह अग्नि सब भूतों का मधु है, और इस अग्नि के सब भूत मधु हैं। इस अग्नि में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो वाङ्मय, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This air is honey for all beings, and all beings are honey for this air. The luminous, immortal purusha who is in this air, and the luminous, immortal purusha who is in the self as prana: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ વાયુ સર્વ ભૂતોનું મધ છે, અને આ વાયુનાં સર્વ ભૂતો મધ છે. આ વાયુમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે પ્રાણરૂપ, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह वायु सब भूतों का मधु है, और इस वायु के सब भूत मधु हैं। इस वायु में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो प्राणरूप, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This sun is honey for all beings, and all beings are honey for this sun. The luminous, immortal purusha who is in this sun, and the luminous, immortal purusha who is in the self, the one of the eye: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ આદિત્ય સર્વ ભૂતોનું મધ છે, અને આ આદિત્યનાં સર્વ ભૂતો મધ છે. આ આદિત્યમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે ચાક્ષુષ, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह आदित्य सब भूतों का मधु है, और इस आदित्य के सब भूत मधु हैं। इस आदित्य में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो चाक्षुष, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "These directions are honey for all beings, and all beings are honey for these directions. The luminous, immortal purusha who is in these directions, and the luminous, immortal purusha who is in the self, the one of the ear and of the echo: he is indeed this Self. This is the immortal, this is Brahman, this is all.",
+      "gu": "આ દિશાઓ સર્વ ભૂતોનું મધ છે, અને આ દિશાઓનાં સર્વ ભૂતો મધ છે. આ દિશાઓમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે શ્રોત્ર અને પ્રતિધ્વનિ સંબંધી, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "ये दिशाएँ सब भूतों का मधु हैं, और इन दिशाओं के सब भूत मधु हैं। इन दिशाओं में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो श्रोत्र और प्रतिध्वनि से संबंधित, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है, यह ब्रह्म है, यह सब है।" },
+    { "ref": "2.5.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "This moon is honey for all beings, and all beings are honey for this moon. The luminous, immortal purusha who is in this moon, and the luminous, immortal purusha who is in the self, the one of the mind: he is indeed this Self. This is the immortal. This is Brahman, this is all.",
+      "gu": "આ ચંદ્ર સર્વ ભૂતોનું મધ છે, અને આ ચંદ્રનાં સર્વ ભૂતો મધ છે. આ ચંદ્રમાં જે તેજોમય, અમૃતમય પુરુષ છે, અને અધ્યાત્મમાં જે માનસ, તેજોમય, અમૃતમય પુરુષ છે, તે આ જ છે જે આ આત્મા છે. આ અમૃત છે. આ બ્રહ્મ છે, આ સર્વ છે.",
+      "hi": "यह चंद्र सब भूतों का मधु है, और इस चंद्र के सब भूत मधु हैं। इस चंद्र में जो तेजोमय, अमृतमय पुरुष है, और अध्यात्म में जो मानस, तेजोमय, अमृतमय पुरुष है, वह यही है जो यह आत्मा है। यह अमृत है। यह ब्रह्म है, यह सब है।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગ મધુવિદ્યાની શરૂઆત કરે છે: પૃથ્વી, જળ, અગ્નિ, વાયુ, આદિત્ય, દિશાઓ અને ચંદ્ર સર્વ ભૂતોનું મધ છે અને સર્વ ભૂતો તેમનું મધ છે. દરેકમાં રહેલો તેજોમય, અમૃતમય પુરુષ અને શરીરમાં તેને અનુરૂપ પુરુષ એક જ આત્મા છે. એ આત્મા અમૃત, બ્રહ્મ અને સર્વ છે.",
+    "en": "This section opens the honey teaching: earth, water, fire, air, sun, directions and moon are honey for all beings, and all beings are honey for them. The luminous, immortal purusha in each, and the corresponding purusha in the self, is one and the same Self. That Self is the immortal, Brahman and all.",
+    "hi": "यह भाग मधुविद्या का आरंभ करता है: पृथ्वी, जल, अग्नि, वायु, आदित्य, दिशाएँ और चंद्र सब भूतों का मधु हैं और सब भूत उनके मधु हैं। प्रत्येक में स्थित तेजोमय, अमृतमय पुरुष और शरीर में उसके अनुरूप पुरुष एक ही आत्मा हैं। वह आत्मा अमृत, ब्रह्म और सब है।"
+  },
+  "keyTeaching": {
+    "gu": "દરેક તત્ત્વમાં અને શરીરમાં રહેલો તેજોમય અમૃતમય પુરુષ એક જ આત્મા છે, જે અમૃત, બ્રહ્મ અને સર્વ છે.",
+    "en": "The luminous, immortal purusha in each element and in the body is the one Self, which is the immortal, Brahman and all.",
+    "hi": "प्रत्येक तत्त्व और शरीर में स्थित तेजोमय, अमृतमय पुरुष एक ही आत्मा है, जो अमृत, ब्रह्म और सब है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર પૃથ્વી સર્વ ભૂતોનું મધ છે.", "en": "According to the text, the earth is honey for all beings.", "hi": "ग्रंथ के अनुसार पृथ्वी सब भूतों का मधु है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ પૃથ્વી સર્વ ભૂતોનું મધ છે.'", "en": "The text says: 'This earth is honey for all beings.'", "hi": "ग्रंथ कहता है: 'यह पृथ्वी सब भूतों का मधु है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથમાં કહ્યું છે કે દરેક તત્ત્વમાંનો પુરુષ જુદો જુદો આત્મા છે.", "en": "The text says that the purusha in each element is a different self.", "hi": "ग्रंथ में कहा गया है कि प्रत्येक तत्त्व का पुरुष अलग-अलग आत्मा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે આ જ છે જે આ આત્મા છે.", "en": "The text says he is indeed this Self.", "hi": "ग्रंथ कहता है कि वह यही है जो यह आत्मा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અગ્નિમાંના પુરુષને અનુરૂપ અધ્યાત્મનો પુરુષ કેવો છે?", "en": "What is the purusha in the self that corresponds to the purusha in fire?", "hi": "अग्नि के पुरुष के अनुरूप अध्यात्म का पुरुष कैसा है?" },
+      "options": { "gu": ["રેતસ્મય", "માનસ", "વાઙ્મય", "ચાક્ષુષ"], "en": ["The one made of seed", "The one of the mind", "The one made of speech", "The one of the eye"], "hi": ["रेतस्मय", "मानस", "वाङ्मय", "चाक्षुष"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'અધ્યાત્મમાં જે વાઙ્મય પુરુષ છે.'", "en": "The text says: 'the purusha in the self, the one made of speech.'", "hi": "ग्रंथ कहता है: 'अध्यात्म में जो वाङ्मय पुरुष है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "દરેક ખંડના અંતે આ આત્મા વિશે શું કહ્યું છે?", "en": "What is said at the end of each section about this Self?", "hi": "प्रत्येक खंड के अंत में इस आत्मा के विषय में क्या कहा गया है?" },
+      "options": { "gu": ["આ મધ છે, આ જળ છે, આ સર્વ છે", "આ અગ્નિ છે, આ વાયુ છે, આ સર્વ છે", "આ સત્ય છે, આ પ્રાણ છે, આ સર્વ છે", "આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે"], "en": ["This is honey, this is water, this is all", "This is fire, this is air, this is all", "This is truth, this is prana, this is all", "This is the immortal, this is Brahman, this is all"], "hi": ["यह मधु है, यह जल है, यह सब है", "यह अग्नि है, यह वायु है, यह सब है", "यह सत्य है, यह प्राण है, यह सब है", "यह अमृत है, यह ब्रह्म है, यह सब है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ અમૃત છે, આ બ્રહ્મ છે, આ સર્વ છે.'", "en": "The text says: 'This is the immortal, this is Brahman, this is all.'", "hi": "ग्रंथ कहता है: 'यह अमृत है, यह ब्रह्म है, यह सब है।'" }
+    }
+  ]
+}

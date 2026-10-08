@@ -1,0 +1,70 @@
+{
+  "id": 30,
+  "title": { "en": "Bhrigu's Tapas and the Vows about Food", "gu": "ભૃગુનું તપ અને અન્ન વિશેનાં વ્રતો", "hi": "भृगु का तप और अन्न के व्रत" },
+  "units": [
+    { "ref": "3.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "he understood prana to be Brahman. For indeed from prana these beings are born; by prana, when born, they live; into prana they go and enter at death. Having understood this, he again approached his father Varuna: 'Sir, teach me Brahman.' He said to him: 'Seek to know Brahman through tapas; tapas is Brahman.' He performed tapas. Having performed tapas,",
+      "gu": "તેણે પ્રાણને બ્રહ્મ જાણ્યું. કેમ કે પ્રાણથી જ આ ભૂતો જન્મે છે; જન્મીને પ્રાણથી જીવે છે; પ્રયાણ કરતાં પ્રાણમાં પ્રવેશે છે. આ જાણીને તે ફરી પિતા વરુણ પાસે ગયા: 'ભગવન્, મને બ્રહ્મ ભણાવો.' તેમણે તેને કહ્યું: 'તપથી બ્રહ્મને જાણવા ઇચ્છ; તપ બ્રહ્મ છે.' તેણે તપ કર્યું. તપ કરીને,",
+      "hi": "उसने प्राण को ब्रह्म जाना। क्योंकि प्राण से ही ये भूत उत्पन्न होते हैं; उत्पन्न होकर प्राण से जीते हैं; प्रयाण करते हुए प्राण में प्रवेश करते हैं। यह जानकर वह फिर पिता वरुण के पास गया: 'भगवन्, मुझे ब्रह्म पढ़ाइए।' उन्होंने उससे कहा: 'तप से ब्रह्म को जानने की इच्छा करो; तप ब्रह्म है।' उसने तप किया। तप करके," },
+    { "ref": "3.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "he understood mind to be Brahman. For indeed from mind these beings are born; by mind, when born, they live; into mind they go and enter at death. Having understood this, he again approached his father Varuna: 'Sir, teach me Brahman.' He said to him: 'Seek to know Brahman through tapas; tapas is Brahman.' He performed tapas. Having performed tapas,",
+      "gu": "તેણે મનને બ્રહ્મ જાણ્યું. કેમ કે મનથી જ આ ભૂતો જન્મે છે; જન્મીને મનથી જીવે છે; પ્રયાણ કરતાં મનમાં પ્રવેશે છે. આ જાણીને તે ફરી પિતા વરુણ પાસે ગયા: 'ભગવન્, મને બ્રહ્મ ભણાવો.' તેમણે તેને કહ્યું: 'તપથી બ્રહ્મને જાણવા ઇચ્છ; તપ બ્રહ્મ છે.' તેણે તપ કર્યું. તપ કરીને,",
+      "hi": "उसने मन को ब्रह्म जाना। क्योंकि मन से ही ये भूत उत्पन्न होते हैं; उत्पन्न होकर मन से जीते हैं; प्रयाण करते हुए मन में प्रवेश करते हैं। यह जानकर वह फिर पिता वरुण के पास गया: 'भगवन्, मुझे ब्रह्म पढ़ाइए।' उन्होंने उससे कहा: 'तप से ब्रह्म को जानने की इच्छा करो; तप ब्रह्म है।' उसने तप किया। तप करके," },
+    { "ref": "3.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "he understood understanding to be Brahman. For indeed from understanding these beings are born; by understanding, when born, they live; into understanding they go and enter at death. Having understood this, he again approached his father Varuna: 'Sir, teach me Brahman.' He said to him: 'Seek to know Brahman through tapas; tapas is Brahman.' He performed tapas. Having performed tapas,",
+      "gu": "તેણે વિજ્ઞાનને બ્રહ્મ જાણ્યું. કેમ કે વિજ્ઞાનથી જ આ ભૂતો જન્મે છે; જન્મીને વિજ્ઞાનથી જીવે છે; પ્રયાણ કરતાં વિજ્ઞાનમાં પ્રવેશે છે. આ જાણીને તે ફરી પિતા વરુણ પાસે ગયા: 'ભગવન્, મને બ્રહ્મ ભણાવો.' તેમણે તેને કહ્યું: 'તપથી બ્રહ્મને જાણવા ઇચ્છ; તપ બ્રહ્મ છે.' તેણે તપ કર્યું. તપ કરીને,",
+      "hi": "उसने विज्ञान को ब्रह्म जाना। क्योंकि विज्ञान से ही ये भूत उत्पन्न होते हैं; उत्पन्न होकर विज्ञान से जीते हैं; प्रयाण करते हुए विज्ञान में प्रवेश करते हैं। यह जानकर वह फिर पिता वरुण के पास गया: 'भगवन्, मुझे ब्रह्म पढ़ाइए।' उन्होंने उससे कहा: 'तप से ब्रह्म को जानने की इच्छा करो; तप ब्रह्म है।' उसने तप किया। तप करके," },
+    { "ref": "3.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "he understood bliss to be Brahman. For indeed from bliss these beings are born; by bliss, when born, they live; into bliss they go and enter at death. This is the knowledge of Bhrigu, son of Varuna, established in the highest space. He who knows thus is established. He becomes possessed of food and an eater of food. He becomes great in offspring, in cattle, and in the radiance of Brahman; great in fame.",
+      "gu": "તેણે આનંદને બ્રહ્મ જાણ્યું. કેમ કે આનંદથી જ આ ભૂતો જન્મે છે; જન્મીને આનંદથી જીવે છે; પ્રયાણ કરતાં આનંદમાં પ્રવેશે છે. આ ભૃગુ અને વરુણની વિદ્યા છે, જે પરમ આકાશમાં પ્રતિષ્ઠિત છે. જે આમ જાણે છે તે પ્રતિષ્ઠિત થાય છે. તે અન્નવાન અને અન્નનો ભોક્તા બને છે. તે પ્રજા, પશુઓ અને બ્રહ્મતેજથી મહાન થાય છે; કીર્તિથી મહાન થાય છે.",
+      "hi": "उसने आनंद को ब्रह्म जाना। क्योंकि आनंद से ही ये भूत उत्पन्न होते हैं; उत्पन्न होकर आनंद से जीते हैं; प्रयाण करते हुए आनंद में प्रवेश करते हैं। यह भृगु और वरुण की विद्या है, जो परम आकाश में प्रतिष्ठित है। जो ऐसा जानता है, वह प्रतिष्ठित होता है। वह अन्नवान और अन्न का भोक्ता बनता है। वह प्रजा, पशुओं और ब्रह्मतेज से महान होता है; कीर्ति से महान होता है।" },
+    { "ref": "3.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "One should not disparage food. That is the vow. Prana is food; the body is the eater of food. The body is established in prana; prana is established in the body. Thus food is established in food. He who knows this food established in food is established. He becomes possessed of food and an eater of food. He becomes great in offspring, in cattle, and in the radiance of Brahman; great in fame.",
+      "gu": "અન્નની નિંદા ન કરવી. તે વ્રત છે. પ્રાણ અન્ન છે; શરીર અન્નનું ભોક્તા છે. પ્રાણમાં શરીર પ્રતિષ્ઠિત છે; શરીરમાં પ્રાણ પ્રતિષ્ઠિત છે. આમ અન્ન અન્નમાં પ્રતિષ્ઠિત છે. જે આ અન્નને અન્નમાં પ્રતિષ્ઠિત જાણે છે તે પ્રતિષ્ઠિત થાય છે. તે અન્નવાન અને અન્નનો ભોક્તા બને છે. તે પ્રજા, પશુઓ અને બ્રહ્મતેજથી મહાન થાય છે; કીર્તિથી મહાન થાય છે.",
+      "hi": "अन्न की निंदा नहीं करनी चाहिए। यह व्रत है। प्राण अन्न है; शरीर अन्न का भोक्ता है। प्राण में शरीर प्रतिष्ठित है; शरीर में प्राण प्रतिष्ठित है। इस प्रकार अन्न अन्न में प्रतिष्ठित है। जो इस अन्न को अन्न में प्रतिष्ठित जानता है, वह प्रतिष्ठित होता है। वह अन्नवान और अन्न का भोक्ता बनता है। वह प्रजा, पशुओं और ब्रह्मतेज से महान होता है; कीर्ति से महान होता है।" },
+    { "ref": "3.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "One should not turn food away. That is the vow. Water is food; fire is the eater of food. Fire is established in water; water is established in fire. Thus food is established in food. He who knows this food established in food is established. He becomes possessed of food and an eater of food. He becomes great in offspring, in cattle, and in the radiance of Brahman; great in fame.",
+      "gu": "અન્નનો ત્યાગ ન કરવો. તે વ્રત છે. જળ અન્ન છે; જ્યોતિ અન્નની ભોક્તા છે. જળમાં જ્યોતિ પ્રતિષ્ઠિત છે; જ્યોતિમાં જળ પ્રતિષ્ઠિત છે. આમ અન્ન અન્નમાં પ્રતિષ્ઠિત છે. જે આ અન્નને અન્નમાં પ્રતિષ્ઠિત જાણે છે તે પ્રતિષ્ઠિત થાય છે. તે અન્નવાન અને અન્નનો ભોક્તા બને છે. તે પ્રજા, પશુઓ અને બ્રહ્મતેજથી મહાન થાય છે; કીર્તિથી મહાન થાય છે.",
+      "hi": "अन्न का त्याग नहीं करना चाहिए। यह व्रत है। जल अन्न है; ज्योति अन्न की भोक्ता है। जल में ज्योति प्रतिष्ठित है; ज्योति में जल प्रतिष्ठित है। इस प्रकार अन्न अन्न में प्रतिष्ठित है। जो इस अन्न को अन्न में प्रतिष्ठित जानता है, वह प्रतिष्ठित होता है। वह अन्नवान और अन्न का भोक्ता बनता है। वह प्रजा, पशुओं और ब्रह्मतेज से महान होता है; कीर्ति से महान होता है।" },
+    { "ref": "3.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "One should make food abundant. That is the vow. Earth is food; space is the eater of food. Space is established in earth; earth is established in space. Thus food is established in food. He who knows this food established in food is established. He becomes possessed of food and an eater of food. He becomes great in offspring, in cattle, and in the radiance of Brahman; great in fame.",
+      "gu": "અન્નને વધારવું. તે વ્રત છે. પૃથ્વી અન્ન છે; આકાશ અન્નનો ભોક્તા છે. પૃથ્વીમાં આકાશ પ્રતિષ્ઠિત છે; આકાશમાં પૃથ્વી પ્રતિષ્ઠિત છે. આમ અન્ન અન્નમાં પ્રતિષ્ઠિત છે. જે આ અન્નને અન્નમાં પ્રતિષ્ઠિત જાણે છે તે પ્રતિષ્ઠિત થાય છે. તે અન્નવાન અને અન્નનો ભોક્તા બને છે. તે પ્રજા, પશુઓ અને બ્રહ્મતેજથી મહાન થાય છે; કીર્તિથી મહાન થાય છે.",
+      "hi": "अन्न को बढ़ाना चाहिए। यह व्रत है। पृथ्वी अन्न है; आकाश अन्न का भोक्ता है। पृथ्वी में आकाश प्रतिष्ठित है; आकाश में पृथ्वी प्रतिष्ठित है। इस प्रकार अन्न अन्न में प्रतिष्ठित है। जो इस अन्न को अन्न में प्रतिष्ठित जानता है, वह प्रतिष्ठित होता है। वह अन्नवान और अन्न का भोक्ता बनता है। वह प्रजा, पशुओं और ब्रह्मतेज से महान होता है; कीर्ति से महान होता है।" }
+  ],
+  "summary": {
+    "gu": "ભૃગુ તપ કરતો જાય છે અને ક્રમશઃ પ્રાણ, મન, વિજ્ઞાન અને અંતે આનંદને બ્રહ્મ જાણે છે, કેમ કે તેનાથી ભૂતો જન્મે, જીવે અને તેમાં પ્રવેશે છે. પછી અન્ન વિશેનાં ત્રણ વ્રતો આવે છે: અન્નની નિંદા ન કરવી, તેનો ત્યાગ ન કરવો અને તેને વધારવું, અને તે જાણનાર અન્નવાન અને મહાન થાય છે.",
+    "en": "Bhrigu keeps performing tapas and understands in turn prana, mind, understanding and finally bliss to be Brahman, since beings are born from it, live by it and enter it. Three vows about food follow: not to disparage food, not to turn it away, and to make it abundant; one who knows this becomes possessed of food and great.",
+    "hi": "भृगु तप करते जाते हैं और क्रम से प्राण, मन, विज्ञान और अंत में आनंद को ब्रह्म जानते हैं, क्योंकि उससे भूत उत्पन्न होते, जीते और उसमें प्रवेश करते हैं। फिर अन्न के तीन व्रत आते हैं: अन्न की निंदा न करना, उसका त्याग न करना और उसे बढ़ाना, और यह जानने वाला अन्नवान और महान होता है।"
+  },
+  "keyTeaching": {
+    "gu": "આનંદ જ બ્રહ્મ છે, જેનાથી ભૂતો જન્મે, જીવે અને જેમાં પાછાં પ્રવેશે છે, અને તે તપથી જાણાય છે.",
+    "en": "Bliss is Brahman, from which beings are born, by which they live and into which they return, and it is known through tapas.",
+    "hi": "आनंद ही ब्रह्म है, जिससे भूत उत्पन्न होते, जीते और जिसमें लौट जाते हैं, और वह तप से जाना जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર ભૃગુ છેલ્લે મનને બ્રહ્મ જાણે છે.", "en": "According to the text, Bhrigu finally understands mind to be Brahman.", "hi": "ग्रंथ के अनुसार भृगु अंत में मन को ब्रह्म जानते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મન પછી વિજ્ઞાન આવે છે, અને અંતે ભૃગુ આનંદને બ્રહ્મ જાણે છે.", "en": "Understanding comes after mind, and finally Bhrigu understands bliss to be Brahman.", "hi": "मन के बाद विज्ञान आता है, और अंत में भृगु आनंद को ब्रह्म जानते हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે અન્નની નિંદા ન કરવી એ વ્રત છે.", "en": "The text says that not disparaging food is a vow.", "hi": "ग्रंथ कहता है कि अन्न की निंदा न करना व्रत है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'અન્નની નિંદા ન કરવી. તે વ્રત છે.'", "en": "The text says: 'One should not disparage food. That is the vow.'", "hi": "ग्रंथ कहता है: 'अन्न की निंदा नहीं करनी चाहिए। यह व्रत है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "વરુણ ભૃગુને દર વખતે બ્રહ્મને જાણવા કયો ઉપાય કહે છે?", "en": "What means does Varuna each time give Bhrigu for knowing Brahman?", "hi": "वरुण हर बार भृगु को ब्रह्म जानने का कौन सा उपाय बताते हैं?" },
+      "options": { "gu": ["યજ્ઞ", "દાન", "મૌન", "તપ"], "en": ["Sacrifice", "Giving", "Silence", "Tapas"], "hi": ["यज्ञ", "दान", "मौन", "तप"] },
+      "explanation": { "gu": "વરુણ કહે છે: 'તપથી બ્રહ્મને જાણવા ઇચ્છ; તપ બ્રહ્મ છે.'", "en": "Varuna says: 'Seek to know Brahman through tapas; tapas is Brahman.'", "hi": "वरुण कहते हैं: 'तप से ब्रह्म को जानने की इच्छा करो; तप ब्रह्म है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર 'અન્નને વધારવું' એ કોના વિશે વ્રત છે જેમાં પૃથ્વી અન્ન છે?", "en": "In the vow 'make food abundant', what is the eater of food while earth is the food?", "hi": "'अन्न को बढ़ाना' के व्रत में, जब पृथ्वी अन्न है, तब अन्न का भोक्ता क्या है?" },
+      "options": { "gu": ["આકાશ", "જળ", "જ્યોતિ", "પ્રાણ"], "en": ["Space", "Water", "Fire", "Prana"], "hi": ["आकाश", "जल", "ज्योति", "प्राण"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'પૃથ્વી અન્ન છે; આકાશ અન્નનો ભોક્તા છે.'", "en": "The text says: 'Earth is food; space is the eater of food.'", "hi": "ग्रंथ कहता है: 'पृथ्वी अन्न है; आकाश अन्न का भोक्ता है।'" }
+    }
+  ]
+}

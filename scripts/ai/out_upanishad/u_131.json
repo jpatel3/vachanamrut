@@ -1,0 +1,74 @@
+{
+  "id": 131,
+  "title": { "en": "The Great Unborn Self", "gu": "મહાન અજન્મા આત્મા", "hi": "महान अजन्मा आत्मा" },
+  "units": [
+    { "ref": "4.4.18", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Those who know the breath of the breath, the eye of the eye, the ear of the ear, the mind of the mind, they have found Brahman, ancient and foremost.",
+      "gu": "જેઓ પ્રાણના પ્રાણને, ચક્ષુના ચક્ષુને, શ્રોત્રના શ્રોત્રને અને મનના મનને જાણે છે, તેઓએ પુરાતન, અગ્રણી બ્રહ્મને પ્રાપ્ત કર્યું છે.",
+      "hi": "जो प्राण के प्राण को, चक्षु के चक्षु को, श्रोत्र के श्रोत्र को और मन के मन को जानते हैं, उन्होंने पुरातन, अग्रणी ब्रह्म को पा लिया है।" },
+    { "ref": "4.4.19", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "By the mind alone is it to be seen: there is no diversity here at all. He goes from death to death who sees here as if there were diversity.",
+      "gu": "મનથી જ તે જોવા યોગ્ય છે: અહીં કંઈ પણ વિવિધતા નથી. જે અહીં જાણે વિવિધતા હોય તેમ જુએ છે તે મૃત્યુથી મૃત્યુને પામે છે.",
+      "hi": "मन से ही वह देखने योग्य है: यहाँ कुछ भी नानात्व नहीं है। जो यहाँ मानो नानात्व हो ऐसा देखता है वह मृत्यु से मृत्यु को प्राप्त होता है।" },
+    { "ref": "4.4.20", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "It is to be seen in one way only, this immeasurable, constant one. The Self is stainless, beyond space, unborn, great and constant.",
+      "gu": "તે એક રીતે જ જોવા યોગ્ય છે, આ અપ્રમેય, ધ્રુવ. આત્મા નિર્મળ છે, આકાશથી પર છે, અજન્મા, મહાન અને ધ્રુવ છે.",
+      "hi": "वह एक ही प्रकार से देखने योग्य है, यह अप्रमेय, ध्रुव। आत्मा निर्मल है, आकाश से परे है, अजन्मा, महान और ध्रुव है।" },
+    { "ref": "4.4.21", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Knowing that alone, the wise Brahmin should make it his insight. Let him not dwell on many words, for that is a weariness of speech.",
+      "gu": "તેને જ જાણીને ધીર બ્રાહ્મણે પ્રજ્ઞા કેળવવી. ઘણા શબ્દોનું ચિંતન ન કરવું, કેમ કે તે વાણીનો થાક છે.",
+      "hi": "उसी को जानकर धीर ब्राह्मण प्रज्ञा विकसित करे। बहुत शब्दों का चिंतन न करे, क्योंकि वह वाणी की थकान है।" },
+    { "ref": "4.4.22", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This is that great unborn Self, who is this person of knowledge among the breaths. In the space that is within the heart he lies. He is the controller of all, the lord of all, the ruler of all. He does not become greater by good action, nor smaller by evil action. He is the lord of all, the ruler of beings, the protector of beings. He is the bridge, the boundary, so that these worlds may not be confounded. Brahmins seek to know him by recitation of the Veda, by sacrifice, by giving, by austerity, by fasting. Knowing him alone, one becomes a sage. Wishing for this world alone, wanderers go forth.",
+      "gu": "આ તે મહાન અજન્મા આત્મા છે જે પ્રાણોમાં આ વિજ્ઞાનમય છે. હૃદયની અંદર જે આકાશ છે તેમાં તે શયન કરે છે. તે સર્વનો વશી, સર્વનો ઈશાન, સર્વનો અધિપતિ છે. તે સારા કર્મથી મોટો થતો નથી, અને ખરાબ કર્મથી નાનો થતો નથી. તે સર્વેશ્વર છે, ભૂતાધિપતિ છે, ભૂતપાલ છે. તે સેતુ છે, ધારણ કરનાર છે, કે જેથી આ લોકો ભળી ન જાય. તેને બ્રાહ્મણો વેદના અનુવચનથી, યજ્ઞથી, દાનથી, તપથી અને ઉપવાસથી જાણવા ઇચ્છે છે. તેને જ જાણીને માણસ મુનિ થાય છે. આ લોકને જ ઇચ્છતા પ્રવ્રાજકો પ્રવ્રજ્યા લે છે.",
+      "hi": "यह वह महान अजन्मा आत्मा है जो प्राणों में यह विज्ञानमय है। हृदय के भीतर जो आकाश है उसमें वह शयन करता है। वह सबका वशी, सबका ईशान, सबका अधिपति है। वह भले कर्म से बड़ा नहीं होता, और बुरे कर्म से छोटा नहीं होता। वह सर्वेश्वर है, भूताधिपति है, भूतपाल है। वह सेतु है, धारण करने वाला है, ताकि ये लोक मिल न जाएँ। उसे ब्राह्मण वेद के अनुवचन से, यज्ञ से, दान से, तप से और उपवास से जानना चाहते हैं। उसी को जानकर मनुष्य मुनि होता है। इसी लोक को चाहने वाले प्रव्राजक प्रव्रज्या लेते हैं।" },
+    { "ref": "4.4.23", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "On this it is said in a verse: This is the eternal greatness of the Brahmin, which neither grows by action nor grows less. Let one know its trace; having known it, he is not stained by evil action. Therefore, one who knows thus, becoming calm, self-controlled, withdrawn, patient and collected, sees the Self in the Self alone. He sees all as the Self. Evil does not overcome him; he overcomes all evil. Evil does not burn him; he burns all evil. Free from evil, free from stain, free from doubt, he becomes a Brahmin. This is the world of Brahman, O emperor. You have been brought to it, said Yajnavalkya. 'I give you, venerable sir, the Videhas, and myself too, to be your servant.'",
+      "gu": "આ વિશે ઋચામાં કહ્યું છે: આ બ્રાહ્મણની નિત્ય મહિમા છે, જે કર્મથી વધતી નથી અને ઘટતી નથી. તેના પદનું જ્ઞાન મેળવવું; તેને જાણીને માણસ પાપ કર્મથી લેપાતો નથી. તેથી આમ જાણનાર શાંત, દાંત, ઉપરત, સહનશીલ અને સમાહિત થઈને આત્મામાં જ આત્માને જુએ છે. તે સર્વને આત્મા રૂપે જુએ છે. પાપ તેને ઓળંગી શકતું નથી; તે સર્વ પાપને ઓળંગી જાય છે. પાપ તેને તપાવતું નથી; તે સર્વ પાપને તપાવે છે. નિષ્પાપ, નિર્મળ, સંશયરહિત તે બ્રાહ્મણ થાય છે. હે સમ્રાટ, આ બ્રહ્મલોક છે. તમને તે પ્રાપ્ત કરાવ્યો છે, એમ યાજ્ઞવલ્ક્યે કહ્યું. 'ભગવન્, હું તમને વિદેહો આપું છું, અને મને પણ તમારી સેવા માટે.'",
+      "hi": "इस विषय में ऋचा में कहा गया है: यह ब्राह्मण की नित्य महिमा है, जो कर्म से बढ़ती नहीं और घटती नहीं। उसके पद का ज्ञान प्राप्त करे; उसे जानकर मनुष्य पाप कर्म से लिप्त नहीं होता। इसलिए ऐसा जानने वाला शांत, दांत, उपरत, सहनशील और समाहित होकर आत्मा में ही आत्मा को देखता है। वह सबको आत्मा के रूप में देखता है। पाप उसे पार नहीं कर सकता; वह सब पाप को पार कर जाता है। पाप उसे नहीं तपाता; वह सब पाप को तपाता है। निष्पाप, निर्मल, संशयरहित वह ब्राह्मण होता है। हे सम्राट, यह ब्रह्मलोक है। तुम्हें वह प्राप्त कराया गया है, ऐसा याज्ञवल्क्य ने कहा। 'भगवन्, मैं आपको विदेह देता हूँ, और मुझे भी आपकी सेवा के लिए।'" },
+    { "ref": "4.4.24", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This is that great unborn Self, the eater of food, the giver of wealth. He who knows thus finds wealth.",
+      "gu": "આ તે મહાન અજન્મા આત્મા છે, અન્નનો ભોક્તા, ધનનો દાતા. જે આમ જાણે છે તે ધન પામે છે.",
+      "hi": "यह वह महान अजन्मा आत्मा है, अन्न का भोक्ता, धन का दाता। जो ऐसा जानता है वह धन पाता है।" },
+    { "ref": "4.4.25", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This is that great unborn Self, ageless, deathless, immortal, fearless, Brahman. Brahman is fearless. He who knows thus becomes fearless Brahman.",
+      "gu": "આ તે મહાન અજન્મા આત્મા છે, અજર, અમર, અમૃત, અભય, બ્રહ્મ. બ્રહ્મ અભય છે. જે આમ જાણે છે તે અભય બ્રહ્મ થાય છે.",
+      "hi": "यह वह महान अजन्मा आत्मा है, अजर, अमर, अमृत, अभय, ब्रह्म। ब्रह्म अभय है। जो ऐसा जानता है वह अभय ब्रह्म होता है।" }
+  ],
+  "summary": {
+    "gu": "શ્લોકો કહે છે કે પ્રાણના પ્રાણ, ચક્ષુના ચક્ષુને જાણનારે પુરાતન બ્રહ્મ મેળવ્યું છે, અને અહીં કોઈ વિવિધતા નથી. યાજ્ઞવલ્ક્ય મહાન અજન્મા આત્માનું વર્ણન કરે છે, જે હૃદયના આકાશમાં છે, કર્મથી વધતો કે ઘટતો નથી અને લોકોને ધારણ કરનાર સેતુ છે. તેને જાણનાર શાંત થઈને પાપથી પર અને અભય બ્રહ્મ બને છે, અને જનક પોતાનું રાજ્ય અને પોતાને અર્પણ કરે છે.",
+    "en": "The verses say that those who know the breath of the breath and the eye of the eye have found ancient Brahman, and that there is no diversity here. Yajnavalkya describes the great unborn Self in the space of the heart, neither grown by action nor lessened, the bridge that holds the worlds. One who knows it becomes calm, beyond evil and fearless Brahman, and Janaka offers his kingdom and himself.",
+    "hi": "श्लोक कहते हैं कि प्राण के प्राण और चक्षु के चक्षु को जानने वालों ने पुरातन ब्रह्म को पा लिया है, और यहाँ कोई नानात्व नहीं है। याज्ञवल्क्य महान अजन्मा आत्मा का वर्णन करते हैं, जो हृदय के आकाश में है, कर्म से न बढ़ता है न घटता है, और लोकों को धारण करने वाला सेतु है। उसे जानने वाला शांत होकर पाप से परे और अभय ब्रह्म हो जाता है, और जनक अपना राज्य और स्वयं को अर्पित करते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "મહાન અજન્મા આત્માને જાણનાર પાપથી પર થઈ અભય બ્રહ્મ બને છે.",
+    "en": "One who knows the great unborn Self rises beyond evil and becomes fearless Brahman.",
+    "hi": "महान अजन्मा आत्मा को जानने वाला पाप से परे होकर अभय ब्रह्म हो जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે મહાન આત્મા સારા કર્મથી મોટો થાય છે.", "en": "The text says the great Self becomes greater by good action.", "hi": "ग्रंथ कहता है कि महान आत्मा भले कर्म से बड़ा होता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "કહ્યું છે: 'તે સારા કર્મથી મોટો થતો નથી, અને ખરાબ કર્મથી નાનો થતો નથી.'", "en": "It says: 'He does not become greater by good action, nor smaller by evil action.'", "hi": "कहा गया है: 'वह भले कर्म से बड़ा नहीं होता, और बुरे कर्म से छोटा नहीं होता।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે અહીં કોઈ વિવિધતા નથી.", "en": "The text says there is no diversity here at all.", "hi": "ग्रंथ कहता है कि यहाँ कुछ भी नानात्व नहीं है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "કહ્યું છે: 'અહીં કંઈ પણ વિવિધતા નથી.'", "en": "It says: 'There is no diversity here at all.'", "hi": "कहा गया है: 'यहाँ कुछ भी नानात्व नहीं है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "આત્મા ક્યાં શયન કરે છે?", "en": "Where does the Self lie?", "hi": "आत्मा कहाँ शयन करता है?" },
+      "options": { "gu": ["મસ્તકમાં", "ચક્ષુમાં", "હૃદયની અંદરના આકાશમાં", "સૂર્યમાં"], "en": ["In the head", "In the eye", "In the space within the heart", "In the sun"], "hi": ["मस्तक में", "चक्षु में", "हृदय के भीतर के आकाश में", "सूर्य में"] },
+      "explanation": { "gu": "કહ્યું છે: 'હૃદયની અંદર જે આકાશ છે તેમાં તે શયન કરે છે.'", "en": "It says: 'In the space that is within the heart he lies.'", "hi": "कहा गया है: 'हृदय के भीतर जो आकाश है उसमें वह शयन करता है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "જનકે યાજ્ઞવલ્ક્યને અંતે શું અર્પણ કર્યું?", "en": "What did Janaka offer Yajnavalkya at the end?", "hi": "जनक ने अंत में याज्ञवल्क्य को क्या अर्पित किया?" },
+      "options": { "gu": ["હજાર ગાયો", "એક રથ", "સો ગામ", "વિદેહો અને પોતાને સેવા માટે"], "en": ["A thousand cows", "A chariot", "A hundred villages", "The Videhas and himself as servant"], "hi": ["एक हज़ार गायें", "एक रथ", "सौ गाँव", "विदेह और स्वयं को सेवा के लिए"] },
+      "explanation": { "gu": "તેણે કહ્યું: 'હું તમને વિદેહો આપું છું, અને મને પણ તમારી સેવા માટે.'", "en": "He said: 'I give you the Videhas, and myself too, to be your servant.'", "hi": "उसने कहा: 'मैं आपको विदेह देता हूँ, और मुझे भी आपकी सेवा के लिए।'" }
+    }
+  ]
+}

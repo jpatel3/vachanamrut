@@ -1,0 +1,330 @@
+{
+ "id": 58,
+ "title": {
+  "en": "The Quarrel of the Pranas",
+  "gu": "પ્રાણોનો વિવાદ",
+  "hi": "प्राणों का विवाद"
+ },
+ "units": [
+  {
+   "ref": "5.1.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who knows the eldest and the best becomes the eldest and the best. Prana is indeed the eldest and the best.",
+   "gu": "જે જ્યેષ્ઠ અને શ્રેષ્ઠને જાણે છે તે જ્યેષ્ઠ અને શ્રેષ્ઠ થાય છે. પ્રાણ જ જ્યેષ્ઠ અને શ્રેષ્ઠ છે.",
+   "hi": "जो ज्येष्ठ और श्रेष्ठ को जानता है, वह ज्येष्ठ और श्रेष्ठ होता है। प्राण ही ज्येष्ठ और श्रेष्ठ है।"
+  },
+  {
+   "ref": "5.1.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who knows the richest in dwelling becomes the richest in dwelling among his own. Speech is indeed the richest in dwelling.",
+   "gu": "જે વસિષ્ઠને જાણે છે તે પોતાનાઓમાં વસિષ્ઠ થાય છે. વાણી જ વસિષ્ઠ છે.",
+   "hi": "जो वसिष्ठ को जानता है, वह अपनों में वसिष्ठ होता है। वाणी ही वसिष्ठ है।"
+  },
+  {
+   "ref": "5.1.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who knows the foundation stands firm both in this world and in the other. The eye is indeed the foundation.",
+   "gu": "જે પ્રતિષ્ઠાને જાણે છે તે આ લોકમાં અને પરલોકમાં પ્રતિષ્ઠિત થાય છે. ચક્ષુ જ પ્રતિષ્ઠા છે.",
+   "hi": "जो प्रतिष्ठा को जानता है, वह इस लोक में और परलोक में प्रतिष्ठित होता है। चक्षु ही प्रतिष्ठा है।"
+  },
+  {
+   "ref": "5.1.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who knows success finds that desires, divine and human, come to him. The ear is indeed success.",
+   "gu": "જે સંપદાને જાણે છે તેને દૈવી અને માનવી કામનાઓ પ્રાપ્ત થાય છે. શ્રોત્ર જ સંપદા છે.",
+   "hi": "जो सम्पदा को जानता है, उसे दैवी और मानवी कामनाएँ प्राप्त होती हैं। श्रोत्र ही सम्पदा है।"
+  },
+  {
+   "ref": "5.1.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who knows the abode becomes the abode of his own. The mind is indeed the abode.",
+   "gu": "જે આયતનને જાણે છે તે પોતાનાઓનું આયતન થાય છે. મન જ આયતન છે.",
+   "hi": "जो आयतन को जानता है, वह अपनों का आयतन होता है। मन ही आयतन है।"
+  },
+  {
+   "ref": "5.1.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Once the pranas quarrelled about who was the best, each saying: 'I am the best, I am the best.'",
+   "gu": "એક વાર પ્રાણો 'હું શ્રેષ્ઠ છું, હું શ્રેષ્ઠ છું' એમ કહીને શ્રેષ્ઠતા માટે ઝઘડ્યા.",
+   "hi": "एक बार प्राण 'मैं श्रेष्ठ हूँ, मैं श्रेष्ठ हूँ' ऐसा कहकर श्रेष्ठता के लिए झगड़ पड़े।"
+  },
+  {
+   "ref": "5.1.7",
+   "speaker": {
+    "en": "Prajapati",
+    "gu": "પ્રજાપતિ",
+    "hi": "प्रजापति"
+   },
+   "type": "answer",
+   "en": "Those pranas went to their father Prajapati and said: 'Venerable one, which of us is the best?' He said to them: 'He on whose departure the body would look worst of all, he is the best among you.'",
+   "gu": "તે પ્રાણો પિતા પ્રજાપતિ પાસે ગયા અને બોલ્યા: 'ભગવન્, અમારામાં શ્રેષ્ઠ કોણ છે?' તેણે તેમને કહ્યું: 'જેના ચાલ્યા જવાથી શરીર સૌથી વધુ ખરાબ દેખાય, તે તમારામાં શ્રેષ્ઠ છે.'",
+   "hi": "वे प्राण अपने पिता प्रजापति के पास गए और बोले: 'भगवन्, हममें श्रेष्ठ कौन है?' उसने उनसे कहा: 'जिसके चले जाने पर शरीर सबसे अधिक बुरा दिखाई दे, वही तुममें श्रेष्ठ है।'"
+  },
+  {
+   "ref": "5.1.8",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Speech departed. Having stayed away a year, it returned and said: 'How were you able to live without me?' 'As the dumb live, not speaking but breathing with prana, seeing with the eye, hearing with the ear, thinking with the mind: thus.' Speech entered.",
+   "gu": "વાણી નીકળી ગઈ. એક વર્ષ બહાર રહીને તે પાછી આવી અને બોલી: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' 'જેમ મૂંગા બોલ્યા વિના પ્રાણથી શ્વાસ લેતા, ચક્ષુથી જોતા, શ્રોત્રથી સાંભળતા, મનથી વિચારતા જીવે છે, તેમ.' વાણી પ્રવેશી.",
+   "hi": "वाणी निकल गई। एक वर्ष बाहर रहकर वह लौटी और बोली: 'मेरे बिना तुम कैसे जी सके?' 'जैसे गूँगे बिना बोले प्राण से श्वास लेते, चक्षु से देखते, श्रोत्र से सुनते, मन से विचारते जीते हैं, वैसे।' वाणी ने प्रवेश किया।"
+  },
+  {
+   "ref": "5.1.9",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The eye departed. Having stayed away a year, it returned and said: 'How were you able to live without me?' 'As the blind live, not seeing but breathing with prana, speaking with speech, hearing with the ear, thinking with the mind: thus.' The eye entered.",
+   "gu": "ચક્ષુ નીકળી ગયું. એક વર્ષ બહાર રહીને તે પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' 'જેમ આંધળા જોયા વિના પ્રાણથી શ્વાસ લેતા, વાણીથી બોલતા, શ્રોત્રથી સાંભળતા, મનથી વિચારતા જીવે છે, તેમ.' ચક્ષુ પ્રવેશ્યું.",
+   "hi": "चक्षु निकल गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' 'जैसे अन्धे बिना देखे प्राण से श्वास लेते, वाणी से बोलते, श्रोत्र से सुनते, मन से विचारते जीते हैं, वैसे।' चक्षु ने प्रवेश किया।"
+  },
+  {
+   "ref": "5.1.10",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The ear departed. Having stayed away a year, it returned and said: 'How were you able to live without me?' 'As the deaf live, not hearing but breathing with prana, speaking with speech, seeing with the eye, thinking with the mind: thus.' The ear entered.",
+   "gu": "શ્રોત્ર નીકળી ગયું. એક વર્ષ બહાર રહીને તે પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' 'જેમ બહેરા સાંભળ્યા વિના પ્રાણથી શ્વાસ લેતા, વાણીથી બોલતા, ચક્ષુથી જોતા, મનથી વિચારતા જીવે છે, તેમ.' શ્રોત્ર પ્રવેશ્યું.",
+   "hi": "श्रोत्र निकल गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' 'जैसे बहरे बिना सुने प्राण से श्वास लेते, वाणी से बोलते, चक्षु से देखते, मन से विचारते जीते हैं, वैसे।' श्रोत्र ने प्रवेश किया।"
+  },
+  {
+   "ref": "5.1.11",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The mind departed. Having stayed away a year, it returned and said: 'How were you able to live without me?' 'As children live, without mind but breathing with prana, speaking with speech, seeing with the eye, hearing with the ear: thus.' The mind entered.",
+   "gu": "મન નીકળી ગયું. એક વર્ષ બહાર રહીને તે પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' 'જેમ બાળકો મન વિના પ્રાણથી શ્વાસ લેતા, વાણીથી બોલતા, ચક્ષુથી જોતા, શ્રોત્રથી સાંભળતા જીવે છે, તેમ.' મન પ્રવેશ્યું.",
+   "hi": "मन निकल गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' 'जैसे बालक मन के बिना प्राण से श्वास लेते, वाणी से बोलते, चक्षु से देखते, श्रोत्र से सुनते जीते हैं, वैसे।' मन ने प्रवेश किया।"
+  },
+  {
+   "ref": "5.1.12",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then prana, about to depart, tore up the other pranas as a fine horse might tear up the pegs to which its feet are tethered. They gathered round him and said: 'Venerable one, stay; you are the best among us. Do not depart.'",
+   "gu": "પછી પ્રાણ ઉત્ક્રમણ કરવા ગયો, ત્યારે જેમ ઉત્તમ અશ્વ પગ બાંધવાના ખીલા ઉખેડી નાખે, તેમ તેણે બીજા પ્રાણોને ઉખેડી નાખ્યા. તેઓ તેની પાસે આવીને બોલ્યા: 'ભગવન્, રહો; તમે અમારામાં શ્રેષ્ઠ છો. ઉત્ક્રમણ ન કરો.'",
+   "hi": "तब प्राण ने उत्क्रमण करना चाहा, तो जैसे उत्तम अश्व पैर बाँधने के खूँटों को उखाड़ दे, वैसे उसने अन्य प्राणों को उखाड़ दिया। वे उसके पास आकर बोले: 'भगवन्, रहिए; आप हममें श्रेष्ठ हैं। उत्क्रमण मत कीजिए।'"
+  },
+  {
+   "ref": "5.1.13",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then speech said to him: 'That in which I am the richest in dwelling, in that you are the richest in dwelling.' Then the eye said to him: 'That in which I am the foundation, in that you are the foundation.'",
+   "gu": "પછી વાણીએ તેને કહ્યું: 'જેમાં હું વસિષ્ઠ છું, તેમાં તમે વસિષ્ઠ છો.' પછી ચક્ષુએ તેને કહ્યું: 'જેમાં હું પ્રતિષ્ઠા છું, તેમાં તમે પ્રતિષ્ઠા છો.'",
+   "hi": "तब वाणी ने उससे कहा: 'जिसमें मैं वसिष्ठ हूँ, उसमें आप वसिष्ठ हैं।' तब चक्षु ने उससे कहा: 'जिसमें मैं प्रतिष्ठा हूँ, उसमें आप प्रतिष्ठा हैं।'"
+  },
+  {
+   "ref": "5.1.14",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Then the ear said to him: 'That in which I am success, in that you are success.' Then the mind said to him: 'That in which I am the abode, in that you are the abode.'",
+   "gu": "પછી શ્રોત્રે તેને કહ્યું: 'જેમાં હું સંપદા છું, તેમાં તમે સંપદા છો.' પછી મન તેની સામે બોલ્યું: 'જેમાં હું આયતન છું, તેમાં તમે આયતન છો.'",
+   "hi": "तब श्रोत्र ने उससे कहा: 'जिसमें मैं सम्पदा हूँ, उसमें आप सम्पदा हैं।' तब मन ने उससे कहा: 'जिसमें मैं आयतन हूँ, उसमें आप आयतन हैं।'"
+  },
+  {
+   "ref": "5.1.15",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "They do not call them speeches, nor eyes, nor ears, nor minds; they call them pranas. For prana indeed becomes all these.",
+   "gu": "તેમને વાણીઓ, ચક્ષુઓ, શ્રોત્રો કે મનો નથી કહેતા; તેમને પ્રાણો જ કહે છે. કેમ કે પ્રાણ જ આ સર્વ બને છે.",
+   "hi": "उन्हें वाणियाँ, चक्षु, श्रोत्र या मन नहीं कहते; उन्हें प्राण ही कहते हैं। क्योंकि प्राण ही ये सब होता है।"
+  }
+ ],
+ "summary": {
+  "gu": "આ વાચનમાં પ્રાણ, વાણી, ચક્ષુ, શ્રોત્ર અને મનને જ્યેષ્ઠ, વસિષ્ઠ, પ્રતિષ્ઠા, સંપદા અને આયતન કહ્યાં છે. કોણ શ્રેષ્ઠ તે અંગે તેઓ ઝઘડે છે ત્યારે પ્રજાપતિ કહે છે કે જેના જવાથી શરીર સૌથી ખરાબ દેખાય તે શ્રેષ્ઠ. દરેક અંગ એક વર્ષ માટે જાય છે અને શરીર જીવે છે, પણ પ્રાણ જવા તૈયાર થાય ત્યારે બીજા સહન કરી શકતા નથી અને તેને શ્રેષ્ઠ સ્વીકારે છે.",
+  "en": "The reading names prana, speech, eye, ear and mind as the eldest, the richest in dwelling, the foundation, success and the abode. When they quarrel over who is best, Prajapati says the best is the one whose departure makes the body look worst. Each faculty leaves for a year and the body lives on, but when prana prepares to leave, the others cannot bear it and acknowledge him as the best.",
+  "hi": "इस वाचन में प्राण, वाणी, चक्षु, श्रोत्र और मन को ज्येष्ठ, वसिष्ठ, प्रतिष्ठा, सम्पदा और आयतन कहा गया है। कौन श्रेष्ठ है इस पर वे झगड़ते हैं तो प्रजापति कहते हैं कि जिसके जाने पर शरीर सबसे बुरा दिखे वही श्रेष्ठ है। प्रत्येक अंग एक वर्ष के लिए जाता है और शरीर जीवित रहता है, परन्तु जब प्राण जाने लगता है तो अन्य सह नहीं पाते और उसे श्रेष्ठ स्वीकार करते हैं।"
+ },
+ "keyTeaching": {
+  "gu": "પ્રાણ સર્વ ઇન્દ્રિયોમાં જ્યેષ્ઠ અને શ્રેષ્ઠ છે, કેમ કે તેના વિના શરીર જીવતું નથી, અને સર્વ ઇન્દ્રિયો પ્રાણ કહેવાય છે.",
+  "en": "Prana is the eldest and best of all the faculties, for the body cannot live without it, and all the faculties are called pranas.",
+  "hi": "प्राण सब इन्द्रियों में ज्येष्ठ और श्रेष्ठ है, क्योंकि उसके बिना शरीर जीवित नहीं रहता, और सब इन्द्रियाँ प्राण कही जाती हैं।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Prajapati said the best is the one whose departure leaves the body looking best.",
+    "gu": "પ્રજાપતિએ કહ્યું કે જેના જવાથી શરીર સૌથી સારું દેખાય તે શ્રેષ્ઠ.",
+    "hi": "प्रजापति ने कहा कि जिसके जाने पर शरीर सबसे अच्छा दिखे वह श्रेष्ठ है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "He said the best is the one on whose departure the body would look worst.",
+    "gu": "તેણે કહ્યું કે જેના જવાથી શરીર સૌથી ખરાબ દેખાય તે શ્રેષ્ઠ.",
+    "hi": "उसने कहा कि जिसके जाने पर शरीर सबसे बुरा दिखे वह श्रेष्ठ है।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "The mind is called the abode.",
+    "gu": "મનને આયતન કહ્યું છે.",
+    "hi": "मन को आयतन कहा गया है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says the mind is indeed the abode.",
+    "gu": "ગ્રંથ કહે છે કે મન જ આયતન છે.",
+    "hi": "ग्रंथ कहता है कि मन ही आयतन है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 1,
+   "question": {
+    "en": "What is the eye called in this reading?",
+    "gu": "આ વાચનમાં ચક્ષુને શું કહ્યું છે?",
+    "hi": "इस वाचन में चक्षु को क्या कहा गया है?"
+   },
+   "options": {
+    "en": [
+     "The richest in dwelling",
+     "The foundation",
+     "Success",
+     "The eldest"
+    ],
+    "gu": [
+     "વસિષ્ઠ",
+     "પ્રતિષ્ઠા",
+     "સંપદા",
+     "જ્યેષ્ઠ"
+    ],
+    "hi": [
+     "वसिष्ठ",
+     "प्रतिष्ठा",
+     "सम्पदा",
+     "ज्येष्ठ"
+    ]
+   },
+   "explanation": {
+    "en": "The eye is indeed the foundation.",
+    "gu": "ચક્ષુ જ પ્રતિષ્ઠા છે.",
+    "hi": "चक्षु ही प्रतिष्ठा है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "en": "How long did each faculty stay away before returning?",
+    "gu": "દરેક અંગ પાછા ફરતાં પહેલાં કેટલો સમય બહાર રહ્યું?",
+    "hi": "प्रत्येक अंग लौटने से पहले कितने समय बाहर रहा?"
+   },
+   "options": {
+    "en": [
+     "A day",
+     "A month",
+     "A season",
+     "A year"
+    ],
+    "gu": [
+     "એક દિવસ",
+     "એક માસ",
+     "એક ઋતુ",
+     "એક વર્ષ"
+    ],
+    "hi": [
+     "एक दिन",
+     "एक मास",
+     "एक ऋतु",
+     "एक वर्ष"
+    ]
+   },
+   "explanation": {
+    "en": "Each departed and, having stayed away a year, returned.",
+    "gu": "દરેક નીકળી ગયું અને એક વર્ષ બહાર રહીને પાછું આવ્યું.",
+    "hi": "प्रत्येक निकल गया और एक वर्ष बाहर रहकर लौटा।"
+   }
+  }
+ ]
+}

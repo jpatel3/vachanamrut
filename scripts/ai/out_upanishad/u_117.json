@@ -1,0 +1,234 @@
+{
+ "id": 117,
+ "title": {
+  "en": "Shakalya Names the Deities of the Person",
+  "gu": "શાકલ્ય પુરુષના દેવતાઓ કહે છે",
+  "hi": "शाकल्य पुरुष के देवता बताता है"
+ },
+ "units": [
+  {
+   "ref": "3.9.11",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is desire alone, whose world is the heart, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person made of desire.' 'Then tell, Shakalya: who is his deity?' 'Women,' he said.",
+   "gu": "'જેનું આયતન કામના જ છે, જેનો લોક હૃદય છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે કામનામય પુરુષ છે.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'સ્ત્રીઓ,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन कामना ही है, जिसका लोक हृदय है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह कामनामय पुरुष है।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'स्त्रियाँ,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.12",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is forms alone, whose world is the eye, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person who is in the sun.' 'Then tell, Shakalya: who is his deity?' 'Truth,' he said.",
+   "gu": "'જેનું આયતન રૂપો જ છે, જેનો લોક ચક્ષુ છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: જે પુરુષ આદિત્યમાં છે તે જ.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'સત્ય,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन रूप ही है, जिसका लोक चक्षु है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: जो पुरुष आदित्य में है वही।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'सत्य,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.13",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is space alone, whose world is the ear, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person of hearing, who answers in an echo.' 'Then tell, Shakalya: who is his deity?' 'The quarters,' he said.",
+   "gu": "'જેનું આયતન આકાશ જ છે, જેનો લોક કાન છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે શ્રવણનો પુરુષ, પ્રતિધ્વનિ કરનાર છે.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'દિશાઓ,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन आकाश ही है, जिसका लोक श्रोत्र है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह श्रवण का पुरुष, प्रतिध्वनि करने वाला है।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'दिशाएँ,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.14",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is darkness alone, whose world is the heart, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person made of shadow.' 'Then tell, Shakalya: who is his deity?' 'Death,' he said.",
+   "gu": "'જેનું આયતન અંધકાર જ છે, જેનો લોક હૃદય છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે છાયામય પુરુષ છે.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'મૃત્યુ,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन अंधकार ही है, जिसका लोक हृदय है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह छायामय पुरुष है।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'मृत्यु,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.15",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is forms alone, whose world is the heart, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person in a mirror.' 'Then tell, Shakalya: who is his deity?' 'Truth,' he said.",
+   "gu": "'જેનું આયતન રૂપો જ છે, જેનો લોક હૃદય છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે દર્પણમાં જે પુરુષ છે તે જ.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'સત્ય,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन रूप ही है, जिसका लोक हृदय है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह दर्पण में जो पुरुष है वही।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'सत्य,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.16",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is the waters alone, whose world is the heart, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person in the waters.' 'Then tell, Shakalya: who is his deity?' 'Varuna,' he said.",
+   "gu": "'જેનું આયતન જળ જ છે, જેનો લોક હૃદય છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે જળમાં જે પુરુષ છે તે જ.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'વરુણ,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन जल ही है, जिसका लोक हृदय है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह जल में जो पुरुष है वही।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'वरुण,' उसने कहा।"
+  },
+  {
+   "ref": "3.9.17",
+   "speaker": {
+    "en": "Yajnavalkya",
+    "gu": "યાજ્ઞવલ્ક્ય",
+    "hi": "याज्ञवल्क्य"
+   },
+   "type": "question",
+   "en": "'He whose abode is semen alone, whose world is the heart, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is the person made of the son.' 'Then tell, Shakalya: who is his deity?' 'Prajapati,' he said.",
+   "gu": "'જેનું આયતન વીર્ય જ છે, જેનો લોક હૃદય છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: તે પુત્રમય પુરુષ છે.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'પ્રજાપતિ,' તેણે કહ્યું.",
+   "hi": "'जिसका आयतन वीर्य ही है, जिसका लोक हृदय है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: वह पुत्रमय पुरुष है।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'प्रजापति,' उसने कहा।"
+  }
+ ],
+ "summary": {
+  "gu": "યાજ્ઞવલ્ક્ય એક પછી એક કહે છે કે જેનું આયતન કામના, રૂપ, આકાશ, અંધકાર, જળ કે વીર્ય છે તે પુરુષને જે જાણે તે જ્ઞાતા છે. શાકલ્ય તે પુરુષને કામનામય, આદિત્યમાંનો, પ્રતિધ્વનિનો, છાયામય, દર્પણમાંનો, જળમાંનો અને પુત્રમય પુરુષ તરીકે ઓળખાવે છે. તેમના દેવતા અનુક્રમે સ્ત્રીઓ, સત્ય, દિશાઓ, મૃત્યુ, સત્ય, વરુણ અને પ્રજાપતિ કહેવાય છે.",
+  "en": "Yajnavalkya states in turn that whoever knows the person whose abode is desire, forms, space, darkness, water or semen would be a knower. Shakalya identifies these as the person of desire, the person in the sun, the person of echo, the person of shadow, the person in a mirror, the person in the waters and the person made of the son. Their deities are given as women, truth, the quarters, death, truth, Varuna and Prajapati.",
+  "hi": "याज्ञवल्क्य एक के बाद एक कहते हैं कि जिसका आयतन कामना, रूप, आकाश, अंधकार, जल या वीर्य है उस पुरुष को जो जाने वह ज्ञाता है। शाकल्य उन्हें कामनामय, आदित्य में स्थित, प्रतिध्वनि के, छायामय, दर्पण में स्थित, जल में स्थित और पुत्रमय पुरुष के रूप में पहचानता है। उनके देवता क्रमशः स्त्रियाँ, सत्य, दिशाएँ, मृत्यु, सत्य, वरुण और प्रजापति बताए जाते हैं।"
+ },
+ "keyTeaching": {
+  "gu": "પુરુષનાં વિવિધ રૂપોને તેમના આયતન, લોક, જ્યોતિ અને દેવતા સાથે જાણનાર જ સાચો જ્ઞાતા છે.",
+  "en": "A true knower is one who knows the different forms of the person with their abode, world, light and deity.",
+  "hi": "पुरुष के विविध रूपों को उनके आयतन, लोक, ज्योति और देवता के साथ जानने वाला ही सच्चा ज्ञाता है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "gu": "શાકલ્યે કહ્યું કે આદિત્યમાંના પુરુષનો દેવતા વરુણ છે.",
+    "en": "Shakalya said that the deity of the person in the sun is Varuna.",
+    "hi": "शाकल्य ने कहा कि आदित्य में स्थित पुरुष का देवता वरुण है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "તેણે કહ્યું કે આદિત્યમાંના પુરુષનો દેવતા સત્ય છે; વરુણ જળમાંના પુરુષનો દેવતા છે.",
+    "en": "He said the deity of the person in the sun is truth; Varuna is the deity of the person in the waters.",
+    "hi": "उसने कहा कि आदित्य में स्थित पुरुष का देवता सत्य है; वरुण जल में स्थित पुरुष का देवता है।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "gu": "છાયામય પુરુષનો દેવતા મૃત્યુ કહેવાયો છે.",
+    "en": "The deity of the person made of shadow is said to be death.",
+    "hi": "छायामय पुरुष का देवता मृत्यु बताया गया है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "gu": "શાકલ્યે કહ્યું: 'મૃત્યુ.'",
+    "en": "Shakalya said: 'Death.'",
+    "hi": "शाकल्य ने कहा: 'मृत्यु।'"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "gu": "કામનામય પુરુષનો દેવતા કયો છે?",
+    "en": "Who is the deity of the person made of desire?",
+    "hi": "कामनामय पुरुष का देवता कौन है?"
+   },
+   "options": {
+    "gu": [
+     "પ્રજાપતિ",
+     "વરુણ",
+     "સ્ત્રીઓ",
+     "દિશાઓ"
+    ],
+    "en": [
+     "Prajapati",
+     "Varuna",
+     "Women",
+     "The quarters"
+    ],
+    "hi": [
+     "प्रजापति",
+     "वरुण",
+     "स्त्रियाँ",
+     "दिशाएँ"
+    ]
+   },
+   "explanation": {
+    "gu": "શાકલ્યે કહ્યું: 'સ્ત્રીઓ.'",
+    "en": "Shakalya said: 'Women.'",
+    "hi": "शाकल्य ने कहा: 'स्त्रियाँ।'"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 3,
+   "question": {
+    "gu": "પુત્રમય પુરુષનો દેવતા કયો છે?",
+    "en": "Who is the deity of the person made of the son?",
+    "hi": "पुत्रमय पुरुष का देवता कौन है?"
+   },
+   "options": {
+    "gu": [
+     "મૃત્યુ",
+     "સત્ય",
+     "વરુણ",
+     "પ્રજાપતિ"
+    ],
+    "en": [
+     "Death",
+     "Truth",
+     "Varuna",
+     "Prajapati"
+    ],
+    "hi": [
+     "मृत्यु",
+     "सत्य",
+     "वरुण",
+     "प्रजापति"
+    ]
+   },
+   "explanation": {
+    "gu": "શાકલ્યે કહ્યું: 'પ્રજાપતિ.'",
+    "en": "Shakalya said: 'Prajapati.'",
+    "hi": "शाकल्य ने कहा: 'प्रजापति।'"
+   }
+  }
+ ]
+}

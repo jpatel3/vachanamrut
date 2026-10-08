@@ -1,0 +1,98 @@
+{
+  "id": 45,
+  "title": { "en": "Saman Woven into All, Speech Sounds and the Three Branches of Dharma", "gu": "સર્વમાં ગૂંથાયેલું સામ, વર્ણોના દેવતા અને ધર્મના ત્રણ સ્કંધ", "hi": "सब में गुँथा साम, वर्णों के देवता और धर्म के तीन स्कंध" },
+  "units": [
+    { "ref": "2.20.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Fire is the hinkara, the wind the prastava, the sun the udgitha, the stars the pratihara, the moon the nidhana. This is the Rajana, woven into the deities.",
+      "gu": "અગ્નિ હિંકાર છે, વાયુ પ્રસ્તાવ છે, આદિત્ય ઉદ્ગીથ છે, નક્ષત્રો પ્રતિહાર છે, ચંદ્રમા નિધન છે. આ રાજન સામ દેવતાઓમાં ગૂંથાયેલું છે.",
+      "hi": "अग्नि हिंकार है, वायु प्रस्ताव है, आदित्य उद्गीथ है, नक्षत्र प्रतिहार हैं, चंद्रमा निधन है। यह राजन साम देवताओं में गुँथा हुआ है।" },
+    { "ref": "2.20.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Rajana woven into the deities attains the same world, the same prosperity and union with these very deities, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry brahmanas.",
+      "gu": "જે આ રીતે દેવતાઓમાં ગૂંથાયેલા આ રાજનને જાણે છે, તે એ જ દેવતાઓના સમાન લોક, સમાન ઐશ્વર્ય અને સાયુજ્યને પામે છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: બ્રાહ્મણોની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार देवताओं में गुँथे हुए इस राजन को जानता है, वह उन्हीं देवताओं के समान लोक, समान ऐश्वर्य और सायुज्य को प्राप्त होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: ब्राह्मणों की निंदा न करे।" },
+    { "ref": "2.21.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The threefold knowledge is the hinkara; these three worlds are the prastava; fire, wind and sun are the udgitha; stars, birds and rays are the pratihara; snakes, gandharvas and fathers are the nidhana. This saman is woven into everything.",
+      "gu": "ત્રયી વિદ્યા હિંકાર છે; આ ત્રણ લોક પ્રસ્તાવ છે; અગ્નિ, વાયુ, આદિત્ય ઉદ્ગીથ છે; નક્ષત્રો, પક્ષીઓ, કિરણો પ્રતિહાર છે; સર્પો, ગંધર્વો, પિતૃઓ નિધન છે. આ સામ સર્વમાં ગૂંથાયેલું છે.",
+      "hi": "त्रयी विद्या हिंकार है; ये तीन लोक प्रस्ताव हैं; अग्नि, वायु, आदित्य उद्गीथ हैं; नक्षत्र, पक्षी, किरणें प्रतिहार हैं; सर्प, गंधर्व, पितर निधन हैं। यह साम सब में गुँथा हुआ है।" },
+    { "ref": "2.21.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this saman woven into everything becomes everything.",
+      "gu": "જે આ રીતે સર્વમાં ગૂંથાયેલા આ સામને જાણે છે, તે સર્વ બને છે.",
+      "hi": "जो इस प्रकार सब में गुँथे हुए इस साम को जानता है, वह सब हो जाता है।" },
+    { "ref": "2.21.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "On this there is this verse: 'Those things that are fivefold, three and three, than them there is nothing greater, nothing else beyond.'",
+      "gu": "આ વિષે આ શ્લોક છે: 'જે પાંચ પ્રકારનાં, ત્રણ ત્રણ છે, તેમનાથી મોટું બીજું કંઈ પરમ નથી.'",
+      "hi": "इस विषय में यह श्लोक है: 'जो पाँच प्रकार के, तीन-तीन हैं, उनसे बड़ा दूसरा कुछ भी परम नहीं है।'" },
+    { "ref": "2.21.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows that knows all; all directions bring him tribute. 'I am all,' so one should meditate; that is the vow, that is the vow.",
+      "gu": "જે તેને જાણે છે, તે સર્વને જાણે છે; સર્વ દિશાઓ તેને બલિ અર્પે છે. 'હું સર્વ છું' એમ ઉપાસવું; તે વ્રત છે, તે વ્રત છે.",
+      "hi": "जो उसे जानता है, वह सबको जानता है; सब दिशाएँ उसे बलि अर्पित करती हैं। 'मैं सब हूँ' ऐसी उपासना करे; वह व्रत है, वह व्रत है।" },
+    { "ref": "2.22.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'Of the saman I choose the resounding, which is good for cattle.' The udgitha of Agni is indistinct; that of Prajapati is distinct; that of Soma is soft and smooth; that of Vayu is smooth and strong; that of Indra is like the heron's cry; that of Brihaspati is ill-sounding; and that of Varuna likewise. One should cultivate all of these, but avoid Varuna's.",
+      "gu": "'સામનું વિનર્દિ, જે પશુઓને હિતકારી છે, તેને હું વરું છું.' અગ્નિનો ઉદ્ગીથ અસ્પષ્ટ છે; પ્રજાપતિનો સ્પષ્ટ છે; સોમનો મૃદુ અને સુંવાળો છે; વાયુનો સુંવાળો અને બળવાન છે; ઇન્દ્રનો ક્રૌંચ પક્ષીના જેવો છે; બૃહસ્પતિનો અપધ્વાન્ત, એટલે બેસૂરો છે; અને વરુણનો પણ તેવો. તે સર્વને સેવવા, પણ વરુણના ઉદ્ગીથને ત્યજવો.",
+      "hi": "'साम के विनर्दि को, जो पशुओं के लिए हितकारी है, मैं वरण करता हूँ।' अग्नि का उद्गीथ अस्पष्ट है; प्रजापति का स्पष्ट है; सोम का मृदु और चिकना है; वायु का चिकना और बलवान है; इंद्र का क्रौंच पक्षी जैसा है; बृहस्पति का अपध्वांत, अर्थात बेसुरा है; और वरुण का भी वैसा। उन सबका सेवन करे, पर वरुण के उद्गीथ को त्याग दे।" },
+    { "ref": "2.22.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'May I sing immortality for the devas,' so one should sing; 'may I sing the svadha for the fathers, hope for men, grass and water for cattle, the heavenly world for the sacrificer, food for myself.' Reflecting on these in the mind, unwavering, one should sing praise.",
+      "gu": "'હું દેવો માટે અમૃતત્વ ગાઉં,' એમ ગાવું; 'પિતૃઓ માટે સ્વધા, મનુષ્યો માટે આશા, પશુઓ માટે તૃણ અને જળ, યજમાન માટે સ્વર્ગલોક, અને મારા પોતાના માટે અન્ન ગાઉં.' આ સર્વનું મનમાં ધ્યાન કરતાં, પ્રમાદ વિના સ્તુતિ કરવી.",
+      "hi": "'मैं देवताओं के लिए अमृतत्व गाऊँ,' ऐसा गाए; 'पितरों के लिए स्वधा, मनुष्यों के लिए आशा, पशुओं के लिए तृण और जल, यजमान के लिए स्वर्गलोक, और अपने लिए अन्न गाऊँ।' इन सबका मन में ध्यान करते हुए, प्रमादरहित होकर स्तुति करे।" },
+    { "ref": "2.22.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "All the vowels are the self of Indra; all the sibilants are the self of Prajapati; all the stops are the self of Death. If anyone were to reproach him for the vowels, he should say to him: 'I have taken refuge in Indra; he will answer you.'",
+      "gu": "સર્વ સ્વરો ઇન્દ્રનો આત્મા છે; સર્વ ઊષ્માક્ષરો પ્રજાપતિનો આત્મા છે; સર્વ સ્પર્શ વર્ણો મૃત્યુનો આત્મા છે. જો કોઈ તેને સ્વરો બાબત ઠપકો આપે, તો તેને કહેવું: 'હું ઇન્દ્રના શરણે ગયો છું; તે તને ઉત્તર આપશે.'",
+      "hi": "सब स्वर इंद्र का आत्मा हैं; सब ऊष्म वर्ण प्रजापति का आत्मा हैं; सब स्पर्श वर्ण मृत्यु का आत्मा हैं। यदि कोई उसे स्वरों के विषय में उलाहना दे, तो उससे कहे: 'मैं इंद्र की शरण में गया हूँ; वह तुम्हें उत्तर देगा।'" },
+    { "ref": "2.22.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now if anyone were to reproach him for the sibilants, he should say to him: 'I have taken refuge in Prajapati; he will crush you.' And if anyone were to reproach him for the stops, he should say to him: 'I have taken refuge in Death; he will burn you.'",
+      "gu": "હવે જો કોઈ તેને ઊષ્માક્ષરો બાબત ઠપકો આપે, તો તેને કહેવું: 'હું પ્રજાપતિના શરણે ગયો છું; તે તને ચૂરી નાખશે.' અને જો કોઈ તેને સ્પર્શ વર્ણો બાબત ઠપકો આપે, તો તેને કહેવું: 'હું મૃત્યુના શરણે ગયો છું; તે તને બાળી નાખશે.'",
+      "hi": "अब यदि कोई उसे ऊष्म वर्णों के विषय में उलाहना दे, तो उससे कहे: 'मैं प्रजापति की शरण में गया हूँ; वह तुम्हें चूर्ण कर देगा।' और यदि कोई उसे स्पर्श वर्णों के विषय में उलाहना दे, तो उससे कहे: 'मैं मृत्यु की शरण में गया हूँ; वह तुम्हें जला देगा।'" },
+    { "ref": "2.22.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "All the vowels should be pronounced resonant and strong, thinking: 'Let me give strength to Indra.' All the sibilants should be pronounced neither swallowed nor thrown out, but open, thinking: 'Let me hand myself over to Prajapati.' All the stops should be pronounced with only a light touch, thinking: 'Let me keep myself away from Death.'",
+      "gu": "સર્વ સ્વરો ઘોષવાળા અને બળવાન ઉચ્ચારવા, એમ વિચારીને: 'હું ઇન્દ્રને બળ આપું.' સર્વ ઊષ્માક્ષરો ગળી ગયેલા કે ફેંકી દીધેલા નહીં, પણ ખુલ્લા ઉચ્ચારવા, એમ વિચારીને: 'હું પ્રજાપતિને મારો આત્મા સોંપું.' સર્વ સ્પર્શ વર્ણો થોડા સ્પર્શથી, ભીંસ્યા વિના ઉચ્ચારવા, એમ વિચારીને: 'હું મૃત્યુથી મારો આત્મા દૂર રાખું.'",
+      "hi": "सब स्वर घोषयुक्त और बलवान उच्चारित करे, यह सोचकर: 'मैं इंद्र को बल दूँ।' सब ऊष्म वर्ण न निगले हुए, न फेंके हुए, खुले उच्चारित करे, यह सोचकर: 'मैं प्रजापति को अपना आत्मा सौंपूँ।' सब स्पर्श वर्ण थोड़े स्पर्श से, बिना दबाए उच्चारित करे, यह सोचकर: 'मैं मृत्यु से अपने आत्मा को दूर रखूँ।'" },
+    { "ref": "2.23.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "There are three branches of dharma: sacrifice, study and giving, is the first. Austerity alone is the second. The student of sacred knowledge living in the teacher's house is the third, wearing himself out utterly in the teacher's house. All these attain worlds of merit; one who stands firm in Brahman attains immortality.",
+      "gu": "ધર્મના ત્રણ સ્કંધ છે: યજ્ઞ, અધ્યયન અને દાન, એ પ્રથમ છે. તપ જ બીજો છે. આચાર્યના કુળમાં વસતો બ્રહ્મચારી ત્રીજો છે, જે પોતાના આત્માને આચાર્યના કુળમાં સંપૂર્ણ ઘસી નાખે છે. આ સર્વ પુણ્યલોકવાળા થાય છે; બ્રહ્મમાં સ્થિત રહેનાર અમૃતત્વને પામે છે.",
+      "hi": "धर्म के तीन स्कंध हैं: यज्ञ, अध्ययन और दान, यह पहला है। तप ही दूसरा है। आचार्य के कुल में रहने वाला ब्रह्मचारी तीसरा है, जो अपने आत्मा को आचार्य के कुल में पूर्णतः खपा देता है। ये सब पुण्यलोक वाले होते हैं; ब्रह्म में स्थित रहने वाला अमृतत्व को प्राप्त होता है।" },
+    { "ref": "2.23.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Prajapati heated the worlds; from them, so heated, the threefold knowledge streamed forth. He heated it; from it, so heated, these syllables streamed forth: bhuh, bhuvah, svar.",
+      "gu": "પ્રજાપતિએ લોકોને તપાવ્યા; તપેલા તેમાંથી ત્રયી વિદ્યા વહી નીકળી. તેણે તેને તપાવી; તપેલી તેમાંથી આ અક્ષરો વહી નીકળ્યા: ભૂ:, ભુવ:, સ્વ:.",
+      "hi": "प्रजापति ने लोकों को तपाया; तपे हुए उनसे त्रयी विद्या प्रवाहित हुई। उसने उसे तपाया; तपी हुई उससे ये अक्षर प्रवाहित हुए: भूः, भुवः, स्वः।" },
+    { "ref": "2.23.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He heated them; from them, so heated, the syllable Om streamed forth. As all leaves are held together by a stalk, so all speech is held together by Om. Om alone is all this; Om alone is all this.",
+      "gu": "તેણે તેમને તપાવ્યા; તપેલા તેમાંથી ઓંકાર વહી નીકળ્યો. જેમ સર્વ પાંદડાં દાંડીથી પરોવાયેલાં હોય છે, તેમ સર્વ વાણી ઓંકારથી પરોવાયેલી છે. ઓંકાર જ આ સર્વ છે; ઓંકાર જ આ સર્વ છે.",
+      "hi": "उसने उन्हें तपाया; तपे हुए उनसे ओंकार प्रवाहित हुआ। जैसे सब पत्ते डंठल से पिरोए होते हैं, वैसे सब वाणी ओंकार से पिरोई हुई है। ओंकार ही यह सब है; ओंकार ही यह सब है।" }
+  ],
+  "summary": {
+    "gu": "આ વાચન રાજન સામને દેવતાઓમાં અને એક સામને સર્વમાં ગૂંથાયેલું બતાવે છે, જેને જાણનાર સર્વ બને છે. પછી ઉદ્ગીથના સ્વરો, ઊષ્માક્ષરો અને સ્પર્શ વર્ણોના દેવતાઓ અને ઉચ્ચારણની રીત કહી છે. અંતે ધર્મના ત્રણ સ્કંધ અને પ્રજાપતિના તપથી ત્રયી વિદ્યા, ભૂ:ભુવ:સ્વ: અને ઓંકારની ઉત્પત્તિ કહી છે.",
+    "en": "This reading shows the Rajana saman woven into the deities and one saman woven into everything, so that its knower becomes everything. It then names the deities of the vowels, sibilants and stops and the manner of pronouncing them. It ends with the three branches of dharma and the emergence of the threefold knowledge, bhuh bhuvah svar and Om from Prajapati's heating.",
+    "hi": "यह पाठ राजन साम को देवताओं में और एक साम को सब में गुँथा हुआ दिखाता है, जिसे जानने वाला सब हो जाता है। फिर स्वरों, ऊष्म वर्णों और स्पर्श वर्णों के देवता और उच्चारण की रीति बताई गई है। अंत में धर्म के तीन स्कंध और प्रजापति के तप से त्रयी विद्या, भूः भुवः स्वः और ओंकार की उत्पत्ति कही गई है।"
+  },
+  "keyTeaching": {
+    "gu": "ઓંકારથી સર્વ વાણી પરોવાયેલી છે, અને ઓંકાર જ આ સર્વ છે.",
+    "en": "All speech is held together by Om, and Om alone is all this.",
+    "hi": "ओंकार से सब वाणी पिरोई हुई है, और ओंकार ही यह सब है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "પ્રજાપતિએ લોકોને તપાવ્યા અને તેમાંથી ત્રયી વિદ્યા વહી નીકળી.", "en": "Prajapati heated the worlds and the threefold knowledge streamed forth from them.", "hi": "प्रजापति ने लोकों को तपाया और उनसे त्रयी विद्या प्रवाहित हुई।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તપેલા લોકોમાંથી ત્રયી વિદ્યા વહી નીકળી.", "en": "The text says the threefold knowledge streamed forth from the heated worlds.", "hi": "ग्रंथ कहता है कि तपे हुए लोकों से त्रयी विद्या प्रवाहित हुई।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "સર્વ સ્પર્શ વર્ણો ઇન્દ્રનો આત્મા છે.", "en": "All the stops are the self of Indra.", "hi": "सब स्पर्श वर्ण इंद्र का आत्मा हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "સ્વરો ઇન્દ્રનો આત્મા છે; સ્પર્શ વર્ણો મૃત્યુનો આત્મા છે.", "en": "The vowels are the self of Indra; the stops are the self of Death.", "hi": "स्वर इंद्र का आत्मा हैं; स्पर्श वर्ण मृत्यु का आत्मा हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ધર્મનો બીજો સ્કંધ કયો કહ્યો છે?", "en": "Which is said to be the second branch of dharma?", "hi": "धर्म का दूसरा स्कंध कौन-सा कहा गया है?" },
+      "options": { "gu": ["યજ્ઞ", "તપ", "દાન", "અધ્યયન"], "en": ["Sacrifice", "Austerity", "Giving", "Study"], "hi": ["यज्ञ", "तप", "दान", "अध्ययन"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: યજ્ઞ, અધ્યયન, દાન પ્રથમ; તપ જ બીજો.", "en": "The text says: sacrifice, study and giving are the first; austerity alone is the second.", "hi": "ग्रंथ कहता है: यज्ञ, अध्ययन, दान पहला; तप ही दूसरा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ અનુસાર સર્વ વાણી શાનાથી પરોવાયેલી છે?", "en": "According to the text, by what is all speech held together?", "hi": "ग्रंथ के अनुसार सब वाणी किससे पिरोई हुई है?" },
+      "options": { "gu": ["પ્રાણથી", "અગ્નિથી", "ત્રયી વિદ્યાથી", "ઓંકારથી"], "en": ["By prana", "By fire", "By the threefold knowledge", "By Om"], "hi": ["प्राण से", "अग्नि से", "त्रयी विद्या से", "ओंकार से"] },
+      "explanation": { "gu": "જેમ પાંદડાં દાંડીથી, તેમ સર્વ વાણી ઓંકારથી પરોવાયેલી છે.", "en": "As leaves are held by a stalk, so all speech is held together by Om.", "hi": "जैसे पत्ते डंठल से, वैसे सब वाणी ओंकार से पिरोई हुई है।" }
+    }
+  ]
+}

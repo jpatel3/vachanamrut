@@ -1,0 +1,102 @@
+{
+  "id": 40,
+  "title": { "en": "Space as the Goal, and Ushasti at the Sacrifice", "gu": "આકાશ પરમ ગતિ, અને યજ્ઞમાં ઉષસ્તિ", "hi": "आकाश परम गति, और यज्ञ में उषस्ति" },
+  "units": [
+    { "ref": "1.9.1", "speaker": { "en": "Pravahana Jaivali", "gu": "પ્રવાહણ જૈવલિ", "hi": "प्रवाहण जैवलि" }, "type": "answer",
+      "en": "'What is the goal of this world?' 'Space,' he said. 'All these beings arise from space alone and return into space. Space is greater than they; space is the final resting place.'",
+      "gu": "'આ લોકની ગતિ શું છે?' 'આકાશ,' એમ તેણે કહ્યું. 'આ સર્વ ભૂતો આકાશમાંથી જ ઉત્પન્ન થાય છે, અને આકાશમાં જ અસ્ત પામે છે. આકાશ તેમના કરતાં મોટું છે; આકાશ પરમ આશ્રય છે.'",
+      "hi": "'इस लोक की गति क्या है?' 'आकाश,' ऐसा उसने कहा। 'ये सब भूत आकाश से ही उत्पन्न होते हैं और आकाश में ही अस्त होते हैं। आकाश इनसे बड़ा है; आकाश परम आश्रय है।'" },
+    { "ref": "1.9.2", "speaker": { "en": "Pravahana Jaivali", "gu": "પ્રવાહણ જૈવલિ", "hi": "प्रवाहण जैवलि" }, "type": "answer",
+      "en": "'This is the udgitha, the most excellent; this is the endless. He who, knowing thus, meditates on the udgitha as the most excellent becomes most excellent himself, and wins worlds more excellent than the most excellent.'",
+      "gu": "'આ જ ઉદ્ગીથ પરોવરીયાન, એટલે સૌથી શ્રેષ્ઠ છે; આ જ અનંત છે. જે આ રીતે જાણીને પરોવરીયાન ઉદ્ગીથની ઉપાસના કરે છે, તે પોતે પરોવરીયાન બને છે અને પરોવરીયાન લોકોને જીતે છે.'",
+      "hi": "'यही उद्गीथ परोवरीयान, अर्थात सबसे श्रेष्ठ है; यही अनंत है। जो इस प्रकार जानकर परोवरीयान उद्गीथ की उपासना करता है, वह स्वयं परोवरीयान होता है और परोवरीयान लोकों को जीतता है।'" },
+    { "ref": "1.9.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Atidhanva Shaunaka, having taught this to Udarashandilya, said: 'As long as they in your line of descendants shall know this udgitha, so long will their life in this world be most excellent.'",
+      "gu": "આ ઉદ્ગીથ ઉદરશાંડિલ્યને કહીને અતિધન્વા શૌનકે કહ્યું: 'તારી સંતતિમાં જ્યાં સુધી તેઓ આ ઉદ્ગીથને જાણશે, ત્યાં સુધી આ લોકમાં તેમનું જીવન પરોવરીય એટલે શ્રેષ્ઠ રહેશે.'",
+      "hi": "यह उद्गीथ उदरशांडिल्य को बताकर अतिधन्वा शौनक ने कहा: 'तुम्हारी संतति में जब तक वे इस उद्गीथ को जानेंगे, तब तक इस लोक में उनका जीवन परोवरीय, अर्थात श्रेष्ठ रहेगा।'" },
+    { "ref": "1.9.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'And so too their world in the yonder world.' He who, knowing thus, meditates on this has a life in this world that is most excellent, and so too his world in the yonder world; his world in the world.",
+      "gu": "'અને તેમ જ પેલા લોકમાં તેમનો લોક.' જે આ રીતે જાણીને આની ઉપાસના કરે છે, તેનું આ લોકમાં જીવન પરોવરીય હોય છે, અને તેમ જ પેલા લોકમાં તેનો લોક; લોકમાં તેનો લોક.",
+      "hi": "'और वैसे ही उस लोक में उनका लोक।' जो इस प्रकार जानकर इसकी उपासना करता है, उसका इस लोक में जीवन परोवरीय होता है, और वैसे ही उस लोक में उसका लोक; लोक में उसका लोक।" },
+    { "ref": "1.10.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "When the Kuru lands had been struck by hail, Ushasti Chakrayana lived, in distress, with his young wife Atiki in the village of a rich man.",
+      "gu": "કુરુ દેશ કરાથી ઘવાયો ત્યારે ચક્રનો પુત્ર ઉષસ્તિ પોતાની યુવાન પત્ની આટિકી સાથે એક ધનવાનના ગામમાં દુ:ખી હાલતમાં રહેતો હતો.",
+      "hi": "जब कुरु देश ओलों से पीड़ित हुआ, तब चक्र का पुत्र उषस्ति अपनी युवा पत्नी आटिकी के साथ एक धनवान के गाँव में दुर्दशा में रहता था।" },
+    { "ref": "1.10.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He begged of a rich man who was eating boiled beans. The man said to him: 'There are no others than these that are set before me.'",
+      "gu": "કુલ્માષ, એટલે બાફેલા અડદ ખાતા એક ધનવાન પાસે તેણે માગ્યું. તેણે તેને કહ્યું: 'મારી પાસે જે આ મૂકેલા છે તેનાથી બીજા નથી.'",
+      "hi": "कुल्माष, अर्थात उबले उड़द खाते हुए एक धनवान से उसने माँगा। उसने उससे कहा: 'मेरे पास जो ये रखे हैं, इनके सिवा और नहीं हैं।'" },
+    { "ref": "1.10.3", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "'Give me some of these,' he said. The man gave them to him. 'Here is water as well,' he said; 'but that would be my leavings, if I were to drink it.'",
+      "gu": "'આમાંથી મને આપ,' એમ તેણે કહ્યું. તેણે તેને તે આપ્યા. 'લે, આ પાણી પણ,' એમ તેણે કહ્યું; 'પણ તે પીવાથી મારું એંઠું થાય.'",
+      "hi": "'इनमें से मुझे दो,' ऐसा उसने कहा। उसने उसे वे दे दिए। 'लो, यह जल भी,' ऐसा उसने कहा; 'परंतु उसे पीने से वह मेरा जूठा हो जाएगा।'" },
+    { "ref": "1.10.4", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "'Are not these too leavings?' 'Indeed I could not have lived had I not eaten these,' he said. 'Drinking water is at my own will.'",
+      "gu": "'શું આ પણ એંઠા નથી?' 'આ ખાધા વિના હું જીવી શક્યો ન હોત,' એમ તેણે કહ્યું. 'પાણી પીવું તો મારી ઇચ્છા પર છે.'",
+      "hi": "'क्या ये भी जूठे नहीं हैं?' 'इन्हें खाए बिना मैं जीवित न रह पाता,' ऐसा उसने कहा। 'जल पीना तो मेरी इच्छा पर है।'" },
+    { "ref": "1.10.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Having eaten, he brought the remainder to his wife. She had already begged well; she took them and laid them by.",
+      "gu": "ખાઈને તેણે બાકી રહેલું પોતાની પત્ની પાસે લાવ્યું. તેણે તો પહેલાં જ સારી ભિક્ષા મેળવી હતી; તેણે તે લઈને સંભાળી રાખ્યું.",
+      "hi": "खाकर उसने बचा हुआ अपनी पत्नी के लिए लाया। उसे तो पहले ही अच्छी भिक्षा मिल चुकी थी; उसने उन्हें लेकर रख लिया।" },
+    { "ref": "1.10.6", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "Rising in the morning, he said: 'If only we could get some food, we might get some wealth. The king yonder is going to perform a sacrifice; he might choose me for all the priestly offices.'",
+      "gu": "સવારે ઊઠતાં તેણે કહ્યું: 'અરે, જો આપણને થોડું અન્ન મળે તો આપણને થોડું ધન મળે. પેલો રાજા યજ્ઞ કરશે; તે મને બધા ઋત્વિજ કર્મો માટે વરી શકે.'",
+      "hi": "प्रातः उठते हुए उसने कहा: 'अहो, यदि हमें थोड़ा अन्न मिल जाए तो हमें थोड़ा धन मिल सकता है। वह राजा यज्ञ करने वाला है; वह मुझे सभी ऋत्विज कर्मों के लिए वरण कर सकता है।'" },
+    { "ref": "1.10.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "His wife said to him: 'Here, my lord, are those very beans.' Having eaten them, he went to that sacrifice which was spread out.",
+      "gu": "તેની પત્નીએ તેને કહ્યું: 'સ્વામી, આ રહ્યા તે જ અડદ.' તેમને ખાઈને તે વિસ્તરેલા તે યજ્ઞમાં ગયો.",
+      "hi": "उसकी पत्नी ने उससे कहा: 'स्वामी, ये रहे वही उड़द।' उन्हें खाकर वह फैले हुए उस यज्ञ में गया।" },
+    { "ref": "1.10.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "There he sat down near the udgatrs who were about to sing praise at the place of the stotra. And he said to the prastotr:",
+      "gu": "ત્યાં સ્તોત્રના સ્થાને સ્તુતિ કરવા તૈયાર થયેલા ઉદ્ગાતાઓ પાસે તે બેઠો. અને તેણે પ્રસ્તોતાને કહ્યું:",
+      "hi": "वहाँ स्तोत्र के स्थान पर स्तुति करने को उद्यत उद्गाताओं के समीप वह बैठ गया। और उसने प्रस्तोता से कहा:" },
+    { "ref": "1.10.9", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "'Prastotr, the deity that is bound up with the prastava, if you chant the prastava without knowing her, your head will fall off.'",
+      "gu": "'હે પ્રસ્તોતા, જે દેવતા પ્રસ્તાવ સાથે જોડાયેલી છે, તેને જાણ્યા વિના જો તું પ્રસ્તાવ ગાશે, તો તારું માથું પડી જશે.'",
+      "hi": "'हे प्रस्तोता, जो देवता प्रस्ताव से जुड़ी है, उसे जाने बिना यदि तुम प्रस्ताव गाओगे, तो तुम्हारा सिर गिर जाएगा।'" },
+    { "ref": "1.10.10", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "In the same way he said to the udgatr: 'Udgatr, the deity that is bound up with the udgitha, if you sing the udgitha without knowing her, your head will fall off.'",
+      "gu": "એ જ રીતે તેણે ઉદ્ગાતાને કહ્યું: 'હે ઉદ્ગાતા, જે દેવતા ઉદ્ગીથ સાથે જોડાયેલી છે, તેને જાણ્યા વિના જો તું ઉદ્ગીથ ગાશે, તો તારું માથું પડી જશે.'",
+      "hi": "इसी प्रकार उसने उद्गाता से कहा: 'हे उद्गाता, जो देवता उद्गीथ से जुड़ी है, उसे जाने बिना यदि तुम उद्गीथ गाओगे, तो तुम्हारा सिर गिर जाएगा।'" },
+    { "ref": "1.10.11", "speaker": { "en": "Ushasti Chakrayana", "gu": "ઉષસ્તિ ચાક્રાયણ", "hi": "उषस्ति चाक्रायण" }, "type": "answer",
+      "en": "In the same way he said to the pratihartr: 'Pratihartr, the deity that is bound up with the pratihara, if you perform the pratihara without knowing her, your head will fall off.' They stopped, and sat down in silence.",
+      "gu": "એ જ રીતે તેણે પ્રતિહર્તાને કહ્યું: 'હે પ્રતિહર્તા, જે દેવતા પ્રતિહાર સાથે જોડાયેલી છે, તેને જાણ્યા વિના જો તું પ્રતિહાર કરશે, તો તારું માથું પડી જશે.' તેઓ અટકી ગયા અને મૌન બેસી રહ્યા.",
+      "hi": "इसी प्रकार उसने प्रतिहर्ता से कहा: 'हे प्रतिहर्ता, जो देवता प्रतिहार से जुड़ी है, उसे जाने बिना यदि तुम प्रतिहार करोगे, तो तुम्हारा सिर गिर जाएगा।' वे रुक गए और मौन होकर बैठ गए।" }
+  ],
+  "summary": {
+    "gu": "આ વાચનમાં પ્રવાહણ કહે છે કે આ લોકની ગતિ આકાશ છે, કેમ કે સર્વ ભૂતો આકાશમાંથી ઉત્પન્ન થાય છે અને તેમાં જ પાછાં જાય છે. તે આકાશને પરોવરીયાન, અનંત ઉદ્ગીથ કહે છે. પછી કુરુ દેશના દુકાળમાં ઉષસ્તિની કથા છે, જે યજ્ઞમાં પ્રસ્તોતા, ઉદ્ગાતા અને પ્રતિહર્તાને તેમની દેવતા જાણવા કહે છે.",
+    "en": "In this reading Pravahana says the goal of this world is space, for all beings arise from space and return into it. He calls it the most excellent and endless udgitha. Then comes the tale of Ushasti in hard times in the Kuru land, who at a sacrifice warns the prastotr, udgatr and pratihartr to know their deities.",
+    "hi": "इस पाठ में प्रवाहण कहते हैं कि इस लोक की गति आकाश है, क्योंकि सब भूत आकाश से उत्पन्न होते और उसी में लौटते हैं। वे उसे परोवरीयान, अनंत उद्गीथ कहते हैं। फिर कुरु देश की विपत्ति में उषस्ति की कथा है, जो यज्ञ में प्रस्तोता, उद्गाता और प्रतिहर्ता से अपनी-अपनी देवता को जानने को कहता है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ ભૂતો આકાશમાંથી ઉત્પન્ન થાય છે અને આકાશમાં જ પાછાં જાય છે; આકાશ પરમ આશ્રય છે, અનંત ઉદ્ગીથ છે.",
+    "en": "All beings arise from space and return into space; space is the final resting place, the endless udgitha.",
+    "hi": "सब भूत आकाश से उत्पन्न होते हैं और आकाश में ही लौटते हैं; आकाश परम आश्रय है, अनंत उद्गीथ है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર સર્વ ભૂતો આકાશમાંથી ઉત્પન્ન થાય છે.", "en": "According to the text, all beings arise from space.", "hi": "ग्रंथ के अनुसार सब भूत आकाश से उत्पन्न होते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આ સર્વ ભૂતો આકાશમાંથી જ ઉત્પન્ન થાય છે.", "en": "The text says all these beings arise from space alone.", "hi": "ग्रंथ कहता है कि ये सब भूत आकाश से ही उत्पन्न होते हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉષસ્તિએ ધનવાનનું એંઠું પાણી પણ સ્વીકાર્યું.", "en": "Ushasti also accepted the rich man's water.", "hi": "उषस्ति ने धनवान का जल भी स्वीकार कर लिया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ઉષસ્તિએ અડદ લીધા, પણ કહ્યું કે પાણી પીવું તેની પોતાની ઇચ્છા પર છે, અને પાણી લીધું નહીં.", "en": "Ushasti took the beans but said drinking water was at his own will, and did not take the water.", "hi": "उषस्ति ने उड़द लिए, पर कहा कि जल पीना उसकी अपनी इच्छा पर है, और जल नहीं लिया।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ઉષસ્તિએ પ્રસ્તોતા વગેરેને શું ચેતવણી આપી?", "en": "What did Ushasti warn the prastotr and the others?", "hi": "उषस्ति ने प्रस्तोता आदि को क्या चेतावनी दी?" },
+      "options": { "gu": ["દક્ષિણા નહીં મળે", "દેવતા જાણ્યા વિના ગાશો તો માથું પડી જશે", "યજ્ઞ નિષ્ફળ જશે", "રાજા ક્રોધ કરશે"], "en": ["No fee would be paid", "If they chant without knowing the deity their head will fall off", "The sacrifice would fail", "The king would be angry"], "hi": ["दक्षिणा नहीं मिलेगी", "देवता को जाने बिना गाने पर सिर गिर जाएगा", "यज्ञ विफल होगा", "राजा क्रोध करेगा"] },
+      "explanation": { "gu": "તેણે કહ્યું કે દેવતાને જાણ્યા વિના ગાશે તો તેમનું માથું પડી જશે.", "en": "He said that if they chanted without knowing the deity, their head would fall off.", "hi": "उसने कहा कि देवता को जाने बिना गाने पर उनका सिर गिर जाएगा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "આ લોકની ગતિ શું કહેવાઈ છે?", "en": "What is said to be the goal of this world?", "hi": "इस लोक की गति क्या कही गई है?" },
+      "options": { "gu": ["અન્ન", "જળ", "પ્રાણ", "આકાશ"], "en": ["Food", "Water", "Prana", "Space"], "hi": ["अन्न", "जल", "प्राण", "आकाश"] },
+      "explanation": { "gu": "'આ લોકની ગતિ શું?' એના જવાબમાં 'આકાશ' કહેવાયું છે.", "en": "Asked the goal of this world, the answer given is 'space'.", "hi": "'इस लोक की गति क्या?' इसके उत्तर में 'आकाश' कहा गया है।" }
+    }
+  ]
+}

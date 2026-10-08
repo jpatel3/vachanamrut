@@ -1,0 +1,102 @@
+{
+  "id": 66,
+  "title": { "en": "Mind, Prana and Speech: Food, Water and Fire", "gu": "મન, પ્રાણ અને વાણી: અન્ન, જળ અને તેજ", "hi": "मन, प्राण और वाणी: अन्न, जल और तेज" },
+  "units": [
+    { "ref": "6.5.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Food that is eaten is divided threefold. Its coarsest part becomes excrement, the middle part becomes flesh, and the finest part becomes mind.'",
+      "gu": "'ખાધેલું અન્ન ત્રણ રીતે વહેંચાય છે. તેનો જે સૌથી સ્થૂળ ભાગ છે તે મળ થાય છે, જે મધ્યમ છે તે માંસ થાય છે, અને જે સૌથી સૂક્ષ્મ છે તે મન થાય છે.'",
+      "hi": "'खाया हुआ अन्न तीन प्रकार से विभक्त होता है। उसका जो सबसे स्थूल भाग है वह मल बनता है, जो मध्यम है वह माँस बनता है, और जो सबसे सूक्ष्म है वह मन बनता है।'" },
+    { "ref": "6.5.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Water that is drunk is divided threefold. Its coarsest part becomes urine, the middle part becomes blood, and the finest part becomes prana.'",
+      "gu": "'પીધેલું જળ ત્રણ રીતે વહેંચાય છે. તેનો જે સૌથી સ્થૂળ ભાગ છે તે મૂત્ર થાય છે, જે મધ્યમ છે તે રક્ત થાય છે, અને જે સૌથી સૂક્ષ્મ છે તે પ્રાણ થાય છે.'",
+      "hi": "'पिया हुआ जल तीन प्रकार से विभक्त होता है। उसका जो सबसे स्थूल भाग है वह मूत्र बनता है, जो मध्यम है वह रक्त बनता है, और जो सबसे सूक्ष्म है वह प्राण बनता है।'" },
+    { "ref": "6.5.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Fire that is eaten is divided threefold. Its coarsest part becomes bone, the middle part becomes marrow, and the finest part becomes speech.'",
+      "gu": "'ખાધેલું તેજ ત્રણ રીતે વહેંચાય છે. તેનો જે સૌથી સ્થૂળ ભાગ છે તે અસ્થિ થાય છે, જે મધ્યમ છે તે મજ્જા થાય છે, અને જે સૌથી સૂક્ષ્મ છે તે વાણી થાય છે.'",
+      "hi": "'खाया हुआ तेज तीन प्रकार से विभक्त होता है। उसका जो सबसे स्थूल भाग है वह अस्थि बनता है, जो मध्यम है वह मज्जा बनती है, और जो सबसे सूक्ष्म है वह वाणी बनती है।'" },
+    { "ref": "6.5.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'For the mind, dear son, is made of food, prana is made of water, and speech is made of fire.' 'Let the venerable one instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'કેમ કે હે સૌમ્ય, મન અન્નમય છે, પ્રાણ જળમય છે, અને વાણી તેજોમય છે.' 'પૂજ્ય, મને વધુ સમજાવો.' 'ભલે, હે સૌમ્ય,' તેણે કહ્યું.",
+      "hi": "'क्योंकि हे सौम्य, मन अन्नमय है, प्राण जलमय है, और वाणी तेजोमयी है।' 'पूज्य, मुझे और समझाइए।' 'ठीक है, हे सौम्य,' उसने कहा।" },
+    { "ref": "6.6.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Dear son, when curds are churned, the fine part rises upward, and that becomes ghee.'",
+      "gu": "'હે સૌમ્ય, દહીંને મથવામાં આવે ત્યારે તેનો જે સૂક્ષ્મ ભાગ છે તે ઉપર તરી આવે છે, અને તે ઘી થાય છે.'",
+      "hi": "'हे सौम्य, दही को मथने पर उसका जो सूक्ष्म भाग है वह ऊपर उठ आता है, और वह घी बनता है।'" },
+    { "ref": "6.6.2", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'In just the same way, dear son, when food is eaten, its fine part rises upward, and that becomes mind.'",
+      "gu": "'એ જ રીતે, હે સૌમ્ય, અન્ન ખવાય ત્યારે તેનો જે સૂક્ષ્મ ભાગ છે તે ઉપર ચડે છે, અને તે મન થાય છે.'",
+      "hi": "'इसी प्रकार, हे सौम्य, अन्न खाए जाने पर उसका जो सूक्ष्म भाग है वह ऊपर उठता है, और वह मन बनता है।'" },
+    { "ref": "6.6.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'When waters are drunk, dear son, their fine part rises upward, and that becomes prana.'",
+      "gu": "'હે સૌમ્ય, જળ પીવાય ત્યારે તેનો જે સૂક્ષ્મ ભાગ છે તે ઉપર ચડે છે, અને તે પ્રાણ થાય છે.'",
+      "hi": "'हे सौम्य, जल पिए जाने पर उसका जो सूक्ष्म भाग है वह ऊपर उठता है, और वह प्राण बनता है।'" },
+    { "ref": "6.6.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'When fire is eaten, dear son, its fine part rises upward, and that becomes speech.'",
+      "gu": "'હે સૌમ્ય, તેજ ખવાય ત્યારે તેનો જે સૂક્ષ્મ ભાગ છે તે ઉપર ચડે છે, અને તે વાણી થાય છે.'",
+      "hi": "'हे सौम्य, तेज खाए जाने पर उसका जो सूक्ष्म भाग है वह ऊपर उठता है, और वह वाणी बनती है।'" },
+    { "ref": "6.6.5", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'For the mind, dear son, is made of food, prana is made of water, and speech is made of fire.' 'Let the venerable one instruct me further.' 'So be it, dear son,' he said.",
+      "gu": "'કેમ કે હે સૌમ્ય, મન અન્નમય છે, પ્રાણ જળમય છે, અને વાણી તેજોમય છે.' 'પૂજ્ય, મને વધુ સમજાવો.' 'ભલે, હે સૌમ્ય,' તેણે કહ્યું.",
+      "hi": "'क्योंकि हे सौम्य, मन अन्नमय है, प्राण जलमय है, और वाणी तेजोमयी है।' 'पूज्य, मुझे और समझाइए।' 'ठीक है, हे सौम्य,' उसने कहा।" },
+    { "ref": "6.7.1", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'Dear son, a person has sixteen parts. Do not eat for fifteen days; drink water as you wish. Prana is made of water, and it will not be cut off from one who drinks.'",
+      "gu": "'હે સૌમ્ય, પુરુષ સોળ કળાવાળો છે. પંદર દિવસ ખાઈશ નહીં; ઇચ્છા પ્રમાણે જળ પી. પ્રાણ જળમય છે, અને પીનારનો પ્રાણ તૂટશે નહીં.'",
+      "hi": "'हे सौम्य, पुरुष सोलह कलाओं वाला है। पंद्रह दिन भोजन मत कर; इच्छानुसार जल पी। प्राण जलमय है, और पीने वाले का प्राण विच्छिन्न नहीं होगा।'" },
+    { "ref": "6.7.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He did not eat for fifteen days. Then he approached his father and said: 'What shall I recite, sir?' 'The Rig verses, dear son, the Yajus formulas, the Samans.' He said: 'They do not come to me, sir.'",
+      "gu": "તેણે પંદર દિવસ ખાધું નહીં. પછી તે પિતા પાસે આવ્યો અને બોલ્યો: 'પૂજ્ય, હું શું બોલું?' 'હે સૌમ્ય, ઋચાઓ, યજુઓ, સામો.' તેણે કહ્યું: 'પૂજ્ય, તે મને સૂઝતા નથી.'",
+      "hi": "उसने पंद्रह दिन भोजन नहीं किया। फिर वह पिता के पास आया और बोला: 'पूज्य, मैं क्या बोलूँ?' 'हे सौम्य, ऋचाएँ, यजुष, साम।' उसने कहा: 'पूज्य, वे मुझे सूझते नहीं।'" },
+    { "ref": "6.7.3", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "He said to him: 'Dear son, as of a great kindled fire a single coal the size of a firefly might be left, and with it it would not burn much more, so of your sixteen parts one part is left; with it you do not now grasp the Vedas. Eat, and you will understand me.'",
+      "gu": "તેણે તેને કહ્યું: 'હે સૌમ્ય, જેમ પ્રજ્વલિત મોટા અગ્નિનો એક કણ આગિયા જેટલો બાકી રહે અને તેનાથી તે પછી વધારે બળે નહીં, તેમ તારી સોળ કળાઓમાંથી એક જ કળા બાકી રહી છે; તેનાથી તું હવે વેદોને ગ્રહણ કરતો નથી. ખા, પછી તું મને સમજશે.'",
+      "hi": "उसने उससे कहा: 'हे सौम्य, जैसे प्रज्वलित महान अग्नि का एक अंगारा जुगनू जितना बचा रह जाए और उससे फिर अधिक न जले, वैसे ही तेरी सोलह कलाओं में से एक ही कला बची है; उससे तू अब वेदों को ग्रहण नहीं करता। भोजन कर, फिर तू मुझे समझेगा।'" },
+    { "ref": "6.7.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He ate, and then approached his father. Whatever his father asked him, he answered all of it.",
+      "gu": "તેણે ખાધું અને પછી પિતા પાસે આવ્યો. પિતાએ જે કંઈ પૂછ્યું તે બધાનો તેણે ઉત્તર આપ્યો.",
+      "hi": "उसने भोजन किया और फिर पिता के पास आया। पिता ने जो कुछ पूछा, उस सबका उसने उत्तर दिया।" },
+    { "ref": "6.7.5", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "He said to him: 'Dear son, as of a great kindled fire a single coal the size of a firefly is left, and one might lay grass around it and make it blaze, and with it burn much more.'",
+      "gu": "તેણે તેને કહ્યું: 'હે સૌમ્ય, જેમ પ્રજ્વલિત મોટા અગ્નિનો એક કણ આગિયા જેટલો બાકી રહ્યો હોય, તેને ઘાસથી ઢાંકીને પ્રજ્વલિત કરે, તો તેનાથી પછી ઘણું બળે.'",
+      "hi": "उसने उससे कहा: 'हे सौम्य, जैसे प्रज्वलित महान अग्नि का एक अंगारा जुगनू जितना बचा हो, उसे तिनकों से ढककर कोई प्रज्वलित करे, तो उससे फिर बहुत कुछ जल जाए।'" },
+    { "ref": "6.7.6", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "'So, dear son, the one part of your sixteen that was left was joined with food and blazed up; with it you now grasp the Vedas. For the mind, dear son, is made of food, prana is made of water, and speech is made of fire.' So he understood it; he understood it.",
+      "gu": "'એમ જ, હે સૌમ્ય, તારી સોળ કળાઓમાંથી જે એક કળા બાકી રહી હતી તે અન્ન સાથે જોડાઈને પ્રજ્વલિત થઈ; તેનાથી તું હવે વેદોને ગ્રહણ કરે છે. કેમ કે હે સૌમ્ય, મન અન્નમય છે, પ્રાણ જળમય છે, અને વાણી તેજોમય છે.' એમ તે તે સમજી ગયો; તે સમજી ગયો.",
+      "hi": "'ऐसे ही, हे सौम्य, तेरी सोलह कलाओं में से जो एक कला बची थी वह अन्न से जुड़कर प्रज्वलित हो उठी; उससे तू अब वेदों को ग्रहण करता है। क्योंकि हे सौम्य, मन अन्नमय है, प्राण जलमय है, और वाणी तेजोमयी है।' इस प्रकार उसने यह समझ लिया; उसने समझ लिया।" }
+  ],
+  "summary": {
+    "gu": "ઉદ્દાલક સમજાવે છે કે ખાધેલું અન્ન, પીધેલું જળ અને ખાધેલું તેજ ત્રણ ભાગમાં વહેંચાય છે, અને તેમનો સૂક્ષ્મ ભાગ ક્રમે મન, પ્રાણ અને વાણી બને છે. દહીંમાંથી ઘી ઉપર આવવાનું દૃષ્ટાંત તે આ માટે આપે છે. શ્વેતકેતુ પંદર દિવસ ખાધા વિના વેદ ભૂલી જાય છે અને ખાધા પછી ફરી સમજી શકે છે, એ તેનો અનુભવાત્મક પુરાવો છે.",
+    "en": "Uddalaka explains that eaten food, drunk water and eaten fire are each divided threefold, and their finest parts become mind, prana and speech. He gives the image of ghee rising from churned curds. Shvetaketu fasts for fifteen days and loses his grasp of the Vedas, then regains it after eating, which proves the point.",
+    "hi": "उद्दालक समझाते हैं कि खाया हुआ अन्न, पिया हुआ जल और खाया हुआ तेज तीन भागों में विभक्त होते हैं, और उनके सूक्ष्म भाग क्रम से मन, प्राण और वाणी बनते हैं। इसके लिए वे मथे हुए दही से घी के ऊपर आने का दृष्टांत देते हैं। श्वेतकेतु पंद्रह दिन उपवास करके वेद भूल जाता है और भोजन के बाद फिर ग्रहण कर लेता है, यही इसका प्रमाण है।"
+  },
+  "keyTeaching": {
+    "gu": "મન અન્નમય છે, પ્રાણ જળમય છે અને વાણી તેજોમય છે.",
+    "en": "The mind is made of food, prana of water, and speech of fire.",
+    "hi": "मन अन्नमय है, प्राण जलमय है और वाणी तेजोमयी है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ખાધેલા અન્નનો સૌથી સૂક્ષ્મ ભાગ પ્રાણ બને છે.", "en": "The finest part of eaten food becomes prana.", "hi": "खाए हुए अन्न का सबसे सूक्ष्म भाग प्राण बनता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "અન્નનો સૌથી સૂક્ષ્મ ભાગ મન બને છે; પ્રાણ જળનો સૂક્ષ્મ ભાગ છે.", "en": "The finest part of food becomes mind; prana is the finest part of water.", "hi": "अन्न का सबसे सूक्ष्म भाग मन बनता है; प्राण जल का सूक्ष्म भाग है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "શ્વેતકેતુએ પંદર દિવસ ખાધું નહીં ત્યારે તેને વેદ સૂઝ્યા નહીં.", "en": "When Shvetaketu did not eat for fifteen days, the Vedas did not come to him.", "hi": "जब श्वेतकेतु ने पंद्रह दिन भोजन नहीं किया तब उसे वेद सूझे नहीं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું કે ઋચા, યજુ અને સામ તેને સૂઝતા નથી.", "en": "He said that the Rig, Yajus and Saman did not come to him.", "hi": "उसने कहा कि ऋचा, यजुष और साम उसे सूझते नहीं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ખાધેલા તેજનો સૌથી સૂક્ષ્મ ભાગ શું બને છે?", "en": "What does the finest part of eaten fire become?", "hi": "खाए हुए तेज का सबसे सूक्ष्म भाग क्या बनता है?" },
+      "options": { "gu": ["અસ્થિ", "મજ્જા", "પ્રાણ", "વાણી"], "en": ["Bone", "Marrow", "Prana", "Speech"], "hi": ["अस्थि", "मज्जा", "प्राण", "वाणी"] },
+      "explanation": { "gu": "તેજનો સ્થૂળ ભાગ અસ્થિ, મધ્યમ મજ્જા અને સૂક્ષ્મ ભાગ વાણી બને છે.", "en": "Fire's coarsest part becomes bone, its middle marrow and its finest speech.", "hi": "तेज का स्थूल भाग अस्थि, मध्यम मज्जा और सूक्ष्म भाग वाणी बनता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ઉદ્દાલકના કહેવા પ્રમાણે પુરુષ કેટલી કળાવાળો છે?", "en": "According to Uddalaka, how many parts does a person have?", "hi": "उद्दालक के अनुसार पुरुष कितनी कलाओं वाला है?" },
+      "options": { "gu": ["બાર", "સોળ", "પંદર", "ત્રણ"], "en": ["Twelve", "Sixteen", "Fifteen", "Three"], "hi": ["बारह", "सोलह", "पंद्रह", "तीन"] },
+      "explanation": { "gu": "ઉદ્દાલક કહે છે: 'પુરુષ સોળ કળાવાળો છે.'", "en": "Uddalaka says: 'A person has sixteen parts.'", "hi": "उद्दालक कहते हैं: 'पुरुष सोलह कलाओं वाला है।'" }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 143,
+  "title": { "en": "Breath Is Supreme", "gu": "પ્રાણ સર્વોપરી છે", "hi": "प्राण सर्वोपरि है" },
+  "units": [
+    { "ref": "6.1.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The mind departed. Having stayed away for a year, it returned and said: 'How were you able to live without me?' They said: 'As the simple-minded live, without knowledge through the mind, but breathing with breath, speaking with speech, seeing with the eye, hearing with the ear, begetting with seed; so we lived.' The mind entered.",
+      "gu": "મન ઉત્ક્રમણ કરી ગયું. એક વર્ષ બહાર રહીને પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' તેમણે કહ્યું: 'જેમ મુગ્ધ, મન વડે જ્ઞાન વિનાના લોકો પ્રાણ વડે શ્વાસ લેતા, વાણી વડે બોલતા, ચક્ષુ વડે જોતા, શ્રોત્ર વડે સાંભળતા, રેતસ્ વડે સંતાન ઉત્પન્ન કરતા જીવે છે, તેમ અમે જીવ્યા.' મન પ્રવેશ્યું.",
+      "hi": "मन उत्क्रमण कर गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' उन्होंने कहा: 'जैसे मुग्ध, मन से ज्ञान से रहित लोग प्राण से साँस लेते, वाणी से बोलते, चक्षु से देखते, श्रोत्र से सुनते, रेतस् से संतान उत्पन्न करते जीते हैं, वैसे हम जिए।' मन ने प्रवेश किया।" },
+    { "ref": "6.1.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Seed departed. Having stayed away for a year, it returned and said: 'How were you able to live without me?' They said: 'As the impotent live, not begetting with seed, but breathing with breath, speaking with speech, seeing with the eye, hearing with the ear, knowing with the mind; so we lived.' Seed entered.",
+      "gu": "રેતસ્ ઉત્ક્રમણ કરી ગયું. એક વર્ષ બહાર રહીને પાછું આવ્યું અને બોલ્યું: 'મારા વિના તમે કેવી રીતે જીવી શક્યા?' તેમણે કહ્યું: 'જેમ નપુંસકો રેતસ્ વડે સંતાન ઉત્પન્ન કર્યા વિના પણ પ્રાણ વડે શ્વાસ લેતા, વાણી વડે બોલતા, ચક્ષુ વડે જોતા, શ્રોત્ર વડે સાંભળતા, મન વડે જાણતા જીવે છે, તેમ અમે જીવ્યા.' રેતસ્ પ્રવેશ્યું.",
+      "hi": "रेतस् उत्क्रमण कर गया। एक वर्ष बाहर रहकर वह लौटा और बोला: 'मेरे बिना तुम कैसे जी सके?' उन्होंने कहा: 'जैसे नपुंसक रेतस् से संतान उत्पन्न न करते हुए, प्राण से साँस लेते, वाणी से बोलते, चक्षु से देखते, श्रोत्र से सुनते, मन से जानते जीते हैं, वैसे हम जिए।' रेतस् ने प्रवेश किया।" },
+    { "ref": "6.1.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then breath, about to depart, tore up these breaths together, as a great, fine horse of Sindh would tear up the pegs to which its feet are tethered. They said: 'Venerable one, do not depart. We shall not be able to live without you.' He said: 'Then make an offering to me.' 'So be it.'",
+      "gu": "પછી પ્રાણ ઉત્ક્રમણ કરવા જતાં, જેમ સિંધનો મોટો, ઉત્તમ ઘોડો પગ બાંધવાના ખીલાઓને ઉખેડી નાખે, તેમ આ પ્રાણોને સાથે ઉખેડવા લાગ્યો. તેમણે કહ્યું: 'ભગવન્, ઉત્ક્રમણ ન કરો. તમારા વિના અમે જીવી શકીશું નહીં.' તેણે કહ્યું: 'તો મને બલિ અર્પો.' 'ભલે.'",
+      "hi": "तब प्राण उत्क्रमण करने लगा, और जैसे सिंध का बड़ा, उत्तम घोड़ा पैर बाँधने के खूँटों को उखाड़ दे, वैसे ही उसने इन प्राणों को साथ उखाड़ना आरंभ किया। उन्होंने कहा: 'भगवन्, उत्क्रमण न करें। हम आपके बिना जी नहीं सकेंगे।' उसने कहा: 'तो मुझे बलि अर्पित करो।' 'ऐसा ही हो।'" },
+    { "ref": "6.1.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "Speech said: 'That by which I am the most abiding, you are that.' 'That by which I am the foundation, you are that,' said the eye. 'That by which I am accomplishment, you are that,' said the ear. 'That by which I am the abode, you are that,' said the mind. 'That by which I am procreation, you are that,' said seed. 'Then what is my food, and what is my clothing?' 'Whatever there is here, down to dogs, worms, insects and flies, that is your food. Water is your clothing.' For him who knows this food of breath thus, nothing is eaten that is not food, nothing is accepted that is not food. Therefore the learned in the Vedas, when about to eat, sip water, and having eaten, sip water. They think that by this they make breath not naked.",
+      "gu": "વાણીએ કહ્યું: 'જેથી હું વસિષ્ઠા છું, તે તું છે.' 'જેથી હું પ્રતિષ્ઠા છું, તે તું છે,' ચક્ષુએ કહ્યું. 'જેથી હું સંપદ્ છું, તે તું છે,' શ્રોત્રે કહ્યું. 'જેથી હું આયતન છું, તે તું છે,' મને કહ્યું. 'જેથી હું પ્રજાતિ છું, તે તું છે,' રેતસે કહ્યું. 'તો મારું અન્ન શું અને વસ્ત્ર શું?' 'આ જે કંઈ છે, કૂતરાઓ સુધી, કીડાઓ સુધી, કીટ-પતંગ સુધી, તે તારું અન્ન છે. જળ વસ્ત્ર છે.' પ્રાણના આ અન્નને જે આમ જાણે છે તેના માટે અન્ન ન હોય એવું કંઈ ખવાતું નથી, અન્ન ન હોય એવું કંઈ સ્વીકારાતું નથી. તેથી આ જાણનારા વેદજ્ઞો ખાતાં પહેલાં આચમન કરે છે, ખાઈને આચમન કરે છે. એમ કરીને તેઓ પ્રાણને અનગ્ન કરતા હોવાનું માને છે.",
+      "hi": "वाणी ने कहा: 'जिससे मैं वसिष्ठा हूँ, वह तू है।' 'जिससे मैं प्रतिष्ठा हूँ, वह तू है,' चक्षु ने कहा। 'जिससे मैं संपद् हूँ, वह तू है,' श्रोत्र ने कहा। 'जिससे मैं आयतन हूँ, वह तू है,' मन ने कहा। 'जिससे मैं प्रजाति हूँ, वह तू है,' रेतस् ने कहा। 'तो मेरा अन्न क्या और वस्त्र क्या?' 'यह जो कुछ है, कुत्तों तक, कृमियों तक, कीट-पतंगों तक, वह तेरा अन्न है। जल वस्त्र है।' प्राण के इस अन्न को जो ऐसा जानता है, उसके लिए अन्न न हो ऐसा कुछ खाया नहीं जाता, अन्न न हो ऐसा कुछ स्वीकार नहीं किया जाता। इसलिए इसे जानने वाले वेदज्ञ खाने से पहले आचमन करते हैं, खाकर आचमन करते हैं। इससे वे प्राण को अनग्न करना मानते हैं।" }
+  ],
+  "summary": {
+    "gu": "મન અને રેતસ્ પણ એક એક વર્ષ માટે જાય છે, અને બાકીના મૂઢ અને નપુંસકની જેમ જીવી શકે છે. પરંતુ પ્રાણ ઉત્ક્રમણ કરવા જાય છે ત્યારે સર્વ પ્રાણોને ઉખેડવા લાગે છે, અને તેઓ તેને પ્રાર્થે છે. સૌ કબૂલે છે કે પ્રાણથી જ તેમની શ્રેષ્ઠતા છે, અને પ્રાણનું અન્ન સર્વ કંઈ અને વસ્ત્ર જળ છે, એટલે આચમન કરાય છે.",
+    "en": "The mind and seed also leave for a year, and the rest live on as the simple-minded and the impotent. But when breath is about to depart, he begins to tear up all the breaths, and they plead with him. Each admits that its excellence is by breath; breath's food is everything and his clothing is water, which is why one sips water before and after eating.",
+    "hi": "मन और रेतस् भी एक-एक वर्ष के लिए जाते हैं, और शेष मुग्ध और नपुंसक की भाँति जी लेते हैं। परंतु जब प्राण उत्क्रमण करने लगता है तब वह सब प्राणों को उखाड़ने लगता है, और वे उससे प्रार्थना करते हैं। सब स्वीकार करते हैं कि उनकी श्रेष्ठता प्राण से ही है, और प्राण का अन्न सब कुछ तथा वस्त्र जल है, इसलिए आचमन किया जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "પ્રાણ વિના કોઈ ઇન્દ્રિય ટકતી નથી, અને સર્વની શ્રેષ્ઠતા પ્રાણથી જ છે.",
+    "en": "No faculty can last without breath, and the excellence of all comes from breath.",
+    "hi": "प्राण के बिना कोई इंद्रिय नहीं टिकती, और सबकी श्रेष्ठता प्राण से ही है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "પ્રાણ ઉત્ક્રમણ કરવા ગયો ત્યારે બાકીના પ્રાણોએ તેને ન જવા વિનંતી કરી.", "en": "When breath was about to depart, the other breaths begged him not to go.", "hi": "जब प्राण उत्क्रमण करने लगा, तब शेष प्राणों ने उससे न जाने की विनती की।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'ભગવન્, ઉત્ક્રમણ ન કરો. તમારા વિના અમે જીવી શકીશું નહીં.'", "en": "They said: 'Venerable one, do not depart. We shall not be able to live without you.'", "hi": "उन्होंने कहा: 'भगवन्, उत्क्रमण न करें। हम आपके बिना जी नहीं सकेंगे।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર પ્રાણનું વસ્ત્ર અન્ન છે.", "en": "According to the text, the clothing of breath is food.", "hi": "ग्रंथ के अनुसार प्राण का वस्त्र अन्न है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'જળ વસ્ત્ર છે.'", "en": "The text says: 'Water is your clothing.'", "hi": "ग्रंथ कहता है: 'जल वस्त्र है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ઉખેડતા પ્રાણની ઉપમા કોની સાથે આપી છે?", "en": "To what is the departing breath compared when he tears up the others?", "hi": "शेष प्राणों को उखाड़ते हुए प्राण की उपमा किससे दी गई है?" },
+      "options": { "gu": ["વૃક્ષને ઉખેડતા હાથી", "નદીના પ્રવાહ", "ઘરને હલાવતા વાવાઝોડા", "ખીલા ઉખેડતા સિંધના ઘોડા"], "en": ["An elephant uprooting a tree", "A river's current", "A storm shaking a house", "A horse of Sindh tearing up its pegs"], "hi": ["वृक्ष उखाड़ता हाथी", "नदी का प्रवाह", "घर हिलाता तूफ़ान", "खूँटे उखाड़ता सिंध का घोड़ा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે સિંધનો ઉત્તમ ઘોડો પગ બાંધવાના ખીલા ઉખેડી નાખે તેમ.", "en": "The text says it is as a fine horse of Sindh tears up the pegs to which its feet are tethered.", "hi": "ग्रंथ कहता है कि जैसे सिंध का उत्तम घोड़ा पैर बाँधने के खूँटे उखाड़ दे।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "રેતસ્ વિના બાકીના પ્રાણો કોની જેમ જીવ્યા?", "en": "Like whom did the other breaths live without seed?", "hi": "रेतस् के बिना शेष प्राण किसकी भाँति जिए?" },
+      "options": { "gu": ["મૂંગા", "બહેરા", "નપુંસકો", "અંધ"], "en": ["The dumb", "The deaf", "The impotent", "The blind"], "hi": ["गूँगे", "बहरे", "नपुंसक", "अंधे"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જેમ નપુંસકો... તેમ અમે જીવ્યા.'", "en": "They said: 'As the impotent live... so we lived.'", "hi": "उन्होंने कहा: 'जैसे नपुंसक... वैसे हम जिए।'" }
+    }
+  ]
+}

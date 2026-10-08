@@ -1,0 +1,98 @@
+{
+  "id": 44,
+  "title": { "en": "Vamadevya, Brihat, Vairupa, Vairaja, Shakvari, Revati and Yajnayajniya", "gu": "વામદેવ્ય, બૃહત્, વૈરૂપ, વૈરાજ, શક્વરી, રેવતી અને યજ્ઞાયજ્ઞીય", "hi": "वामदेव्य, बृहत्, वैरूप, वैराज, शक्वरी, रेवती और यज्ञायज्ञीय" },
+  "units": [
+    { "ref": "2.13.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He summons her: that is the hinkara. He makes his wish known: that is the prastava. He lies with the woman: that is the udgitha. He lies facing the woman: that is the pratihara. Time passes: that is the nidhana. He reaches the far end: that is the nidhana. This is the Vamadevya, woven into the pair.",
+      "gu": "તે બોલાવે છે, તે હિંકાર છે; તે જણાવે છે, તે પ્રસ્તાવ છે; તે સ્ત્રી સાથે સૂએ છે, તે ઉદ્ગીથ છે; તે સ્ત્રીની સામે સૂએ છે, તે પ્રતિહાર છે; કાળ વીતે છે, તે નિધન છે; તે પાર પહોંચે છે, તે નિધન છે. આ વામદેવ્ય સામ મિથુનમાં ગૂંથાયેલું છે.",
+      "hi": "वह बुलाता है, वह हिंकार है; वह अपना अभिप्राय जताता है, वह प्रस्ताव है; वह स्त्री के साथ सोता है, वह उद्गीथ है; वह स्त्री के सम्मुख सोता है, वह प्रतिहार है; काल बीतता है, वह निधन है; वह पार पहुँचता है, वह निधन है। यह वामदेव्य साम मिथुन में गुँथा हुआ है।" },
+    { "ref": "2.13.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Vamadevya woven into the pair becomes paired, is born again and again from each pair, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not shun any woman.",
+      "gu": "જે આ રીતે મિથુનમાં ગૂંથાયેલા આ વામદેવ્યને જાણે છે, તે મિથુનવાળો બને છે, દરેક મિથુનમાંથી પ્રજા ઉત્પન્ન કરે છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: કોઈ સ્ત્રીનો ત્યાગ ન કરવો.",
+      "hi": "जो इस प्रकार मिथुन में गुँथे हुए इस वामदेव्य को जानता है, वह मिथुनवान होता है, प्रत्येक मिथुन से संतान उत्पन्न करता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: किसी स्त्री का त्याग न करे।" },
+    { "ref": "2.14.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The rising sun is the hinkara; the risen sun is the prastava; midday is the udgitha; the afternoon is the pratihara; the setting is the nidhana. This is the Brihat, woven into the sun.",
+      "gu": "ઊગતો આદિત્ય હિંકાર છે; ઊગેલો આદિત્ય પ્રસ્તાવ છે; મધ્યાહ્ન ઉદ્ગીથ છે; અપરાહ્ન પ્રતિહાર છે; અસ્ત થતો આદિત્ય નિધન છે. આ બૃહત્ સામ આદિત્યમાં ગૂંથાયેલું છે.",
+      "hi": "उदय होता आदित्य हिंकार है; उदित आदित्य प्रस्ताव है; मध्याह्न उद्गीथ है; अपराह्न प्रतिहार है; अस्त होता आदित्य निधन है। यह बृहत् साम आदित्य में गुँथा हुआ है।" },
+    { "ref": "2.14.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Brihat woven into the sun becomes radiant and an eater of food, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry the sun as it burns.",
+      "gu": "જે આ રીતે આદિત્યમાં ગૂંથાયેલા આ બૃહત્ને જાણે છે, તે તેજસ્વી અને અન્ન ખાનાર બને છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: તપતા આદિત્યની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार आदित्य में गुँथे हुए इस बृहत् को जानता है, वह तेजस्वी और अन्न का भोक्ता होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: तपते हुए आदित्य की निंदा न करे।" },
+    { "ref": "2.15.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The clouds gather: that is the hinkara. The rain-cloud forms: that is the prastava. It rains: that is the udgitha. It lightens and thunders: that is the pratihara. It holds back: that is the nidhana. This is the Vairupa, woven into the rain-god.",
+      "gu": "વાદળો ભેગાં થાય છે, તે હિંકાર છે; મેઘ બંધાય છે, તે પ્રસ્તાવ છે; વરસે છે, તે ઉદ્ગીથ છે; વીજળી ચમકે અને ગર્જે છે, તે પ્રતિહાર છે; રોકાય છે, તે નિધન છે. આ વૈરૂપ સામ પર્જન્યમાં ગૂંથાયેલું છે.",
+      "hi": "बादल एकत्र होते हैं, वह हिंकार है; मेघ बनता है, वह प्रस्ताव है; बरसता है, वह उद्गीथ है; बिजली चमकती और गरजती है, वह प्रतिहार है; रुक जाता है, वह निधन है। यह वैरूप साम पर्जन्य में गुँथा हुआ है।" },
+    { "ref": "2.15.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Vairupa woven into the rain-god wins animals of varied forms and of beautiful forms, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry the rain as it falls.",
+      "gu": "જે આ રીતે પર્જન્યમાં ગૂંથાયેલા આ વૈરૂપને જાણે છે, તે વિવિધ રૂપવાળા અને સુંદર રૂપવાળા પશુઓ મેળવે છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: વરસતા વરસાદની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार पर्जन्य में गुँथे हुए इस वैरूप को जानता है, वह विविध रूप वाले और सुंदर रूप वाले पशुओं को प्राप्त करता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: बरसते हुए वर्षा की निंदा न करे।" },
+    { "ref": "2.16.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Spring is the hinkara, summer the prastava, the rains the udgitha, autumn the pratihara, winter the nidhana. This is the Vairaja, woven into the seasons.",
+      "gu": "વસંત હિંકાર છે, ગ્રીષ્મ પ્રસ્તાવ છે, વર્ષા ઉદ્ગીથ છે, શરદ પ્રતિહાર છે, હેમંત નિધન છે. આ વૈરાજ સામ ઋતુઓમાં ગૂંથાયેલું છે.",
+      "hi": "वसंत हिंकार है, ग्रीष्म प्रस्ताव है, वर्षा उद्गीथ है, शरद प्रतिहार है, हेमंत निधन है। यह वैराज साम ऋतुओं में गुँथा हुआ है।" },
+    { "ref": "2.16.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Vairaja woven into the seasons shines forth with offspring, animals and Brahmic radiance, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry the seasons.",
+      "gu": "જે આ રીતે ઋતુઓમાં ગૂંથાયેલા આ વૈરાજને જાણે છે, તે પ્રજા, પશુઓ અને બ્રહ્મતેજથી વિરાજે છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: ઋતુઓની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार ऋतुओं में गुँथे हुए इस वैराज को जानता है, वह प्रजा, पशुओं और ब्रह्मतेज से विराजमान होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: ऋतुओं की निंदा न करे।" },
+    { "ref": "2.17.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The earth is the hinkara, the atmosphere the prastava, heaven the udgitha, the directions the pratihara, the ocean the nidhana. These are the Shakvari verses, woven into the worlds.",
+      "gu": "પૃથ્વી હિંકાર છે, અંતરિક્ષ પ્રસ્તાવ છે, દ્યૌ ઉદ્ગીથ છે, દિશાઓ પ્રતિહાર છે, સમુદ્ર નિધન છે. આ શક્વરી સામો લોકોમાં ગૂંથાયેલાં છે.",
+      "hi": "पृथ्वी हिंकार है, अंतरिक्ष प्रस्ताव है, द्यौ उद्गीथ है, दिशाएँ प्रतिहार हैं, समुद्र निधन है। ये शक्वरी साम लोकों में गुँथे हुए हैं।" },
+    { "ref": "2.17.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus these Shakvari verses woven into the worlds becomes possessed of worlds, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry the worlds.",
+      "gu": "જે આ રીતે લોકોમાં ગૂંથાયેલા આ શક્વરી સામોને જાણે છે, તે લોકવાળો બને છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: લોકોની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार लोकों में गुँथे हुए इन शक्वरी सामों को जानता है, वह लोकवान होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: लोकों की निंदा न करे।" },
+    { "ref": "2.18.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Goats are the hinkara, sheep the prastava, cows the udgitha, horses the pratihara, man the nidhana. These are the Revati verses, woven into animals.",
+      "gu": "બકરાં હિંકાર છે, ઘેટાં પ્રસ્તાવ છે, ગાયો ઉદ્ગીથ છે, ઘોડા પ્રતિહાર છે, પુરુષ નિધન છે. આ રેવતી સામો પશુઓમાં ગૂંથાયેલાં છે.",
+      "hi": "बकरियाँ हिंकार हैं, भेड़ें प्रस्ताव हैं, गायें उद्गीथ हैं, घोड़े प्रतिहार हैं, पुरुष निधन है। ये रेवती साम पशुओं में गुँथे हुए हैं।" },
+    { "ref": "2.18.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus these Revati verses woven into animals becomes rich in animals, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: he should not decry animals.",
+      "gu": "જે આ રીતે પશુઓમાં ગૂંથાયેલા આ રેવતી સામોને જાણે છે, તે પશુવાળો બને છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: પશુઓની નિંદા ન કરવી.",
+      "hi": "जो इस प्रकार पशुओं में गुँथे हुए इन रेवती सामों को जानता है, वह पशुओं वाला होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: पशुओं की निंदा न करे।" },
+    { "ref": "2.19.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Hair is the hinkara, skin the prastava, flesh the udgitha, bone the pratihara, marrow the nidhana. This is the Yajnayajniya, woven into the limbs.",
+      "gu": "રોમ હિંકાર છે, ત્વચા પ્રસ્તાવ છે, માંસ ઉદ્ગીથ છે, અસ્થિ પ્રતિહાર છે, મજ્જા નિધન છે. આ યજ્ઞાયજ્ઞીય સામ અંગોમાં ગૂંથાયેલું છે.",
+      "hi": "रोम हिंकार है, त्वचा प्रस्ताव है, मांस उद्गीथ है, अस्थि प्रतिहार है, मज्जा निधन है। यह यज्ञायज्ञीय साम अंगों में गुँथा हुआ है।" },
+    { "ref": "2.19.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He who knows thus this Yajnayajniya woven into the limbs becomes possessed of limbs, and is not crippled in any limb, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: for a year he should not eat marrow; or, he should not eat marrow at all.",
+      "gu": "જે આ રીતે અંગોમાં ગૂંથાયેલા આ યજ્ઞાયજ્ઞીયને જાણે છે, તે અંગવાળો બને છે, કોઈ અંગથી વિકલ થતો નથી, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: એક વર્ષ સુધી મજ્જા ન ખાવી; અથવા મજ્જા ન ખાવી.",
+      "hi": "जो इस प्रकार अंगों में गुँथे हुए इस यज्ञायज्ञीय को जानता है, वह अंगवान होता है, किसी अंग से विकल नहीं होता, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: एक वर्ष तक मज्जा न खाए; अथवा मज्जा न खाए।" }
+  ],
+  "summary": {
+    "gu": "આ વાચનમાં પાંચ ભાગવાળા સામની ઉપાસના અનેક ક્ષેત્રોમાં બતાવી છે: વામદેવ્ય મિથુનમાં, બૃહત્ આદિત્યમાં, વૈરૂપ પર્જન્યમાં, વૈરાજ ઋતુઓમાં, શક્વરી લોકોમાં, રેવતી પશુઓમાં અને યજ્ઞાયજ્ઞીય અંગોમાં. દરેક માટે જાણનારને પૂર્ણ આયુષ્ય, પ્રજા, પશુઓ અને કીર્તિનું ફળ કહ્યું છે. દરેક સાથે એક વ્રત પણ છે, જેમ કે તે તે વસ્તુની નિંદા ન કરવી.",
+    "en": "This reading shows meditation on the fivefold saman in many realms: Vamadevya in the pair, Brihat in the sun, Vairupa in the rain-god, Vairaja in the seasons, Shakvari in the worlds, Revati in animals and Yajnayajniya in the limbs. For each, the knower gains a full life, offspring, animals and fame. Each also carries a vow, such as not decrying the thing meditated on.",
+    "hi": "इस पाठ में पाँच भागों वाले साम की उपासना अनेक क्षेत्रों में बताई गई है: वामदेव्य मिथुन में, बृहत् आदित्य में, वैरूप पर्जन्य में, वैराज ऋतुओं में, शक्वरी लोकों में, रेवती पशुओं में और यज्ञायज्ञीय अंगों में। प्रत्येक के लिए जानने वाले को पूर्ण आयु, प्रजा, पशु और कीर्ति का फल कहा गया है। प्रत्येक के साथ एक व्रत भी है, जैसे उस वस्तु की निंदा न करना।"
+  },
+  "keyTeaching": {
+    "gu": "સામના પાંચ ભાગોને જગતની તે તે વસ્તુમાં ગૂંથાયેલા જાણીને ઉપાસનાર પૂર્ણ આયુષ્ય, કીર્તિ અને પ્રજા પામે છે, અને તે વસ્તુની નિંદા ન કરવાનું વ્રત પાળે છે.",
+    "en": "One who knows the five parts of the saman as woven into each thing in the world gains a full life, fame and offspring, and keeps the vow of not decrying that thing.",
+    "hi": "जो साम के पाँच भागों को संसार की उस-उस वस्तु में गुँथा हुआ जानकर उपासना करता है, वह पूर्ण आयु, कीर्ति और प्रजा पाता है, और उस वस्तु की निंदा न करने का व्रत पालता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "બૃહત્ સામ આદિત્યમાં ગૂંથાયેલું કહેવાયું છે.", "en": "The Brihat saman is said to be woven into the sun.", "hi": "बृहत् साम आदित्य में गुँथा हुआ कहा गया है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: આ બૃહત્ આદિત્યમાં ગૂંથાયેલું છે.", "en": "The text says: this is the Brihat, woven into the sun.", "hi": "ग्रंथ कहता है: यह बृहत् आदित्य में गुँथा हुआ है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "વૈરાજ સામ પશુઓમાં ગૂંથાયેલું છે.", "en": "The Vairaja saman is woven into animals.", "hi": "वैराज साम पशुओं में गुँथा हुआ है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "વૈરાજ ઋતુઓમાં ગૂંથાયેલું છે; પશુઓમાં રેવતી સામો ગૂંથાયેલાં છે.", "en": "The Vairaja is woven into the seasons; the Revati verses are woven into animals.", "hi": "वैराज ऋतुओं में गुँथा है; पशुओं में रेवती साम गुँथे हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અંગોમાં ગૂંથાયેલા યજ્ઞાયજ્ઞીયમાં નિધન કયું છે?", "en": "In the Yajnayajniya woven into the limbs, what is the nidhana?", "hi": "अंगों में गुँथे यज्ञायज्ञीय में निधन कौन-सा है?" },
+      "options": { "gu": ["અસ્થિ", "માંસ", "મજ્જા", "ત્વચા"], "en": ["Bone", "Flesh", "Marrow", "Skin"], "hi": ["अस्थि", "मांस", "मज्जा", "त्वचा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: રોમ હિંકાર, ત્વચા પ્રસ્તાવ, માંસ ઉદ્ગીથ, અસ્થિ પ્રતિહાર, મજ્જા નિધન.", "en": "The text says: hair hinkara, skin prastava, flesh udgitha, bone pratihara, marrow nidhana.", "hi": "ग्रंथ कहता है: रोम हिंकार, त्वचा प्रस्ताव, मांस उद्गीथ, अस्थि प्रतिहार, मज्जा निधन।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "પર્જન્યમાં વૈરૂપ જાણનારનું વ્રત શું છે?", "en": "What is the vow of one who knows the Vairupa in the rain-god?", "hi": "पर्जन्य में वैरूप को जानने वाले का व्रत क्या है?" },
+      "options": { "gu": ["અગ્નિ સામે થૂંકવું નહીં", "વરસતા વરસાદની નિંદા ન કરવી", "ઋતુઓની નિંદા ન કરવી", "મજ્જા ન ખાવી"], "en": ["Not to spit facing fire", "Not to decry the rain as it falls", "Not to decry the seasons", "Not to eat marrow"], "hi": ["अग्नि के सामने न थूकना", "बरसते हुए वर्षा की निंदा न करना", "ऋतुओं की निंदा न करना", "मज्जा न खाना"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેનું વ્રત વરસતા વરસાદની નિંદા ન કરવાનું છે.", "en": "The text says his vow is not to decry the rain as it falls.", "hi": "ग्रंथ कहता है कि उसका व्रत बरसते हुए वर्षा की निंदा न करने का है।" }
+    }
+  ]
+}

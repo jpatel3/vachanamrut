@@ -1,0 +1,86 @@
+{
+  "id": 92,
+  "title": { "en": "Speech, Mind and Breath as the Threefold All", "gu": "વાણી, મન અને પ્રાણ: ત્રિવિધ સર્વ", "hi": "वाणी, मन और प्राण: त्रिविध सब" },
+  "units": [
+    { "ref": "1.5.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These same are the three worlds. Speech is this world; mind is the world of the atmosphere; breath is that world.",
+      "gu": "આ જ ત્રણ લોક છે. વાણી જ આ લોક છે, મન અંતરિક્ષલોક છે, પ્રાણ તે લોક છે.",
+      "hi": "यही तीन लोक हैं। वाणी ही यह लोक है, मन अंतरिक्ष लोक है, प्राण वह लोक है।" },
+    { "ref": "1.5.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These same are the three Vedas. Speech is the Rigveda, mind the Yajurveda, breath the Samaveda.",
+      "gu": "આ જ ત્રણ વેદ છે. વાણી ઋગ્વેદ છે, મન યજુર્વેદ છે, પ્રાણ સામવેદ છે.",
+      "hi": "यही तीन वेद हैं। वाणी ऋग्वेद है, मन यजुर्वेद है, प्राण सामवेद है।" },
+    { "ref": "1.5.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These same are the gods, the fathers and human beings. Speech is the gods, mind the fathers, breath human beings.",
+      "gu": "આ જ દેવો, પિતૃઓ અને મનુષ્યો છે. વાણી દેવો છે, મન પિતૃઓ છે, પ્રાણ મનુષ્યો છે.",
+      "hi": "यही देव, पितर और मनुष्य हैं। वाणी देव हैं, मन पितर हैं, प्राण मनुष्य हैं।" },
+    { "ref": "1.5.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These same are father, mother and offspring. Mind is the father, speech the mother, breath the offspring.",
+      "gu": "આ જ પિતા, માતા અને સંતાન છે. મન પિતા છે, વાણી માતા છે, પ્રાણ સંતાન છે.",
+      "hi": "यही पिता, माता और संतान हैं। मन पिता है, वाणी माता है, प्राण संतान है।" },
+    { "ref": "1.5.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "These same are the known, the to-be-known and the unknown. Whatever is known is a form of speech; for speech is the knower. Speech, becoming that, protects him.",
+      "gu": "આ જ જ્ઞાત, જિજ્ઞાસ્ય અને અજ્ઞાત છે. જે કંઈ જ્ઞાત છે તે વાણીનું રૂપ છે; કારણ કે વાણી જ્ઞાતા છે. વાણી તે થઈને તેનું રક્ષણ કરે છે.",
+      "hi": "यही ज्ञात, जिज्ञास्य और अज्ञात हैं। जो कुछ ज्ञात है, वह वाणी का रूप है; क्योंकि वाणी ज्ञाता है। वाणी वह होकर उसकी रक्षा करती है।" },
+    { "ref": "1.5.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Whatever is to be known is a form of mind; for mind is what is to be known. Mind, becoming that, protects him.",
+      "gu": "જે કંઈ જિજ્ઞાસ્ય છે તે મનનું રૂપ છે; કારણ કે મન જિજ્ઞાસ્ય છે. મન તે થઈને તેનું રક્ષણ કરે છે.",
+      "hi": "जो कुछ जिज्ञास्य है, वह मन का रूप है; क्योंकि मन जिज्ञास्य है। मन वह होकर उसकी रक्षा करता है।" },
+    { "ref": "1.5.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Whatever is unknown is a form of breath; for breath is the unknown. Breath, becoming that, protects him.",
+      "gu": "જે કંઈ અજ્ઞાત છે તે પ્રાણનું રૂપ છે; કારણ કે પ્રાણ અજ્ઞાત છે. પ્રાણ તે થઈને તેનું રક્ષણ કરે છે.",
+      "hi": "जो कुछ अज्ञात है, वह प्राण का रूप है; क्योंकि प्राण अज्ञात है। प्राण वह होकर उसकी रक्षा करता है।" },
+    { "ref": "1.5.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The earth is the body of that speech; its luminous form is this fire. As far as speech extends, so far extends the earth, so far this fire.",
+      "gu": "તે વાણીનું શરીર પૃથ્વી છે; તેનું જ્યોતિરૂપ આ અગ્નિ છે. જેટલી વાણી છે તેટલી પૃથ્વી છે, તેટલો આ અગ્નિ છે.",
+      "hi": "उस वाणी का शरीर पृथ्वी है; उसका ज्योति-रूप यह अग्नि है। जितनी वाणी है, उतनी पृथ्वी है, उतना यह अग्नि है।" },
+    { "ref": "1.5.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the sky is the body of this mind; its luminous form is that sun. As far as mind extends, so far extends the sky, so far that sun. These two came together as a pair; from that breath was born. He is Indra. He is without a rival. A second is indeed a rival. He who knows this has no rival.",
+      "gu": "હવે આ મનનું શરીર દ્યૌ છે; તેનું જ્યોતિરૂપ તે આદિત્ય છે. જેટલું મન છે તેટલું દ્યૌ છે, તેટલો તે આદિત્ય છે. તે બંનેનું મિથુન થયું; તેમાંથી પ્રાણ જન્મ્યો. તે ઇન્દ્ર છે. તે અસપત્ન છે. બીજો જ સપત્ન હોય છે. જે આમ જાણે છે તેનો કોઈ સપત્ન થતો નથી.",
+      "hi": "अब इस मन का शरीर द्यौ है; उसका ज्योति-रूप वह आदित्य है। जितना मन है, उतना द्यौ है, उतना वह आदित्य है। उन दोनों का मिथुन हुआ; उससे प्राण उत्पन्न हुआ। वह इंद्र है। वह असपत्न है। दूसरा ही सपत्न होता है। जो ऐसा जानता है, उसका कोई सपत्न नहीं होता।" },
+    { "ref": "1.5.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now the waters are the body of this breath; its luminous form is that moon. As far as breath extends, so far extend the waters, so far that moon. All these are alike, all endless. Whoever worships them as finite wins a finite world. But whoever worships them as endless wins an endless world.",
+      "gu": "હવે આ પ્રાણનું શરીર જળ છે; તેનું જ્યોતિરૂપ તે ચંદ્ર છે. જેટલો પ્રાણ છે તેટલું જળ છે, તેટલો તે ચંદ્ર છે. આ સર્વ સમાન છે, સર્વ અનંત છે. જે તેમને અંતવાળા તરીકે ઉપાસે છે તે અંતવાળો લોક જીતે છે. અને જે તેમને અનંત તરીકે ઉપાસે છે તે અનંત લોક જીતે છે.",
+      "hi": "अब इस प्राण का शरीर जल है; उसका ज्योति-रूप वह चंद्रमा है। जितना प्राण है, उतना जल है, उतना वह चंद्रमा है। ये सब समान हैं, सब अनंत हैं। जो इन्हें अंत वाला मानकर उपासता है, वह अंत वाला लोक जीतता है। और जो इन्हें अनंत मानकर उपासता है, वह अनंत लोक जीतता है।" },
+    { "ref": "1.5.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is the year, Prajapati, of sixteen parts. His nights are the fifteen parts; his fixed part is the sixteenth. He is filled up by the nights and wanes by them. On the new-moon night, with this sixteenth part he enters all living things, and then in the morning he is born. Therefore on this night one should not cut off the breath of any living thing, not even of a lizard, in honour of this deity.",
+      "gu": "આ સંવત્સર પ્રજાપતિ સોળ કળાવાળો છે. તેની રાત્રિઓ જ પંદર કળા છે; તેની ધ્રુવ જ સોળમી કળા છે. તે રાત્રિઓથી જ પૂરાય છે અને ક્ષીણ થાય છે. અમાવાસ્યાની રાત્રિએ તે આ સોળમી કળા વડે સર્વ પ્રાણધારીમાં પ્રવેશીને પછી પ્રાતઃકાળે જન્મે છે. તેથી આ રાત્રિએ કોઈ પ્રાણીનો પ્રાણ ન કાપવો, કાચિંડાનોય નહીં, આ દેવતાના સન્માન માટે.",
+      "hi": "यह संवत्सर प्रजापति सोलह कला वाला है। उसकी रात्रियाँ ही पंद्रह कलाएँ हैं; उसकी ध्रुव ही सोलहवीं कला है। वह रात्रियों से ही भरता है और क्षीण होता है। अमावस्या की रात्रि को वह इस सोलहवीं कला से सब प्राणधारियों में प्रवेश करके फिर प्रातःकाल उत्पन्न होता है। इसलिए इस रात्रि में किसी प्राणी का प्राण नहीं काटना चाहिए, गिरगिट का भी नहीं, इस देवता के सम्मान के लिए।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગમાં વાણી, મન અને પ્રાણને ત્રણ લોક, ત્રણ વેદ, દેવ-પિતૃ-મનુષ્ય અને માતા-પિતા-સંતાન તરીકે ગોઠવ્યાં છે. વાણીનું શરીર પૃથ્વી અને જ્યોતિ અગ્નિ, મનનું દ્યૌ અને આદિત્ય, પ્રાણનું જળ અને ચંદ્ર છે. અંતે સોળ કળાવાળા સંવત્સર પ્રજાપતિનું વર્ણન છે.",
+    "en": "Speech, mind and breath are set out as the three worlds, three Vedas, gods, fathers and human beings, and mother, father and offspring. The body of speech is earth with fire as its light, of mind the sky with the sun, of breath the waters with the moon. The reading ends with the year, Prajapati, of sixteen parts.",
+    "hi": "इस भाग में वाणी, मन और प्राण को तीन लोक, तीन वेद, देव-पितर-मनुष्य और माता-पिता-संतान के रूप में रखा गया है। वाणी का शरीर पृथ्वी और ज्योति अग्नि, मन का द्यौ और आदित्य, प्राण का जल और चंद्रमा है। अंत में सोलह कला वाले संवत्सर प्रजापति का वर्णन है।"
+  },
+  "keyTeaching": {
+    "gu": "વાણી, મન અને પ્રાણમાં આ સર્વ સમાયેલું છે, અને તેમને અનંત તરીકે ઉપાસનાર અનંત લોક જીતે છે.",
+    "en": "All this is contained in speech, mind and breath, and whoever worships them as endless wins an endless world.",
+    "hi": "यह सब वाणी, मन और प्राण में समाया है, और उन्हें अनंत मानकर उपासने वाला अनंत लोक जीतता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર વાણી ઋગ્વેદ છે.", "en": "According to the text, speech is the Rigveda.", "hi": "ग्रंथ के अनुसार वाणी ऋग्वेद है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'વાણી ઋગ્વેદ છે, મન યજુર્વેદ છે, પ્રાણ સામવેદ છે.'", "en": "It says: 'Speech is the Rigveda, mind the Yajurveda, breath the Samaveda.'", "hi": "लिखा है: 'वाणी ऋग्वेद है, मन यजुर्वेद है, प्राण सामवेद है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "પ્રાણનું શરીર પૃથ્વી છે.", "en": "The body of breath is the earth.", "hi": "प्राण का शरीर पृथ्वी है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "પૃથ્વી વાણીનું શરીર છે; પ્રાણનું શરીર જળ છે.", "en": "The earth is the body of speech; the body of breath is the waters.", "hi": "पृथ्वी वाणी का शरीर है; प्राण का शरीर जल है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "તે બંનેનું મિથુન થયું ત્યારે શું જન્મ્યું?", "en": "What was born when the two came together as a pair?", "hi": "जब वे दोनों मिथुन के रूप में मिले, तब क्या उत्पन्न हुआ?" },
+      "options": { "gu": ["ચંદ્ર", "અગ્નિ", "પ્રાણ, ઇન્દ્ર", "યમ"], "en": ["The moon", "Fire", "Breath, who is Indra", "Yama"], "hi": ["चंद्र", "अग्नि", "प्राण, जो इंद्र है", "यम"] },
+      "explanation": { "gu": "લખ્યું છે: 'તે બંનેનું મિથુન થયું; તેમાંથી પ્રાણ જન્મ્યો. તે ઇન્દ્ર છે.'", "en": "The text says: 'These two came together as a pair; from that breath was born. He is Indra.'", "hi": "लिखा है: 'उन दोनों का मिथुन हुआ; उससे प्राण उत्पन्न हुआ। वह इंद्र है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "અંતવાળા તરીકે ઉપાસનાર શું જીતે છે?", "en": "What does one who worships them as finite win?", "hi": "उन्हें अंत वाला मानकर उपासने वाला क्या जीतता है?" },
+      "options": { "gu": ["અંતવાળો લોક", "અનંત લોક", "કશું નહીં", "ચંદ્રલોક જ"], "en": ["A finite world", "An endless world", "Nothing", "Only the moon's world"], "hi": ["अंत वाला लोक", "अनंत लोक", "कुछ नहीं", "केवल चंद्रलोक"] },
+      "explanation": { "gu": "લખ્યું છે: 'જે તેમને અંતવાળા તરીકે ઉપાસે છે તે અંતવાળો લોક જીતે છે.'", "en": "The text says: 'Whoever worships them as finite wins a finite world.'", "hi": "लिखा है: 'जो इन्हें अंत वाला मानकर उपासता है, वह अंत वाला लोक जीतता है।'" }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": 79,
+  "title": { "en": "Virochana, Indra and the Reflection", "gu": "વિરોચન, ઇન્દ્ર અને પ્રતિબિંબ", "hi": "विरोचन, इंद्र और प्रतिबिंब" },
+  "units": [
+    { "ref": "8.8.1", "speaker": { "en": "Prajapati", "gu": "પ્રજાપતિ", "hi": "प्रजापति" }, "type": "answer",
+      "en": "'Look at yourselves in a vessel of water, and tell me whatever you do not understand of the self.' The two looked into a vessel of water. Prajapati said to them, 'What do you see?' The two said, 'Revered sir, we see this whole self, even to the hairs and the nails, a likeness.'",
+      "gu": "'પાણીના પાત્રમાં પોતાને જુઓ, અને આત્મા વિશે જે કંઈ ન સમજો તે મને કહો.' તે બંનેએ પાણીના પાત્રમાં જોયું. પ્રજાપતિએ તેમને કહ્યું, 'તમે શું જુઓ છો?' તે બંનેએ કહ્યું, 'ભગવન્, અમે વાળ અને નખ સુધીનો આ આખો આત્મા, એક પ્રતિરૂપ, જોઈએ છીએ.'",
+      "hi": "'जल के पात्र में अपने को देखो, और आत्मा के विषय में जो कुछ न समझो वह मुझे बताओ।' उन दोनों ने जल के पात्र में देखा। प्रजापति ने उनसे कहा, 'तुम क्या देखते हो?' उन दोनों ने कहा, 'भगवन्, हम बाल और नख तक यह पूरा आत्मा, एक प्रतिरूप, देखते हैं।'" },
+    { "ref": "8.8.2", "speaker": { "en": "Prajapati", "gu": "પ્રજાપતિ", "hi": "प्रजापति" }, "type": "answer",
+      "en": "Prajapati said to them, 'Having become well adorned, well clothed and groomed, look into the vessel of water.' The two, having become well adorned, well clothed and groomed, looked into the vessel of water. Prajapati said to them, 'What do you see?'",
+      "gu": "પ્રજાપતિએ તેમને કહ્યું, 'સારી રીતે શણગારાયેલા, સારાં વસ્ત્રો પહેરેલા અને સજ્જ થઈને પાણીના પાત્રમાં જુઓ.' તે બંનેએ સારી રીતે શણગારાઈને, સારાં વસ્ત્રો પહેરીને અને સજ્જ થઈને પાણીના પાત્રમાં જોયું. પ્રજાપતિએ તેમને કહ્યું, 'તમે શું જુઓ છો?'",
+      "hi": "प्रजापति ने उनसे कहा, 'भली-भाँति अलंकृत, सुंदर वस्त्र पहने और सज्जित होकर जल के पात्र में देखो।' उन दोनों ने भली-भाँति अलंकृत, सुंदर वस्त्र पहनकर और सज्जित होकर जल के पात्र में देखा। प्रजापति ने उनसे कहा, 'तुम क्या देखते हो?'" },
+    { "ref": "8.8.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The two said, 'Revered sir, just as we two here are well adorned, well clothed and groomed, so these two, revered sir, are well adorned, well clothed and groomed.' 'This is the Self,' he said; 'this is immortal and fearless; this is Brahman.' The two went away with tranquil hearts.",
+      "gu": "તે બંનેએ કહ્યું, 'ભગવન્, જેમ અમે બંને અહીં સારી રીતે શણગારાયેલા, સારાં વસ્ત્રો પહેરેલા અને સજ્જ છીએ, તેમ જ આ બંને, ભગવન્, સારી રીતે શણગારાયેલા, સારાં વસ્ત્રો પહેરેલા અને સજ્જ છે.' 'આ આત્મા છે,' એમ તેણે કહ્યું; 'આ અમૃત અને અભય છે; આ બ્રહ્મ છે.' તે બંને શાંત હૃદયે ચાલ્યા ગયા.",
+      "hi": "उन दोनों ने कहा, 'भगवन्, जैसे हम दोनों यहाँ भली-भाँति अलंकृत, सुंदर वस्त्र पहने और सज्जित हैं, वैसे ही ये दोनों, भगवन्, भली-भाँति अलंकृत, सुंदर वस्त्र पहने और सज्जित हैं।' 'यह आत्मा है,' ऐसा उसने कहा; 'यह अमृत और अभय है; यह ब्रह्म है।' वे दोनों शांत हृदय से चले गए।" },
+    { "ref": "8.8.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Prajapati, looking after them, said, 'They go away without having grasped the Self, without having found the Self. Whichever of them, gods or demons, will hold this teaching will perish.' Virochana, with a tranquil heart, went to the demons and declared to them this teaching: 'The self alone is to be honoured here; the self is to be served. Honouring the self alone here and serving the self, one obtains both worlds, this one and that.'",
+      "gu": "પ્રજાપતિએ તેમને જોઈને કહ્યું, 'તેઓ આત્માને પામ્યા વિના, આત્માને જાણ્યા વિના જાય છે. તેમનામાંથી જે કોઈ, દેવો કે અસુરો, આ ઉપનિષદને અનુસરશે, તે પરાભવ પામશે.' શાંત હૃદયવાળો વિરોચન અસુરો પાસે ગયો અને તેમને આ ઉપનિષદ કહ્યું: 'અહીં આત્માને જ પૂજવો જોઈએ, આત્માની જ સેવા કરવી જોઈએ; અહીં આત્માને જ પૂજતો અને આત્માની સેવા કરતો માણસ બંને લોક, આ લોક અને પેલો લોક, પામે છે.'",
+      "hi": "प्रजापति ने उन्हें देखकर कहा, 'वे आत्मा को पाए बिना, आत्मा को जाने बिना जा रहे हैं। उनमें से जो भी, देव या असुर, इस उपनिषद का अनुसरण करेंगे, वे पराभव को प्राप्त होंगे।' शांत हृदय वाला विरोचन असुरों के पास गया और उन्हें यह उपनिषद कहा: 'यहाँ आत्मा की ही पूजा करनी चाहिए, आत्मा की ही सेवा करनी चाहिए; यहाँ आत्मा की ही पूजा करता और आत्मा की सेवा करता हुआ मनुष्य दोनों लोक, यह लोक और वह लोक, पाता है।'" },
+    { "ref": "8.8.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Therefore even today they say of one who does not give here, has no faith and does not sacrifice, 'Alas, a demon!' For this is the teaching of the demons. They adorn the body of the dead with alms, with clothing and with ornaments, and think that by this they will win that world.",
+      "gu": "તેથી આજે પણ જે અહીં દાન આપતો નથી, શ્રદ્ધા રાખતો નથી, યજ્ઞ કરતો નથી, તેને લોકો કહે છે, 'અરે, અસુર જેવો!' કેમ કે આ અસુરોનું ઉપનિષદ છે. તેઓ મૃતકના શરીરને ભિક્ષા, વસ્ત્ર અને અલંકારથી સજાવે છે, અને એના વડે તેઓ પેલો લોક જીતશે એમ માને છે.",
+      "hi": "इसीलिए आज भी जो यहाँ दान नहीं देता, श्रद्धा नहीं रखता, यज्ञ नहीं करता, उसे लोग कहते हैं, 'अरे, असुर जैसा!' क्योंकि यह असुरों का उपनिषद है। वे मृतक के शरीर को भिक्षा, वस्त्र और अलंकार से सजाते हैं, और इससे वे उस लोक को जीतेंगे ऐसा मानते हैं।" },
+    { "ref": "8.9.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then Indra, before even reaching the gods, saw this danger: 'Just as this one is well adorned when this body is well adorned, well clothed when it is well clothed, and groomed when it is groomed, so he will be blind when it is blind, lame when it is lame, and maimed when it is maimed. He perishes with the perishing of this very body. I see nothing here to enjoy.'",
+      "gu": "ત્યારે ઇન્દ્રે દેવો પાસે પહોંચ્યા પહેલાં જ આ ભય જોયો: 'જેમ આ શરીર સારી રીતે શણગારાય ત્યારે આ સારી રીતે શણગારાયેલો થાય છે, સારાં વસ્ત્રવાળું હોય ત્યારે સારાં વસ્ત્રવાળો, સજ્જ હોય ત્યારે સજ્જ, તેમ આ આંધળું હોય ત્યારે આંધળો થશે, લંગડું હોય ત્યારે લંગડો, કપાયેલું હોય ત્યારે કપાયેલો. આ જ શરીરના નાશ સાથે તે નાશ પામે છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.'",
+      "hi": "तब इंद्र ने देवों के पास पहुँचने से पहले ही यह भय देखा: 'जैसे यह शरीर भली-भाँति अलंकृत होने पर यह भली-भाँति अलंकृत होता है, सुंदर वस्त्र वाला होने पर सुंदर वस्त्र वाला, सज्जित होने पर सज्जित, वैसे ही यह अंधा होने पर अंधा होगा, लंगड़ा होने पर लंगड़ा, कटा होने पर कटा। इसी शरीर के नाश के साथ यह नष्ट हो जाता है। मैं यहाँ कुछ भोग्य नहीं देखता।'" },
+    { "ref": "8.9.2", "speaker": { "en": "Indra", "gu": "ઇન્દ્ર", "hi": "इंद्र" }, "type": "question",
+      "en": "With fuel in hand he came back. Prajapati said to him, 'Maghavan, you went away with a tranquil heart together with Virochana; desiring what have you come back?' He said, 'Revered sir, just as this one is well adorned when this body is well adorned, well clothed when it is well clothed, and groomed when it is groomed, so he is blind when it is blind, lame when it is lame, and maimed when it is maimed. He perishes with the perishing of this very body. I see nothing here to enjoy.'",
+      "gu": "તે હાથમાં સમિધ લઈને ફરી આવ્યો. પ્રજાપતિએ તેને કહ્યું, 'મઘવન્, તું વિરોચન સાથે શાંત હૃદયે ગયો હતો; શું ઇચ્છતો તું પાછો આવ્યો?' તેણે કહ્યું, 'ભગવન્, જેમ આ શરીર સારી રીતે શણગારાય ત્યારે આ સારી રીતે શણગારાયેલો થાય છે, સારાં વસ્ત્રવાળું હોય ત્યારે સારાં વસ્ત્રવાળો, સજ્જ હોય ત્યારે સજ્જ, તેમ આ આંધળું હોય ત્યારે આંધળો થાય છે, લંગડું હોય ત્યારે લંગડો, કપાયેલું હોય ત્યારે કપાયેલો. આ જ શરીરના નાશ સાથે તે નાશ પામે છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.'",
+      "hi": "वह हाथ में समिधा लेकर फिर आया। प्रजापति ने उससे कहा, 'मघवन्, तुम विरोचन के साथ शांत हृदय से गए थे; क्या चाहते हुए तुम फिर आए?' उसने कहा, 'भगवन्, जैसे यह शरीर भली-भाँति अलंकृत होने पर यह भली-भाँति अलंकृत होता है, सुंदर वस्त्र वाला होने पर सुंदर वस्त्र वाला, सज्जित होने पर सज्जित, वैसे ही यह अंधा होने पर अंधा होता है, लंगड़ा होने पर लंगड़ा, कटा होने पर कटा। इसी शरीर के नाश के साथ यह नष्ट हो जाता है। मैं यहाँ कुछ भोग्य नहीं देखता।'" },
+    { "ref": "8.9.3", "speaker": { "en": "Prajapati", "gu": "પ્રજાપતિ", "hi": "प्रजापति" }, "type": "answer",
+      "en": "'So it is indeed, Maghavan,' he said; 'but I shall explain this one to you further. Live another thirty-two years.' He lived another thirty-two years. To him he said:",
+      "gu": "'મઘવન્, એમ જ છે,' એમ તેણે કહ્યું; 'પણ હું તને આને વધુ સમજાવીશ. બીજા બત્રીસ વર્ષ રહે.' તે બીજા બત્રીસ વર્ષ રહ્યો. તેને તેણે કહ્યું:",
+      "hi": "'मघवन्, ऐसा ही है,' ऐसा उसने कहा; 'पर मैं तुम्हें इसे आगे और समझाऊँगा। और बत्तीस वर्ष रहो।' वह और बत्तीस वर्ष रहा। उससे उसने कहा:" }
+  ],
+  "summary": {
+    "gu": "પ્રજાપતિ ઇન્દ્ર અને વિરોચનને પાણીના પાત્રમાં પોતાને જોવા કહે છે, અને શણગાર્યા પછી જોવા કહે છે; બંને તે પ્રતિબિંબને આત્મા સમજીને શાંત હૃદયે જાય છે. વિરોચન અસુરોને શીખવે છે કે આત્માને જ પૂજવો જોઈએ, જે અસુરોનું ઉપનિષદ છે. ઇન્દ્ર દેવો પાસે પહોંચ્યા પહેલાં જ શરીરના નાશ સાથે આત્માના નાશનો ભય જુએ છે, અને પાછા આવીને બીજા બત્રીસ વર્ષ રહે છે.",
+    "en": "Prajapati has Indra and Virochana look at themselves in a vessel of water, and again after adorning themselves; both take the reflection to be the Self and go away with tranquil hearts. Virochana teaches the demons that the self alone is to be honoured, which is the teaching of the demons. Indra, before even reaching the gods, sees the danger that the self would perish with the body, and comes back to live another thirty-two years.",
+    "hi": "प्रजापति इंद्र और विरोचन से जल के पात्र में अपने को देखने के लिए कहते हैं, और अलंकृत होकर फिर देखने के लिए; दोनों उस प्रतिबिंब को आत्मा समझकर शांत हृदय से चले जाते हैं। विरोचन असुरों को सिखाता है कि आत्मा की ही पूजा करनी चाहिए, जो असुरों का उपनिषद है। इंद्र देवों के पास पहुँचने से पहले ही शरीर के नाश के साथ आत्मा के नाश का भय देखता है, और लौटकर और बत्तीस वर्ष रहता है।"
+  },
+  "keyTeaching": {
+    "gu": "શરીરનું પ્રતિબિંબ આત્મા નથી, કેમ કે શરીરના નાશ સાથે તે નાશ પામે છે; આ જોનાર ઇન્દ્ર સાચા ઉપદેશ માટે ફરી પ્રજાપતિ પાસે જાય છે.",
+    "en": "The reflection of the body is not the Self, since it perishes with the body; seeing this, Indra returns to Prajapati for the true teaching.",
+    "hi": "शरीर का प्रतिबिंब आत्मा नहीं है, क्योंकि वह शरीर के नाश के साथ नष्ट हो जाता है; यह देखकर इंद्र सच्चे उपदेश के लिए फिर प्रजापति के पास जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "વિરોચને અસુરોને કહ્યું કે આત્માને જ પૂજવો જોઈએ.", "en": "Virochana told the demons that the self alone is to be honoured.", "hi": "विरोचन ने असुरों से कहा कि आत्मा की ही पूजा करनी चाहिए।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "8.8.4 માં વિરોચન કહે છે: 'આત્મૈવેહ મહય્ય આત્મા પરિચર્ય:' - આત્માને જ પૂજવો, આત્માની જ સેવા કરવી.", "en": "In 8.8.4 Virochana says that the self alone is to be honoured and served.", "hi": "8.8.4 में विरोचन कहता है कि आत्मा की ही पूजा और सेवा करनी चाहिए।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઇન્દ્ર વિરોચનની જેમ સંતુષ્ટ થઈને દેવો પાસે ગયો.", "en": "Like Virochana, Indra was satisfied and went to the gods.", "hi": "विरोचन की तरह इंद्र संतुष्ट होकर देवों के पास गया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ઇન્દ્રે દેવો પાસે પહોંચ્યા પહેલાં જ ભય જોયો અને પ્રજાપતિ પાસે પાછો આવ્યો.", "en": "Indra saw the danger before reaching the gods and came back to Prajapati.", "hi": "इंद्र ने देवों के पास पहुँचने से पहले ही भय देखा और प्रजापति के पास लौट आया।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "પ્રજાપતિએ તેમને શામાં જોવા કહ્યું?", "en": "In what did Prajapati ask them to look?", "hi": "प्रजापति ने उन्हें किसमें देखने के लिए कहा?" },
+      "options": { "gu": ["અગ્નિમાં", "આકાશમાં", "નદીમાં", "પાણીના પાત્રમાં"], "en": ["In a fire", "In the sky", "In a river", "In a vessel of water"], "hi": ["अग्नि में", "आकाश में", "नदी में", "जल के पात्र में"] },
+      "explanation": { "gu": "પ્રજાપતિએ તેમને પાણીના પાત્રમાં પોતાને જોવા કહ્યું.", "en": "Prajapati told them to look at themselves in a vessel of water.", "hi": "प्रजापति ने उन्हें जल के पात्र में अपने को देखने के लिए कहा।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ઇન્દ્રને કયો ભય દેખાયો?", "en": "What danger did Indra see?", "hi": "इंद्र को कौन-सा भय दिखाई दिया?" },
+      "options": { "gu": ["શરીર ક્યારેય નાશ પામતું નથી", "શરીરના નાશ સાથે આત્મા પણ નાશ પામે છે", "દેવો તેને સ્વીકારશે નહિ", "પ્રજાપતિ ક્રોધ કરશે"], "en": ["That the body never perishes", "That the self perishes with the body", "That the gods would not accept him", "That Prajapati would be angry"], "hi": ["कि शरीर कभी नष्ट नहीं होता", "कि शरीर के नाश के साथ आत्मा भी नष्ट होता है", "कि देव उसे स्वीकार नहीं करेंगे", "कि प्रजापति क्रोध करेंगे"] },
+      "explanation": { "gu": "ઇન્દ્રે કહ્યું કે શરીરના નાશ સાથે તે નાશ પામે છે, અને તેને અહીં કંઈ ભોગ્ય દેખાતું નથી.", "en": "Indra said that the self perishes with the perishing of the body, and he sees nothing to enjoy.", "hi": "इंद्र ने कहा कि शरीर के नाश के साथ यह नष्ट हो जाता है, और उसे यहाँ कुछ भोग्य नहीं दिखता।" }
+    }
+  ]
+}

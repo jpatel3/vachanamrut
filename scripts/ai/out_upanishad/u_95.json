@@ -1,0 +1,54 @@
+{
+  "id": 95,
+  "title": { "en": "Name, Form and Action", "gu": "નામ, રૂપ અને કર્મ", "hi": "नाम, रूप और कर्म" },
+  "units": [
+    { "ref": "1.6.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is threefold: name, form and action. Of these names, speech is the uktha, for from it all names arise. It is their saman, for it is equal to all names. It is their Brahman, for it sustains all names.",
+      "gu": "આ ત્રિવિધ છે: નામ, રૂપ અને કર્મ. તે નામોમાં વાણી તેમનું ઉક્થ છે, કારણ કે તેમાંથી જ સર્વ નામો ઊઠે છે. તે તેમનું સામ છે, કારણ કે તે સર્વ નામો સાથે સમાન છે. તે તેમનું બ્રહ્મ છે, કારણ કે તે સર્વ નામોને ધારણ કરે છે.",
+      "hi": "यह त्रिविध है: नाम, रूप और कर्म। उन नामों में वाणी उनका उक्थ है, क्योंकि उसी से सब नाम उठते हैं। वह उनका साम है, क्योंकि वह सब नामों के समान है। वह उनका ब्रह्म है, क्योंकि वह सब नामों को धारण करता है।" },
+    { "ref": "1.6.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, of forms, the eye is their uktha, for from it all forms arise. It is their saman, for it is equal to all forms. It is their Brahman, for it sustains all forms.",
+      "gu": "હવે રૂપોમાં ચક્ષુ તેમનું ઉક્થ છે, કારણ કે તેમાંથી જ સર્વ રૂપો ઊઠે છે. તે તેમનું સામ છે, કારણ કે તે સર્વ રૂપો સાથે સમાન છે. તે તેમનું બ્રહ્મ છે, કારણ કે તે સર્વ રૂપોને ધારણ કરે છે.",
+      "hi": "अब रूपों में चक्षु उनका उक्थ है, क्योंकि उसी से सब रूप उठते हैं। वह उनका साम है, क्योंकि वह सब रूपों के समान है। वह उनका ब्रह्म है, क्योंकि वह सब रूपों को धारण करता है।" },
+    { "ref": "1.6.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, of actions, the self is their uktha, for from it all actions arise. It is their saman, for it is equal to all actions. It is their Brahman, for it sustains all actions. These three, being this, are one: this Self; and the Self, being one, is these three. This is the immortal covered by the real. Breath is the immortal; name and form are the real; by them this breath is covered.",
+      "gu": "હવે કર્મોમાં આત્મા તેમનું ઉક્થ છે, કારણ કે તેમાંથી જ સર્વ કર્મો ઊઠે છે. તે તેમનું સામ છે, કારણ કે તે સર્વ કર્મો સાથે સમાન છે. તે તેમનું બ્રહ્મ છે, કારણ કે તે સર્વ કર્મોને ધારણ કરે છે. આ ત્રણ હોવા છતાં એક છે: આ આત્મા; અને આત્મા એક હોવા છતાં આ ત્રણ છે. આ અમૃત સત્યથી ઢંકાયેલું છે. પ્રાણ અમૃત છે; નામ અને રૂપ સત્ય છે; તેમના વડે આ પ્રાણ ઢંકાયેલો છે.",
+      "hi": "अब कर्मों में आत्मा उनका उक्थ है, क्योंकि उसी से सब कर्म उठते हैं। वह उनका साम है, क्योंकि वह सब कर्मों के समान है। वह उनका ब्रह्म है, क्योंकि वह सब कर्मों को धारण करता है। ये तीन होते हुए भी एक हैं: यह आत्मा; और आत्मा एक होते हुए भी ये तीन हैं। यह अमृत सत्य से ढका हुआ है। प्राण अमृत है; नाम और रूप सत्य हैं; उनसे यह प्राण ढका हुआ है।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગમાં જગતને નામ, રૂપ અને કર્મ એ ત્રણ રૂપે બતાવાયું છે. દરેકનું ઉક્થ, સામ અને બ્રહ્મ અનુક્રમે વાણી, ચક્ષુ અને આત્મા છે. આ ત્રણ એક આત્મા જ છે, અને અમૃત પ્રાણ નામ-રૂપરૂપી સત્યથી ઢંકાયેલો છે.",
+    "en": "The world is shown as threefold: name, form and action. The uktha, saman and Brahman of each are speech, the eye and the self respectively. These three are one Self, and the immortal breath is covered by the real, which is name and form.",
+    "hi": "इस भाग में जगत को नाम, रूप और कर्म, इन तीन रूपों में दिखाया गया है। प्रत्येक के उक्थ, साम और ब्रह्म क्रमशः वाणी, चक्षु और आत्मा हैं। ये तीन एक ही आत्मा हैं, और अमृत प्राण नाम-रूप रूपी सत्य से ढका है।"
+  },
+  "keyTeaching": {
+    "gu": "નામ, રૂપ અને કર્મ ત્રણ હોવા છતાં એક આત્મા છે; અમૃત પ્રાણ નામ અને રૂપથી ઢંકાયેલો છે.",
+    "en": "Name, form and action, though three, are one Self; the immortal breath is covered by name and form.",
+    "hi": "नाम, रूप और कर्म तीन होते हुए भी एक आत्मा हैं; अमृत प्राण नाम और रूप से ढका है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "નામોનું ઉક્થ વાણી છે.", "en": "Speech is the uktha of names.", "hi": "नामों का उक्थ वाणी है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'તે નામોમાં વાણી તેમનું ઉક્થ છે.'", "en": "The text says: 'Of these names, speech is the uktha.'", "hi": "लिखा है: 'उन नामों में वाणी उनका उक्थ है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "રૂપોનું ઉક્થ શ્રોત્ર છે.", "en": "The ear is the uktha of forms.", "hi": "रूपों का उक्थ श्रोत्र है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "રૂપોનું ઉક્થ ચક્ષુ છે.", "en": "The eye is the uktha of forms.", "hi": "रूपों का उक्थ चक्षु है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "કર્મોનું ઉક્થ શું છે?", "en": "What is the uktha of actions?", "hi": "कर्मों का उक्थ क्या है?" },
+      "options": { "gu": ["આત્મા", "વાણી", "ચક્ષુ", "સામ"], "en": ["The self", "Speech", "The eye", "Saman"], "hi": ["आत्मा", "वाणी", "चक्षु", "साम"] },
+      "explanation": { "gu": "લખ્યું છે: 'કર્મોમાં આત્મા તેમનું ઉક્થ છે.'", "en": "The text says: 'of actions, the self is their uktha.'", "hi": "लिखा है: 'कर्मों में आत्मा उनका उक्थ है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ અનુસાર સત્ય શું છે જેનાથી પ્રાણ ઢંકાયેલો છે?", "en": "According to the text, what is the real by which breath is covered?", "hi": "ग्रंथ के अनुसार वह सत्य क्या है जिससे प्राण ढका है?" },
+      "options": { "gu": ["અગ્નિ અને વાયુ", "દેવો અને પિતૃઓ", "મન અને વાણી", "નામ અને રૂપ"], "en": ["Fire and wind", "Gods and fathers", "Mind and speech", "Name and form"], "hi": ["अग्नि और वायु", "देव और पितर", "मन और वाणी", "नाम और रूप"] },
+      "explanation": { "gu": "લખ્યું છે: 'નામ અને રૂપ સત્ય છે; તેમના વડે આ પ્રાણ ઢંકાયેલો છે.'", "en": "The text says: 'name and form are the real; by them this breath is covered.'", "hi": "लिखा है: 'नाम और रूप सत्य हैं; उनसे यह प्राण ढका हुआ है।'" }
+    }
+  ]
+}

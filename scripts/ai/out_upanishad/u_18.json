@@ -1,0 +1,94 @@
+{
+  "id": 18,
+  "title": { "en": "The Limits of Ritual and the Search for a Teacher", "gu": "કર્મકાંડની મર્યાદા અને ગુરુની શોધ", "hi": "कर्मकांड की सीमा और गुरु की खोज" },
+  "units": [
+    { "ref": "1.2.1", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This is the truth: the rites which the seers saw in the mantras were spread out in many ways in the Treta age. Perform them constantly, you who love truth; this is your path to the world of good deeds.'",
+      "gu": "'આ સત્ય છે: કવિઓએ મંત્રોમાં જે કર્મો જોયાં, તે ત્રેતાયુગમાં અનેક રીતે વિસ્તર્યાં. હે સત્યકામીઓ, તેમને નિયમપૂર્વક આચરો; સુકૃતના લોકનો આ તમારો માર્ગ છે.'",
+      "hi": "'यह सत्य है: कवियों ने मंत्रों में जो कर्म देखे, वे त्रेता में अनेक प्रकार से विस्तृत हुए। हे सत्यकामियो, उनका नियमपूर्वक आचरण करो; सुकृत के लोक का यह तुम्हारा मार्ग है।'" },
+    { "ref": "1.2.2", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'When the flame flickers in the kindled fire that carries the oblation, then between the two portions of ghee one should offer the oblations.'",
+      "gu": "'જ્યારે પ્રજ્વલિત હવ્યવાહન અગ્નિમાં જ્વાળા લહેરાય, ત્યારે બે આજ્યભાગની વચ્ચે આહુતિઓ અર્પણ કરવી.'",
+      "hi": "'जब प्रज्वलित हव्यवाहन अग्नि में ज्वाला लहराए, तब दो आज्यभागों के बीच आहुतियाँ अर्पित करनी चाहिए।'" },
+    { "ref": "1.2.3", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He whose agnihotra is without the new-moon rite, without the full-moon rite, without the four-monthly rite, without the first-fruits rite, without guests, unoffered, without the offering to all the devas, or offered not according to rule, his worlds are destroyed up to the seventh.'",
+      "gu": "'જેનો અગ્નિહોત્ર દર્શ વિનાનો, પૌર્ણમાસ વિનાનો, ચાતુર્માસ્ય વિનાનો, આગ્રયણ વિનાનો, અતિથિરહિત, અહુત, વૈશ્વદેવ વિનાનો, અથવા વિધિ વિના હોમાયેલો હોય, તેના સાતમા લોક સુધીના લોકોનો તે નાશ કરે છે.'",
+      "hi": "'जिसका अग्निहोत्र दर्श के बिना, पौर्णमास के बिना, चातुर्मास्य के बिना, आग्रयण के बिना, अतिथिरहित, अहुत, वैश्वदेव के बिना, अथवा विधि के बिना होमा गया हो, वह उसके सातवें लोक तक के लोकों का नाश करता है।'" },
+    { "ref": "1.2.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The black one, the terrible one, the swift as mind, the deep red one, and the one of deep smoky color, the sparkling one, and the radiant goddess Vishvaruchi: these are the seven flickering tongues.'",
+      "gu": "'કાળી, કરાળી, મનોજવા, સુલોહિતા, અને સુધૂમ્રવર્ણા, સ્ફુલિંગિની તથા વિશ્વરુચિ દેવી: આ લહેરાતી સાત જીભો છે.'",
+      "hi": "'काली, कराली, मनोजवा, सुलोहिता, और सुधूम्रवर्णा, स्फुलिंगिनी तथा विश्वरुचि देवी: ये लहराती हुई सात जिह्वाएँ हैं।'" },
+    { "ref": "1.2.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He who performs rites in these shining tongues at the proper time, to him the offerings, as the sun's rays, lead to where the one lord of the devas dwells.'",
+      "gu": "'જે આ તેજસ્વી જીભોમાં યોગ્ય સમયે કર્મ કરે છે, તેને આ આહુતિઓ સૂર્યનાં કિરણો બનીને ત્યાં લઈ જાય છે, જ્યાં દેવોનો એક પતિ વસે છે.'",
+      "hi": "'जो इन तेजस्वी जिह्वाओं में यथासमय कर्म करता है, उसे ये आहुतियाँ सूर्य की किरणें बनकर वहाँ ले जाती हैं, जहाँ देवों का एक स्वामी निवास करता है।'" },
+    { "ref": "1.2.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Saying: Come, come, the radiant offerings carry the sacrificer on the sun's rays, addressing him with pleasant words and honoring him: This is your holy world of Brahma, won by good deeds.'",
+      "gu": "'આવો, આવો, એમ કહેતી તેજસ્વી આહુતિઓ સૂર્યનાં કિરણો દ્વારા યજમાનને લઈ જાય છે, પ્રિય વાણીથી બોલતી અને પૂજા કરતી: આ તમારો પુણ્યશાળી, સુકૃતથી મળેલો બ્રહ્મલોક છે.'",
+      "hi": "'आओ, आओ, ऐसा कहती हुई तेजस्वी आहुतियाँ सूर्य की किरणों से यजमान को ले जाती हैं, प्रिय वाणी से बोलती और पूजा करती हुई: यह तुम्हारा पुण्य, सुकृत से प्राप्त ब्रह्मलोक है।'" },
+    { "ref": "1.2.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'These forms of sacrifice are unsteady boats, the eighteen, in which the lower work is declared. The fools who delight in this as the highest good go again to old age and death.'",
+      "gu": "'યજ્ઞરૂપ આ અઢાર નૌકાઓ અસ્થિર છે, જેમાં નીચલું કર્મ કહ્યું છે. જે મૂઢો આને શ્રેય માનીને આનંદ પામે છે, તેઓ ફરી જરા અને મૃત્યુને પામે છે.'",
+      "hi": "'यज्ञरूप ये अठारह नौकाएँ अस्थिर हैं, जिनमें निम्न कर्म कहा गया है। जो मूढ़ इसे श्रेय मानकर प्रसन्न होते हैं, वे फिर जरा और मृत्यु को प्राप्त होते हैं।'" },
+    { "ref": "1.2.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Dwelling in the midst of ignorance, wise in their own eyes, thinking themselves learned, the fools go about staggering, like blind men led by one who is blind.'",
+      "gu": "'અવિદ્યાની વચ્ચે રહેતા, પોતાને ધીર અને પંડિત માનતા મૂઢો ઠોકર ખાતા ભટકે છે, જેમ આંધળાને દોરતો આંધળો.'",
+      "hi": "'अविद्या के बीच रहते हुए, स्वयं को धीर और पंडित मानने वाले मूढ़ ठोकरें खाते हुए भटकते हैं, जैसे अंधे से ले जाए जाते अंधे।'" },
+    { "ref": "1.2.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Living in ignorance in many ways, the children think: We have accomplished our aim. Because the doers of rites do not understand through attachment, they fall, afflicted, when their worlds are exhausted.'",
+      "gu": "'અવિદ્યામાં અનેક રીતે રહેતા બાળકો માને છે કે અમે કૃતાર્થ થયા. કર્મીઓ રાગને કારણે જાણતા નથી, તેથી તેમના લોકો ક્ષીણ થતાં તેઓ દુઃખી થઈને પડે છે.'",
+      "hi": "'अविद्या में अनेक प्रकार से रहते हुए बालक मानते हैं कि हम कृतार्थ हुए। कर्मी राग के कारण नहीं जानते, इसलिए उनके लोक क्षीण होने पर वे आतुर होकर गिरते हैं।'" },
+    { "ref": "1.2.10", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'The utterly deluded, deeming sacrifice and charitable works the best, know no other good. Having enjoyed the fruit of good deeds on the heights of heaven, they enter this world or a lower one.'",
+      "gu": "'ઇષ્ટાપૂર્તને શ્રેષ્ઠ માનતા અતિમૂઢો બીજું કોઈ શ્રેય જાણતા નથી. સ્વર્ગના શિખર પર સુકૃતનું ફળ ભોગવીને તેઓ આ લોકમાં અથવા તેનાથી હીન લોકમાં પ્રવેશે છે.'",
+      "hi": "'इष्टापूर्त को श्रेष्ठ मानने वाले अति मूढ़ किसी अन्य श्रेय को नहीं जानते। स्वर्ग के शिखर पर सुकृत का फल भोगकर वे इस लोक में अथवा इससे हीन लोक में प्रवेश करते हैं।'" },
+    { "ref": "1.2.11", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Those who live in the forest in tapas and faith, peaceful and wise, going about for alms, depart free of stain through the door of the sun, to where dwells that person, immortal, the imperishable Self.'",
+      "gu": "'જે શાંત અને જ્ઞાની પુરુષો તપ અને શ્રદ્ધા સાથે અરણ્યમાં રહે છે અને ભિક્ષાચર્યા કરે છે, તેઓ નિર્મળ થઈને સૂર્યદ્વારથી ત્યાં જાય છે, જ્યાં તે અમૃત અને અવ્યય આત્મા પુરુષ છે.'",
+      "hi": "'जो शांत और ज्ञानी पुरुष तप और श्रद्धा के साथ वन में रहते हैं और भिक्षाचर्या करते हैं, वे निर्मल होकर सूर्यद्वार से वहाँ जाते हैं, जहाँ वह अमृत और अव्यय आत्मा पुरुष है।'" },
+    { "ref": "1.2.12", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Having examined the worlds won by action, the brahmin comes to dispassion: what is not made is not won by what is made. To know that, let him go, fuel in hand, to a teacher who is learned in the scripture and established in Brahman.'",
+      "gu": "'કર્મથી મેળવેલા લોકોની પરીક્ષા કરીને બ્રાહ્મણ વૈરાગ્ય પામે છે: કરેલા કર્મથી અકૃત મળતું નથી. તેને જાણવા માટે તે હાથમાં સમિધ લઈને શ્રોત્રિય અને બ્રહ્મનિષ્ઠ ગુરુ પાસે જ જાય.'",
+      "hi": "'कर्म से प्राप्त लोकों की परीक्षा करके ब्राह्मण वैराग्य को प्राप्त होता है: कृत से अकृत प्राप्त नहीं होता। उसे जानने के लिए वह हाथ में समिधा लेकर श्रोत्रिय और ब्रह्मनिष्ठ गुरु के पास ही जाए।'" },
+    { "ref": "1.2.13", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'To him who has approached rightly, with a tranquil mind and endowed with calm, the knowing teacher should truly teach that knowledge of Brahman by which one knows the imperishable, true person.'",
+      "gu": "'જે સમ્યક્ રીતે શરણે આવ્યો હોય, જેનું ચિત્ત પ્રશાંત હોય અને જે શમથી યુક્ત હોય, તેને જ્ઞાની ગુરુ તે બ્રહ્મવિદ્યા યથાર્થ રીતે કહે, જેનાથી અક્ષર અને સત્ય પુરુષને જાણી શકાય.'",
+      "hi": "'जो भली-भाँति शरण में आया हो, जिसका चित्त प्रशांत हो और जो शम से युक्त हो, उसे ज्ञानी गुरु वह ब्रह्मविद्या यथार्थ रूप से कहे, जिससे अक्षर और सत्य पुरुष को जाना जाता है।'" }
+  ],
+  "summary": {
+    "gu": "અંગિરસ પહેલાં વેદોક્ત કર્મો અને અગ્નિહોત્રનો વિધિ, અગ્નિની સાત જીભો અને યજમાનને સૂર્યકિરણો દ્વારા મળતા બ્રહ્મલોકનું વર્ણન કરે છે. પછી તે કહે છે કે યજ્ઞરૂપ નૌકાઓ અસ્થિર છે અને તેને જ શ્રેય માનનારા મૂઢો ફરી જન્મ-મરણમાં આવે છે. અરણ્યમાં તપ અને શ્રદ્ધાથી રહેનારા સૂર્યદ્વારથી અમૃત પુરુષને પામે છે, અને કર્મલોકની પરીક્ષા કરનાર સમિધ લઈને બ્રહ્મનિષ્ઠ ગુરુ પાસે જાય.",
+    "en": "Angiras first describes the Vedic rites and the agnihotra, the seven tongues of the fire, and the world of Brahma to which the offerings carry the sacrificer on the sun's rays. He then says the boats of sacrifice are unsteady, and fools who take them as the highest good return to old age and death. Those who live in the forest in tapas and faith go through the door of the sun to the immortal person, and one who has examined the worlds of action should go, fuel in hand, to a teacher established in Brahman.",
+    "hi": "अंगिरस पहले वैदिक कर्मों और अग्निहोत्र की विधि, अग्नि की सात जिह्वाओं और सूर्य की किरणों से यजमान को मिलने वाले ब्रह्मलोक का वर्णन करते हैं। फिर वे कहते हैं कि यज्ञरूप नौकाएँ अस्थिर हैं और उन्हें ही श्रेय मानने वाले मूढ़ फिर जन्म-मरण में आते हैं। वन में तप और श्रद्धा से रहने वाले सूर्यद्वार से अमृत पुरुष को पाते हैं, और कर्मलोकों की परीक्षा करने वाला समिधा लेकर ब्रह्मनिष्ठ गुरु के पास जाए।"
+  },
+  "keyTeaching": {
+    "gu": "કર્મથી મળતા લોકો ક્ષીણ થાય છે, તેથી વૈરાગ્ય પામીને અક્ષર પુરુષને જાણવા માટે બ્રહ્મનિષ્ઠ ગુરુ પાસે જવું જોઈએ.",
+    "en": "The worlds won by action are exhausted, so with dispassion one should go to a teacher established in Brahman to know the imperishable person.",
+    "hi": "कर्म से प्राप्त लोक क्षीण हो जाते हैं, इसलिए वैराग्य पाकर अक्षर पुरुष को जानने के लिए ब्रह्मनिष्ठ गुरु के पास जाना चाहिए।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ કહે છે કે યજ્ઞરૂપ નૌકાઓ અડગ છે અને તેમાં આનંદ માનનારા અમરતા પામે છે.", "en": "The text says the boats of sacrifice are firm and those who delight in them gain immortality.", "hi": "ग्रंथ कहता है कि यज्ञरूप नौकाएँ अडिग हैं और उनमें आनंद मानने वाले अमरता पाते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે આ નૌકાઓ અસ્થિર છે અને તેમાં આનંદ માનનારા મૂઢો ફરી જરા અને મૃત્યુને પામે છે.", "en": "The text says these boats are unsteady and fools who delight in them go again to old age and death.", "hi": "ग्रंथ कहता है कि ये नौकाएँ अस्थिर हैं और उनमें आनंद मानने वाले मूढ़ फिर जरा और मृत्यु को प्राप्त होते हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "અગ્નિની સાત જીભોમાં કાળી અને કરાળી ગણાવી છે.", "en": "Kali and Karali are listed among the seven tongues of the fire.", "hi": "अग्नि की सात जिह्वाओं में काली और कराली गिनाई गई हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથે કાળી, કરાળી, મનોજવા, સુલોહિતા, સુધૂમ્રવર્ણા, સ્ફુલિંગિની અને વિશ્વરુચિ ગણાવી છે.", "en": "The text lists Kali, Karali, Manojava, Sulohita, Sudhumravarna, Sphulingini and Vishvaruchi.", "hi": "ग्रंथ ने काली, कराली, मनोजवा, सुलोहिता, सुधूम्रवर्णा, स्फुलिंगिनी और विश्वरुचि गिनाई हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "કર્મથી મળેલા લોકોની પરીક્ષા કર્યા પછી બ્રાહ્મણે શું કરવું જોઈએ?", "en": "After examining the worlds won by action, what should the brahmin do?", "hi": "कर्म से प्राप्त लोकों की परीक्षा के बाद ब्राह्मण को क्या करना चाहिए?" },
+      "options": { "gu": ["વધુ યજ્ઞો કરવા", "સ્વર્ગમાં રહેવું", "અગ્નિહોત્ર છોડી દેવો અને કશું ન કરવું", "સમિધ લઈને બ્રહ્મનિષ્ઠ ગુરુ પાસે જવું"], "en": ["Perform more sacrifices", "Remain in heaven", "Abandon all effort and do nothing", "Go, fuel in hand, to a teacher established in Brahman"], "hi": ["और यज्ञ करना", "स्वर्ग में रहना", "सब प्रयास छोड़कर कुछ न करना", "समिधा लेकर ब्रह्मनिष्ठ गुरु के पास जाना"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે હાથમાં સમિધ લઈને શ્રોત્રિય અને બ્રહ્મનિષ્ઠ ગુરુ પાસે જ જાય.", "en": "The text says he should go, fuel in hand, to a teacher learned in scripture and established in Brahman.", "hi": "ग्रंथ कहता है कि वह हाथ में समिधा लेकर श्रोत्रिय और ब्रह्मनिष्ठ गुरु के पास ही जाए।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "અવિદ્યામાં રહીને પોતાને પંડિત માનતા મૂઢોની સરખામણી શેની સાથે કરી છે?", "en": "With what are the fools who dwell in ignorance and think themselves learned compared?", "hi": "अविद्या में रहकर स्वयं को पंडित मानने वाले मूढ़ों की तुलना किससे की गई है?" },
+      "options": { "gu": ["અંધકારમાં દીવો શોધતા માણસ સાથે", "આંધળાને દોરતા આંધળા સાથે", "તોફાનમાં નૌકા ચલાવતા નાવિક સાથે", "ઝાડ પરથી પડતા પક્ષી સાથે"], "en": ["A man looking for a lamp in the dark", "Blind men led by one who is blind", "A sailor steering a boat in a storm", "A bird falling from a tree"], "hi": ["अंधकार में दीपक खोजते मनुष्य से", "अंधे को ले जाते अंधे से", "तूफ़ान में नाव चलाते नाविक से", "वृक्ष से गिरते पक्षी से"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેઓ ઠોકર ખાતા ભટકે છે, જેમ આંધળાને દોરતો આંધળો.", "en": "The text says they wander staggering, like blind men led by one who is blind.", "hi": "ग्रंथ कहता है कि वे ठोकरें खाते हुए भटकते हैं, जैसे अंधे से ले जाए जाते अंधे।" }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": 85,
+  "title": { "en": "Ayasya Angirasa and the Crossing of Death", "gu": "આયાસ્ય આંગિરસ અને મૃત્યુનું તરણ", "hi": "आयास्य आंगिरस और मृत्यु का पार होना" },
+  "units": [
+    { "ref": "1.3.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "They said: 'Where, then, was he who clung to us in this way?' 'Here, within the mouth,' they said. He is Ayasya Angirasa, for he is the essence of the limbs.",
+      "gu": "તેઓએ કહ્યું: 'જે આમ અમને ચોંટ્યો નહિ તે ક્યાં હતો?' 'આ મુખની અંદર,' એમ કહ્યું. તે આયાસ્ય આંગિરસ છે, કારણ કે તે અંગોનો રસ છે.",
+      "hi": "उन्होंने कहा: 'जो इस प्रकार हमसे आसक्त नहीं हुआ, वह कहाँ था?' 'यहाँ मुख के भीतर,' ऐसा कहा। वह आयास्य आंगिरस है, क्योंकि वह अंगों का रस है।" },
+    { "ref": "1.3.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "That deity is called Dur (Far), for death is far from her. Death is indeed far from him who knows this.",
+      "gu": "તે દેવતા 'દૂર' નામની છે, કારણ કે મૃત્યુ તેનાથી દૂર છે. જે આમ જાણે છે તેનાથી મૃત્યુ ખરેખર દૂર થાય છે.",
+      "hi": "वह देवता 'दूर' नाम की है, क्योंकि मृत्यु उससे दूर है। जो ऐसा जानता है, उससे मृत्यु निश्चय ही दूर हो जाता है।" },
+    { "ref": "1.3.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "That deity struck away the evil, death, of those deities and carried it to where the ends of the quarters lie. There she set down their evils. Therefore one should not go to a people, nor go to the far end, lest he meet evil, death.",
+      "gu": "તે દેવતાએ તે દેવતાઓના પાપ, મૃત્યુને દૂર હઠાવીને જ્યાં દિશાઓનો અંત છે ત્યાં પહોંચાડ્યું. ત્યાં તેણે તેમનાં પાપો મૂકી દીધાં. તેથી માણસે લોકો પાસે ન જવું, અંતે ન જવું, કે જેથી પાપ, મૃત્યુને ન મળે.",
+      "hi": "उस देवता ने उन देवताओं के पाप, मृत्यु को दूर हटाकर जहाँ दिशाओं का अंत है वहाँ पहुँचा दिया। वहाँ उसने उनके पापों को रख दिया। इसलिए मनुष्य को किसी जन के पास नहीं जाना चाहिए, अंत तक नहीं जाना चाहिए, कहीं पाप, मृत्यु से भेंट न हो जाए।" },
+    { "ref": "1.3.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "That deity struck away the evil, death, of those deities, and then carried them across death.",
+      "gu": "તે દેવતાએ તે દેવતાઓના પાપ, મૃત્યુને દૂર હઠાવ્યું, અને પછી તેમને મૃત્યુની પાર લઈ ગઈ.",
+      "hi": "उस देवता ने उन देवताओं के पाप, मृत्यु को दूर हटाया, और फिर उन्हें मृत्यु के पार ले गई।" },
+    { "ref": "1.3.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "She carried speech across first. When it was freed from death, it became Agni. This Agni, having gone beyond death, shines.",
+      "gu": "તેણે સૌ પ્રથમ વાણીને પાર પહોંચાડી. જ્યારે તે મૃત્યુથી છૂટી ત્યારે તે અગ્નિ થઈ. આ અગ્નિ મૃત્યુથી પર જઈને પ્રકાશે છે.",
+      "hi": "उसने सबसे पहले वाणी को पार पहुँचाया। जब वह मृत्यु से छूटी, तब वह अग्नि हो गई। यह अग्नि मृत्यु से परे जाकर दीप्त होती है।" },
+    { "ref": "1.3.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then she carried the breath across. When it was freed from death, it became Vayu. This Vayu, having gone beyond death, blows.",
+      "gu": "પછી તેણે પ્રાણને પાર પહોંચાડ્યો. જ્યારે તે મૃત્યુથી છૂટ્યો ત્યારે તે વાયુ થયો. આ વાયુ મૃત્યુથી પર જઈને વહે છે.",
+      "hi": "फिर उसने प्राण को पार पहुँचाया। जब वह मृत्यु से छूटा, तब वह वायु हो गया। यह वायु मृत्यु से परे जाकर बहता है।" },
+    { "ref": "1.3.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then she carried the eye across. When it was freed from death, it became the sun. This sun, having gone beyond death, burns.",
+      "gu": "પછી તેણે ચક્ષુને પાર પહોંચાડ્યું. જ્યારે તે મૃત્યુથી છૂટ્યું ત્યારે તે આદિત્ય થયો. આ આદિત્ય મૃત્યુથી પર જઈને તપે છે.",
+      "hi": "फिर उसने चक्षु को पार पहुँचाया। जब वह मृत्यु से छूटा, तब वह आदित्य हो गया। यह आदित्य मृत्यु से परे जाकर तपता है।" },
+    { "ref": "1.3.15", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then she carried the ear across. When it was freed from death, it became the quarters. These quarters have gone beyond death.",
+      "gu": "પછી તેણે શ્રોત્રને પાર પહોંચાડ્યું. જ્યારે તે મૃત્યુથી છૂટ્યું ત્યારે તે દિશાઓ થઈ. આ દિશાઓ મૃત્યુથી પર ગયેલી છે.",
+      "hi": "फिर उसने श्रोत्र को पार पहुँचाया। जब वह मृत्यु से छूटा, तब वह दिशाएँ हो गया। ये दिशाएँ मृत्यु से परे जा चुकी हैं।" },
+    { "ref": "1.3.16", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then she carried the mind across. When it was freed from death, it became the moon. This moon, having gone beyond death, shines. In this way that deity carries across death him who knows this.",
+      "gu": "પછી તેણે મનને પાર પહોંચાડ્યું. જ્યારે તે મૃત્યુથી છૂટ્યું ત્યારે તે ચંદ્રમા થયો. આ ચંદ્ર મૃત્યુથી પર જઈને ચમકે છે. આમ જે આ જાણે છે તેને તે દેવતા મૃત્યુની પાર લઈ જાય છે.",
+      "hi": "फिर उसने मन को पार पहुँचाया। जब वह मृत्यु से छूटा, तब वह चंद्रमा हो गया। यह चंद्र मृत्यु से परे जाकर चमकता है। इसी प्रकार जो ऐसा जानता है, उसे वह देवता मृत्यु के पार ले जाती है।" },
+    { "ref": "1.3.17", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Then she sang for herself the eating of food. For whatever food is eaten is eaten by this alone, and in this she is established.",
+      "gu": "પછી તેણે પોતાને માટે અન્નભક્ષણનું ગાન કર્યું. કારણ કે જે કંઈ અન્ન ખવાય છે તે આના વડે જ ખવાય છે. આમાં તે પ્રતિષ્ઠિત થાય છે.",
+      "hi": "फिर उसने अपने लिए अन्न-भक्षण का गान किया। क्योंकि जो कुछ अन्न खाया जाता है, वह इसी के द्वारा खाया जाता है। इसमें वह प्रतिष्ठित होती है।" },
+    { "ref": "1.3.18", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The deities said: 'All this is just so much as is food; and you have sung it for yourself. Give us a share in this food.' 'Then enter around me.' 'So be it,' they said, and they settled all around her. Therefore whatever food one eats by this, by it these are satisfied. In this way his own people settle around him who knows this; he becomes the supporter of his own, their best, their leader, an eater of food, a lord. But whoever among his own wishes to rival one who knows this is not able to support his dependants. And whoever follows him, or wishes to support dependants following him, is able to support his dependants.",
+      "gu": "દેવોએ કહ્યું: 'આ સર્વ એટલું જ છે જેટલું અન્ન છે; અને તમે તે પોતાને માટે ગાયું છે. આ અન્નમાં અમને ભાગ આપો.' 'તો મારી આસપાસ આવીને બેસો.' 'ભલે,' એમ કહીને તેઓ તેની ચારેબાજુ બેઠા. તેથી જે અન્ન માણસ આના વડે ખાય છે તેનાથી આ બધા તૃપ્ત થાય છે. આમ જે આ જાણે છે તેની આસપાસ તેના પોતાના લોકો એકઠા થાય છે; તે પોતાનાઓનો પોષક, શ્રેષ્ઠ, અગ્રણી, અન્નભોક્તા અને અધિપતિ થાય છે. પરંતુ આમ જાણનારની સામે પોતાનાઓમાંથી જે કોઈ સ્પર્ધા કરવા ઇચ્છે તે પોતાના આશ્રિતોનું પોષણ કરવા સમર્થ થતો નથી. અને જે તેને અનુસરે છે, અથવા જે તેને અનુસરીને આશ્રિતોનું પોષણ કરવા ઇચ્છે છે, તે આશ્રિતોનું પોષણ કરવા સમર્થ થાય છે.",
+      "hi": "देवों ने कहा: 'यह सब उतना ही है जितना अन्न है; और तुमने उसे अपने लिए गाया है। इस अन्न में हमें भी भाग दो।' 'तो मेरे चारों ओर आकर बैठो।' 'ठीक है,' ऐसा कहकर वे उसके चारों ओर बैठ गए। इसलिए जो अन्न मनुष्य इसके द्वारा खाता है, उससे ये सब तृप्त होते हैं। इसी प्रकार जो ऐसा जानता है, उसके चारों ओर उसके अपने लोग आ बैठते हैं; वह अपनों का पोषक, श्रेष्ठ, अग्रणी, अन्न-भोक्ता और अधिपति होता है। परंतु ऐसा जानने वाले से अपनों में जो कोई स्पर्धा करना चाहता है, वह अपने आश्रितों का पोषण करने में समर्थ नहीं होता। और जो उसका अनुसरण करता है, अथवा उसका अनुसरण करके आश्रितों का पोषण करना चाहता है, वह आश्रितों का पोषण करने में समर्थ होता है।" },
+    { "ref": "1.3.19", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He is Ayasya Angirasa, for he is the essence of the limbs. Breath is indeed the essence of the limbs; breath is indeed the essence of the limbs. Therefore from whichever limb the breath departs, that very limb dries up. For this is indeed the essence of the limbs.",
+      "gu": "તે આયાસ્ય આંગિરસ છે, કારણ કે તે અંગોનો રસ છે. પ્રાણ જ અંગોનો રસ છે; પ્રાણ જ અંગોનો રસ છે. તેથી જે કોઈ અંગમાંથી પ્રાણ નીકળી જાય છે તે જ અંગ સુકાઈ જાય છે. કારણ કે આ જ અંગોનો રસ છે.",
+      "hi": "वह आयास्य आंगिरस है, क्योंकि वह अंगों का रस है। प्राण ही अंगों का रस है; प्राण ही अंगों का रस है। इसलिए जिस किसी अंग से प्राण निकल जाता है, वही अंग सूख जाता है। क्योंकि यही अंगों का रस है।" },
+    { "ref": "1.3.20", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This same is Brihaspati. Speech is indeed brihati (the great); he is her lord (pati); therefore he is Brihaspati.",
+      "gu": "આ જ બૃહસ્પતિ છે. વાણી જ બૃહતી (મહાન) છે; આ તેનો પતિ છે, તેથી તે બૃહસ્પતિ છે.",
+      "hi": "यही बृहस्पति है। वाणी ही बृहती (महान) है; यह उसका पति है, इसलिए यह बृहस्पति है।" }
+  ],
+  "summary": {
+    "gu": "આ ભાગમાં દેવતાઓ મુખની અંદરના પ્રાણને આયાસ્ય આંગિરસ કહે છે, કારણ કે તે અંગોનો રસ છે. 'દૂર' નામની દેવતા વાણી, પ્રાણ, ચક્ષુ, શ્રોત્ર અને મનને મૃત્યુની પાર લઈ જાય છે, અને તેઓ અગ્નિ, વાયુ, આદિત્ય, દિશાઓ અને ચંદ્ર બને છે. પછી તે પોતાને માટે અન્નનું ગાન કરે છે, અને પ્રાણ બૃહસ્પતિ પણ કહેવાય છે.",
+    "en": "The deities name the breath within the mouth Ayasya Angirasa, for it is the essence of the limbs. The deity called Dur carries speech, breath, eye, ear and mind across death, and they become Agni, Vayu, the sun, the quarters and the moon. She then sings food for herself, and the breath is also called Brihaspati.",
+    "hi": "इस भाग में देवता मुख के भीतर के प्राण को आयास्य आंगिरस कहते हैं, क्योंकि वह अंगों का रस है। 'दूर' नाम की देवता वाणी, प्राण, चक्षु, श्रोत्र और मन को मृत्यु के पार ले जाती है, और वे अग्नि, वायु, आदित्य, दिशाएँ और चंद्र बन जाते हैं। फिर वह अपने लिए अन्न का गान करती है, और प्राण को बृहस्पति भी कहा जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "પ્રાણ અંગોનો રસ છે, અને જે આ જાણે છે તેને તે દેવતા મૃત્યુની પાર લઈ જાય છે.",
+    "en": "The breath is the essence of the limbs, and the deity carries across death the one who knows this.",
+    "hi": "प्राण अंगों का रस है, और जो यह जानता है उसे वह देवता मृत्यु के पार ले जाती है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "આયાસ્ય આંગિરસ અંગોનો રસ છે.", "en": "Ayasya Angirasa is the essence of the limbs.", "hi": "आयास्य आंगिरस अंगों का रस है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "લખ્યું છે: 'તે આયાસ્ય આંગિરસ છે, કારણ કે તે અંગોનો રસ છે.'", "en": "The text says: 'He is Ayasya Angirasa, for he is the essence of the limbs.'", "hi": "लिखा है: 'वह आयास्य आंगिरस है, क्योंकि वह अंगों का रस है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "મૃત્યુથી છૂટ્યા પછી વાણી વાયુ બની.", "en": "When speech was freed from death, it became Vayu.", "hi": "मृत्यु से छूटने पर वाणी वायु बनी।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "વાણી અગ્નિ બની; પ્રાણ વાયુ બન્યો.", "en": "Speech became Agni; it was the breath that became Vayu.", "hi": "वाणी अग्नि बनी; प्राण वायु बना।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "મન મૃત્યુથી છૂટ્યા પછી શું બન્યું?", "en": "What did the mind become when it was freed from death?", "hi": "मृत्यु से छूटने पर मन क्या बना?" },
+      "options": { "gu": ["અગ્નિ", "આદિત્ય", "દિશાઓ", "ચંદ્રમા"], "en": ["Agni", "The sun", "The quarters", "The moon"], "hi": ["अग्नि", "आदित्य", "दिशाएँ", "चंद्रमा"] },
+      "explanation": { "gu": "લખ્યું છે: 'જ્યારે તે મૃત્યુથી છૂટ્યું ત્યારે તે ચંદ્રમા થયો.'", "en": "The text says: 'When it was freed from death, it became the moon.'", "hi": "लिखा है: 'जब वह मृत्यु से छूटा, तब वह चंद्रमा हो गया।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "જે અંગમાંથી પ્રાણ નીકળી જાય છે તેનું શું થાય છે?", "en": "What happens to a limb from which the breath departs?", "hi": "जिस अंग से प्राण निकल जाता है उसका क्या होता है?" },
+      "options": { "gu": ["તે સુકાઈ જાય છે", "તે મજબૂત થાય છે", "તે અગ્નિ બને છે", "તે વાણી પામે છે"], "en": ["It dries up", "It grows strong", "It becomes fire", "It gains speech"], "hi": ["वह सूख जाता है", "वह मजबूत होता है", "वह अग्नि बन जाता है", "वह वाणी पाता है"] },
+      "explanation": { "gu": "લખ્યું છે: 'જે કોઈ અંગમાંથી પ્રાણ નીકળે છે તે જ અંગ સુકાઈ જાય છે.'", "en": "The text says: 'from whichever limb the breath departs, that very limb dries up.'", "hi": "लिखा है: 'जिस किसी अंग से प्राण निकलता है, वही अंग सूख जाता है।'" }
+    }
+  ]
+}

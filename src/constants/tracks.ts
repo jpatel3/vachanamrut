@@ -40,7 +40,7 @@ export const TRACKS: TrackDefinition[] = [
     nameHi: 'उपनिषद',
     description: 'The ancient wisdom teachings of the Vedas',
     sections: upanishadSections,
-    totalReadings: 48,
+    totalReadings: 157,
     icon: '🕉️',
   },
 ];

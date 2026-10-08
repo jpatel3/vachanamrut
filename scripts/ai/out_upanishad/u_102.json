@@ -1,0 +1,70 @@
+{
+  "id": 102,
+  "title": { "en": "The Sea, the Salt and the Knower", "gu": "સમુદ્ર, મીઠું અને જ્ઞાતા", "hi": "समुद्र, नमक और ज्ञाता" },
+  "units": [
+    { "ref": "2.4.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'As, when a conch is being blown, one cannot grasp its outer sounds, but by grasping the conch, or the blower of the conch, the sound is grasped.'",
+      "gu": "'જેમ ફૂંકાતા શંખના બહારના શબ્દોને પકડી શકાતા નથી, પરંતુ શંખને પકડવાથી અથવા શંખ ફૂંકનારને પકડવાથી તેનો શબ્દ પકડાઈ જાય છે.'",
+      "hi": "'जैसे फूँके जाते हुए शंख के बाहरी शब्दों को पकड़ा नहीं जा सकता, परंतु शंख को पकड़ लेने से, या शंख फूँकने वाले को पकड़ लेने से, उसका शब्द पकड़ लिया जाता है।'" },
+    { "ref": "2.4.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'As, when a vina is being played, one cannot grasp its outer sounds, but by grasping the vina, or the player of the vina, the sound is grasped.'",
+      "gu": "'જેમ વગાડાતી વીણાના બહારના શબ્દોને પકડી શકાતા નથી, પરંતુ વીણાને પકડવાથી અથવા વીણા વગાડનારને પકડવાથી તેનો શબ્દ પકડાઈ જાય છે.'",
+      "hi": "'जैसे बजाई जाती हुई वीणा के बाहरी शब्दों को पकड़ा नहीं जा सकता, परंतु वीणा को पकड़ लेने से, या वीणा बजाने वाले को पकड़ लेने से, उसका शब्द पकड़ लिया जाता है।'" },
+    { "ref": "2.4.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'As, from a fire laid with damp fuel, clouds of smoke issue forth separately, so, dear one, the Rigveda, Yajurveda, Samaveda, Atharvangirasa, itihasa, purana, vidya, the Upanishads, verses, sutras, explanations and expositions are the breath of this great being. All these are indeed his breathings.'",
+      "gu": "'જેમ ભીનાં લાકડાંથી સળગાવેલા અગ્નિમાંથી ધુમાડા જુદા જુદા નીકળે છે, તેમ, અરે, આ મહાન ભૂતનો નિઃશ્વાસ છે: ઋગ્વેદ, યજુર્વેદ, સામવેદ, અથર્વાંગિરસ, ઇતિહાસ, પુરાણ, વિદ્યા, ઉપનિષદો, શ્લોકો, સૂત્રો, અનુવ્યાખ્યાનો અને વ્યાખ્યાનો. આ સર્વ તેના જ નિઃશ્વાસો છે.'",
+      "hi": "'जैसे गीली लकड़ी से जलाई गई अग्नि से धुआँ अलग-अलग निकलता है, वैसे ही, अरे, इस महान भूत का निःश्वास है: ऋग्वेद, यजुर्वेद, सामवेद, अथर्वांगिरस, इतिहास, पुराण, विद्या, उपनिषद्, श्लोक, सूत्र, अनुव्याख्यान और व्याख्यान। ये सब उसी के निःश्वास हैं।'" },
+    { "ref": "2.4.11", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches; the two nostrils of all smells; the tongue of all tastes; the eye of all forms; the ear of all sounds; the mind of all intentions; the heart of all knowledge; the two hands of all actions; the generative organ of all delights; the anus of all excretions; the two feet of all paths; speech of all the Vedas.'",
+      "gu": "'જેમ સર્વ જળોનું એકમાત્ર આશ્રય સમુદ્ર છે, તેમ સર્વ સ્પર્શોનું એકમાત્ર આશ્રય ત્વચા છે; સર્વ ગંધોનું બે નસકોરાં; સર્વ રસોનું જીભ; સર્વ રૂપોનું ચક્ષુ; સર્વ શબ્દોનું શ્રોત્ર; સર્વ સંકલ્પોનું મન; સર્વ વિદ્યાઓનું હૃદય; સર્વ કર્મોનું બે હાથ; સર્વ આનંદોનું ઉપસ્થ; સર્વ વિસર્જનોનું ગુદા; સર્વ માર્ગોનું બે પગ; સર્વ વેદોનું વાણી.'",
+      "hi": "'जैसे सब जलों का एकमात्र आश्रय समुद्र है, वैसे ही सब स्पर्शों का एकमात्र आश्रय त्वचा है; सब गंधों का दो नासिकाएँ; सब रसों का जिह्वा; सब रूपों का चक्षु; सब शब्दों का श्रोत्र; सब संकल्पों का मन; सब विद्याओं का हृदय; सब कर्मों का दो हाथ; सब आनंदों का उपस्थ; सब विसर्जनों का गुदा; सब मार्गों का दो पैर; सब वेदों की वाणी।'" },
+    { "ref": "2.4.12", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'As a lump of salt thrown into water dissolves into the water and cannot be taken out again, but from whichever place one takes the water, it is salty, so, dear one, this great being, infinite and boundless, is only a mass of consciousness. Having risen out of these beings, it vanishes into them again. After departing there is no particular consciousness; so I say, dear one.' So said Yajnavalkya.",
+      "gu": "'જેમ મીઠાનો ગઠ્ઠો પાણીમાં નાખ્યો હોય તો પાણીમાં જ ઓગળી જાય અને તેને ફરી બહાર કાઢી શકાય નહીં, પરંતુ જ્યાંથી પણ પાણી લઈએ ત્યાંથી તે ખારું જ હોય, તેમ, અરે, આ મહાન ભૂત અનંત અને અપાર છે, વિજ્ઞાનઘન જ છે. આ ભૂતોમાંથી ઉપર ઊઠીને તે તેમનામાં જ વિલીન થાય છે. મૃત્યુ પછી સંજ્ઞા (વિશેષ ચેતના) નથી; એમ હું કહું છું, અરે.' એમ યાજ્ઞવલ્ક્યે કહ્યું.",
+      "hi": "'जैसे नमक का डला पानी में डाला जाए तो पानी में ही घुल जाता है और उसे फिर बाहर नहीं निकाला जा सकता, परंतु जहाँ से भी पानी लिया जाए वहाँ से वह खारा ही होता है, वैसे ही, अरे, यह महान भूत अनंत और अपार है, विज्ञानघन ही है। इन भूतों से उठकर वह उन्हीं में विलीन हो जाता है। मरने के बाद संज्ञा (विशेष चेतना) नहीं है; ऐसा मैं कहता हूँ, अरे।' ऐसा याज्ञवल्क्य ने कहा।" },
+    { "ref": "2.4.13", "speaker": { "en": "Maitreyi", "gu": "મૈત્રેયી", "hi": "मैत्रेयी" }, "type": "question",
+      "en": "Maitreyi said: 'Right here you, venerable sir, have bewildered me: there is no consciousness after departing.' He said: 'I do not say anything bewildering, dear one. This is enough for knowledge.'",
+      "gu": "મૈત્રેયીએ કહ્યું: 'ભગવન્, અહીં જ તમે મને મોહમાં નાખી દીધી: મૃત્યુ પછી સંજ્ઞા નથી.' તેમણે કહ્યું: 'અરે, હું મોહ થાય તેવું કહેતો નથી. આ જ્ઞાન માટે પૂરતું છે.'",
+      "hi": "मैत्रेयी ने कहा: 'भगवन्, यहीं आपने मुझे मोह में डाल दिया: मरने के बाद संज्ञा नहीं है।' उन्होंने कहा: 'अरे, मैं मोह उत्पन्न करने वाली बात नहीं कहता। यह ज्ञान के लिए पर्याप्त है।'" },
+    { "ref": "2.4.14", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Where there is, as it were, a duality, there one smells another, one sees another, one hears another, one speaks to another, one thinks of another, one knows another. But where for him everything has become the Self alone, by what and whom should one smell, by what and whom see, by what and whom hear, by what and to whom speak, by what and of whom think, by what and whom know? By what should one know that by which one knows all this? By what, dear one, should one know the knower?'",
+      "gu": "'જ્યાં જાણે દ્વૈત હોય છે, ત્યાં એક બીજાને સૂંઘે છે, એક બીજાને જુએ છે, એક બીજાને સાંભળે છે, એક બીજા સાથે બોલે છે, એક બીજાનું મનન કરે છે, એક બીજાને જાણે છે. પરંતુ જ્યાં તેને માટે સર્વ આત્મા જ થઈ ગયું છે, ત્યાં કોના વડે કોને સૂંઘે, કોના વડે કોને જુએ, કોના વડે કોને સાંભળે, કોના વડે કોની સાથે બોલે, કોના વડે કોનું મનન કરે, કોના વડે કોને જાણે? જેના વડે આ સર્વ જાણે છે તેને કોના વડે જાણે? અરે, જાણનારને કોના વડે જાણે?'",
+      "hi": "'जहाँ मानो द्वैत होता है, वहाँ एक दूसरे को सूँघता है, एक दूसरे को देखता है, एक दूसरे को सुनता है, एक दूसरे से बोलता है, एक दूसरे का मनन करता है, एक दूसरे को जानता है। परंतु जहाँ उसके लिए सब आत्मा ही हो गया है, वहाँ किसके द्वारा किसे सूँघे, किसके द्वारा किसे देखे, किसके द्वारा किसे सुने, किसके द्वारा किससे बोले, किसके द्वारा किसका मनन करे, किसके द्वारा किसे जाने? जिसके द्वारा यह सब जानता है, उसे किसके द्वारा जाने? अरे, जानने वाले को किसके द्वारा जाने?'" }
+  ],
+  "summary": {
+    "gu": "યાજ્ઞવલ્ક્ય શંખ અને વીણાનાં દૃષ્ટાંતો આપે છે, વેદો અને વિદ્યાઓને મહાન ભૂતનો નિઃશ્વાસ કહે છે, અને સમુદ્ર તથા ઇન્દ્રિયોના એકાયનનું વર્ણન કરે છે. મીઠાના ગઠ્ઠાના દૃષ્ટાંતથી તે કહે છે કે મૃત્યુ પછી વિશેષ સંજ્ઞા નથી, જેથી મૈત્રેયી મૂંઝાય છે. તે કહે છે કે જ્યાં સર્વ આત્મા જ થઈ જાય ત્યાં જાણનારને કોના વડે જાણવો?",
+    "en": "Yajnavalkya gives the images of the conch and the vina, calls the Vedas and sciences the breath of the great being, and names the sea and the organs as single meeting places. With the lump of salt he says there is no particular consciousness after departing, which bewilders Maitreyi. He answers that where all has become the Self, by what could one know the knower?",
+    "hi": "याज्ञवल्क्य शंख और वीणा के दृष्टांत देते हैं, वेदों और विद्याओं को महान भूत का निःश्वास कहते हैं, और समुद्र तथा इंद्रियों के एकायन का वर्णन करते हैं। नमक के डले के दृष्टांत से वे कहते हैं कि मरने के बाद विशेष संज्ञा नहीं है, जिससे मैत्रेयी मोहित होती हैं। वे कहते हैं कि जहाँ सब आत्मा ही हो गया, वहाँ जानने वाले को किससे जाना जाए?"
+  },
+  "keyTeaching": {
+    "gu": "જ્યાં સર્વ આત્મા જ થઈ જાય છે ત્યાં દ્વૈત નથી, અને જાણનારને જાણવા માટે બીજું કોઈ સાધન નથી.",
+    "en": "Where everything has become the Self there is no duality, and there is nothing else by which to know the knower.",
+    "hi": "जहाँ सब आत्मा ही हो जाता है वहाँ द्वैत नहीं है, और जानने वाले को जानने के लिए कोई दूसरा साधन नहीं है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે વેદો મહાન ભૂતનો નિઃશ્વાસ નથી.", "en": "Yajnavalkya said the Vedas are not the breath of the great being.", "hi": "याज्ञवल्क्य ने कहा कि वेद महान भूत का निःश्वास नहीं हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આ સર્વ તેના જ નિઃશ્વાસો છે.'", "en": "He said: 'All these are indeed his breathings.'", "hi": "उन्होंने कहा: 'ये सब उसी के निःश्वास हैं।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર સર્વ જળોનું એકમાત્ર આશ્રય સમુદ્ર છે.", "en": "According to Yajnavalkya, the sea is the one meeting place of all waters.", "hi": "याज्ञवल्क्य के अनुसार सब जलों का एकमात्र आश्रय समुद्र है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જેમ સર્વ જળોનું એકમાત્ર આશ્રય સમુદ્ર છે.'", "en": "He said: 'As the sea is the one meeting place of all waters.'", "hi": "उन्होंने कहा: 'जैसे सब जलों का एकमात्र आश्रय समुद्र है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "સર્વ વિદ્યાઓનું એકાયન (આશ્રય) શું કહ્યું છે?", "en": "What is named as the one meeting place of all knowledge?", "hi": "सब विद्याओं का एकायन (आश्रय) क्या कहा गया है?" },
+      "options": { "gu": ["મન", "વાણી", "હૃદય", "ચક્ષુ"], "en": ["The mind", "Speech", "The heart", "The eye"], "hi": ["मन", "वाणी", "हृदय", "चक्षु"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'સર્વ વિદ્યાઓનું હૃદય એકાયન છે.'", "en": "He said: 'The heart is the one meeting place of all knowledge.'", "hi": "उन्होंने कहा: 'सब विद्याओं का हृदय एकायन है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "મૈત્રેયીને કયા વાક્યથી મોહ થયો?", "en": "Which statement bewildered Maitreyi?", "hi": "मैत्रेयी किस कथन से मोहित हुईं?" },
+      "options": { "gu": ["ધનથી અમૃતત્વ મળતું નથી", "મૃત્યુ પછી સંજ્ઞા નથી", "વીણાનો શબ્દ પકડાય છે", "આત્મા જ જોવા યોગ્ય છે"], "en": ["Wealth gives no immortality", "There is no consciousness after departing", "The sound of the vina is grasped", "The Self alone is to be seen"], "hi": ["धन से अमृतत्व नहीं मिलता", "मरने के बाद संज्ञा नहीं है", "वीणा का शब्द पकड़ा जाता है", "आत्मा ही देखने योग्य है"] },
+      "explanation": { "gu": "તેણે કહ્યું: 'તમે મને મોહમાં નાખી દીધી: મૃત્યુ પછી સંજ્ઞા નથી.'", "en": "She said: 'You have bewildered me: there is no consciousness after departing.'", "hi": "उसने कहा: 'आपने मुझे मोह में डाल दिया: मरने के बाद संज्ञा नहीं है।'" }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": 80,
+  "title": { "en": "The Self in Dream and Deep Sleep", "gu": "સ્વપ્ન અને ગાઢ નિદ્રામાં આત્મા", "hi": "स्वप्न और गहरी नींद में आत्मा" },
+  "units": [
+    { "ref": "8.10.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'He who moves about exalted in dream, this is the Self,' he said; 'this is immortal and fearless; this is Brahman.' He went away with a tranquil heart. But before even reaching the gods he saw this danger: 'Even if this body is blind, he is not blind; if it is lame, he is not lame; he is not harmed by any fault of it.'",
+      "gu": "'જે સ્વપ્નમાં મહિમા પામીને વિચરે છે, તે આત્મા છે,' એમ તેણે કહ્યું; 'તે અમૃત અને અભય છે; તે બ્રહ્મ છે.' તે શાંત હૃદયે ચાલ્યો ગયો. પણ દેવો પાસે પહોંચ્યા પહેલાં જ તેણે આ ભય જોયો: 'જો આ શરીર આંધળું હોય તો પણ તે આંધળો થતો નથી; જો લંગડું હોય તો તે લંગડો થતો નથી; તે આના દોષથી દૂષિત થતો નથી.'",
+      "hi": "'जो स्वप्न में महिमा पाता हुआ विचरता है, वह आत्मा है,' ऐसा उसने कहा; 'वह अमृत और अभय है; वह ब्रह्म है।' वह शांत हृदय से चला गया। पर देवों के पास पहुँचने से पहले ही उसने यह भय देखा: 'यदि यह शरीर अंधा हो तो भी वह अंधा नहीं होता; यदि लंगड़ा हो तो वह लंगड़ा नहीं होता; वह इसके दोष से दूषित नहीं होता।'" },
+    { "ref": "8.10.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'He is not killed by its killing, not made lame by its lameness. Yet they strike him down, as it were; they pursue him, as it were; he comes to feel what is unpleasant, and even weeps, as it were. I see nothing here to enjoy.'",
+      "gu": "'આના વધથી તે હણાતો નથી, આના લંગડાપણાથી તે લંગડો થતો નથી. છતાં તેઓ જાણે તેને હણે છે, જાણે તેનો પીછો કરે છે; તે જાણે અપ્રિયનો અનુભવ કરનારો બને છે, જાણે રડે પણ છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.'",
+      "hi": "'इसके वध से वह मारा नहीं जाता, इसके लंगड़ेपन से वह लंगड़ा नहीं होता। फिर भी वे मानो उसे मारते हैं, मानो उसका पीछा करते हैं; वह मानो अप्रिय का अनुभव करने वाला होता है, मानो रोता भी है। मैं यहाँ कुछ भोग्य नहीं देखता।'" },
+    { "ref": "8.10.3", "speaker": { "en": "Indra", "gu": "ઇન્દ્ર", "hi": "इंद्र" }, "type": "question",
+      "en": "With fuel in hand he came back. Prajapati said to him, 'Maghavan, you went away with a tranquil heart; desiring what have you come back?' He said, 'Revered sir, even if this body is blind, he is not blind; if it is lame, he is not lame; he is not harmed by any fault of it.'",
+      "gu": "તે હાથમાં સમિધ લઈને ફરી આવ્યો. પ્રજાપતિએ તેને કહ્યું, 'મઘવન્, તું શાંત હૃદયે ગયો હતો; શું ઇચ્છતો તું પાછો આવ્યો?' તેણે કહ્યું, 'ભગવન્, જો આ શરીર આંધળું હોય તો પણ તે આંધળો થતો નથી; જો લંગડું હોય તો તે લંગડો થતો નથી; તે આના દોષથી દૂષિત થતો નથી.'",
+      "hi": "वह हाथ में समिधा लेकर फिर आया। प्रजापति ने उससे कहा, 'मघवन्, तुम शांत हृदय से गए थे; क्या चाहते हुए तुम फिर आए?' उसने कहा, 'भगवन्, यदि यह शरीर अंधा हो तो भी वह अंधा नहीं होता; यदि लंगड़ा हो तो वह लंगड़ा नहीं होता; वह इसके दोष से दूषित नहीं होता।'" },
+    { "ref": "8.10.4", "speaker": { "en": "Indra", "gu": "ઇન્દ્ર", "hi": "इंद्र" }, "type": "question",
+      "en": "'He is not killed by its killing, not made lame by its lameness. Yet they strike him down, as it were; they pursue him, as it were; he comes to feel what is unpleasant, and even weeps, as it were. I see nothing here to enjoy.' 'So it is indeed, Maghavan,' he said; 'but I shall explain this one to you further. Live another thirty-two years.' He lived another thirty-two years. To him he said:",
+      "gu": "'આના વધથી તે હણાતો નથી, આના લંગડાપણાથી તે લંગડો થતો નથી. છતાં તેઓ જાણે તેને હણે છે, જાણે તેનો પીછો કરે છે; તે જાણે અપ્રિયનો અનુભવ કરનારો બને છે, જાણે રડે પણ છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.' 'મઘવન્, એમ જ છે,' એમ તેણે કહ્યું; 'પણ હું તને આને વધુ સમજાવીશ. બીજા બત્રીસ વર્ષ રહે.' તે બીજા બત્રીસ વર્ષ રહ્યો. તેને તેણે કહ્યું:",
+      "hi": "'इसके वध से वह मारा नहीं जाता, इसके लंगड़ेपन से वह लंगड़ा नहीं होता। फिर भी वे मानो उसे मारते हैं, मानो उसका पीछा करते हैं; वह मानो अप्रिय का अनुभव करने वाला होता है, मानो रोता भी है। मैं यहाँ कुछ भोग्य नहीं देखता।' 'मघवन्, ऐसा ही है,' ऐसा उसने कहा; 'पर मैं तुम्हें इसे आगे और समझाऊँगा। और बत्तीस वर्ष रहो।' वह और बत्तीस वर्ष रहा। उससे उसने कहा:" },
+    { "ref": "8.11.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'When one is thus asleep, composed and serene, and knows no dream, this is the Self,' he said; 'this is immortal and fearless; this is Brahman.' He went away with a tranquil heart. But before even reaching the gods he saw this danger: 'Surely he does not now know himself thus, \"I am this\", nor these beings. He has gone to annihilation, as it were. I see nothing here to enjoy.'",
+      "gu": "'જ્યારે માણસ આ રીતે સૂતો હોય, સમાહિત અને પ્રસન્ન હોય, અને સ્વપ્ન જાણતો ન હોય, ત્યારે તે આત્મા છે,' એમ તેણે કહ્યું; 'તે અમૃત અને અભય છે; તે બ્રહ્મ છે.' તે શાંત હૃદયે ચાલ્યો ગયો. પણ દેવો પાસે પહોંચ્યા પહેલાં જ તેણે આ ભય જોયો: 'ખરેખર આ હવે પોતાને \"હું આ છું\" એમ જાણતો નથી, અને આ ભૂતોને પણ નહિ. તે જાણે વિનાશને પામ્યો છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.'",
+      "hi": "'जब मनुष्य इस प्रकार सोया होता है, समाहित और प्रसन्न होता है, और स्वप्न को नहीं जानता, तब वह आत्मा है,' ऐसा उसने कहा; 'वह अमृत और अभय है; वह ब्रह्म है।' वह शांत हृदय से चला गया। पर देवों के पास पहुँचने से पहले ही उसने यह भय देखा: 'निश्चय ही यह अब अपने को \"मैं यह हूँ\" ऐसा नहीं जानता, और इन भूतों को भी नहीं। वह मानो विनाश को प्राप्त हो गया है। मैं यहाँ कुछ भोग्य नहीं देखता।'" },
+    { "ref": "8.11.2", "speaker": { "en": "Indra", "gu": "ઇન્દ્ર", "hi": "इंद्र" }, "type": "question",
+      "en": "With fuel in hand he came back. Prajapati said to him, 'Maghavan, you went away with a tranquil heart; desiring what have you come back?' He said, 'Revered sir, surely he does not now know himself thus, \"I am this\", nor these beings. He has gone to annihilation, as it were. I see nothing here to enjoy.'",
+      "gu": "તે હાથમાં સમિધ લઈને ફરી આવ્યો. પ્રજાપતિએ તેને કહ્યું, 'મઘવન્, તું શાંત હૃદયે ગયો હતો; શું ઇચ્છતો તું પાછો આવ્યો?' તેણે કહ્યું, 'ભગવન્, ખરેખર આ હવે પોતાને \"હું આ છું\" એમ જાણતો નથી, અને આ ભૂતોને પણ નહિ. તે જાણે વિનાશને પામ્યો છે. હું અહીં કંઈ ભોગ્ય જોતો નથી.'",
+      "hi": "वह हाथ में समिधा लेकर फिर आया। प्रजापति ने उससे कहा, 'मघवन्, तुम शांत हृदय से गए थे; क्या चाहते हुए तुम फिर आए?' उसने कहा, 'भगवन्, निश्चय ही यह अब अपने को \"मैं यह हूँ\" ऐसा नहीं जानता, और इन भूतों को भी नहीं। वह मानो विनाश को प्राप्त हो गया है। मैं यहाँ कुछ भोग्य नहीं देखता।'" },
+    { "ref": "8.11.3", "speaker": { "en": "Prajapati", "gu": "પ્રજાપતિ", "hi": "प्रजापति" }, "type": "answer",
+      "en": "'So it is indeed, Maghavan,' he said; 'but I shall explain this one to you further, and nothing else than this. Live another five years.' He lived another five years. These made a hundred and one; this is why they say that Maghavan lived a hundred and one years in brahmacharya with Prajapati. To him he said:",
+      "gu": "'મઘવન્, એમ જ છે,' એમ તેણે કહ્યું; 'પણ હું તને આને વધુ સમજાવીશ, આનાથી બીજું કંઈ નહિ. બીજા પાંચ વર્ષ રહે.' તે બીજા પાંચ વર્ષ રહ્યો. તે એકસો એક થયાં; તેથી જ લોકો કહે છે કે મઘવાને પ્રજાપતિ પાસે એકસો એક વર્ષ બ્રહ્મચર્યમાં વાસ કર્યો. તેને તેણે કહ્યું:",
+      "hi": "'मघवन्, ऐसा ही है,' ऐसा उसने कहा; 'पर मैं तुम्हें इसे आगे और समझाऊँगा, इससे भिन्न कुछ नहीं। और पाँच वर्ष रहो।' वह और पाँच वर्ष रहा। वे एक सौ एक हो गए; इसीलिए लोग कहते हैं कि मघवा ने प्रजापति के पास एक सौ एक वर्ष ब्रह्मचर्य में वास किया। उससे उसने कहा:" }
+  ],
+  "summary": {
+    "gu": "પ્રજાપતિ ઇન્દ્રને ક્રમશઃ સ્વપ્નમાં વિચરતા પુરુષને અને પછી ગાઢ નિદ્રામાંના પુરુષને આત્મા કહે છે. દરેક વખતે ઇન્દ્ર દેવો પાસે પહોંચ્યા પહેલાં જ ભય જુએ છે, કે સ્વપ્નમાં પણ દુઃખ જેવું લાગે છે અને ગાઢ નિદ્રામાં પોતાનું ભાન નથી, અને પાછો આવે છે. પ્રજાપતિ તેને વધુ સમજાવવાનું વચન આપે છે, અને ઇન્દ્ર કુલ એકસો એક વર્ષ બ્રહ્મચર્યમાં રહે છે.",
+    "en": "Prajapati names, in turn, the person moving in dream and then the person in deep sleep as the Self. Each time Indra sees a danger before reaching the gods: in dream there is still something like suffering, and in deep sleep there is no awareness of oneself; and he comes back. Prajapati promises to explain further, and Indra lives a total of a hundred and one years in brahmacharya.",
+    "hi": "प्रजापति क्रमशः स्वप्न में विचरते पुरुष को और फिर गहरी नींद के पुरुष को आत्मा कहते हैं। हर बार इंद्र देवों के पास पहुँचने से पहले ही भय देखता है, कि स्वप्न में भी दुःख जैसा लगता है और गहरी नींद में अपना बोध नहीं रहता, और वह लौट आता है। प्रजापति उसे और समझाने का वचन देते हैं, और इंद्र कुल एक सौ एक वर्ष ब्रह्मचर्य में रहता है।"
+  },
+  "keyTeaching": {
+    "gu": "સાચા આત્માની શોધમાં સ્વપ્ન અને ગાઢ નિદ્રાની અવસ્થાઓમાં પણ ખામી દેખાય ત્યારે શિષ્યે ફરી ગુરુ પાસે જઈને વધુ જાણવું જોઈએ.",
+    "en": "In the search for the true Self, when a fault is seen even in the states of dream and deep sleep, the student should go back to the teacher to learn more.",
+    "hi": "सच्चे आत्मा की खोज में जब स्वप्न और गहरी नींद की अवस्थाओं में भी दोष दिखे, तब शिष्य को फिर गुरु के पास जाकर और जानना चाहिए।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "પ્રજાપતિએ સ્વપ્નમાં મહિમા પામીને વિચરતા પુરુષને આત્મા કહ્યો.", "en": "Prajapati named the person who moves exalted in dream as the Self.", "hi": "प्रजापति ने स्वप्न में महिमा पाते हुए विचरते पुरुष को आत्मा कहा।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "8.10.1 માં કહ્યું છે: જે સ્વપ્નમાં મહિમા પામીને વિચરે છે તે આત્મા છે.", "en": "8.10.1 says: he who moves about exalted in dream is the Self.", "hi": "8.10.1 में कहा है: जो स्वप्न में महिमा पाता हुआ विचरता है वह आत्मा है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઇન્દ્ર કુલ એકસો એક વર્ષ કરતાં ઓછાં વર્ષ પ્રજાપતિ પાસે રહ્યો.", "en": "Indra lived with Prajapati for fewer than a hundred and one years in total.", "hi": "इंद्र प्रजापति के पास कुल एक सौ एक वर्ष से कम रहा।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે મઘવાને પ્રજાપતિ પાસે એકસો એક વર્ષ બ્રહ્મચર્યમાં વાસ કર્યો.", "en": "The text says Maghavan lived a hundred and one years in brahmacharya with Prajapati.", "hi": "ग्रंथ कहता है कि मघवा ने प्रजापति के पास एक सौ एक वर्ष ब्रह्मचर्य में वास किया।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગાઢ નિદ્રા વિશે ઇન્દ્રને કયો ભય દેખાયો?", "en": "What danger did Indra see about deep sleep?", "hi": "गहरी नींद के विषय में इंद्र को कौन-सा भय दिखाई दिया?" },
+      "options": { "gu": ["તે ખૂબ લાંબી છે", "તેમાં ભયંકર સ્વપ્નો આવે છે", "તેમાં પોતાનું અને ભૂતોનું ભાન રહેતું નથી", "તે દેવોને પ્રિય નથી"], "en": ["It is very long", "Terrible dreams come in it", "One does not know oneself or these beings", "It is not dear to the gods"], "hi": ["वह बहुत लंबी है", "उसमें भयंकर स्वप्न आते हैं", "उसमें अपना और भूतों का बोध नहीं रहता", "वह देवों को प्रिय नहीं है"] },
+      "explanation": { "gu": "ઇન્દ્રે કહ્યું કે તે પોતાને 'હું આ છું' એમ જાણતો નથી, અને ભૂતોને પણ નહિ.", "en": "Indra said that he does not know himself as 'I am this', nor these beings.", "hi": "इंद्र ने कहा कि वह अपने को 'मैं यह हूँ' नहीं जानता, और भूतों को भी नहीं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ઇન્દ્ર દરેક વખતે પ્રજાપતિ પાસે શું લઈને આવ્યો?", "en": "What did Indra bring in his hand each time he came to Prajapati?", "hi": "इंद्र हर बार प्रजापति के पास हाथ में क्या लेकर आया?" },
+      "options": { "gu": ["ફૂલો", "ગાય", "જળ", "સમિધ"], "en": ["Flowers", "A cow", "Water", "Fuel sticks"], "hi": ["फूल", "गाय", "जल", "समिधा"] },
+      "explanation": { "gu": "ગ્રંથમાં 'સ સમિત્પાણિઃ' કહ્યું છે: તે હાથમાં સમિધ લઈને આવ્યો.", "en": "The text says he came with fuel in hand.", "hi": "ग्रंथ में कहा है कि वह हाथ में समिधा लेकर आया।" }
+    }
+  ]
+}

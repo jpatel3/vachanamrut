@@ -1,0 +1,74 @@
+{
+  "id": 71,
+  "title": { "en": "Will, Thought and Meditation", "gu": "સંકલ્પ, ચિત્ત અને ધ્યાન", "hi": "संकल्प, चित्त और ध्यान" },
+  "units": [
+    { "ref": "7.4.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Will is indeed greater than mind. When one wills, then he thinks; then he sends forth speech, and he sends it forth in name. In name the mantras become one, and in the mantras the rites.'",
+      "gu": "'સંકલ્પ ખરેખર મનથી મોટો છે. જ્યારે માણસ સંકલ્પ કરે છે, ત્યારે તે વિચારે છે; પછી તે વાણી ઉચ્ચારે છે, અને તેને નામમાં ઉચ્ચારે છે. નામમાં મંત્રો એક થાય છે, અને મંત્રોમાં કર્મો.'",
+      "hi": "'संकल्प निश्चय ही मन से बड़ा है। जब मनुष्य संकल्प करता है, तब वह मनन करता है; फिर वह वाणी को प्रेरित करता है, और उसे नाम में प्रेरित करता है। नाम में मंत्र एक हो जाते हैं, और मंत्रों में कर्म।'" },
+    { "ref": "7.4.2", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'All these have will as their one resort, will as their nature, and are founded on will. Heaven and earth willed, wind and space willed, water and fire willed. Through their willing, rain wills; through the willing of rain, food wills; through the willing of food, the pranas will; through the willing of the pranas, the mantras will; through the willing of the mantras, the rites will; through the willing of the rites, the world wills; through the willing of the world, all wills. This is will. Worship will.'",
+      "gu": "'આ બધાં સંકલ્પને એકમાત્ર આશ્રય માને છે, સંકલ્પાત્મક છે અને સંકલ્પમાં પ્રતિષ્ઠિત છે. દ્યુલોક અને પૃથ્વીએ સંકલ્પ કર્યો, વાયુ અને આકાશે સંકલ્પ કર્યો, જળ અને તેજે સંકલ્પ કર્યો. તેમના સંકલ્પથી વર્ષા સંકલ્પ કરે છે; વર્ષાના સંકલ્પથી અન્ન સંકલ્પ કરે છે; અન્નના સંકલ્પથી પ્રાણો સંકલ્પ કરે છે; પ્રાણોના સંકલ્પથી મંત્રો સંકલ્પ કરે છે; મંત્રોના સંકલ્પથી કર્મો સંકલ્પ કરે છે; કર્મોના સંકલ્પથી લોક સંકલ્પ કરે છે; લોકના સંકલ્પથી સર્વ સંકલ્પ કરે છે. આ સંકલ્પ છે. સંકલ્પની ઉપાસના કર.'",
+      "hi": "'ये सब संकल्प को एकमात्र आश्रय मानने वाले हैं, संकल्पात्मक हैं और संकल्प में प्रतिष्ठित हैं। द्युलोक और पृथ्वी ने संकल्प किया, वायु और आकाश ने संकल्प किया, जल और तेज ने संकल्प किया। उनके संकल्प से वर्षा संकल्प करती है; वर्षा के संकल्प से अन्न संकल्प करता है; अन्न के संकल्प से प्राण संकल्प करते हैं; प्राणों के संकल्प से मंत्र संकल्प करते हैं; मंत्रों के संकल्प से कर्म संकल्प करते हैं; कर्मों के संकल्प से लोक संकल्प करता है; लोक के संकल्प से सब संकल्प करता है। यह संकल्प है। संकल्प की उपासना कर।'" },
+    { "ref": "7.4.3", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships will as Brahman attains the well-ordered worlds; himself firm, he attains the firm; himself established, the established; himself unshaken, the unshaken. He moves at will as far as will extends: so it is for one who worships will as Brahman.' 'Venerable one, is there something greater than will?' 'There is indeed something greater than will.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે સંકલ્પને બ્રહ્મ માનીને ઉપાસે છે, તે સુવ્યવસ્થિત લોકો પામે છે; પોતે સ્થિર હોવાથી સ્થિર લોકો, પોતે પ્રતિષ્ઠિત હોવાથી પ્રતિષ્ઠિત લોકો, પોતે અડગ હોવાથી અડગ લોકો પામે છે. તે સંકલ્પની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે સંકલ્પને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, સંકલ્પથી મોટું કંઈ છે?' 'સંકલ્પથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो संकल्प को ब्रह्म मानकर उपासना करता है, वह सुव्यवस्थित लोकों को प्राप्त होता है; स्वयं स्थिर होकर स्थिर लोकों को, स्वयं प्रतिष्ठित होकर प्रतिष्ठित लोकों को, स्वयं अडिग होकर अडिग लोकों को प्राप्त होता है। वह संकल्प की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो संकल्प को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या संकल्प से बड़ा कुछ है?' 'संकल्प से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.5.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Thought is indeed greater than will. When one thinks, then he wills; then he thinks with the mind; then he sends forth speech, and he sends it forth in name. In name the mantras become one, and in the mantras the rites.'",
+      "gu": "'ચિત્ત ખરેખર સંકલ્પથી મોટું છે. જ્યારે માણસ ચિત્તથી જાણે છે, ત્યારે તે સંકલ્પ કરે છે; પછી તે મનથી વિચારે છે; પછી તે વાણી ઉચ્ચારે છે, અને તેને નામમાં ઉચ્ચારે છે. નામમાં મંત્રો એક થાય છે, અને મંત્રોમાં કર્મો.'",
+      "hi": "'चित्त निश्चय ही संकल्प से बड़ा है। जब मनुष्य चेतता है, तब वह संकल्प करता है; फिर वह मन से मनन करता है; फिर वह वाणी को प्रेरित करता है, और उसे नाम में प्रेरित करता है। नाम में मंत्र एक हो जाते हैं, और मंत्रों में कर्म।'" },
+    { "ref": "7.5.2", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'All these have thought as their one resort, thought as their nature, and are founded on thought. Therefore even if a man knows much but is without thought, they say of him, 'He is nothing; whatever he knows, if he were learned he would not be so devoid of thought.' But if a man knows little yet has thought, people wish to listen to him. For thought is the one resort of these, thought is the self, thought is the foundation. Worship thought.'",
+      "gu": "'આ બધાં ચિત્તને એકમાત્ર આશ્રય માને છે, ચિત્તાત્મક છે અને ચિત્તમાં પ્રતિષ્ઠિત છે. તેથી જો કોઈ ઘણું જાણતો હોય પણ ચિત્ત વિનાનો હોય, તો લોકો તેને કહે છે: 'તે કંઈ નથી; જો તે જાણતો હોત, જો તે વિદ્વાન હોત, તો આવો ચિત્ત વિનાનો ન હોત.' પરંતુ જો કોઈ થોડું જાણતો હોય પણ ચિત્તવાળો હોય, તો લોકો તેને સાંભળવા ઇચ્છે છે. કેમ કે ચિત્ત તેમનો એકમાત્ર આશ્રય છે, ચિત્ત આત્મા છે, ચિત્ત પ્રતિષ્ઠા છે. ચિત્તની ઉપાસના કર.'",
+      "hi": "'ये सब चित्त को एकमात्र आश्रय मानने वाले हैं, चित्तात्मक हैं और चित्त में प्रतिष्ठित हैं। इसलिए यदि कोई बहुत जानता हो पर चित्त से रहित हो, तो लोग उसके विषय में कहते हैं: 'यह कुछ नहीं है; यदि यह जानता, यदि यह विद्वान होता, तो ऐसा चित्तहीन न होता।' परंतु यदि कोई थोड़ा जानता हो और चित्तवान हो, तो लोग उसे सुनना चाहते हैं। क्योंकि चित्त इनका एकमात्र आश्रय है, चित्त आत्मा है, चित्त प्रतिष्ठा है। चित्त की उपासना कर।'" },
+    { "ref": "7.5.3", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships thought as Brahman attains the worlds of thought; himself firm, he attains the firm; himself established, the established; himself unshaken, the unshaken. He moves at will as far as thought extends: so it is for one who worships thought as Brahman.' 'Venerable one, is there something greater than thought?' 'There is indeed something greater than thought.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે ચિત્તને બ્રહ્મ માનીને ઉપાસે છે, તે ચિત્તના લોકો પામે છે; પોતે સ્થિર હોવાથી સ્થિર લોકો, પોતે પ્રતિષ્ઠિત હોવાથી પ્રતિષ્ઠિત લોકો, પોતે અડગ હોવાથી અડગ લોકો પામે છે. તે ચિત્તની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે ચિત્તને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, ચિત્તથી મોટું કંઈ છે?' 'ચિત્તથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो चित्त को ब्रह्म मानकर उपासना करता है, वह चित्त के लोकों को प्राप्त होता है; स्वयं स्थिर होकर स्थिर लोकों को, स्वयं प्रतिष्ठित होकर प्रतिष्ठित लोकों को, स्वयं अडिग होकर अडिग लोकों को प्राप्त होता है। वह चित्त की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो चित्त को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या चित्त से बड़ा कुछ है?' 'चित्त से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" },
+    { "ref": "7.6.1", "speaker": { "en": "Sanatkumara", "gu": "સનત્કુમાર", "hi": "सनत्कुमार" }, "type": "answer",
+      "en": "'Meditation is indeed greater than thought. The earth meditates, as it were; the atmosphere meditates, as it were; heaven meditates, as it were; the waters meditate, as it were; the mountains meditate, as it were; devas and humans meditate, as it were. Therefore those among humans here who attain greatness seem to have a share of the fruit of meditation, while the petty are quarrelsome, slanderous and abusive; but the powerful too seem to have a share of the fruit of meditation. Worship meditation.'",
+      "gu": "'ધ્યાન ખરેખર ચિત્તથી મોટું છે. પૃથ્વી જાણે ધ્યાન કરે છે; અંતરિક્ષ જાણે ધ્યાન કરે છે; દ્યુલોક જાણે ધ્યાન કરે છે; જળ જાણે ધ્યાન કરે છે; પર્વતો જાણે ધ્યાન કરે છે; દેવો અને મનુષ્યો જાણે ધ્યાન કરે છે. તેથી અહીં મનુષ્યોમાં જેઓ મહત્ત્વ પામે છે તેઓ જાણે ધ્યાનના ફળનો અંશ પામેલા હોય છે, જ્યારે ક્ષુદ્ર લોકો કલહ કરનારા, ચાડી ખાનારા અને નિંદા કરનારા હોય છે; અને સમર્થ લોકો પણ જાણે ધ્યાનના ફળનો અંશ પામેલા હોય છે. ધ્યાનની ઉપાસના કર.'",
+      "hi": "'ध्यान निश्चय ही चित्त से बड़ा है। पृथ्वी मानो ध्यान करती है; अंतरिक्ष मानो ध्यान करता है; द्युलोक मानो ध्यान करता है; जल मानो ध्यान करता है; पर्वत मानो ध्यान करते हैं; देव और मनुष्य मानो ध्यान करते हैं। इसलिए यहाँ मनुष्यों में जो महत्ता पाते हैं वे मानो ध्यान के फल का अंश पाए हुए होते हैं, जबकि क्षुद्र लोग कलहप्रिय, चुगलखोर और निंदक होते हैं; और समर्थ लोग भी मानो ध्यान के फल का अंश पाए हुए होते हैं। ध्यान की उपासना कर।'" },
+    { "ref": "7.6.2", "speaker": { "en": "Narada", "gu": "નારદ", "hi": "नारद" }, "type": "question",
+      "en": "'He who worships meditation as Brahman moves at will as far as meditation extends: so it is for one who worships meditation as Brahman.' 'Venerable one, is there something greater than meditation?' 'There is indeed something greater than meditation.' 'Then let the venerable one tell me that.'",
+      "gu": "'જે ધ્યાનને બ્રહ્મ માનીને ઉપાસે છે, તે ધ્યાનની જ્યાં સુધી ગતિ છે ત્યાં સુધી યથેચ્છ વિહરે છે: જે ધ્યાનને બ્રહ્મ માનીને ઉપાસે છે તેને માટે એમ છે.' 'પૂજ્ય, ધ્યાનથી મોટું કંઈ છે?' 'ધ્યાનથી મોટું ખરેખર છે.' 'તો પૂજ્ય, તે મને કહો.'",
+      "hi": "'जो ध्यान को ब्रह्म मानकर उपासना करता है, वह ध्यान की जहाँ तक गति है वहाँ तक इच्छानुसार विचरता है: जो ध्यान को ब्रह्म मानकर उपासना करता है उसके लिए ऐसा है।' 'पूज्य, क्या ध्यान से बड़ा कुछ है?' 'ध्यान से बड़ा निश्चय ही कुछ है।' 'तो पूज्य, वह मुझे बताइए।'" }
+  ],
+  "summary": {
+    "gu": "સનત્કુમાર નારદને સંકલ્પ, ચિત્ત અને ધ્યાનની ઉપાસના ક્રમે બતાવે છે, દરેક પાછલા કરતાં મોટાં. સંકલ્પથી મન, વાણી, નામ, મંત્રો અને કર્મો ચાલે છે અને દ્યુલોક, પૃથ્વી તથા વર્ષા પણ સંકલ્પથી ગોઠવાય છે. ચિત્ત વિનાનો વિદ્વાન પણ કંઈ નથી, અને પૃથ્વી, જળ, પર્વતો જાણે ધ્યાન કરે છે.",
+    "en": "Sanatkumara teaches Narada the worship of will, thought and meditation in turn, each greater than the one before. Through will, mind, speech, name, mantras and rites proceed, and heaven, earth and rain are ordered by will. A man who knows much but lacks thought is nothing, and the earth, waters and mountains seem to meditate.",
+    "hi": "सनत्कुमार नारद को संकल्प, चित्त और ध्यान की उपासना क्रम से बताते हैं, प्रत्येक पिछले से बड़ी। संकल्प से मन, वाणी, नाम, मंत्र और कर्म चलते हैं, और द्युलोक, पृथ्वी तथा वर्षा भी संकल्प से व्यवस्थित होते हैं। चित्त से रहित विद्वान भी कुछ नहीं है, और पृथ्वी, जल, पर्वत मानो ध्यान करते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "સંકલ્પ મનથી, ચિત્ત સંકલ્પથી અને ધ્યાન ચિત્તથી મોટું છે, અને દરેકથી આગળ પણ કંઈક છે.",
+    "en": "Will is greater than mind, thought greater than will, and meditation greater than thought, and there is still something beyond each.",
+    "hi": "संकल्प मन से, चित्त संकल्प से और ध्यान चित्त से बड़ा है, और हर एक से आगे भी कुछ है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર ધ્યાન સંકલ્પથી નાનું છે.", "en": "According to the text, meditation is smaller than will.", "hi": "ग्रंथ के अनुसार ध्यान संकल्प से छोटा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ક્રમ એ છે કે સંકલ્પ મનથી, ચિત્ત સંકલ્પથી અને ધ્યાન ચિત્તથી મોટું છે.", "en": "The sequence is that will is greater than mind, thought than will, and meditation than thought.", "hi": "क्रम यह है कि संकल्प मन से, चित्त संकल्प से और ध्यान चित्त से बड़ा है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે ઘણું જાણનાર પણ ચિત્ત વિનાનો હોય તો તેને 'તે કંઈ નથી' એમ કહે છે.", "en": "The text says that one who knows much but lacks thought is called 'he is nothing'.", "hi": "ग्रंथ कहता है कि बहुत जानने वाला भी चित्त से रहित हो तो उसे 'वह कुछ नहीं है' कहते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ચિત્ત વિનાનો ઘણું જાણતો હોય તો પણ લોકો કહે છે 'તે કંઈ નથી'.", "en": "The text says that even if he knows much, people say of a man without thought, 'He is nothing'.", "hi": "ग्रंथ कहता है कि चित्तहीन बहुत जानता हो तो भी लोग कहते हैं 'यह कुछ नहीं है'।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "કોણ જાણે ધ્યાન કરે છે એમ કહ્યું છે?", "en": "Which of these is said to meditate, as it were?", "hi": "इनमें से कौन मानो ध्यान करता है, ऐसा कहा है?" },
+      "options": { "gu": ["માત્ર ઋષિઓ", "માત્ર દેવો", "પૃથ્વી, અંતરિક્ષ, દ્યુલોક, જળ અને પર્વતો", "માત્ર મનુષ્યો"], "en": ["Only the rishis", "Only the devas", "The earth, atmosphere, heaven, waters and mountains", "Only humans"], "hi": ["केवल ऋषि", "केवल देव", "पृथ्वी, अंतरिक्ष, द्युलोक, जल और पर्वत", "केवल मनुष्य"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પૃથ્વી, અંતરિક્ષ, દ્યુલોક, જળ, પર્વતો, દેવો અને મનુષ્યો જાણે ધ્યાન કરે છે.", "en": "The text says the earth, atmosphere, heaven, waters, mountains, devas and humans seem to meditate.", "hi": "ग्रंथ कहता है कि पृथ्वी, अंतरिक्ष, द्युलोक, जल, पर्वत, देव और मनुष्य मानो ध्यान करते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "સંકલ્પથી કર્મોનો સંકલ્પ કોના સંકલ્પથી થાય છે?", "en": "Through the willing of what do the rites will?", "hi": "कर्मों का संकल्प किसके संकल्प से होता है?" },
+      "options": { "gu": ["અન્નના", "મંત્રોના", "લોકના", "વર્ષાના"], "en": ["Of food", "Of the mantras", "Of the world", "Of rain"], "hi": ["अन्न के", "मंत्रों के", "लोक के", "वर्षा के"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'મંત્રોના સંકલ્પથી કર્મો સંકલ્પ કરે છે.'", "en": "The text says: 'Through the willing of the mantras, the rites will.'", "hi": "ग्रंथ में कहा है: 'मंत्रों के संकल्प से कर्म संकल्प करते हैं।'" }
+    }
+  ]
+}

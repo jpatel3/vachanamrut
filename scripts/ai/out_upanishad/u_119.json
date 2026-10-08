@@ -1,0 +1,62 @@
+{
+  "id": 119,
+  "title": { "en": "The Person of the Upanishads; Man as a Tree", "gu": "ઔપનિષદ પુરુષ; વૃક્ષ જેવો માણસ", "hi": "औपनिषद पुरुष; वृक्ष के समान मनुष्य" },
+  "units": [
+    { "ref": "3.9.24", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'What deity do you have in this fixed quarter above?' 'Agni is the deity.' 'In what is that Agni established?' 'In speech.' 'In what is speech established?' 'In the heart.' 'In what, then, is the heart established?'",
+      "gu": "'આ ઉપરની ધ્રુવ દિશામાં તમારો દેવતા કયો છે?' 'અગ્નિ દેવતા છે.' 'તે અગ્નિ શામાં પ્રતિષ્ઠિત છે?' 'વાણીમાં.' 'વાણી શામાં પ્રતિષ્ઠિત છે?' 'હૃદયમાં.' 'તો હૃદય શામાં પ્રતિષ્ઠિત છે?'",
+      "hi": "'इस ऊपर की ध्रुव दिशा में आपका देवता कौन है?' 'अग्नि देवता है।' 'वह अग्नि किसमें प्रतिष्ठित है?' 'वाणी में।' 'वाणी किसमें प्रतिष्ठित है?' 'हृदय में।' 'तो हृदय किसमें प्रतिष्ठित है?'" },
+    { "ref": "3.9.25", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Ahallika!' said Yajnavalkya. 'Do you think this heart could be elsewhere than in us? If it were elsewhere than in us, dogs would eat it, or birds would tear it to pieces.'",
+      "gu": "યાજ્ઞવલ્ક્યે કહ્યું: 'અહલ્લિકા! શું તું માને છે કે આ હૃદય અમારામાં સિવાય બીજે ક્યાંક હોય? જો તે અમારાથી અન્યત્ર હોય, તો કૂતરા તેને ખાઈ જાય અથવા પક્ષીઓ તેને ચીરી નાખે.'",
+      "hi": "याज्ञवल्क्य ने कहा: 'अहल्लिका! क्या तुम मानते हो कि यह हृदय हमारे भीतर के सिवा कहीं और हो सकता है? यदि वह हमसे अन्यत्र होता, तो कुत्ते उसे खा जाते या पक्षी उसे चीर डालते।'" },
+    { "ref": "3.9.26", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'In what are you and the self established?' 'In prana.' 'In what is prana established?' 'In apana.' 'In what is apana established?' 'In vyana.' 'In what is vyana established?' 'In udana.' 'In what is udana established?' 'In samana.' This self is \"not this, not this.\" It is ungraspable, for it is not grasped; indestructible, for it is not destroyed; unattached, for it does not cling; unbound, it does not suffer and is not injured. These are the eight abodes, the eight worlds, the eight gods, the eight persons. Whoever, having drawn those persons out and drawn them back, goes beyond them, that person of the Upanishads I ask you about. If you will not tell me of him, your head will fall off.' Shakalya did not know him, and his head fell off. Even robbers carried off his bones, thinking them something else.",
+      "gu": "'તમે અને આત્મા શામાં પ્રતિષ્ઠિત છો?' 'પ્રાણમાં.' 'પ્રાણ શામાં પ્રતિષ્ઠિત છે?' 'અપાનમાં.' 'અપાન શામાં પ્રતિષ્ઠિત છે?' 'વ્યાનમાં.' 'વ્યાન શામાં પ્રતિષ્ઠિત છે?' 'ઉદાનમાં.' 'ઉદાન શામાં પ્રતિષ્ઠિત છે?' 'સમાનમાં.' આ આત્મા \"નેતિ નેતિ\" છે. તે અગ્રાહ્ય છે, કારણ કે તે ગ્રહણ થતો નથી; અવિનાશી છે, કારણ કે તે નાશ પામતો નથી; અસંગ છે, કારણ કે તે ચોંટતો નથી; બંધનરહિત છે, તે વ્યથા પામતો નથી અને તેને હાનિ થતી નથી. આ આઠ આયતનો, આઠ લોકો, આઠ દેવો, આઠ પુરુષો છે. જે તે પુરુષોને બહાર કાઢીને અને પાછા ખેંચીને તેમનાથી પાર જાય છે, તે ઔપનિષદ પુરુષ વિશે હું તમને પૂછું છું. જો તમે મને તેના વિશે નહિ કહો, તો તમારું માથું ખરી પડશે.' શાકલ્ય તેને જાણતા ન હતા, અને તેમનું માથું ખરી પડ્યું. લૂંટારાઓ તેમનાં હાડકાં પણ કંઈક બીજું સમજીને લઈ ગયા.",
+      "hi": "'आप और आत्मा किसमें प्रतिष्ठित हैं?' 'प्राण में।' 'प्राण किसमें प्रतिष्ठित है?' 'अपान में।' 'अपान किसमें प्रतिष्ठित है?' 'व्यान में।' 'व्यान किसमें प्रतिष्ठित है?' 'उदान में।' 'उदान किसमें प्रतिष्ठित है?' 'समान में।' यह आत्मा \"नेति नेति\" है। वह अग्राह्य है, क्योंकि वह ग्रहण नहीं किया जाता; अविनाशी है, क्योंकि वह नष्ट नहीं होता; असंग है, क्योंकि वह चिपकता नहीं; बंधनरहित है, वह व्यथित नहीं होता और उसे हानि नहीं पहुँचती। ये आठ आयतन, आठ लोक, आठ देव, आठ पुरुष हैं। जो उन पुरुषों को बाहर निकालकर और फिर भीतर खींचकर उनसे पार चला जाता है, उस औपनिषद पुरुष के विषय में मैं आपसे पूछता हूँ। यदि आप मुझे उसके विषय में नहीं बताएँगे, तो आपका मस्तक गिर पड़ेगा।' शाकल्य उसे नहीं जानते थे, और उनका मस्तक गिर पड़ा। लुटेरे उनकी हड्डियाँ भी कुछ और समझकर उठा ले गए।" },
+    { "ref": "3.9.27", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "narrative",
+      "en": "Then he said: 'Venerable brahmins, whichever of you wishes may question me; or all of you may question me. Or I shall question whichever of you wishes, or all of you.' But those brahmins did not dare.",
+      "gu": "પછી તેમણે કહ્યું: 'પૂજ્ય બ્રાહ્મણો, તમારામાંથી જે ઇચ્છે તે મને પ્રશ્ન પૂછે; અથવા તમે સૌ મને પ્રશ્ન પૂછો. અથવા તમારામાંથી જે ઇચ્છે તેને, અથવા તમને સૌને, હું પ્રશ્ન પૂછું.' પરંતુ તે બ્રાહ્મણોએ હિંમત કરી નહિ.",
+      "hi": "तब उन्होंने कहा: 'पूज्य ब्राह्मणो, आप में से जो चाहे वह मुझसे प्रश्न पूछे; या आप सब मुझसे प्रश्न पूछें। अथवा आप में से जो चाहे उससे, या आप सबसे, मैं प्रश्न पूछूँ।' परंतु उन ब्राह्मणों ने साहस नहीं किया।" },
+    { "ref": "3.9.28", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "question",
+      "en": "He questioned them with these verses. 'As a tree, lord of the forest, so truly is man. His hairs are its leaves, his skin its outer bark. From the skin flows his blood, from the skin the sap; therefore when he is struck, blood flows from him, as sap from a tree that is cut. His flesh is its fragments, the tough fibre is his sinew, firm; the bones within are the wood, the marrow is made like the pith. When a tree is felled, it grows again, newer, from the root; from what root does a mortal, felled by death, grow again? Do not say \"from semen\"; that is produced from the living. A tree also springs from a seed; but its arising after death is direct. If they pull up a tree together with its root, it does not come to be again; from what root does a mortal, felled by death, grow again? Once born, he is not born again; who could beget him again? Brahman is knowledge and bliss, the gift of the giver, the supreme resort of one who stands firm and knows that.'",
+      "gu": "તેમણે આ શ્લોકોથી તેમને પૂછ્યું. 'જેમ વૃક્ષ, વનનો સ્વામી, તેમ જ માણસ ખરેખર છે. તેના રોમ તેનાં પાન છે, તેની ત્વચા તેની બહારની છાલ છે. ત્વચામાંથી જ લોહી વહે છે, ત્વચામાંથી જ રસ; તેથી પ્રહાર થતાં તેમાંથી લોહી વહે છે, જેમ કપાયેલા વૃક્ષમાંથી રસ. તેનું માંસ તેના ટુકડા છે, કઠણ રેસો તેની નસ છે, સ્થિર; અંદરનાં હાડકાં કાષ્ઠ છે, મજ્જા ગર્ભની જેમ રચાયેલી છે. જ્યારે વૃક્ષ કપાય છે ત્યારે તે મૂળમાંથી ફરી નવું ઊગે છે; મૃત્યુથી કપાયેલો મર્ત્ય કયા મૂળમાંથી ફરી ઊગે છે? \"વીર્યમાંથી\" એમ ન કહેશો; તે તો જીવતામાંથી ઉત્પન્ન થાય છે. વૃક્ષ બીજમાંથી પણ ઊગે છે; પણ મૃત્યુ પછી તેનું પ્રગટ થવું સીધું છે. જો વૃક્ષને મૂળ સહિત ઉખાડી નાખે, તો તે ફરી થતું નથી; મૃત્યુથી કપાયેલો મર્ત્ય કયા મૂળમાંથી ફરી ઊગે છે? જન્મેલો ફરી જન્મતો નથી; તેને ફરી કોણ જન્મ આપે? બ્રહ્મ વિજ્ઞાન અને આનંદ છે, દાતાનું દાન છે, સ્થિર રહીને તેને જાણનારનો પરમ આશ્રય છે.'",
+      "hi": "उन्होंने इन श्लोकों से उनसे पूछा। 'जैसे वृक्ष, वन का स्वामी, वैसे ही मनुष्य निश्चय ही है। उसके रोम उसके पत्ते हैं, उसकी त्वचा उसकी बाहरी छाल है। त्वचा से ही रक्त बहता है, त्वचा से ही रस; इसीलिए प्रहार होने पर उससे रक्त बहता है, जैसे कटे हुए वृक्ष से रस। उसका मांस उसके टुकड़े हैं, कठोर रेशा उसकी नस है, स्थिर; भीतर की हड्डियाँ काष्ठ हैं, मज्जा गूदे के समान रची गई है। जब वृक्ष काटा जाता है तब वह मूल से फिर नया उगता है; मृत्यु से कटा हुआ मर्त्य किस मूल से फिर उगता है? \"वीर्य से\" ऐसा मत कहो; वह तो जीवित से उत्पन्न होता है। वृक्ष बीज से भी उगता है; परंतु मरने के बाद उसका प्रकट होना सीधा है। यदि वृक्ष को मूल सहित उखाड़ दें, तो वह फिर नहीं होता; मृत्यु से कटा हुआ मर्त्य किस मूल से फिर उगता है? जन्मा हुआ फिर नहीं जन्मता; उसे फिर कौन जन्म दे? ब्रह्म विज्ञान और आनंद है, दाता का दान है, स्थिर रहकर उसे जानने वाले का परम आश्रय है।'" }
+  ],
+  "summary": {
+    "gu": "શાકલ્ય ઉપરની દિશાના દેવતા અગ્નિથી શરૂ કરીને હૃદય સુધી પહોંચે છે, પણ યાજ્ઞવલ્ક્ય પ્રાણ, અપાન, વ્યાન, ઉદાન અને સમાન ગણાવીને આત્માને \"નેતિ નેતિ\" કહે છે. ઔપનિષદ પુરુષ વિશેના પ્રશ્નનો ઉત્તર શાકલ્ય આપી શકતા નથી અને તેમનું માથું ખરી પડે છે. પછી યાજ્ઞવલ્ક્ય બ્રાહ્મણોને પડકારે છે, કોઈ હિંમત કરતું નથી, અને તેઓ માણસને વૃક્ષ સાથે સરખાવીને પૂછે છે કે મૃત્યુથી કપાયેલો કયા મૂળમાંથી ઊગે છે.",
+    "en": "Shakalya's questions on the upper quarter go from Agni to the heart, but Yajnavalkya goes through prana, apana, vyana, udana and samana and says of the self \"not this, not this.\" Shakalya cannot answer about the person of the Upanishads, and his head falls off. Yajnavalkya then challenges the brahmins, none dares, and he compares man to a tree and asks from what root one felled by death grows again.",
+    "hi": "शाकल्य के प्रश्न ऊपर की दिशा के अग्नि से हृदय तक पहुँचते हैं, पर याज्ञवल्क्य प्राण, अपान, व्यान, उदान और समान गिनाकर आत्मा को \"नेति नेति\" कहते हैं। औपनिषद पुरुष के विषय में शाकल्य उत्तर नहीं दे पाते और उनका मस्तक गिर पड़ता है। फिर याज्ञवल्क्य ब्राह्मणों को चुनौती देते हैं, कोई साहस नहीं करता, और वे मनुष्य की तुलना वृक्ष से करके पूछते हैं कि मृत्यु से कटा हुआ किस मूल से उगता है।"
+  },
+  "keyTeaching": {
+    "gu": "આત્મા \"નેતિ નેતિ\" છે, ગ્રહણ ન થનાર અને અસંગ; અને જે જન્મ્યો છે તેને ફરી જન્મ આપનાર નથી, બ્રહ્મ વિજ્ઞાન અને આનંદ છે.",
+    "en": "The self is \"not this, not this,\" ungraspable and unattached, and Brahman is knowledge and bliss, the resort of one who stands firm in knowing it.",
+    "hi": "आत्मा \"नेति नेति\" है, अग्राह्य और असंग; और ब्रह्म विज्ञान और आनंद है, उसे जानकर स्थिर रहने वाले का परम आश्रय।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "શાકલ્યે ઔપનિષદ પુરુષ વિશે યાજ્ઞવલ્ક્યના પ્રશ્નનો સાચો ઉત્તર આપ્યો.", "en": "Shakalya gave the correct answer to Yajnavalkya's question about the person of the Upanishads.", "hi": "शाकल्य ने औपनिषद पुरुष के विषय में याज्ञवल्क्य के प्रश्न का सही उत्तर दिया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "શાકલ્ય તેને જાણતા ન હતા અને તેમનું માથું ખરી પડ્યું.", "en": "Shakalya did not know him, and his head fell off.", "hi": "शाकल्य उसे नहीं जानते थे और उनका मस्तक गिर पड़ा।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે માણસની સરખામણી વૃક્ષ સાથે કરી.", "en": "Yajnavalkya compared man to a tree.", "hi": "याज्ञवल्क्य ने मनुष्य की तुलना वृक्ष से की।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'જેમ વૃક્ષ, વનનો સ્વામી, તેમ જ માણસ ખરેખર છે.'", "en": "He said: 'As a tree, lord of the forest, so truly is man.'", "hi": "उन्होंने कहा: 'जैसे वृक्ष, वन का स्वामी, वैसे ही मनुष्य निश्चय ही है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ઉપરની દિશાનો અગ્નિ શામાં પ્રતિષ્ઠિત કહેવાયો છે?", "en": "In what is the Agni of the upper quarter said to be established?", "hi": "ऊपर की दिशा का अग्नि किसमें प्रतिष्ठित बताया गया है?" },
+      "options": { "gu": ["જળમાં", "ચક્ષુમાં", "વાણીમાં", "સત્યમાં"], "en": ["In the waters", "In the eye", "In speech", "In truth"], "hi": ["जल में", "चक्षु में", "वाणी में", "सत्य में"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'તે અગ્નિ વાણીમાં પ્રતિષ્ઠિત છે.'", "en": "The text says that Agni is established in speech.", "hi": "ग्रंथ में कहा है कि वह अग्नि वाणी में प्रतिष्ठित है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે આ આઠ શું છે: આયતનો, લોકો, દેવો અને કોણ?", "en": "Yajnavalkya spoke of eight abodes, eight worlds, eight gods and eight what?", "hi": "याज्ञवल्क्य ने आठ आयतन, आठ लोक, आठ देव और आठ क्या कहे?" },
+      "options": { "gu": ["ઋષિઓ", "પ્રાણો", "વસુઓ", "પુરુષો"], "en": ["Rishis", "Pranas", "Vasus", "Persons"], "hi": ["ऋषि", "प्राण", "वसु", "पुरुष"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આઠ આયતનો, આઠ લોકો, આઠ દેવો, આઠ પુરુષો.'", "en": "He said: 'the eight abodes, the eight worlds, the eight gods, the eight persons.'", "hi": "उन्होंने कहा: 'आठ आयतन, आठ लोक, आठ देव, आठ पुरुष।'" }
+    }
+  ]
+}

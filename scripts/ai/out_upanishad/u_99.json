@@ -1,0 +1,58 @@
+{
+  "id": 99,
+  "title": { "en": "The Child, the Bowl and the Seven Rishis", "gu": "શિશુ, ચમસ અને સપ્ત ઋષિઓ", "hi": "शिशु, चमस और सप्त ऋषि" },
+  "units": [
+    { "ref": "2.2.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "He who knows the child, with its resting place, its counter-resting place, its post and its rope, keeps away seven hostile rivals. This child is the middle prana. Its resting place is this body, its counter-resting place is this, prana is its post, and food is its rope.",
+      "gu": "જે શિશુને તેના આધાન, પ્રત્યાધાન, સ્થૂણા અને દામ સહિત જાણે છે, તે સાત દ્વેષી શત્રુઓને રોકી દે છે. આ જે મધ્યમ પ્રાણ છે તે જ શિશુ છે. તેનું આધાન આ (શરીર) છે, પ્રત્યાધાન આ છે, પ્રાણ સ્થૂણા છે અને અન્ન દામ (દોરડું) છે.",
+      "hi": "जो शिशु को उसके आधान, प्रत्याधान, स्थूणा और दाम सहित जानता है, वह सात द्वेषी शत्रुओं को रोक देता है। यह जो मध्यम प्राण है, वही शिशु है। उसका आधान यह (शरीर) है, प्रत्याधान यह है, प्राण स्थूणा है और अन्न दाम (रस्सी) है।" },
+    { "ref": "2.2.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "These seven imperishable ones attend upon him. By the red lines in the eye, Rudra is attached to him. By the water in the eye, Parjanya. By the pupil, Aditya. By the black part, Agni. By the white part, Indra. By the lower eyelid, the earth is attached to him; by the upper, the sky. His food does not diminish who knows this.",
+      "gu": "આ સાત અક્ષિતિઓ (અક્ષય) તેની ઉપાસના કરે છે. આંખમાં જે લાલ રેખાઓ છે, તેનાથી રુદ્ર તેની સાથે જોડાયેલો છે. આંખમાં જે જળ છે, તેનાથી પર્જન્ય. જે કનીનિકા (કીકી) છે, તેનાથી આદિત્ય. જે કાળું છે, તેનાથી અગ્નિ. જે શ્વેત છે, તેનાથી ઇન્દ્ર. નીચલી પાંપણથી પૃથ્વી તેની સાથે જોડાયેલી છે, ઉપલીથી દ્યુલોક. જે આ પ્રમાણે જાણે છે તેનું અન્ન ક્ષીણ થતું નથી.",
+      "hi": "ये सात अक्षिति (अक्षय) उसकी उपासना करते हैं। आँख में जो लाल रेखाएँ हैं, उनसे रुद्र उससे जुड़ा है। आँख में जो जल है, उससे पर्जन्य। जो कनीनिका (पुतली) है, उससे आदित्य। जो काला है, उससे अग्नि। जो श्वेत है, उससे इंद्र। निचली पलक से पृथ्वी उससे जुड़ी है, ऊपरी से द्युलोक। जो ऐसा जानता है, उसका अन्न क्षीण नहीं होता।" },
+    { "ref": "2.2.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "On this there is a verse: 'A bowl with its mouth below and its base above; in it glory of every form is placed. On its rim sit seven rishis; speech, the eighth, is in communion with Brahman.' 'A bowl with its mouth below and its base above' means this body, for it is the bowl with its mouth below and its base above. 'In it glory of every form is placed': the pranas are the glory of every form; this speaks of the pranas. 'On its rim sit seven rishis': the pranas are the rishis; this speaks of the pranas. 'Speech, the eighth, is in communion with Brahman': for speech, the eighth, is in communion with Brahman.",
+      "gu": "તે વિશે આ શ્લોક છે: 'નીચે મુખવાળું અને ઉપર તળિયાવાળું ચમસ (પાત્ર) છે; તેમાં વિશ્વરૂપ યશ મૂકેલો છે. તેના કિનારે સાત ઋષિઓ બેઠા છે, અને આઠમી વાણી બ્રહ્મ સાથે સંવાદ કરે છે.' “નીચે મુખવાળું અને ઉપર તળિયાવાળું ચમસ” એટલે આ શરીર; કેમ કે આ જ નીચે મુખવાળું અને ઉપર તળિયાવાળું ચમસ છે. “તેમાં વિશ્વરૂપ યશ મૂકેલો છે”: પ્રાણો જ વિશ્વરૂપ યશ છે; આ પ્રાણો વિશે કહ્યું છે. “તેના કિનારે સાત ઋષિઓ બેઠા છે”: પ્રાણો જ ઋષિઓ છે; આ પ્રાણો વિશે કહ્યું છે. “આઠમી વાણી બ્રહ્મ સાથે સંવાદ કરે છે”: કેમ કે આઠમી વાણી બ્રહ્મ સાથે સંવાદ કરે છે.",
+      "hi": "उस विषय में यह श्लोक है: 'नीचे मुख वाला और ऊपर पेंदे वाला चमस (पात्र) है; उसमें विश्वरूप यश रखा है। उसके किनारे सात ऋषि बैठे हैं, और आठवीं वाणी ब्रह्म के साथ संवाद करती है।' \"नीचे मुख वाला और ऊपर पेंदे वाला चमस\" अर्थात् यह शरीर; क्योंकि यही नीचे मुख वाला और ऊपर पेंदे वाला चमस है। \"उसमें विश्वरूप यश रखा है\": प्राण ही विश्वरूप यश हैं; यह प्राणों के विषय में कहा है। \"उसके किनारे सात ऋषि बैठे हैं\": प्राण ही ऋषि हैं; यह प्राणों के विषय में कहा है। \"आठवीं वाणी ब्रह्म के साथ संवाद करती है\": क्योंकि आठवीं वाणी ब्रह्म के साथ संवाद करती है।" },
+    { "ref": "2.2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "answer",
+      "en": "These two are Gotama and Bharadvaja: this one is Gotama, this one is Bharadvaja. These two are Vishvamitra and Jamadagni: this one is Vishvamitra, this one is Jamadagni. These two are Vasishtha and Kashyapa: this one is Vasishtha, this one is Kashyapa. Speech is Atri, for by speech food is eaten; 'atti' (eating) is indeed the name, and this is 'Atri.' He becomes the eater of everything, and everything becomes his food, who knows this.",
+      "gu": "આ બે જ ગૌતમ અને ભરદ્વાજ છે: આ ગૌતમ છે, આ ભરદ્વાજ છે. આ બે જ વિશ્વામિત્ર અને જમદગ્નિ છે: આ વિશ્વામિત્ર છે, આ જમદગ્નિ છે. આ બે જ વસિષ્ઠ અને કશ્યપ છે: આ વસિષ્ઠ છે, આ કશ્યપ છે. વાણી જ અત્રિ છે; કેમ કે વાણીથી અન્ન ખવાય છે. “અત્તિ” (ખાવું) એ જ નામ છે, અને તે “અત્રિ” કહેવાય છે. જે આ પ્રમાણે જાણે છે તે સર્વનો ભોક્તા થાય છે અને સર્વ તેનું અન્ન થાય છે.",
+      "hi": "ये दो ही गौतम और भरद्वाज हैं: यह गौतम है, यह भरद्वाज है। ये दो ही विश्वामित्र और जमदग्नि हैं: यह विश्वामित्र है, यह जमदग्नि है। ये दो ही वसिष्ठ और कश्यप हैं: यह वसिष्ठ है, यह कश्यप है। वाणी ही अत्रि है; क्योंकि वाणी से अन्न खाया जाता है। \"अत्ति\" (खाना) ही नाम है, और वही \"अत्रि\" कहलाता है। जो ऐसा जानता है, वह सबका भोक्ता होता है और सब उसका अन्न होता है।" }
+  ],
+  "summary": {
+    "gu": "ગ્રંથ મધ્યમ પ્રાણને શિશુ કહીને તેનાં આધાન, સ્થૂણા અને દામનું વર્ણન કરે છે, અને આંખમાં સાત દેવતાઓ બતાવે છે. પછી એક શ્લોકમાં શરીરને ઊંધા ચમસ સાથે અને પ્રાણોને સાત ઋષિઓ સાથે જોડવામાં આવે છે, અને વાણી આઠમી છે. અંતે ઋષિઓની જોડીઓને પ્રાણો સાથે અને વાણીને અત્રિ સાથે એક ગણવામાં આવે છે.",
+    "en": "The text calls the middle prana a child and describes its resting place, post and rope, and names seven deities in the eye. A verse likens the body to an upturned bowl and the pranas to seven rishis, with speech as the eighth. The pairs of rishis are then identified with the pranas, and speech with Atri.",
+    "hi": "ग्रंथ मध्यम प्राण को शिशु कहकर उसके आधान, स्थूणा और दाम का वर्णन करता है, और आँख में सात देवताओं को बताता है। फिर एक श्लोक में शरीर को उलटे चमस से और प्राणों को सात ऋषियों से जोड़ा गया है, और वाणी आठवीं है। अंत में ऋषियों के जोड़ों को प्राणों से और वाणी को अत्रि से पहचाना गया है।"
+  },
+  "keyTeaching": {
+    "gu": "શરીર એક ચમસ જેવું છે જેમાં પ્રાણો ઋષિઓ રૂપે બેઠા છે, અને વાણી આઠમી છે જે બ્રહ્મ સાથે સંવાદ કરે છે.",
+    "en": "The body is like a bowl in which the pranas sit as rishis, and speech, the eighth, is in communion with Brahman.",
+    "hi": "शरीर एक चमस जैसा है जिसमें प्राण ऋषि रूप में बैठे हैं, और आठवीं वाणी ब्रह्म के साथ संवाद करती है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર શિશુ એટલે બાહ્ય પ્રાણ.", "en": "According to the text, the child is the outer prana.", "hi": "ग्रंथ के अनुसार शिशु बाह्य प्राण है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ જે મધ્યમ પ્રાણ છે તે જ શિશુ છે.'", "en": "The text says: 'This child is the middle prana.'", "hi": "ग्रंथ कहता है: 'यह जो मध्यम प्राण है, वही शिशु है।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથમાં કહ્યું છે કે વાણી અત્રિ છે.", "en": "The text says that speech is Atri.", "hi": "ग्रंथ में कहा गया है कि वाणी अत्रि है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'વાણી જ અત્રિ છે.'", "en": "The text says: 'Speech is Atri.'", "hi": "ग्रंथ कहता है: 'वाणी ही अत्रि है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "શ્લોકમાં આઠમી કોણ છે જે બ્રહ્મ સાથે સંવાદ કરે છે?", "en": "In the verse, who is the eighth, in communion with Brahman?", "hi": "श्लोक में आठवीं कौन है जो ब्रह्म के साथ संवाद करती है?" },
+      "options": { "gu": ["મન", "વાણી", "ચક્ષુ", "શ્રોત્ર"], "en": ["The mind", "Speech", "The eye", "The ear"], "hi": ["मन", "वाणी", "चक्षु", "श्रोत्र"] },
+      "explanation": { "gu": "શ્લોક કહે છે: 'આઠમી વાણી બ્રહ્મ સાથે સંવાદ કરે છે.'", "en": "The verse says: 'Speech, the eighth, is in communion with Brahman.'", "hi": "श्लोक कहता है: 'आठवीं वाणी ब्रह्म के साथ संवाद करती है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "આંખની કીકી (કનીનિકા) સાથે કયો દેવ જોડાયેલો છે?", "en": "Which deity is attached to the pupil of the eye?", "hi": "आँख की पुतली (कनीनिका) से कौन-सा देव जुड़ा है?" },
+      "options": { "gu": ["રુદ્ર", "ઇન્દ્ર", "આદિત્ય", "અગ્નિ"], "en": ["Rudra", "Indra", "Aditya", "Agni"], "hi": ["रुद्र", "इंद्र", "आदित्य", "अग्नि"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'જે કનીનિકા છે, તેનાથી આદિત્ય.'", "en": "The text says: 'By the pupil, Aditya.'", "hi": "ग्रंथ कहता है: 'जो कनीनिका है, उससे आदित्य।'" }
+    }
+  ]
+}

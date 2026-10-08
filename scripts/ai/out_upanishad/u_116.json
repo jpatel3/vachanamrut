@@ -1,0 +1,82 @@
+{
+  "id": 116,
+  "title": { "en": "How Many Gods? Shakalya's Inquiry Begins", "gu": "કેટલા દેવો? શાકલ્યની પૃચ્છાનો આરંભ", "hi": "कितने देवता? शाकल्य की पृच्छा का आरंभ" },
+  "units": [
+    { "ref": "3.9.1", "speaker": { "en": "Vidagdha Shakalya", "gu": "વિદગ્ધ શાકલ્ય", "hi": "विदग्ध शाकल्य" }, "type": "question",
+      "en": "Then Vidagdha Shakalya asked him: 'How many gods are there, Yajnavalkya?' He answered with this very nivid: 'As many as are mentioned in the nivid of the Vishvedevas: three and three hundred, three and three thousand.' 'Om,' said Shakalya. 'How many gods are there, really, Yajnavalkya?' 'Thirty-three.' 'Om,' he said. 'How many gods are there, really, Yajnavalkya?' 'Six.' 'Om,' he said. 'How many gods are there, really, Yajnavalkya?' 'Three.' 'Om,' he said. 'How many gods are there, really, Yajnavalkya?' 'Two.' 'Om,' he said. 'How many gods are there, really, Yajnavalkya?' 'One and a half.' 'Om,' he said. 'How many gods are there, really, Yajnavalkya?' 'One.' 'Om,' he said. 'Which, then, are those three hundred and three, and three thousand and three?'",
+      "gu": "પછી વિદગ્ધ શાકલ્યે તેમને પૂછ્યું: 'યાજ્ઞવલ્ક્ય, કેટલા દેવો છે?' તેમણે આ જ નિવિદથી ઉત્તર આપ્યો: 'વૈશ્વદેવની નિવિદમાં જેટલા કહેવાય છે તેટલા: ત્રણસો ત્રણ અને ત્રણ હજાર ત્રણ.' 'ઓમ,' શાકલ્યે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'તેત્રીસ.' 'ઓમ,' તેણે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'છ.' 'ઓમ,' તેણે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'ત્રણ.' 'ઓમ,' તેણે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'બે.' 'ઓમ,' તેણે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'દોઢ.' 'ઓમ,' તેણે કહ્યું. 'યાજ્ઞવલ્ક્ય, ખરેખર કેટલા દેવો છે?' 'એક.' 'ઓમ,' તેણે કહ્યું. 'તો તે ત્રણસો ત્રણ અને ત્રણ હજાર ત્રણ કયા છે?'",
+      "hi": "फिर विदग्ध शाकल्य ने उनसे पूछा: 'याज्ञवल्क्य, कितने देवता हैं?' उन्होंने इसी निविद से उत्तर दिया: 'वैश्वदेव की निविद में जितने कहे जाते हैं उतने: तीन सौ तीन और तीन हज़ार तीन।' 'ओम्,' शाकल्य ने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'तैंतीस।' 'ओम्,' उसने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'छह।' 'ओम्,' उसने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'तीन।' 'ओम्,' उसने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'दो।' 'ओम्,' उसने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'डेढ़।' 'ओम्,' उसने कहा। 'याज्ञवल्क्य, वास्तव में कितने देवता हैं?' 'एक।' 'ओम्,' उसने कहा। 'तो वे तीन सौ तीन और तीन हज़ार तीन कौन-से हैं?'" },
+    { "ref": "3.9.2", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "He said: 'These are only their greatnesses. There are only thirty-three gods.' 'Which are those thirty-three?' 'The eight Vasus, the eleven Rudras and the twelve Adityas, these make thirty-one; and Indra and Prajapati make thirty-three.'",
+      "gu": "તેમણે કહ્યું: 'આ તો તેમની મહિમાઓ જ છે. દેવો તો તેત્રીસ જ છે.' 'તે તેત્રીસ કયા છે?' 'આઠ વસુ, અગિયાર રુદ્ર અને બાર આદિત્ય, એ એકત્રીસ છે; અને ઇન્દ્ર તથા પ્રજાપતિ મળીને તેત્રીસ થાય છે.'",
+      "hi": "उन्होंने कहा: 'ये तो उनकी महिमाएँ ही हैं। देवता तो तैंतीस ही हैं।' 'वे तैंतीस कौन-से हैं?' 'आठ वसु, ग्यारह रुद्र और बारह आदित्य, ये इकतीस हैं; और इंद्र तथा प्रजापति मिलकर तैंतीस होते हैं।'" },
+    { "ref": "3.9.3", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which are the Vasus?' 'Fire, earth, wind, atmosphere, sun, heaven, moon and stars: these are the Vasus. For in them all this wealth is placed; therefore they are called Vasus.'",
+      "gu": "'વસુઓ કયા છે?' 'અગ્નિ, પૃથ્વી, વાયુ, અંતરિક્ષ, આદિત્ય, દ્યુલોક, ચંદ્ર અને નક્ષત્રો: આ વસુઓ છે. કારણ કે તેમનામાં આ સર્વ વસુ (ધન) સ્થાપિત છે; તેથી તેઓ વસુઓ કહેવાય છે.'",
+      "hi": "'वसु कौन-से हैं?' 'अग्नि, पृथ्वी, वायु, अंतरिक्ष, आदित्य, द्युलोक, चंद्रमा और नक्षत्र: ये वसु हैं। क्योंकि इनमें यह सब वसु (धन) स्थापित है; इसीलिए ये वसु कहलाते हैं।'" },
+    { "ref": "3.9.4", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which are the Rudras?' 'These ten pranas in the person, and the self as the eleventh. When they depart from this mortal body, they make one weep. Because they make one weep, they are Rudras.'",
+      "gu": "'રુદ્રો કયા છે?' 'પુરુષમાં આ દસ પ્રાણ અને અગિયારમો આત્મા. જ્યારે તેઓ આ મર્ત્ય શરીરમાંથી ઉત્ક્રમણ કરે છે, ત્યારે તેઓ રડાવે છે. તેઓ રડાવે છે માટે તેઓ રુદ્રો છે.'",
+      "hi": "'रुद्र कौन-से हैं?' 'पुरुष में ये दस प्राण और ग्यारहवाँ आत्मा। जब वे इस मर्त्य शरीर से उत्क्रमण करते हैं, तब वे रुलाते हैं। वे रुलाते हैं इसलिए वे रुद्र हैं।'" },
+    { "ref": "3.9.5", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which are the Adityas?' 'The twelve months of the year: these are the Adityas. For they go along taking up all this. Because they go taking up all this, they are Adityas.'",
+      "gu": "'આદિત્યો કયા છે?' 'વર્ષના બાર માસ: આ આદિત્યો છે. કારણ કે તેઓ આ સર્વને ગ્રહણ કરતા ચાલે છે. તેઓ આ સર્વને ગ્રહણ કરતા ચાલે છે માટે તેઓ આદિત્યો છે.'",
+      "hi": "'आदित्य कौन-से हैं?' 'वर्ष के बारह मास: ये आदित्य हैं। क्योंकि वे इस सबको ग्रहण करते हुए चलते हैं। वे इस सबको ग्रहण करते हुए चलते हैं इसलिए वे आदित्य हैं।'" },
+    { "ref": "3.9.6", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which is Indra, and which is Prajapati?' 'Thunder is Indra, and the sacrifice is Prajapati.' 'Which is thunder?' 'The thunderbolt.' 'Which is the sacrifice?' 'The animals.'",
+      "gu": "'ઇન્દ્ર કયો છે અને પ્રજાપતિ કયો છે?' 'સ્તનયિત્નુ (ગર્જના) ઇન્દ્ર છે અને યજ્ઞ પ્રજાપતિ છે.' 'સ્તનયિત્નુ કયું છે?' 'વજ્ર.' 'યજ્ઞ કયો છે?' 'પશુઓ.'",
+      "hi": "'इंद्र कौन है और प्रजापति कौन है?' 'स्तनयित्नु (गर्जन) इंद्र है और यज्ञ प्रजापति है।' 'स्तनयित्नु कौन-सा है?' 'वज्र।' 'यज्ञ कौन-सा है?' 'पशु।'" },
+    { "ref": "3.9.7", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which are the six?' 'Fire, earth, wind, atmosphere, sun and heaven: these are the six. For these six are all this.'",
+      "gu": "'છ કયા છે?' 'અગ્નિ, પૃથ્વી, વાયુ, અંતરિક્ષ, આદિત્ય અને દ્યુલોક: આ છ છે. કારણ કે આ છ જ આ સર્વ છે.'",
+      "hi": "'छह कौन-से हैं?' 'अग्नि, पृथ्वी, वायु, अंतरिक्ष, आदित्य और द्युलोक: ये छह हैं। क्योंकि ये छह ही यह सब हैं।'" },
+    { "ref": "3.9.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Which are the three gods?' 'These three worlds; for in them are all these gods.' 'Which are the two gods?' 'Food and prana.' 'Which is the one and a half?' 'He who blows here.'",
+      "gu": "'તે ત્રણ દેવો કયા છે?' 'આ ત્રણ લોક જ; કારણ કે તેમનામાં આ સર્વ દેવો છે.' 'તે બે દેવો કયા છે?' 'અન્ન અને પ્રાણ.' 'દોઢ કયો છે?' 'જે આ વાય છે તે.'",
+      "hi": "'वे तीन देवता कौन-से हैं?' 'ये तीन लोक ही; क्योंकि इनमें ये सब देवता हैं।' 'वे दो देवता कौन-से हैं?' 'अन्न और प्राण।' 'डेढ़ कौन-सा है?' 'जो यह बहता है।'" },
+    { "ref": "3.9.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Concerning this they say: 'Since he blows as if as one, how is he one and a half?' 'Because in him all this has grown; therefore he is one and a half.' 'Which is the one god?' 'Prana. He is Brahman; they call him That.'",
+      "gu": "આ વિશે તેઓ કહે છે: 'તે તો જાણે એક જ રૂપે વાય છે, તો દોઢ કેવી રીતે?' 'કારણ કે તેનામાં આ સર્વ વૃદ્ધિ પામ્યું છે; તેથી તે દોઢ.' 'એક દેવ કયો છે?' 'પ્રાણ. તે બ્રહ્મ છે; તેને તેઓ \"તે\" કહે છે.'",
+      "hi": "इस विषय में वे कहते हैं: 'वह तो मानो एक ही रूप में बहता है, तो डेढ़ कैसे?' 'क्योंकि उसमें यह सब बढ़ा है; इसलिए वह डेढ़।' 'एक देव कौन-सा है?' 'प्राण। वह ब्रह्म है; उसे वे \"वह\" कहते हैं।'" },
+    { "ref": "3.9.10", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "question",
+      "en": "'He whose abode is the earth, whose world is fire, whose light is the mind: whoever knows that person, the final resort of every self, would be a true knower.' 'Yajnavalkya, I know that person, the final resort of every self, of whom you speak: it is this very bodily person.' 'Then tell, Shakalya: who is his deity?' 'Immortality,' he said.",
+      "gu": "'જેનું આયતન પૃથ્વી જ છે, જેનો લોક અગ્નિ છે, જેની જ્યોતિ મન છે: જે તે પુરુષને, સર્વના આત્માના પરમ આશ્રયને જાણે, તે જ ખરો જ્ઞાતા કહેવાય.' 'યાજ્ઞવલ્ક્ય, સર્વના આત્માના પરમ આશ્રય એવા જે પુરુષની તમે વાત કરો છો તેને હું જાણું છું: આ જે શરીરધારી પુરુષ છે તે જ.' 'તો કહે, શાકલ્ય: તેનો દેવતા કયો?' 'અમૃત,' તેણે કહ્યું.",
+      "hi": "'जिसका आयतन पृथ्वी ही है, जिसका लोक अग्नि है, जिसकी ज्योति मन है: जो उस पुरुष को, सबके आत्मा के परम आश्रय को जाने, वही सच्चा ज्ञाता होगा।' 'याज्ञवल्क्य, सबके आत्मा के परम आश्रय उस पुरुष को, जिसकी आप बात करते हैं, मैं जानता हूँ: यह जो शरीरधारी पुरुष है वही।' 'तो कहो, शाकल्य: उसका देवता कौन है?' 'अमृत,' उसने कहा।" }
+  ],
+  "summary": {
+    "gu": "વિદગ્ધ શાકલ્ય પૂછે છે કેટલા દેવો છે, અને યાજ્ઞવલ્ક્ય ત્રણસો ત્રણ અને ત્રણ હજાર ત્રણથી ઘટાડતા ઘટાડતા એક સુધી પહોંચે છે. તેઓ તેત્રીસ દેવોને આઠ વસુ, અગિયાર રુદ્ર, બાર આદિત્ય, ઇન્દ્ર અને પ્રજાપતિ તરીકે ગણાવે છે, અને અંતે એક દેવ તે પ્રાણ છે, જે બ્રહ્મ છે. પછી શરીરધારી પુરુષના દેવતા વિશે પ્રશ્ન શરૂ થાય છે.",
+    "en": "Vidagdha Shakalya asks how many gods there are, and Yajnavalkya reduces the number step by step from three hundred and three and three thousand and three to one. He names the thirty-three as eight Vasus, eleven Rudras, twelve Adityas, Indra and Prajapati, and finally the one god is prana, who is Brahman. A questioning about the deity of the bodily person then begins.",
+    "hi": "विदग्ध शाकल्य पूछता है कि कितने देवता हैं, और याज्ञवल्क्य तीन सौ तीन और तीन हज़ार तीन से घटाते-घटाते एक तक पहुँचते हैं। वे तैंतीस देवताओं को आठ वसु, ग्यारह रुद्र, बारह आदित्य, इंद्र और प्रजापति के रूप में गिनाते हैं, और अंत में एक देव प्राण है, जो ब्रह्म है। फिर शरीरधारी पुरुष के देवता के विषय में प्रश्न आरंभ होता है।"
+  },
+  "keyTeaching": {
+    "gu": "દેવોની અનેક સંખ્યાઓ એક જ દેવની મહિમાઓ છે, અને એક દેવ પ્રાણ છે, જે બ્રહ્મ છે.",
+    "en": "The many numbers of gods are only the greatnesses of the one god, who is prana, who is Brahman.",
+    "hi": "देवताओं की अनेक संख्याएँ एक ही देव की महिमाएँ हैं, और वह एक देव प्राण है, जो ब्रह्म है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર રુદ્રો બાર માસ છે.", "en": "According to Yajnavalkya, the Rudras are the twelve months.", "hi": "याज्ञवल्क्य के अनुसार रुद्र बारह मास हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "બાર માસ આદિત્યો છે; રુદ્રો દસ પ્રાણ અને અગિયારમો આત્મા છે.", "en": "The twelve months are the Adityas; the Rudras are the ten pranas and the self as the eleventh.", "hi": "बारह मास आदित्य हैं; रुद्र दस प्राण और ग्यारहवाँ आत्मा हैं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે આખરે એક જ દેવ છે, પ્રાણ.", "en": "Yajnavalkya said that the one god is prana.", "hi": "याज्ञवल्क्य ने कहा कि एक देव प्राण है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'એક દેવ કયો?' 'પ્રાણ. તે બ્રહ્મ છે.'", "en": "He said: 'Which is the one god?' 'Prana. He is Brahman.'", "hi": "उन्होंने कहा: 'एक देव कौन-सा?' 'प्राण। वह ब्रह्म है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર વસુઓ કેટલા છે?", "en": "According to Yajnavalkya, how many Vasus are there?", "hi": "याज्ञवल्क्य के अनुसार वसु कितने हैं?" },
+      "options": { "gu": ["આઠ", "અગિયાર", "બાર", "છ"], "en": ["Eight", "Eleven", "Twelve", "Six"], "hi": ["आठ", "ग्यारह", "बारह", "छह"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આઠ વસુ.'", "en": "He said: 'The eight Vasus.'", "hi": "उन्होंने कहा: 'आठ वसु।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર ઇન્દ્ર શું છે?", "en": "According to Yajnavalkya, what is Indra?", "hi": "याज्ञवल्क्य के अनुसार इंद्र क्या है?" },
+      "options": { "gu": ["યજ્ઞ", "પશુઓ", "સ્તનયિત્નુ (ગર્જના)", "અન્ન"], "en": ["The sacrifice", "The animals", "Thunder", "Food"], "hi": ["यज्ञ", "पशु", "स्तनयित्नु (गर्जन)", "अन्न"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'સ્તનયિત્નુ ઇન્દ્ર છે અને યજ્ઞ પ્રજાપતિ છે.'", "en": "He said: 'Thunder is Indra, and the sacrifice is Prajapati.'", "hi": "उन्होंने कहा: 'स्तनयित्नु इंद्र है और यज्ञ प्रजापति है।'" }
+    }
+  ]
+}

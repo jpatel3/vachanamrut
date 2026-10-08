@@ -1,0 +1,94 @@
+{
+  "id": 13,
+  "title": { "en": "Prana, the Chief of the Powers", "gu": "પ્રાણ, સર્વ દેવોમાં શ્રેષ્ઠ", "hi": "प्राण, सब देवों में श्रेष्ठ" },
+  "units": [
+    { "ref": "2.1", "speaker": { "en": "Bhargava Vaidarbhi", "gu": "ભાર્ગવ વૈદર્ભિ", "hi": "भार्गव वैदर्भि" }, "type": "question",
+      "en": "Then Bhargava of Vidarbha asked him: 'Venerable sir, how many powers sustain a creature? Which of them make this manifest? And which of them, again, is the greatest?'",
+      "gu": "પછી વિદર્ભના ભાર્ગવે તેમને પૂછ્યું: 'હે ભગવન્, કેટલા દેવો પ્રજાને ધારણ કરે છે? તેમાંથી કોણ આને પ્રકાશિત કરે છે? અને વળી તેમાં સૌથી શ્રેષ્ઠ કોણ છે?'",
+      "hi": "फिर विदर्भ के भार्गव ने उनसे पूछा: 'हे भगवन्, कितने देव प्रजा को धारण करते हैं? उनमें से कौन इसे प्रकाशित करते हैं? और फिर उनमें सबसे श्रेष्ठ कौन है?'" },
+    { "ref": "2.2", "speaker": { "en": "Pippalada", "gu": "પિપ્પલાદ", "hi": "पिप्पलाद" }, "type": "answer",
+      "en": "To him he said: 'Space is this deva, and so are air, fire, water, earth, speech, mind, the eye and the ear. Making themselves manifest, they declare: We hold up this body and sustain it.'",
+      "gu": "તેમને તેમણે કહ્યું: 'આકાશ આ દેવ છે, તેમ જ વાયુ, અગ્નિ, જળ, પૃથ્વી, વાણી, મન, ચક્ષુ અને શ્રોત્ર પણ. પોતાને પ્રકાશિત કરીને તેઓ કહે છે: અમે આ શરીરને આધાર આપીને ધારણ કરીએ છીએ.'",
+      "hi": "उनसे उन्होंने कहा: 'आकाश यह देव है, वैसे ही वायु, अग्नि, जल, पृथ्वी, वाणी, मन, चक्षु और श्रोत्र भी। अपने को प्रकट करके वे कहते हैं: हम इस शरीर को आधार देकर धारण करते हैं।'" },
+    { "ref": "2.3", "speaker": { "en": "Prana", "gu": "પ્રાણ", "hi": "प्राण" }, "type": "answer",
+      "en": "To them Prana, the greatest, said: 'Do not fall into delusion. It is I alone who, dividing myself fivefold, support and sustain this body.' But they did not believe him.",
+      "gu": "તેમને સૌથી શ્રેષ્ઠ પ્રાણે કહ્યું: 'મોહમાં ન પડો. હું જ મારી જાતને પાંચ પ્રકારે વિભક્ત કરીને આ શરીરને આધાર આપીને ધારણ કરું છું.' પણ તેમણે શ્રદ્ધા ન કરી.",
+      "hi": "उनसे सबसे श्रेष्ठ प्राण ने कहा: 'मोह में मत पड़ो। मैं ही अपने को पाँच प्रकार से विभक्त करके इस शरीर को आधार देकर धारण करता हूँ।' पर उन्होंने विश्वास नहीं किया।" },
+    { "ref": "2.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Out of pride he seemed to rise up and depart from the body. When he rises up, all the others rise up with him, and when he settles back, all of them settle. As all the bees rise up when the king bee rises up, and all settle when he settles, so too speech, mind, the eye and the ear; being pleased, they praised Prana.",
+      "gu": "અભિમાનથી જાણે તે શરીરમાંથી ઉપર ઊઠીને નીકળવા લાગ્યો. તે ઊઠે છે ત્યારે બીજા બધા જ ઊઠે છે, અને તે સ્થિર થાય છે ત્યારે બધા જ સ્થિર થાય છે. જેમ રાજા મધમાખી ઊઠે ત્યારે બધી મધમાખીઓ ઊઠે છે અને તે સ્થિર થાય ત્યારે બધી સ્થિર થાય છે, તેમ જ વાણી, મન, ચક્ષુ અને શ્રોત્ર પણ; તેઓ પ્રસન્ન થઈને પ્રાણની સ્તુતિ કરવા લાગ્યા.",
+      "hi": "अभिमान से मानो वह शरीर से ऊपर उठकर निकलने लगा। जब वह ऊपर उठता है, तब अन्य सभी भी ऊपर उठते हैं, और जब वह स्थिर होता है, तब सभी स्थिर हो जाते हैं। जैसे राजा मधुमक्खी के उठने पर सभी मधुमक्खियाँ उठती हैं और उसके स्थिर होने पर सभी स्थिर हो जाती हैं, वैसे ही वाणी, मन, चक्षु और श्रोत्र भी; वे प्रसन्न होकर प्राण की स्तुति करने लगे।" },
+    { "ref": "2.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'He burns as fire; he is the sun; he is the rain-cloud; he is Indra, the bounteous; he is the wind. He is the earth, he is wealth, he is deva, he is what is and what is not, and he is the immortal.'",
+      "gu": "'તે અગ્નિરૂપે તપે છે, તે સૂર્ય છે, તે મેઘ છે, તે મઘવા ઇન્દ્ર છે, તે વાયુ છે. તે પૃથ્વી છે, તે રયિ છે, તે દેવ છે, તે સત્ અને અસત્ છે, અને જે અમૃત છે તે પણ તે છે.'",
+      "hi": "'वह अग्नि बनकर तपता है, वह सूर्य है, वह मेघ है, वह मघवा इन्द्र है, वह वायु है। वह पृथ्वी है, वह रयि है, वह देव है, वह सत् और असत् है, और जो अमृत है वह भी वही है।'" },
+    { "ref": "2.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'As spokes in the hub of a chariot wheel, everything is established in Prana: the Rig verses, the Yajus formulas, the Samans, the sacrifice, the warrior class and the priestly class.'",
+      "gu": "'રથના ચક્રના નાભમાં આરાઓની જેમ બધું પ્રાણમાં પ્રતિષ્ઠિત છે: ઋચાઓ, યજુષ્, સામ, યજ્ઞ, ક્ષત્ર અને બ્રહ્મ.'",
+      "hi": "'रथ के चक्र की नाभि में अरों की भाँति सब कुछ प्राण में प्रतिष्ठित है: ऋचाएँ, यजुष्, साम, यज्ञ, क्षत्र और ब्रह्म।'" },
+    { "ref": "2.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'As Prajapati you move in the womb; it is you who are born again. To you, O Prana, these creatures bring their offering, you who abide with the vital breaths.'",
+      "gu": "'પ્રજાપતિરૂપે તું ગર્ભમાં વિચરે છે; તું જ ફરી જન્મ લે છે. હે પ્રાણ, પ્રાણો સાથે રહેલા તને આ પ્રજાઓ બલિ અર્પણ કરે છે.'",
+      "hi": "'प्रजापति रूप में तू गर्भ में विचरता है; तू ही फिर जन्म लेता है। हे प्राण, प्राणों के साथ स्थित तुझे ये प्रजाएँ बलि अर्पित करती हैं।'" },
+    { "ref": "2.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'You are the best carrier of oblations for the devas, the first offering to the ancestors. You are the true conduct of the rishis, of the Atharvans and the Angirases.'",
+      "gu": "'તું દેવો માટે હવિ વહન કરનારામાં શ્રેષ્ઠ છે, પિતૃઓ માટે પ્રથમ સ્વધા છે. તું ઋષિઓનું, અથર્વા અને અંગિરસોનું સત્ય આચરણ છે.'",
+      "hi": "'तू देवों के लिए हवि वहन करने वालों में श्रेष्ठ है, पितरों के लिए प्रथम स्वधा है। तू ऋषियों का, अथर्वाओं और अंगिरसों का सत्य आचरण है।'" },
+    { "ref": "2.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'O Prana, you are Indra by your radiance, and you are Rudra, the protector. You move in the sky; you are the sun, the lord of lights.'",
+      "gu": "'હે પ્રાણ, તું તેજથી ઇન્દ્ર છે, અને તું રક્ષક રુદ્ર છે. તું અંતરિક્ષમાં વિચરે છે; તું સૂર્ય છે, તેજોનો સ્વામી.'",
+      "hi": "'हे प्राण, तू तेज से इन्द्र है, और तू रक्षक रुद्र है। तू अंतरिक्ष में विचरता है; तू सूर्य है, ज्योतियों का स्वामी।'" },
+    { "ref": "2.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'O Prana, when you pour down rain, these creatures of yours stand in joy, thinking: there will be food as we desire.'",
+      "gu": "'હે પ્રાણ, જ્યારે તું વર્ષા વરસાવે છે, ત્યારે તારી આ પ્રજાઓ આનંદરૂપ થઈને ઊભી રહે છે, એમ વિચારીને કે ઇચ્છા પ્રમાણે અન્ન થશે.'",
+      "hi": "'हे प्राण, जब तू वर्षा बरसाता है, तब तेरी ये प्रजाएँ आनंदरूप होकर खड़ी रहती हैं, यह सोचकर कि इच्छा के अनुसार अन्न होगा।'" },
+    { "ref": "2.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'O Prana, you are unconsecrated, the solitary rishi, the eater of all, the true lord of the whole world. We are the givers of what you eat; you, Matarishvan, are our father.'",
+      "gu": "'હે પ્રાણ, તું વ્રાત્ય છે, એકર્ષિ છે, સર્વનો ભોક્તા છે, વિશ્વનો સત્પતિ છે. અમે તારા ભોજનના દાતા છીએ; હે માતરિશ્વા, તું અમારો પિતા છે.'",
+      "hi": "'हे प्राण, तू व्रात्य है, एकर्षि है, सबका भोक्ता है, विश्व का सत्पति है। हम तेरे भोजन के दाता हैं; हे मातरिश्वा, तू हमारा पिता है।'" },
+    { "ref": "2.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'That form of yours which is established in speech, in the ear and in the eye, and which extends through the mind, make it auspicious; do not depart.'",
+      "gu": "'તારું જે સ્વરૂપ વાણીમાં, શ્રોત્રમાં અને ચક્ષુમાં પ્રતિષ્ઠિત છે, અને જે મનમાં વ્યાપેલું છે, તેને કલ્યાણકારી કર; ઉત્ક્રમણ ન કર.'",
+      "hi": "'तेरा जो रूप वाणी में, श्रोत्र में और चक्षु में प्रतिष्ठित है, और जो मन में व्याप्त है, उसे कल्याणकारी बना; उत्क्रमण मत कर।'" },
+    { "ref": "2.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "'All this that is established in the three heavens is under the sway of Prana. Protect us as a mother protects her sons, and grant us prosperity and wisdom.'",
+      "gu": "'ત્રિલોકમાં જે કંઈ પ્રતિષ્ઠિત છે તે બધું પ્રાણના વશમાં છે. માતા જેમ પુત્રોની રક્ષા કરે તેમ અમારી રક્ષા કર, અને અમને શ્રી તથા પ્રજ્ઞા આપ.'",
+      "hi": "'तीनों लोकों में जो कुछ प्रतिष्ठित है वह सब प्राण के वश में है। माता जैसे पुत्रों की रक्षा करती है वैसे हमारी रक्षा कर, और हमें श्री तथा प्रज्ञा प्रदान कर।'" }
+  ],
+  "summary": {
+    "gu": "ભાર્ગવના પ્રશ્ન પર પિપ્પલાદ કહે છે કે આકાશ, વાયુ, અગ્નિ, જળ, પૃથ્વી, વાણી, મન, ચક્ષુ અને શ્રોત્ર શરીરને ધારણ કરવાનો દાવો કરે છે, પણ પ્રાણ પોતાને સૌથી શ્રેષ્ઠ કહે છે. પ્રાણ ઊઠવાનો દેખાવ કરે છે ત્યારે બધા ઇન્દ્રિયદેવો તેની સાથે ઊઠે છે, અને તેઓ તેની સ્તુતિ કરે છે. સ્તુતિમાં પ્રાણને અગ્નિ, સૂર્ય, ઇન્દ્ર અને સૌનો આધાર કહ્યો છે, અને માતાની જેમ રક્ષણ કરવાની પ્રાર્થના છે.",
+    "en": "Asked by Bhargava, Pippalada says that space, air, fire, water, earth, speech, mind, eye and ear each claim to sustain the body, but Prana declares himself the greatest. When Prana seems to rise and leave, all the others rise with him, and they praise him. The hymn calls Prana fire, sun and Indra, the support of everything, and prays that he protect us as a mother protects her sons.",
+    "hi": "भार्गव के प्रश्न पर पिप्पलाद कहते हैं कि आकाश, वायु, अग्नि, जल, पृथ्वी, वाणी, मन, चक्षु और श्रोत्र शरीर को धारण करने का दावा करते हैं, पर प्राण स्वयं को सबसे श्रेष्ठ कहता है। जब प्राण उठकर जाता-सा दिखता है, तब सभी उसके साथ उठ जाते हैं और उसकी स्तुति करते हैं। स्तुति में प्राण को अग्नि, सूर्य, इन्द्र और सबका आधार कहा गया है, और माता की भाँति रक्षा करने की प्रार्थना है।"
+  },
+  "keyTeaching": {
+    "gu": "શરીરને ધારણ કરનારા બધા દેવોમાં પ્રાણ શ્રેષ્ઠ છે, કેમ કે તે ઊઠે છે ત્યારે બધા ઊઠે છે અને તે સ્થિર રહે ત્યારે બધા સ્થિર રહે છે.",
+    "en": "Prana is the greatest of the powers that sustain the body, for when he rises all rise, and when he stays all stay.",
+    "hi": "शरीर को धारण करने वाले सब देवों में प्राण श्रेष्ठ है, क्योंकि जब वह उठता है तब सभी उठते हैं और जब वह स्थिर रहता है तब सभी स्थिर रहते हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "પ્રાણે કહ્યું કે શરીરને ધારણ કરવામાં તેની કોઈ ભૂમિકા નથી.", "en": "Prana said that he has no part in sustaining the body.", "hi": "प्राण ने कहा कि शरीर को धारण करने में उसकी कोई भूमिका नहीं है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "પ્રાણે કહ્યું કે હું જ મારી જાતને પાંચ પ્રકારે વિભક્ત કરીને આ શરીરને ધારણ કરું છું.", "en": "Prana said it is he alone who, dividing himself fivefold, sustains this body.", "hi": "प्राण ने कहा कि मैं ही अपने को पाँच प्रकार से विभक्त करके इस शरीर को धारण करता हूँ।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "જ્યારે પ્રાણ ઊઠે છે ત્યારે બાકીના બધા પણ ઊઠે છે.", "en": "When Prana rises up, all the others rise up too.", "hi": "जब प्राण उठता है तब बाकी सभी भी उठते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે ઊઠે છે ત્યારે બીજા બધા જ ઊઠે છે અને તે સ્થિર થાય ત્યારે બધા સ્થિર થાય છે.", "en": "The text says that when he rises all the others rise, and when he settles all settle.", "hi": "ग्रंथ कहता है कि जब वह उठता है तब अन्य सभी उठते हैं और जब वह स्थिर होता है तब सभी स्थिर होते हैं।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "પ્રાણના ઊઠવાની સાથે બીજાઓના ઊઠવાનું કયા દૃષ્ટાંતથી સમજાવ્યું છે?", "en": "By which comparison is the rising of the others with Prana explained?", "hi": "प्राण के उठने के साथ दूसरों के उठने को किस दृष्टांत से समझाया गया है?" },
+      "options": { "gu": ["નદીઓ સમુદ્રમાં મળે છે તેમ", "દોરીથી બંધાયેલા પક્ષીની જેમ", "રાજા મધમાખી ઊઠે ત્યારે બધી મધમાખીઓ ઊઠે છે તેમ", "રથના અશ્વોની જેમ"], "en": ["Rivers flowing into the sea", "A bird tied by a string", "All the bees rising when the king bee rises", "The horses of a chariot"], "hi": ["नदियाँ समुद्र में मिलती हैं वैसे", "डोरी से बँधे पक्षी की भाँति", "राजा मधुमक्खी के उठने पर सब मधुमक्खियाँ उठती हैं वैसे", "रथ के घोड़ों की भाँति"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જેમ રાજા મધમાખી ઊઠે ત્યારે બધી મધમાખીઓ ઊઠે છે, તેમ વાણી, મન, ચક્ષુ અને શ્રોત્ર પણ.", "en": "The text says that as all the bees rise when the king bee rises, so do speech, mind, eye and ear.", "hi": "ग्रंथ कहता है कि जैसे राजा मधुमक्खी के उठने पर सब मधुमक्खियाँ उठती हैं, वैसे वाणी, मन, चक्षु और श्रोत्र भी।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "પ્રાણમાં બધું કેવી રીતે પ્રતિષ્ઠિત છે એમ કહ્યું છે?", "en": "How is everything said to be established in Prana?", "hi": "प्राण में सब कुछ किस प्रकार प्रतिष्ठित कहा गया है?" },
+      "options": { "gu": ["બીજની અંદર વૃક્ષની જેમ", "રથના ચક્રના નાભમાં આરાઓની જેમ", "સમુદ્રમાં તરંગોની જેમ", "આકાશમાં તારાઓની જેમ"], "en": ["Like a tree within a seed", "Like spokes in the hub of a chariot wheel", "Like waves in the sea", "Like stars in the sky"], "hi": ["बीज में वृक्ष की भाँति", "रथ के चक्र की नाभि में अरों की भाँति", "समुद्र में तरंगों की भाँति", "आकाश में तारों की भाँति"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: રથના ચક્રના નાભમાં આરાઓની જેમ બધું પ્રાણમાં પ્રતિષ્ઠિત છે.", "en": "The text says: as spokes in the hub of a chariot wheel, everything is established in Prana.", "hi": "ग्रंथ कहता है: रथ के चक्र की नाभि में अरों की भाँति सब कुछ प्राण में प्रतिष्ठित है।" }
+    }
+  ]
+}

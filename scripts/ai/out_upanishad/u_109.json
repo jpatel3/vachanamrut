@@ -1,0 +1,94 @@
+{
+  "id": 109,
+  "title": { "en": "The Eight Graspers and Death's Food", "gu": "આઠ ગ્રહ અને મૃત્યુનું અન્ન", "hi": "आठ ग्रह और मृत्यु का अन्न" },
+  "units": [
+    { "ref": "3.2.1", "speaker": { "en": "Artabhaga", "gu": "આર્તભાગ", "hi": "आर्तभाग" }, "type": "question",
+      "en": "Then Artabhaga of the line of Jaratkaru asked him. 'Yajnavalkya,' he said, 'how many are the grahas (graspers), and how many the atigrahas (over-graspers)?' 'There are eight grahas and eight atigrahas,' he replied. 'Those eight grahas and eight atigrahas, which are they?'",
+      "gu": "પછી જરત્કારુ કુળના આર્તભાગે તેમને પૂછ્યું. તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, કેટલા ગ્રહ (ગ્રહણ કરનાર) છે અને કેટલા અતિગ્રહ (અતિ ગ્રહણ કરનાર) છે?' તેમણે કહ્યું: 'આઠ ગ્રહ છે અને આઠ અતિગ્રહ છે.' 'જે આ આઠ ગ્રહ અને આઠ અતિગ્રહ છે, તે કયા છે?'",
+      "hi": "फिर जरत्कारु वंश के आर्तभाग ने उनसे पूछा। उसने कहा: 'याज्ञवल्क्य, कितने ग्रह (ग्रहण करने वाले) हैं और कितने अतिग्रह (अति ग्रहण करने वाले) हैं?' उन्होंने कहा: 'आठ ग्रह हैं और आठ अतिग्रह हैं।' 'जो ये आठ ग्रह और आठ अतिग्रह हैं, वे कौन-से हैं?'" },
+    { "ref": "3.2.2", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Prana is a graha. It is seized by apana, the atigraha; for it is with prana that one smells odours.",
+      "gu": "પ્રાણ ગ્રહ છે. તે અપાન રૂપી અતિગ્રહથી પકડાયેલો છે; કારણ કે પ્રાણથી જ માણસ ગંધોને સૂંઘે છે.",
+      "hi": "प्राण ग्रह है। वह अपान रूपी अतिग्रह से पकड़ा हुआ है; क्योंकि प्राण से ही मनुष्य गंधों को सूँघता है।" },
+    { "ref": "3.2.3", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Speech is a graha. It is seized by name, the atigraha; for it is with speech that one utters names.",
+      "gu": "વાણી ગ્રહ છે. તે નામ રૂપી અતિગ્રહથી પકડાયેલી છે; કારણ કે વાણીથી જ માણસ નામોને ઉચ્ચારે છે.",
+      "hi": "वाणी ग्रह है। वह नाम रूपी अतिग्रह से पकड़ी हुई है; क्योंकि वाणी से ही मनुष्य नामों का उच्चारण करता है।" },
+    { "ref": "3.2.4", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The tongue is a graha. It is seized by taste, the atigraha; for it is with the tongue that one knows tastes.",
+      "gu": "જીભ ગ્રહ છે. તે રસ રૂપી અતિગ્રહથી પકડાયેલી છે; કારણ કે જીભથી જ માણસ રસોને જાણે છે.",
+      "hi": "जिह्वा ग्रह है। वह रस रूपी अतिग्रह से पकड़ी हुई है; क्योंकि जिह्वा से ही मनुष्य रसों को जानता है।" },
+    { "ref": "3.2.5", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The eye is a graha. It is seized by form, the atigraha; for it is with the eye that one sees forms.",
+      "gu": "ચક્ષુ ગ્રહ છે. તે રૂપ રૂપી અતિગ્રહથી પકડાયેલું છે; કારણ કે ચક્ષુથી જ માણસ રૂપોને જુએ છે.",
+      "hi": "चक्षु ग्रह है। वह रूप रूपी अतिग्रह से पकड़ा हुआ है; क्योंकि चक्षु से ही मनुष्य रूपों को देखता है।" },
+    { "ref": "3.2.6", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The ear is a graha. It is seized by sound, the atigraha; for it is with the ear that one hears sounds.",
+      "gu": "કાન ગ્રહ છે. તે શબ્દ રૂપી અતિગ્રહથી પકડાયેલો છે; કારણ કે કાનથી જ માણસ શબ્દો સાંભળે છે.",
+      "hi": "श्रोत्र ग्रह है। वह शब्द रूपी अतिग्रह से पकड़ा हुआ है; क्योंकि श्रोत्र से ही मनुष्य शब्दों को सुनता है।" },
+    { "ref": "3.2.7", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The mind is a graha. It is seized by desire, the atigraha; for it is with the mind that one desires desires.",
+      "gu": "મન ગ્રહ છે. તે કામના રૂપી અતિગ્રહથી પકડાયેલું છે; કારણ કે મનથી જ માણસ કામનાઓ કરે છે.",
+      "hi": "मन ग्रह है। वह कामना रूपी अतिग्रह से पकड़ा हुआ है; क्योंकि मन से ही मनुष्य कामनाएँ करता है।" },
+    { "ref": "3.2.8", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The two hands are a graha. They are seized by action, the atigraha; for it is with the two hands that one performs action.",
+      "gu": "બે હાથ ગ્રહ છે. તે કર્મ રૂપી અતિગ્રહથી પકડાયેલા છે; કારણ કે બે હાથથી જ માણસ કર્મ કરે છે.",
+      "hi": "दोनों हाथ ग्रह हैं। वे कर्म रूपी अतिग्रह से पकड़े हुए हैं; क्योंकि दोनों हाथों से ही मनुष्य कर्म करता है।" },
+    { "ref": "3.2.9", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "The skin is a graha. It is seized by touch, the atigraha; for it is with the skin that one knows touches. Thus there are eight grahas and eight atigrahas.",
+      "gu": "ત્વચા ગ્રહ છે. તે સ્પર્શ રૂપી અતિગ્રહથી પકડાયેલી છે; કારણ કે ત્વચાથી જ માણસ સ્પર્શોને જાણે છે. આમ આઠ ગ્રહ અને આઠ અતિગ્રહ છે.",
+      "hi": "त्वचा ग्रह है। वह स्पर्श रूपी अतिग्रह से पकड़ी हुई है; क्योंकि त्वचा से ही मनुष्य स्पर्शों को जानता है। इस प्रकार आठ ग्रह और आठ अतिग्रह हैं।" },
+    { "ref": "3.2.10", "speaker": { "en": "Artabhaga", "gu": "આર્તભાગ", "hi": "आर्तभाग" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'since all this is the food of death, what deity is it whose food death is?' 'Fire is death; it is the food of the waters. He conquers death again.'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, આ સર્વ મૃત્યુનું અન્ન છે, તો તે કયા દેવતા છે જેનું અન્ન મૃત્યુ છે?' 'અગ્નિ જ મૃત્યુ છે; તે જળનું અન્ન છે. તે ફરીથી મૃત્યુને જીતે છે.'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, यह सब मृत्यु का अन्न है, तो वह कौन-सा देवता है जिसका अन्न मृत्यु है?' 'अग्नि ही मृत्यु है; वह जल का अन्न है। वह पुनः मृत्यु को जीत लेता है।'" },
+    { "ref": "3.2.11", "speaker": { "en": "Artabhaga", "gu": "આર્તભાગ", "hi": "आर्तभाग" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'when this person dies, do the pranas rise up out of him, or not?' 'No,' said Yajnavalkya. 'They gather together right here. He swells up, he is inflated; inflated, the dead man lies.'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, જ્યારે આ પુરુષ મૃત્યુ પામે છે, ત્યારે તેના પ્રાણો તેમાંથી ઉપર નીકળી જાય છે કે નહિ?' યાજ્ઞવલ્ક્યે કહ્યું: 'ના. તેઓ અહીં જ એકત્ર થઈ જાય છે. તે ફૂલે છે, તે ફુલાય છે; ફુલાયેલો મૃત માણસ પડ્યો રહે છે.'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, जब यह पुरुष मरता है, तब उसके प्राण उससे ऊपर निकल जाते हैं या नहीं?' याज्ञवल्क्य ने कहा: 'नहीं। वे यहीं एकत्र हो जाते हैं। वह फूलता है, वह फुलाया जाता है; फुलाया हुआ मृत पड़ा रहता है।'" },
+    { "ref": "3.2.12", "speaker": { "en": "Artabhaga", "gu": "આર્તભાગ", "hi": "आर्तभाग" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'when this person dies, what does not leave him?' 'Name,' he said. 'Name is endless, endless are the Vishvedevas. By it he wins an endless world.'",
+      "gu": "તેણે કહ્યું: 'યાજ્ઞવલ્ક્ય, જ્યારે આ પુરુષ મૃત્યુ પામે છે, ત્યારે તેને શું છોડતું નથી?' 'નામ,' તેમણે કહ્યું. 'નામ અનંત છે, વિશ્વેદેવો અનંત છે. તેનાથી તે અનંત લોકને જીતે છે.'",
+      "hi": "उसने कहा: 'याज्ञवल्क्य, जब यह पुरुष मरता है, तब उसे क्या नहीं छोड़ता?' 'नाम,' उन्होंने कहा। 'नाम अनंत है, विश्वेदेव अनंत हैं। उससे वह अनंत लोक को जीतता है।'" },
+    { "ref": "3.2.13", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "'Yajnavalkya,' he said, 'when the speech of this dead person goes into fire, his breath into wind, his eye into the sun, his mind into the moon, his ear into the quarters, his body into the earth, his self into space, the hairs of his body into plants, the hairs of his head into trees, and his blood and seed are placed in the waters, where then is this person?' 'Take my hand, dear Artabhaga. We two alone shall know of this; it is not for us to speak of it in a crowd.' The two went aside and conferred. What they spoke of was action; and what they praised was action. One becomes good by good action, and bad by bad action. Thereupon Artabhaga of the line of Jaratkaru fell silent.",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'જ્યારે આ મૃત પુરુષની વાણી અગ્નિમાં, પ્રાણ વાયુમાં, ચક્ષુ સૂર્યમાં, મન ચંદ્રમાં, કાન દિશાઓમાં, શરીર પૃથ્વીમાં, આત્મા આકાશમાં, રોમ ઔષધિઓમાં, કેશ વનસ્પતિઓમાં જાય છે, અને લોહી તથા વીર્ય જળમાં મૂકાય છે, ત્યારે આ પુરુષ ક્યાં રહે છે?' 'હે સૌમ્ય આર્તભાગ, મારો હાથ પકડ. આપણે બે જ આનું જ્ઞાન મેળવીશું; આ વાત સભામાં કહેવાની નથી.' તે બંને બહાર જઈને મંત્રણા કરવા લાગ્યા. તેમણે જે કહ્યું તે કર્મ વિશે જ કહ્યું; અને જેની પ્રશંસા કરી તે કર્મની જ પ્રશંસા કરી. માણસ પુણ્ય કર્મથી પુણ્યશાળી થાય છે અને પાપ કર્મથી પાપી થાય છે. ત્યારે જરત્કારુ કુળના આર્તભાગ મૌન થઈ ગયા.",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'जब इस मृत पुरुष की वाणी अग्नि में, प्राण वायु में, चक्षु सूर्य में, मन चंद्रमा में, श्रोत्र दिशाओं में, शरीर पृथ्वी में, आत्मा आकाश में, रोम औषधियों में, केश वनस्पतियों में चले जाते हैं, और रक्त तथा वीर्य जल में रखे जाते हैं, तब यह पुरुष कहाँ रहता है?' 'हे सौम्य आर्तभाग, मेरा हाथ पकड़ो। हम दोनों ही इसे जानेंगे; यह बात सभा में कहने की नहीं है।' वे दोनों बाहर जाकर मंत्रणा करने लगे। उन्होंने जो कहा वह कर्म के विषय में ही कहा; और जिसकी प्रशंसा की वह कर्म की ही प्रशंसा की। मनुष्य पुण्य कर्म से पुण्यात्मा होता है और पाप कर्म से पापी। तब जरत्कारु वंश के आर्तभाग मौन हो गए." }
+  ],
+  "summary": {
+    "gu": "આર્તભાગ યાજ્ઞવલ્ક્યને આઠ ગ્રહ અને આઠ અતિગ્રહ વિશે પૂછે છે, અને તેઓ પ્રાણ, વાણી, જીભ, ચક્ષુ, કાન, મન, હાથ અને ત્વચાને તેમના વિષયો સાથે જોડીને સમજાવે છે. પછી મૃત્યુ, પ્રાણોના જવા અને મૃત્યુ પછી શું રહે છે તે વિશે પ્રશ્નો થાય છે. અંતે બંને એકાંતમાં જઈને વાત કરે છે અને કર્મની જ વાત કહે છે.",
+    "en": "Artabhaga asks Yajnavalkya about the eight grahas and eight atigrahas, and he pairs breath, speech, tongue, eye, ear, mind, hands and skin with their objects. Questions follow about death, whether the pranas depart, and what remains after dying. At the end the two withdraw privately, and what they speak of is action.",
+    "hi": "आर्तभाग याज्ञवल्क्य से आठ ग्रह और आठ अतिग्रह के विषय में पूछता है, और वे प्राण, वाणी, जिह्वा, चक्षु, श्रोत्र, मन, हाथ और त्वचा को उनके विषयों से जोड़कर समझाते हैं। फिर मृत्यु, प्राणों के जाने और मृत्यु के बाद क्या रहता है, इस पर प्रश्न होते हैं। अंत में दोनों एकांत में जाकर बात करते हैं और कर्म की ही बात कहते हैं."
+  },
+  "keyTeaching": {
+    "gu": "દરેક ઇન્દ્રિય પોતાના વિષયથી બંધાયેલી છે, અને પુણ્ય કર્મથી પુણ્યશાળી તથા પાપ કર્મથી પાપી થવાય છે.",
+    "en": "Each organ is seized by its object, and one becomes good by good action and bad by bad action.",
+    "hi": "प्रत्येक इंद्रिय अपने विषय से बँधी है, और पुण्य कर्म से पुण्यात्मा तथा पाप कर्म से पापी होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે ગ્રહ છ છે.", "en": "Yajnavalkya said that there are six grahas.", "hi": "याज्ञवल्क्य ने कहा कि ग्रह छह हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આઠ ગ્રહ છે અને આઠ અતિગ્રહ છે.'", "en": "He said: 'There are eight grahas and eight atigrahas.'", "hi": "उन्होंने कहा: 'आठ ग्रह हैं और आठ अतिग्रह हैं।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર જીભ રસ રૂપી અતિગ્રહથી પકડાયેલી છે.", "en": "According to Yajnavalkya, the tongue is seized by taste.", "hi": "याज्ञवल्क्य के अनुसार जिह्वा रस रूपी अतिग्रह से पकड़ी हुई है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે જીભ રસથી પકડાયેલી છે, કારણ કે જીભથી માણસ રસોને જાણે છે.", "en": "He said the tongue is seized by taste, for it is with the tongue that one knows tastes.", "hi": "उन्होंने कहा कि जिह्वा रस से पकड़ी हुई है, क्योंकि जिह्वा से मनुष्य रसों को जानता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર મૃત્યુ કયા દેવતાનું અન્ન છે?", "en": "According to Yajnavalkya, death is the food of which deity?", "hi": "याज्ञवल्क्य के अनुसार मृत्यु किस देवता का अन्न है?" },
+      "options": { "gu": ["વાયુ", "સૂર્ય", "જળ", "ચંદ્ર"], "en": ["Wind", "The sun", "The waters", "The moon"], "hi": ["वायु", "सूर्य", "जल", "चंद्रमा"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'અગ્નિ જ મૃત્યુ છે; તે જળનું અન્ન છે.'", "en": "He said: 'Fire is death; it is the food of the waters.'", "hi": "उन्होंने कहा: 'अग्नि ही मृत्यु है; वह जल का अन्न है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "મૃત્યુ પામતા પુરુષને શું છોડતું નથી?", "en": "What does not leave a person when he dies?", "hi": "मरते हुए पुरुष को क्या नहीं छोड़ता?" },
+      "options": { "gu": ["ધન", "શરીર", "મિત્રો", "નામ"], "en": ["Wealth", "The body", "Friends", "Name"], "hi": ["धन", "शरीर", "मित्र", "नाम"] },
+      "explanation": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું: 'નામ,' અને કહ્યું કે નામ અનંત છે.", "en": "Yajnavalkya answered 'Name', and said that name is endless.", "hi": "याज्ञवल्क्य ने कहा: 'नाम', और कहा कि नाम अनंत है।" }
+    }
+  ]
+}

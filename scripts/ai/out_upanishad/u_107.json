@@ -1,0 +1,62 @@
+{
+  "id": 107,
+  "title": { "en": "Janaka's Assembly and Ashvala's Questions", "gu": "જનકની સભા અને અશ્વલના પ્રશ્નો", "hi": "जनक की सभा और अश्वल के प्रश्न" },
+  "units": [
+    { "ref": "3.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Janaka of Videha performed a sacrifice with abundant gifts. Brahmins of the Kurus and the Panchalas had gathered there. Janaka of Videha wished to know which of these Brahmins was the most learned. He penned up a thousand cows; ten padas were tied to the horns of each.",
+      "gu": "વિદેહના જનકે ઘણી દક્ષિણાવાળો યજ્ઞ કર્યો. ત્યાં કુરુ અને પંચાલ દેશોના બ્રાહ્મણો એકત્ર થયા હતા. વિદેહના જનકને જાણવાની ઇચ્છા થઈ કે આ બ્રાહ્મણોમાં કોણ સૌથી વધુ વિદ્વાન છે. તેણે હજાર ગાયો વાડામાં રોકી; દરેકનાં શિંગડાં સાથે દસ-દસ પાદ બાંધેલા હતા.",
+      "hi": "विदेह के जनक ने बहुत दक्षिणा वाला यज्ञ किया। वहाँ कुरु और पंचाल देशों के ब्राह्मण एकत्र हुए थे। विदेह के जनक को जानने की इच्छा हुई कि इन ब्राह्मणों में सबसे अधिक विद्वान कौन है। उसने एक हजार गायों को बाड़े में रोका; प्रत्येक के सींगों पर दस-दस पाद बँधे थे।" },
+    { "ref": "3.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He said to them: 'Venerable Brahmins, whoever among you is the best knower of Brahman, let him drive off these cows.' Those Brahmins did not dare. Then Yajnavalkya said to his own student: 'Dear one, drive these off, O Samashravas.' He drove them off. The Brahmins grew angry: 'How can he call himself the best knower of Brahman among us?' Now Ashvala was the hotri priest of Janaka of Videha. He asked him: 'Are you, Yajnavalkya, indeed the best knower of Brahman among us?' He said: 'We bow to the best knower of Brahman; we are only desirous of cows.' Thereupon Ashvala the hotri resolved to question him.",
+      "gu": "તેણે તેમને કહ્યું: 'પૂજ્ય બ્રાહ્મણો, તમારામાં જે બ્રહ્મનિષ્ઠ (બ્રહ્મને સૌથી સારી રીતે જાણનાર) હોય તે આ ગાયોને હાંકી જાય.' તે બ્રાહ્મણોએ હિંમત કરી નહીં. ત્યારે યાજ્ઞવલ્ક્યે પોતાના બ્રહ્મચારીને કહ્યું: 'હે સૌમ્ય, હે સામશ્રવા, આમને હાંકી જા.' તેણે તેમને હાંકી. બ્રાહ્મણો ક્રોધે ભરાયા: 'આપણામાં તે બ્રહ્મનિષ્ઠ પોતાને કેમ કહે?' હવે વિદેહના જનકનો હોતા અશ્વલ હતો. તેણે તેમને પૂછ્યું: 'યાજ્ઞવલ્ક્ય, શું તમે જ ખરેખર આપણામાં બ્રહ્મનિષ્ઠ છો?' તેમણે કહ્યું: 'જે બ્રહ્મનિષ્ઠ છે તેને અમે નમસ્કાર કરીએ છીએ; અમે તો ગાયોની ઇચ્છાવાળા જ છીએ.' ત્યારે હોતા અશ્વલે તેમને ત્યાં જ પૂછવાનો નિશ્ચય કર્યો.",
+      "hi": "उसने उनसे कहा: 'पूज्य ब्राह्मणो, आप में जो ब्रह्मनिष्ठ (ब्रह्म को सबसे अच्छी तरह जानने वाला) हो, वह इन गायों को हाँक ले जाए।' उन ब्राह्मणों ने साहस नहीं किया। तब याज्ञवल्क्य ने अपने ब्रह्मचारी से कहा: 'हे सौम्य, हे सामश्रवा, इन्हें हाँक ले जा।' उसने उन्हें हाँक दिया। ब्राह्मण क्रोधित हुए: 'हममें वह अपने को ब्रह्मनिष्ठ कैसे कहे?' अब विदेह के जनक का होता अश्वल था। उसने उनसे पूछा: 'याज्ञवल्क्य, क्या आप ही सचमुच हममें ब्रह्मनिष्ठ हैं?' उन्होंने कहा: 'जो ब्रह्मनिष्ठ है उसे हम नमस्कार करते हैं; हम तो गायों की इच्छा वाले ही हैं।' तब होता अश्वल ने उन्हें वहीं पूछने का निश्चय किया।" },
+    { "ref": "3.1.3", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'since all this is seized by death, all is overtaken by death, by what does the sacrificer free himself from the seizure of death?' 'By the hotri priest, by fire, by speech. Speech indeed is the hotri of the sacrifice. This speech is this fire; it is the hotri; it is freedom, it is complete freedom.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આ સર્વ મૃત્યુથી પકડાયેલું છે, સર્વ મૃત્યુથી ઘેરાયેલું છે; તો યજમાન કોના વડે મૃત્યુની પકડમાંથી છૂટે છે?' 'હોતા ઋત્વિજ વડે, અગ્નિ વડે, વાણી વડે. વાણી જ યજ્ઞનો હોતા છે. આ જે વાણી છે તે આ અગ્નિ છે, તે હોતા છે, તે મુક્તિ છે, તે અતિમુક્તિ છે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'यह सब मृत्यु से पकड़ा हुआ है, सब मृत्यु से घिरा हुआ है; तो यजमान किसके द्वारा मृत्यु की पकड़ से छूटता है?' 'होता ऋत्विज के द्वारा, अग्नि के द्वारा, वाणी के द्वारा। वाणी ही यज्ञ की होता है। यह जो वाणी है वही यह अग्नि है, वही होता है, वही मुक्ति है, वही अतिमुक्ति है।'" },
+    { "ref": "3.1.4", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'since all this is seized by day and night, all is overtaken by day and night, by what does the sacrificer free himself from the seizure of day and night?' 'By the adhvaryu priest, by the eye, by the sun. The eye indeed is the adhvaryu of the sacrifice. This eye is that sun; it is the adhvaryu; it is freedom, it is complete freedom.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આ સર્વ અહોરાત્રથી પકડાયેલું છે, સર્વ અહોરાત્રથી ઘેરાયેલું છે; તો યજમાન કોના વડે અહોરાત્રની પકડમાંથી છૂટે છે?' 'અધ્વર્યુ ઋત્વિજ વડે, ચક્ષુ વડે, આદિત્ય વડે. ચક્ષુ જ યજ્ઞનો અધ્વર્યુ છે. આ જે ચક્ષુ છે તે પેલો આદિત્ય છે, તે અધ્વર્યુ છે, તે મુક્તિ છે, તે અતિમુક્તિ છે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'यह सब अहोरात्र से पकड़ा हुआ है, सब अहोरात्र से घिरा हुआ है; तो यजमान किसके द्वारा अहोरात्र की पकड़ से छूटता है?' 'अध्वर्यु ऋत्विज के द्वारा, चक्षु के द्वारा, आदित्य के द्वारा। चक्षु ही यज्ञ का अध्वर्यु है। यह जो चक्षु है वही वह आदित्य है, वही अध्वर्यु है, वही मुक्ति है, वही अतिमुक्ति है।'" },
+    { "ref": "3.1.5", "speaker": { "en": "Ashvala", "gu": "અશ્વલ", "hi": "अश्वल" }, "type": "question",
+      "en": "'Yajnavalkya,' he said, 'since all this is seized by the bright and the dark fortnights, all is overtaken by them, by what does the sacrificer free himself from the seizure of the bright and the dark fortnights?' 'By the udgatri priest, by the wind, by prana. Prana indeed is the udgatri of the sacrifice. This prana is that wind; it is the udgatri; it is freedom, it is complete freedom.'",
+      "gu": "'યાજ્ઞવલ્ક્ય,' તેણે કહ્યું, 'આ સર્વ પૂર્વપક્ષ અને અપરપક્ષ (શુક્લ અને કૃષ્ણ પક્ષ)થી પકડાયેલું છે, સર્વ તેમનાથી ઘેરાયેલું છે; તો યજમાન કોના વડે પૂર્વપક્ષ અને અપરપક્ષની પકડમાંથી છૂટે છે?' 'ઉદ્ગાતા ઋત્વિજ વડે, વાયુ વડે, પ્રાણ વડે. પ્રાણ જ યજ્ઞનો ઉદ્ગાતા છે. આ જે પ્રાણ છે તે વાયુ છે, તે ઉદ્ગાતા છે, તે મુક્તિ છે, તે અતિમુક્તિ છે.'",
+      "hi": "'याज्ञवल्क्य,' उसने कहा, 'यह सब पूर्वपक्ष और अपरपक्ष (शुक्ल और कृष्ण पक्ष) से पकड़ा हुआ है, सब उनसे घिरा हुआ है; तो यजमान किसके द्वारा पूर्वपक्ष और अपरपक्ष की पकड़ से छूटता है?' 'उद्गाता ऋत्विज के द्वारा, वायु के द्वारा, प्राण के द्वारा। प्राण ही यज्ञ का उद्गाता है। यह जो प्राण है वही वायु है, वही उद्गाता है, वही मुक्ति है, वही अतिमुक्ति है।'" }
+  ],
+  "summary": {
+    "gu": "જનક હજાર ગાયો મૂકીને શ્રેષ્ઠ બ્રહ્મનિષ્ઠને તે લઈ જવા કહે છે, અને યાજ્ઞવલ્ક્ય પોતાના શિષ્યને ગાયો હાંકી જવા કહે છે. બ્રાહ્મણો રોષે ભરાય છે અને હોતા અશ્વલ તેમને પ્રશ્નો પૂછવા લાગે છે. તે પૂછે છે કે યજમાન મૃત્યુ, અહોરાત્ર અને બે પક્ષોની પકડમાંથી કેવી રીતે છૂટે, અને યાજ્ઞવલ્ક્ય વાણી-અગ્નિ, ચક્ષુ-આદિત્ય અને પ્રાણ-વાયુનો ઉત્તર આપે છે.",
+    "en": "Janaka sets out a thousand cows for the best knower of Brahman, and Yajnavalkya has his student drive them off. The Brahmins grow angry, and the hotri Ashvala begins to question him. He asks how the sacrificer is freed from the grip of death, of day and night, and of the two fortnights, and Yajnavalkya answers with speech and fire, the eye and the sun, prana and the wind.",
+    "hi": "जनक एक हजार गायें रखकर श्रेष्ठ ब्रह्मनिष्ठ को उन्हें ले जाने को कहते हैं, और याज्ञवल्क्य अपने शिष्य से गायें हँकवा देते हैं। ब्राह्मण क्रुद्ध होते हैं और होता अश्वल उनसे प्रश्न पूछने लगते हैं। वे पूछते हैं कि यजमान मृत्यु, अहोरात्र और दो पक्षों की पकड़ से कैसे छूटे, और याज्ञवल्क्य वाणी-अग्नि, चक्षु-आदित्य और प्राण-वायु से उत्तर देते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "વાણી, ચક્ષુ અને પ્રાણ ઋત્વિજો છે જેમના વડે યજમાન મૃત્યુ અને કાળની પકડમાંથી છૂટે છે.",
+    "en": "Speech, the eye and prana are the priests by which the sacrificer is freed from the grip of death and time.",
+    "hi": "वाणी, चक्षु और प्राण वे ऋत्विज हैं जिनसे यजमान मृत्यु और काल की पकड़ से छूटता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અન્ય બ્રાહ્મણોએ સૌ પહેલાં ગાયો હાંકી લીધી.", "en": "The other Brahmins were the first to drive off the cows.", "hi": "अन्य ब्राह्मणों ने सबसे पहले गायें हाँक लीं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે બ્રાહ્મણોએ હિંમત કરી નહીં; યાજ્ઞવલ્ક્યના શિષ્યે ગાયો હાંકી.", "en": "The text says those Brahmins did not dare; Yajnavalkya's student drove them off.", "hi": "ग्रंथ कहता है कि उन ब्राह्मणों ने साहस नहीं किया; याज्ञवल्क्य के शिष्य ने गायें हाँकीं।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્ય અનુસાર ચક્ષુ યજ્ઞનો અધ્વર્યુ છે.", "en": "According to Yajnavalkya, the eye is the adhvaryu of the sacrifice.", "hi": "याज्ञवल्क्य के अनुसार चक्षु यज्ञ का अध्वर्यु है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'ચક્ષુ જ યજ્ઞનો અધ્વર્યુ છે.'", "en": "He said: 'The eye indeed is the adhvaryu of the sacrifice.'", "hi": "उन्होंने कहा: 'चक्षु ही यज्ञ का अध्वर्यु है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "યજમાન મૃત્યુની પકડમાંથી કોના વડે છૂટે છે?", "en": "By what does the sacrificer free himself from the seizure of death?", "hi": "यजमान मृत्यु की पकड़ से किसके द्वारा छूटता है?" },
+      "options": { "gu": ["પ્રાણ અને વાયુ વડે", "ચક્ષુ અને આદિત્ય વડે", "હોતા, અગ્નિ અને વાણી વડે", "મન અને ચંદ્ર વડે"], "en": ["By prana and the wind", "By the eye and the sun", "By the hotri, fire and speech", "By the mind and the moon"], "hi": ["प्राण और वायु से", "चक्षु और आदित्य से", "होता, अग्नि और वाणी से", "मन और चंद्र से"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'હોતા ઋત્વિજ વડે, અગ્નિ વડે, વાણી વડે.'", "en": "He said: 'By the hotri priest, by fire, by speech.'", "hi": "उन्होंने कहा: 'होता ऋत्विज के द्वारा, अग्नि के द्वारा, वाणी के द्वारा।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "અશ્વલ કોણ હતો?", "en": "Who was Ashvala?", "hi": "अश्वल कौन था?" },
+      "options": { "gu": ["યાજ્ઞવલ્ક્યનો શિષ્ય", "જનકનો હોતા", "કુરુ દેશનો રાજા", "પંચાલ દેશનો બ્રાહ્મણ"], "en": ["A student of Yajnavalkya", "The hotri priest of Janaka", "A king of the Kurus", "A Brahmin of the Panchalas"], "hi": ["याज्ञवल्क्य का शिष्य", "जनक का होता", "कुरु देश का राजा", "पंचाल देश का ब्राह्मण"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'વિદેહના જનકનો હોતા અશ્વલ હતો.'", "en": "The text says: 'Ashvala was the hotri priest of Janaka of Videha.'", "hi": "ग्रंथ कहता है: 'विदेह के जनक का होता अश्वल था।'" }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": 62,
+  "title": { "en": "The Six Seekers and King Ashvapati", "gu": "છ જિજ્ઞાસુઓ અને રાજા અશ્વપતિ", "hi": "छह जिज्ञासु और राजा अश्वपति" },
+  "units": [
+    { "ref": "5.11.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Prachinashala Aupamanyava, Satyayajna Paulushi, Indradyumna Bhallaveya, Jana Sharkarakshya and Budila Ashvatarashvi, those great householders and great scholars of the Veda, came together and inquired: 'What is the Self? What is Brahman?'",
+      "gu": "પ્રાચીનશાલ ઔપમન્યવ, સત્યયજ્ઞ પૌલુષિ, ઇન્દ્રદ્યુમ્ન ભાલ્લવેય, જન શાર્કરાક્ષ્ય અને બુડિલ આશ્વતરાશ્વિ, એ મહાગૃહસ્થો અને મહાશ્રોત્રિયોએ ભેગા મળીને વિચારણા કરી: 'આત્મા શું છે? બ્રહ્મ શું છે?'",
+      "hi": "प्राचीनशाल औपमन्यव, सत्ययज्ञ पौलुषि, इन्द्रद्युम्न भाल्लवेय, जन शार्कराक्ष्य और बुडिल आश्वतराश्वि, इन महागृहस्थों और महाश्रोत्रियों ने एकत्र होकर विचार किया: 'आत्मा क्या है? ब्रह्म क्या है?'" },
+    { "ref": "5.11.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "They concluded: 'Venerable ones, this Uddalaka Aruni at present studies this Self, Vaishvanara. Come, let us go to him.' And they went to him.",
+      "gu": "તેમણે નક્કી કર્યું: 'પૂજ્ય જનો, આ ઉદ્દાલક આરુણિ હાલ આ વૈશ્વાનર આત્માનું અધ્યયન કરે છે. ચાલો, આપણે તેમની પાસે જઈએ.' અને તેઓ તેમની પાસે ગયા.",
+      "hi": "उन्होंने निश्चय किया: 'पूज्यो, ये उद्दालक आरुणि इस समय इस वैश्वानर आत्मा का अध्ययन करते हैं। आओ, हम उनके पास चलें।' और वे उनके पास गए।" },
+    { "ref": "5.11.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He reflected: 'These great householders and great scholars will question me, and I shall not be able to answer them fully. Come, let me direct them to another.'",
+      "gu": "તેણે વિચાર્યું: 'આ મહાગૃહસ્થ અને મહાશ્રોત્રિયો મને પ્રશ્ન પૂછશે, અને હું તેમને સંપૂર્ણ ઉત્તર આપી શકીશ નહીં. ચાલો, હું તેમને બીજા કોઈ પાસે જવાનું કહું.'",
+      "hi": "उसने विचार किया: 'ये महागृहस्थ और महाश्रोत्रिय मुझसे प्रश्न करेंगे, और मैं उन्हें पूरा उत्तर नहीं दे पाऊँगा। आओ, मैं उन्हें किसी दूसरे के पास जाने का उपदेश दूँ।'" },
+    { "ref": "5.11.4", "speaker": { "en": "Uddalaka Aruni", "gu": "ઉદ્દાલક આરુણિ", "hi": "उद्दालक आरुणि" }, "type": "answer",
+      "en": "He said to them: 'Venerable ones, this Ashvapati Kaikeya at present studies this Self, Vaishvanara. Come, let us go to him.' And they went to him.",
+      "gu": "તેણે તેમને કહ્યું: 'પૂજ્ય જનો, આ અશ્વપતિ કૈકેય હાલ આ વૈશ્વાનર આત્માનું અધ્યયન કરે છે. ચાલો, આપણે તેમની પાસે જઈએ.' અને તેઓ તેમની પાસે ગયા.",
+      "hi": "उसने उनसे कहा: 'पूज्यो, ये अश्वपति कैकेय इस समय इस वैश्वानर आत्मा का अध्ययन करते हैं। आओ, हम उनके पास चलें।' और वे उनके पास गए।" },
+    { "ref": "5.11.5", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "When they arrived, he had separate honours prepared for each of them. Rising in the morning, he said: 'In my realm there is no thief, no miser, no drinker of liquor, no one without a sacred fire, no one without learning, no adulterer, much less an adulteress. Venerable ones, I am about to perform a sacrifice; as much wealth as I shall give to each priest, so much I shall give to you. Please stay, venerable ones.'",
+      "gu": "તેઓ આવ્યા ત્યારે તેણે દરેક માટે અલગ અલગ સત્કાર કરાવ્યો. સવારે ઊઠીને તેણે કહ્યું: 'મારા જનપદમાં કોઈ ચોર નથી, કોઈ કંજૂસ નથી, કોઈ મદ્યપાન કરનાર નથી, અગ્નિહોત્ર વિનાનો કોઈ નથી, અવિદ્વાન કોઈ નથી, વ્યભિચારી પુરુષ નથી, તો વ્યભિચારિણી સ્ત્રી ક્યાંથી હોય? પૂજ્ય જનો, હું યજ્ઞ કરવાનો છું; દરેક ઋત્વિજને જેટલું ધન આપીશ તેટલું જ તમને આપીશ. પૂજ્ય જનો, અહીં રોકાઓ.'",
+      "hi": "जब वे पहुँचे तब उसने प्रत्येक के लिए अलग-अलग सत्कार करवाया। प्रातःकाल उठकर उसने कहा: 'मेरे जनपद में न कोई चोर है, न कंजूस, न मद्यपान करने वाला, न अग्निहोत्र से रहित, न अविद्वान, न व्यभिचारी पुरुष, तो व्यभिचारिणी स्त्री कहाँ से हो? पूज्यो, मैं यज्ञ करने वाला हूँ; प्रत्येक ऋत्विज को जितना धन दूँगा उतना ही आपको दूँगा। पूज्यो, यहीं ठहरिए।'" },
+    { "ref": "5.11.6", "speaker": { "en": "The Householders", "gu": "ગૃહસ્થો", "hi": "गृहस्थ" }, "type": "question",
+      "en": "They said: 'A person should speak of the very purpose for which he has come. At present you study this Self, Vaishvanara; tell us just that.'",
+      "gu": "તેમણે કહ્યું: 'જે પ્રયોજનથી માણસ આવ્યો હોય તે જ તેણે કહેવું જોઈએ. તમે હાલ આ વૈશ્વાનર આત્માનું અધ્યયન કરો છો; અમને તે જ કહો.'",
+      "hi": "उन्होंने कहा: 'जिस प्रयोजन से मनुष्य आया हो उसी को उसे कहना चाहिए। आप इस समय इस वैश्वानर आत्मा का अध्ययन करते हैं; हमें वही बताइए।'" },
+    { "ref": "5.11.7", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "He said to them: 'I shall answer you in the morning.' So, with fuel sticks in their hands, they approached him in the forenoon. Without first initiating them, he spoke to them thus.",
+      "gu": "તેણે તેમને કહ્યું: 'સવારે હું તમને ઉત્તર આપીશ.' તેથી તેઓ હાથમાં સમિધ લઈને પૂર્વાહ્નમાં તેમની પાસે ગયા. તેણે તેમને ઉપનયન કર્યા વિના જ આ પ્રમાણે કહ્યું.",
+      "hi": "उसने उनसे कहा: 'प्रातःकाल मैं तुम्हें उत्तर दूँगा।' अतः वे हाथ में समिधा लेकर पूर्वाह्न में उसके पास गए। उसने उनका उपनयन किए बिना ही उनसे यह कहा।" },
+    { "ref": "5.12.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'Aupamanyava, which Self do you worship?' 'The heaven alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara of good radiance, which you worship as the Self. Therefore in your family soma is seen pressed, pressed forth and pressed in plenty.'",
+      "gu": "'ઔપમન્યવ, તું કયા આત્માની ઉપાસના કરે છે?' 'દ્યુલોકની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ સુતેજા નામનો વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તારા કુળમાં સોમ સુત, પ્રસુત અને આસુત દેખાય છે.'",
+      "hi": "'औपमन्यव, तुम किस आत्मा की उपासना करते हो?' 'द्युलोक की ही, पूज्य राजन,' उसने कहा। 'यही सुतेजा नामक वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम्हारे कुल में सोम सुत, प्रसुत और आसुत दिखाई देता है।'" },
+    { "ref": "5.12.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'You eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But this is only the head of the Self,' he said. And he said: 'Your head would have fallen off had you not come to me.'",
+      "gu": "'તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માનું મસ્તક જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તારું મસ્તક પડી ગયું હોત.'",
+      "hi": "'तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु यह तो आत्मा का मस्तक ही है,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम्हारा मस्तक गिर जाता।'" },
+    { "ref": "5.13.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then he said to Satyayajna Paulushi: 'Prachinayogya, which Self do you worship?' 'The sun alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara of all forms, which you worship as the Self. Therefore much of every form is seen in your family.'",
+      "gu": "પછી તેણે સત્યયજ્ઞ પૌલુષિને કહ્યું: 'પ્રાચીનયોગ્ય, તું કયા આત્માની ઉપાસના કરે છે?' 'સૂર્યની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ વિશ્વરૂપ વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તારા કુળમાં અનેક વિશ્વરૂપ વસ્તુઓ દેખાય છે.'",
+      "hi": "फिर उसने सत्ययज्ञ पौलुषि से कहा: 'प्राचीनयोग्य, तुम किस आत्मा की उपासना करते हो?' 'सूर्य की ही, पूज्य राजन,' उसने कहा। 'यही विश्वरूप वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम्हारे कुल में बहुत-से विश्वरूप पदार्थ दिखाई देते हैं।'" },
+    { "ref": "5.13.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'A chariot drawn by mules is set going, and a female slave wearing a gold necklace; you eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But this is only the eye of the Self,' he said. And he said: 'You would have become blind had you not come to me.'",
+      "gu": "'ખચ્ચરો જોડેલો રથ ચાલે છે અને સોનાનો હાર પહેરેલી દાસી છે; તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માની આંખ જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તું આંધળો થઈ ગયો હોત.'",
+      "hi": "'खच्चरों से जुता रथ चलता है और स्वर्णहार पहनी दासी है; तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु यह तो आत्मा की आँख ही है,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम अंधे हो जाते।'" },
+    { "ref": "5.14.1", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "Then he said to Indradyumna Bhallaveya: 'Vaiyaghrapadya, which Self do you worship?' 'The wind alone, venerable king,' he replied. 'This is indeed the Self Vaishvanara of separate paths, which you worship as the Self. Therefore separate tributes come to you, and separate rows of chariots follow you.'",
+      "gu": "પછી તેણે ઇન્દ્રદ્યુમ્ન ભાલ્લવેયને કહ્યું: 'વૈયાઘ્રપદ્ય, તું કયા આત્માની ઉપાસના કરે છે?' 'વાયુની જ, પૂજ્ય રાજન,' તેણે કહ્યું. 'આ જ પૃથગ્વર્ત્મા વૈશ્વાનર આત્મા છે, જેની તું આત્મા તરીકે ઉપાસના કરે છે. તેથી તારી પાસે જુદી જુદી ભેટોની હારમાળા આવે છે અને જુદી જુદી રથપંક્તિઓ તારી પાછળ ચાલે છે.'",
+      "hi": "फिर उसने इन्द्रद्युम्न भाल्लवेय से कहा: 'वैयाघ्रपद्य, तुम किस आत्मा की उपासना करते हो?' 'वायु की ही, पूज्य राजन,' उसने कहा। 'यही पृथग्वर्त्मा वैश्वानर आत्मा है, जिसकी तुम आत्मा के रूप में उपासना करते हो। इसीलिए तुम्हारे पास अलग-अलग भेंटों की पंक्तियाँ आती हैं और अलग-अलग रथों की पंक्तियाँ तुम्हारे पीछे चलती हैं।'" },
+    { "ref": "5.14.2", "speaker": { "en": "Ashvapati Kaikeya", "gu": "અશ્વપતિ કૈકેય", "hi": "अश्वपति कैकेय" }, "type": "answer",
+      "en": "'You eat food and see what is dear; and one who worships this Self, Vaishvanara, thus, eats food and sees what is dear, and there is Brahman-radiance in his family. But this is only the prana of the Self,' he said. And he said: 'Your prana would have departed had you not come to me.'",
+      "gu": "'તું અન્ન ખાય છે અને પ્રિય જુએ છે; જે આ વૈશ્વાનર આત્માની આ રીતે ઉપાસના કરે છે તે અન્ન ખાય છે, પ્રિય જુએ છે, અને તેના કુળમાં બ્રહ્મવર્ચસ હોય છે. પરંતુ આ તો આત્માનો પ્રાણ જ છે,' તેણે કહ્યું. અને કહ્યું: 'જો તું મારી પાસે ન આવ્યો હોત તો તારો પ્રાણ ઉત્ક્રમણ કરી ગયો હોત.'",
+      "hi": "'तुम अन्न खाते हो और प्रिय को देखते हो; जो इस वैश्वानर आत्मा की इस प्रकार उपासना करता है वह अन्न खाता है, प्रिय को देखता है, और उसके कुल में ब्रह्मवर्चस होता है। परंतु यह तो आत्मा का प्राण ही है,' उसने कहा। और कहा: 'यदि तुम मेरे पास न आते तो तुम्हारा प्राण उत्क्रमण कर जाता।'" }
+  ],
+  "summary": {
+    "gu": "પાંચ મહાગૃહસ્થો અને ઉદ્દાલક આરુણિ 'આત્મા શું છે, બ્રહ્મ શું છે' એ જાણવા ભેગા થાય છે, અને ઉદ્દાલક તેમને રાજા અશ્વપતિ કૈકેય પાસે લઈ જાય છે. અશ્વપતિ દરેકને પૂછે છે કે તે વૈશ્વાનર આત્માના કયા અંગની ઉપાસના કરે છે, અને કહે છે કે દ્યુલોક, સૂર્ય અને વાયુની ઉપાસના આત્માના મસ્તક, આંખ અને પ્રાણ જેટલી જ છે. એકલા એક અંગની ઉપાસનાથી અધૂરું જ્ઞાન રહે છે.",
+    "en": "Five great householders and Uddalaka Aruni gather to learn what the Self and Brahman are, and Uddalaka brings them to king Ashvapati Kaikeya. Ashvapati asks each which part of the Self Vaishvanara he worships, and tells the first three that heaven, the sun and the wind are only the head, the eye and the prana of that Self. Worship of a single part leaves the knowledge incomplete.",
+    "hi": "पाँच महागृहस्थ और उद्दालक आरुणि 'आत्मा क्या है, ब्रह्म क्या है' यह जानने के लिए एकत्र होते हैं, और उद्दालक उन्हें राजा अश्वपति कैकेय के पास ले जाते हैं। अश्वपति प्रत्येक से पूछते हैं कि वह वैश्वानर आत्मा के किस अंग की उपासना करता है, और बताते हैं कि द्युलोक, सूर्य और वायु की उपासना आत्मा के मस्तक, आँख और प्राण भर की है। एक ही अंग की उपासना से ज्ञान अधूरा रह जाता है।"
+  },
+  "keyTeaching": {
+    "gu": "જે વૈશ્વાનર આત્માના એક જ અંગની ઉપાસના કરે છે તે આત્માના માત્ર એક ભાગને જાણે છે; આખા આત્માને જાણવા તેની સંપૂર્ણતાની ઉપાસના જોઈએ.",
+    "en": "One who worships only a single part of the Self Vaishvanara knows only one portion of it; to know the whole Self one must worship it in its entirety.",
+    "hi": "जो वैश्वानर आत्मा के केवल एक अंग की उपासना करता है वह उसके एक ही भाग को जानता है; पूरे आत्मा को जानने के लिए उसकी समग्रता की उपासना चाहिए।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉદ્દાલક આરુણિએ બધા જિજ્ઞાસુઓને પોતે જ સંપૂર્ણ ઉત્તર આપ્યો.", "en": "Uddalaka Aruni himself gave all the seekers the full answer.", "hi": "उद्दालक आरुणि ने सभी जिज्ञासुओं को स्वयं ही पूरा उत्तर दिया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ઉદ્દાલકે વિચાર્યું કે તે સંપૂર્ણ ઉત્તર આપી શકશે નહીં, તેથી તેમને અશ્વપતિ કૈકેય પાસે મોકલ્યા.", "en": "Uddalaka thought he could not answer fully, so he sent them to Ashvapati Kaikeya.", "hi": "उद्दालक ने सोचा कि वे पूरा उत्तर नहीं दे पाएँगे, इसलिए उन्हें अश्वपति कैकेय के पास भेजा।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "અશ્વપતિ કૈકેયે કહ્યું કે તેના જનપદમાં કોઈ ચોર નથી.", "en": "Ashvapati Kaikeya said that there is no thief in his realm.", "hi": "अश्वपति कैकेय ने कहा कि उसके जनपद में कोई चोर नहीं है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેણે કહ્યું કે તેના જનપદમાં ચોર, કંજૂસ કે મદ્યપાન કરનાર કોઈ નથી.", "en": "He said that in his realm there is no thief, miser or drinker of liquor.", "hi": "उसने कहा कि उसके जनपद में न कोई चोर है, न कंजूस, न मद्यपान करने वाला।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "પ્રાચીનશાલ ઔપમન્યવ દ્યુલોકની ઉપાસના કરતો હતો; અશ્વપતિ અનુસાર તે આત્માનો કયો અંગ છે?", "en": "Aupamanyava worshipped the heaven; according to Ashvapati, which part of the Self is it?", "hi": "औपमन्यव द्युलोक की उपासना करता था; अश्वपति के अनुसार वह आत्मा का कौन-सा अंग है?" },
+      "options": { "gu": ["આંખ", "પ્રાણ", "મસ્તક", "પગ"], "en": ["The eye", "The prana", "The head", "The feet"], "hi": ["आँख", "प्राण", "मस्तक", "पैर"] },
+      "explanation": { "gu": "અશ્વપતિએ કહ્યું: 'આ તો આત્માનું મસ્તક જ છે.'", "en": "Ashvapati said: 'This is only the head of the Self.'", "hi": "अश्वपति ने कहा: 'यह तो आत्मा का मस्तक ही है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "વાયુની ઉપાસના કરનાર ઇન્દ્રદ્યુમ્ન ભાલ્લવેયને શું ગુમાવવું પડત એમ કહ્યું?", "en": "What would Indradyumna Bhallaveya, who worshipped the wind, have lost, according to the king?", "hi": "वायु की उपासना करने वाले इन्द्रद्युम्न भाल्लवेय को राजा के अनुसार क्या खोना पड़ता?" },
+      "options": { "gu": ["પ્રાણ", "દૃષ્ટિ", "પગ", "મસ્તક"], "en": ["His prana", "His sight", "His feet", "His head"], "hi": ["प्राण", "दृष्टि", "पैर", "मस्तक"] },
+      "explanation": { "gu": "રાજાએ કહ્યું કે તે ન આવ્યો હોત તો તેનો પ્રાણ ઉત્ક્રમણ કરી ગયો હોત.", "en": "The king said his prana would have departed had he not come.", "hi": "राजा ने कहा कि यदि वह न आता तो उसका प्राण उत्क्रमण कर जाता।" }
+    }
+  ]
+}

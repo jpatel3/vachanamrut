@@ -1,0 +1,50 @@
+{
+  "id": 82,
+  "title": { "en": "The Sacrificial Horse as the Cosmos", "gu": "યજ્ઞીય અશ્વ તરીકે વિશ્વ", "hi": "यज्ञीय अश्व के रूप में विश्व" },
+  "units": [
+    { "ref": "1.1.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Dawn is the head of the sacrificial horse; the sun is its eye; the wind is its breath; the open mouth is Agni Vaishvanara; the year is the body of the sacrificial horse. Heaven is its back, the atmosphere its belly, the earth its underside; the directions are its flanks, the intermediate directions its ribs; the seasons are its limbs, the months and half-months its joints, the days and nights its footing; the stars are its bones, the sky its flesh. The sand is the food in its stomach, the rivers are its entrails; the liver and lungs are the mountains, the herbs and trees are its hair. The rising sun is its forepart, the setting sun its hindpart. When it yawns, it lightens; when it shakes itself, it thunders; when it urinates, it rains; speech is its very speech.",
+      "gu": "ઉષા યજ્ઞીય અશ્વનું માથું છે; સૂર્ય તેની આંખ છે; વાયુ તેનો પ્રાણ છે; ખુલ્લું મુખ વૈશ્વાનર અગ્નિ છે; સંવત્સર યજ્ઞીય અશ્વનો આત્મા, એટલે શરીર, છે. દ્યુલોક તેની પીઠ છે, અંતરિક્ષ પેટ છે, પૃથ્વી નીચેનો આધાર છે; દિશાઓ તેની બાજુઓ છે, ઉપદિશાઓ પાંસળીઓ છે; ઋતુઓ અંગો છે, માસ અને અર્ધમાસ સાંધા છે, અહોરાત્ર તેનો આધાર છે; નક્ષત્રો હાડકાં છે, આકાશ માંસ છે. રેતી તેના પેટમાંનું અન્ન છે, નદીઓ આંતરડાં છે; યકૃત અને ફેફસાં પર્વતો છે, ઔષધિઓ અને વનસ્પતિઓ રુવાંટી છે. ઊગતો સૂર્ય તેનો આગલો અર્ધ ભાગ છે, આથમતો સૂર્ય પાછલો અર્ધ ભાગ છે. જ્યારે તે બગાસું ખાય છે ત્યારે વીજળી ચમકે છે; જ્યારે તે શરીર ધુણાવે છે ત્યારે ગર્જના થાય છે; જ્યારે તે મૂતરે છે ત્યારે વરસાદ પડે છે; વાણી જ તેની વાણી છે.",
+      "hi": "उषा यज्ञीय अश्व का सिर है; सूर्य उसकी आँख है; वायु उसका प्राण है; खुला मुख वैश्वानर अग्नि है; संवत्सर यज्ञीय अश्व का आत्मा, अर्थात शरीर, है। द्युलोक उसकी पीठ है, अंतरिक्ष पेट है, पृथ्वी नीचे का आधार है; दिशाएँ उसकी पार्श्व हैं, उपदिशाएँ पसलियाँ हैं; ऋतुएँ अंग हैं, मास और अर्धमास जोड़ हैं, अहोरात्र उसकी प्रतिष्ठा है; नक्षत्र हड्डियाँ हैं, आकाश मांस है। रेत उसके पेट का अन्न है, नदियाँ आँतें हैं; यकृत और फेफड़े पर्वत हैं, औषधियाँ और वनस्पतियाँ रोम हैं। उदय होता सूर्य उसका अगला अर्ध भाग है, अस्त होता सूर्य पिछला अर्ध भाग है। जब वह जम्हाई लेता है तब बिजली चमकती है; जब वह देह झटकता है तब गर्जना होती है; जब वह मूत्र करता है तब वर्षा होती है; वाणी ही उसकी वाणी है।" },
+    { "ref": "1.1.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Day arose in front of the horse as its greatness; its birthplace is the eastern sea. Night arose behind it as its greatness; its birthplace is the western sea. These two greatnesses arose on either side of the horse. Becoming a stallion, it carried the gods; as a steed, the gandharvas; as a courser, the asuras; as a horse, human beings. The sea alone is its kinsman, the sea its birthplace.",
+      "gu": "દિવસ અશ્વની આગળ તેના મહિમા રૂપે ઉત્પન્ન થયો; તેનું ઉત્પત્તિસ્થાન પૂર્વનો સમુદ્ર છે. રાત્રિ તેની પાછળ તેના મહિમા રૂપે ઉત્પન્ન થઈ; તેનું ઉત્પત્તિસ્થાન પશ્ચિમનો સમુદ્ર છે. આ બંને મહિમાઓ અશ્વની બંને બાજુ ઉત્પન્ન થયા. હય થઈને તેણે દેવોને વહન કર્યા, વાજી થઈને ગંધર્વોને, અર્વા થઈને અસુરોને, અશ્વ થઈને મનુષ્યોને. સમુદ્ર જ તેનો બંધુ છે, સમુદ્ર જ તેનું ઉત્પત્તિસ્થાન છે.",
+      "hi": "दिन अश्व के आगे उसकी महिमा के रूप में उत्पन्न हुआ; उसका उत्पत्ति-स्थान पूर्व का समुद्र है। रात्रि उसके पीछे उसकी महिमा के रूप में उत्पन्न हुई; उसका उत्पत्ति-स्थान पश्चिम का समुद्र है। ये दोनों महिमाएँ अश्व के दोनों ओर उत्पन्न हुईं। हय होकर उसने देवों को वहन किया, वाजी होकर गंधर्वों को, अर्वा होकर असुरों को, अश्व होकर मनुष्यों को। समुद्र ही उसका बंधु है, समुद्र ही उसका उत्पत्ति-स्थान है।" }
+  ],
+  "summary": {
+    "gu": "બૃહદારણ્યક ઉપનિષદ યજ્ઞીય અશ્વના અંગોને વિશ્વના ભાગો સાથે જોડે છે: ઉષા માથું, સૂર્ય આંખ, વાયુ પ્રાણ, સંવત્સર શરીર, અને આકાશ, અંતરિક્ષ અને પૃથ્વી તેનાં અંગો. જ્યારે તે બગાસું ખાય, ધુણાવે કે મૂતરે ત્યારે વીજળી, ગર્જના અને વરસાદ થાય છે. દિવસ અને રાત્રિ તેના બે મહિમા છે, અને તે દેવો, ગંધર્વો, અસુરો અને મનુષ્યોને વહન કરે છે.",
+    "en": "The Brihadaranyaka Upanishad identifies the limbs of the sacrificial horse with the parts of the cosmos: dawn is its head, the sun its eye, wind its breath, the year its body, and heaven, atmosphere and earth its parts. When it yawns, shakes itself or urinates there is lightning, thunder and rain. Day and night are its two greatnesses, and it carries gods, gandharvas, asuras and human beings.",
+    "hi": "बृहदारण्यक उपनिषद यज्ञीय अश्व के अंगों को विश्व के भागों से जोड़ता है: उषा सिर, सूर्य आँख, वायु प्राण, संवत्सर शरीर, और द्युलोक, अंतरिक्ष तथा पृथ्वी उसके अंग। जब वह जम्हाई लेता है, देह झटकता है या मूत्र करता है तब बिजली, गर्जना और वर्षा होती है। दिन और रात्रि उसकी दो महिमाएँ हैं, और वह देवों, गंधर्वों, असुरों और मनुष्यों को वहन करता है।"
+  },
+  "keyTeaching": {
+    "gu": "યજ્ઞીય અશ્વ આખા વિશ્વનું રૂપ છે: ઉષાથી લઈને સંવત્સર, પર્વતો અને નદીઓ સુધી સર્વ તેનાં અંગો છે.",
+    "en": "The sacrificial horse is the form of the whole cosmos: from dawn to the year, mountains and rivers, everything is its limbs.",
+    "hi": "यज्ञीय अश्व पूरे विश्व का रूप है: उषा से लेकर संवत्सर, पर्वतों और नदियों तक सब उसके अंग हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉષા યજ્ઞીય અશ્વની આંખ છે.", "en": "Dawn is the eye of the sacrificial horse.", "hi": "उषा यज्ञीय अश्व की आँख है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે ઉષા અશ્વનું માથું છે, અને સૂર્ય તેની આંખ છે.", "en": "The text says dawn is the head of the horse, and the sun is its eye.", "hi": "ग्रंथ कहता है कि उषा अश्व का सिर है, और सूर्य उसकी आँख है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "અશ્વ જ્યારે મૂતરે છે ત્યારે વરસાદ પડે છે.", "en": "When the horse urinates, it rains.", "hi": "जब अश्व मूत्र करता है तब वर्षा होती है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં કહ્યું છે: 'યન્ મેહતિ તદ્ વર્ષતિ' - જ્યારે મૂતરે છે ત્યારે વરસાદ પડે છે.", "en": "The text says that when it urinates, it rains.", "hi": "ग्रंथ में कहा है कि जब वह मूत्र करता है तब वर्षा होती है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ અનુસાર અશ્વનો આત્મા, એટલે શરીર, શું છે?", "en": "According to the text, what is the body of the horse?", "hi": "ग्रंथ के अनुसार अश्व का आत्मा, अर्थात शरीर, क्या है?" },
+      "options": { "gu": ["ઋતુ", "સંવત્સર", "માસ", "દિશા"], "en": ["The season", "The year", "The month", "The direction"], "hi": ["ऋतु", "संवत्सर", "मास", "दिशा"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે સંવત્સર યજ્ઞીય અશ્વનો આત્મા છે.", "en": "The text says the year is the body of the sacrificial horse.", "hi": "ग्रंथ कहता है कि संवत्सर यज्ञीय अश्व का आत्मा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "'અશ્વ' રૂપે તે કોને વહન કરે છે?", "en": "Whom does it carry in the form of 'aswa', the horse?", "hi": "'अश्व' रूप में वह किसे वहन करता है?" },
+      "options": { "gu": ["દેવોને", "ગંધર્વોને", "મનુષ્યોને", "અસુરોને"], "en": ["The gods", "The gandharvas", "Human beings", "The asuras"], "hi": ["देवों को", "गंधर्वों को", "मनुष्यों को", "असुरों को"] },
+      "explanation": { "gu": "હય થઈને દેવોને, વાજી થઈને ગંધર્વોને, અર્વા થઈને અસુરોને, અશ્વ થઈને મનુષ્યોને વહન કર્યા.", "en": "As a stallion it carried the gods, as a steed the gandharvas, as a courser the asuras, as a horse human beings.", "hi": "हय होकर देवों को, वाजी होकर गंधर्वों को, अर्वा होकर असुरों को, अश्व होकर मनुष्यों को वहन किया।" }
+    }
+  ]
+}

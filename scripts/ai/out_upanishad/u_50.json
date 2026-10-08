@@ -1,0 +1,318 @@
+{
+ "id": 50,
+ "title": {
+  "en": "The Chest of the World and Life as a Sacrifice",
+  "gu": "જગતનો કોશ અને યજ્ઞરૂપ જીવન",
+  "hi": "जगत का कोश और यज्ञरूप जीवन"
+ },
+ "units": [
+  {
+   "ref": "3.15.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "This treasure-chest has the atmosphere for its belly and the earth for its base; it does not decay. The directions are its corners, and heaven is its upper opening. This chest is the bestower of wealth; in it all this world is lodged.",
+   "gu": "આ કોશનું ઉદર અંતરિક્ષ છે અને તળિયું ભૂમિ છે; તે જીર્ણ થતો નથી. દિશાઓ તેના ખૂણા છે અને દ્યુલોક તેનું ઉપરનું છિદ્ર છે. આ કોશ ધન ધારણ કરનાર છે; તેમાં આ સમગ્ર વિશ્વ આશ્રિત છે.",
+   "hi": "इस कोश का उदर अन्तरिक्ष है और तल भूमि है; वह जीर्ण नहीं होता। दिशाएँ उसके कोने हैं और द्युलोक उसका ऊपर का छिद्र है। यह कोश धन को धारण करने वाला है; इसमें यह सम्पूर्ण विश्व आश्रित है।"
+  },
+  {
+   "ref": "3.15.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Of it the eastern direction is named Juhu, the southern is named Sahamana, the western is named Rajni, the northern is named Subhuta. Of these the wind is the calf. He who thus knows the wind as the calf of the directions does not weep for a son. 'I know the wind thus as the calf of the directions; may I not weep for a son.'",
+   "gu": "તેની પૂર્વ દિશાનું નામ જુહૂ છે, દક્ષિણનું નામ સહમાના છે, પશ્ચિમનું નામ રાજ્ઞી છે, ઉત્તરનું નામ સુભૂતા છે. તેમનો વત્સ વાયુ છે. જે આમ વાયુને દિશાઓના વત્સ તરીકે જાણે છે તે પુત્ર માટે રડતો નથી. 'હું આ વાયુને દિશાઓના વત્સ તરીકે આમ જાણું છું; હું પુત્ર માટે ન રડું.'",
+   "hi": "उसकी पूर्व दिशा का नाम जुहू है, दक्षिण का नाम सहमाना है, पश्चिम का नाम राज्ञी है, उत्तर का नाम सुभूता है। उनका वत्स वायु है। जो इस प्रकार वायु को दिशाओं का वत्स जानता है, वह पुत्र के लिए नहीं रोता। 'मैं इस वायु को दिशाओं के वत्स के रूप में इस प्रकार जानता हूँ; मैं पुत्र के लिए न रोऊँ।'"
+  },
+  {
+   "ref": "3.15.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "I take refuge in the unharmed chest, by this one, by this one, by this one. I take refuge in prana, by this one, by this one, by this one. I take refuge in Bhuh, by this one, by this one, by this one. I take refuge in Bhuvah, by this one, by this one, by this one. I take refuge in Svah, by this one, by this one, by this one.",
+   "gu": "હું અક્ષત કોશનું શરણ લઉં છું, આ વડે, આ વડે, આ વડે. હું પ્રાણનું શરણ લઉં છું, આ વડે, આ વડે, આ વડે. હું ભૂઃનું શરણ લઉં છું, આ વડે, આ વડે, આ વડે. હું ભુવઃનું શરણ લઉં છું, આ વડે, આ વડે, આ વડે. હું સ્વઃનું શરણ લઉં છું, આ વડે, આ વડે, આ વડે.",
+   "hi": "मैं अक्षत कोश की शरण लेता हूँ, इस के द्वारा, इस के द्वारा, इस के द्वारा। मैं प्राण की शरण लेता हूँ, इस के द्वारा, इस के द्वारा, इस के द्वारा। मैं भूः की शरण लेता हूँ, इस के द्वारा, इस के द्वारा, इस के द्वारा। मैं भुवः की शरण लेता हूँ, इस के द्वारा, इस के द्वारा, इस के द्वारा। मैं स्वः की शरण लेता हूँ, इस के द्वारा, इस के द्वारा, इस के द्वारा।"
+  },
+  {
+   "ref": "3.15.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "When I said 'I take refuge in prana', prana is indeed all this, whatever beings there are; it is that I took refuge in.",
+   "gu": "મેં જે કહ્યું કે 'હું પ્રાણનું શરણ લઉં છું', તો આ સર્વ ભૂત જે કંઈ છે તે પ્રાણ જ છે; તેનું જ મેં શરણ લીધું.",
+   "hi": "मैंने जो कहा कि 'मैं प्राण की शरण लेता हूँ', तो यह सब भूत जो कुछ भी है, प्राण ही है; उसी की मैंने शरण ली।"
+  },
+  {
+   "ref": "3.15.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now, when I said 'I take refuge in Bhuh', I said this: I take refuge in the earth, I take refuge in the atmosphere, I take refuge in heaven.",
+   "gu": "હવે મેં જે કહ્યું કે 'હું ભૂઃનું શરણ લઉં છું', તે મેં આમ કહ્યું: હું પૃથ્વીનું શરણ લઉં છું, હું અંતરિક્ષનું શરણ લઉં છું, હું દ્યુલોકનું શરણ લઉં છું.",
+   "hi": "अब मैंने जो कहा कि 'मैं भूः की शरण लेता हूँ', वह मैंने यही कहा: मैं पृथ्वी की शरण लेता हूँ, मैं अन्तरिक्ष की शरण लेता हूँ, मैं द्युलोक की शरण लेता हूँ।"
+  },
+  {
+   "ref": "3.15.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now, when I said 'I take refuge in Bhuvah', I said this: I take refuge in fire, I take refuge in wind, I take refuge in the sun.",
+   "gu": "હવે મેં જે કહ્યું કે 'હું ભુવઃનું શરણ લઉં છું', તે મેં આમ કહ્યું: હું અગ્નિનું શરણ લઉં છું, હું વાયુનું શરણ લઉં છું, હું આદિત્યનું શરણ લઉં છું.",
+   "hi": "अब मैंने जो कहा कि 'मैं भुवः की शरण लेता हूँ', वह मैंने यही कहा: मैं अग्नि की शरण लेता हूँ, मैं वायु की शरण लेता हूँ, मैं आदित्य की शरण लेता हूँ।"
+  },
+  {
+   "ref": "3.15.7",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now, when I said 'I take refuge in Svah', I said this: I take refuge in the Rigveda, I take refuge in the Yajurveda, I take refuge in the Samaveda. This is what I said, this is what I said.",
+   "gu": "હવે મેં જે કહ્યું કે 'હું સ્વઃનું શરણ લઉં છું', તે મેં આમ કહ્યું: હું ઋગ્વેદનું શરણ લઉં છું, હું યજુર્વેદનું શરણ લઉં છું, હું સામવેદનું શરણ લઉં છું. તે જ મેં કહ્યું, તે જ મેં કહ્યું.",
+   "hi": "अब मैंने जो कहा कि 'मैं स्वः की शरण लेता हूँ', वह मैंने यही कहा: मैं ऋग्वेद की शरण लेता हूँ, मैं यजुर्वेद की शरण लेता हूँ, मैं सामवेद की शरण लेता हूँ। वही मैंने कहा, वही मैंने कहा।"
+  },
+  {
+   "ref": "3.16.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "A person is indeed a sacrifice. His first twenty-four years are the morning libation; the Gayatri has twenty-four syllables, and the morning libation is of the Gayatri. Over this the Vasus preside. The pranas are indeed the Vasus, for they make all this dwell.",
+   "gu": "પુરુષ ખરેખર યજ્ઞ છે. તેનાં જે ચોવીસ વર્ષ છે તે પ્રાતઃસવન છે; ગાયત્રી ચોવીસ અક્ષરની છે અને પ્રાતઃસવન ગાયત્ર છે. તેના પર વસુઓ અધિકારી છે. પ્રાણો જ વસુઓ છે, કેમ કે તેઓ આ સર્વને વસાવે છે.",
+   "hi": "पुरुष निश्चय ही यज्ञ है। उसके जो चौबीस वर्ष हैं वह प्रातःसवन है; गायत्री चौबीस अक्षर की है और प्रातःसवन गायत्र है। उस पर वसु अधिकारी हैं। प्राण ही वसु हैं, क्योंकि वे इस सबको बसाते हैं।"
+  },
+  {
+   "ref": "3.16.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "If in this age anything afflicts him, he should say: 'Pranas, Vasus, let this my morning libation extend on to the midday libation; let me, the sacrifice, not be cut off in the midst of the pranas, the Vasus.' Then he rises up from it and becomes free of illness.",
+   "gu": "જો આ વયમાં તેને કંઈ પીડા થાય, તો તેણે કહેવું: 'હે પ્રાણો, હે વસુઓ, મારું આ પ્રાતઃસવન માધ્યંદિન સવન સુધી વિસ્તરો; પ્રાણો, વસુઓની વચ્ચે હું યજ્ઞ તૂટી ન પડું.' પછી તે તેમાંથી ઊભો થાય છે અને નીરોગી થાય છે.",
+   "hi": "यदि इस आयु में उसे कुछ पीड़ा हो, तो उसे कहना चाहिए: 'हे प्राणो, हे वसुओ, मेरा यह प्रातःसवन माध्यन्दिन सवन तक विस्तृत हो; प्राणों, वसुओं के बीच मैं यज्ञ टूट न जाऊँ।' तब वह उससे उठ खड़ा होता है और निरोग हो जाता है।"
+  },
+  {
+   "ref": "3.16.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now his next forty-four years are the midday libation; the Trishtubh has forty-four syllables, and the midday libation is of the Trishtubh. Over this the Rudras preside. The pranas are indeed the Rudras, for they make all this weep.",
+   "gu": "હવે તેનાં જે ચુમ્માલીસ વર્ષ છે તે માધ્યંદિન સવન છે; ત્રિષ્ટુપ ચુમ્માલીસ અક્ષરની છે અને માધ્યંદિન સવન ત્રૈષ્ટુભ છે. તેના પર રુદ્રો અધિકારી છે. પ્રાણો જ રુદ્રો છે, કેમ કે તેઓ આ સર્વને રડાવે છે.",
+   "hi": "अब उसके जो चवालीस वर्ष हैं वह माध्यन्दिन सवन है; त्रिष्टुप् चवालीस अक्षर का है और माध्यन्दिन सवन त्रैष्टुभ है। उस पर रुद्र अधिकारी हैं। प्राण ही रुद्र हैं, क्योंकि वे इस सबको रुलाते हैं।"
+  },
+  {
+   "ref": "3.16.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "If in this age anything afflicts him, he should say: 'Pranas, Rudras, let this my midday libation extend on to the third libation; let me, the sacrifice, not be cut off in the midst of the pranas, the Rudras.' Then he rises up from it and becomes free of illness.",
+   "gu": "જો આ વયમાં તેને કંઈ પીડા થાય, તો તેણે કહેવું: 'હે પ્રાણો, હે રુદ્રો, મારું આ માધ્યંદિન સવન તૃતીય સવન સુધી વિસ્તરો; પ્રાણો, રુદ્રોની વચ્ચે હું યજ્ઞ તૂટી ન પડું.' પછી તે તેમાંથી ઊભો થાય છે અને નીરોગી થાય છે.",
+   "hi": "यदि इस आयु में उसे कुछ पीड़ा हो, तो उसे कहना चाहिए: 'हे प्राणो, हे रुद्रो, मेरा यह माध्यन्दिन सवन तृतीय सवन तक विस्तृत हो; प्राणों, रुद्रों के बीच मैं यज्ञ टूट न जाऊँ।' तब वह उससे उठ खड़ा होता है और निरोग हो जाता है।"
+  },
+  {
+   "ref": "3.16.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "Now his next forty-eight years are the third libation; the Jagati has forty-eight syllables, and the third libation is of the Jagati. Over this the Adityas preside. The pranas are indeed the Adityas, for they take up all this.",
+   "gu": "હવે તેનાં જે અડતાલીસ વર્ષ છે તે તૃતીય સવન છે; જગતી અડતાલીસ અક્ષરની છે અને તૃતીય સવન જાગત છે. તેના પર આદિત્યો અધિકારી છે. પ્રાણો જ આદિત્યો છે, કેમ કે તેઓ આ સર્વને ગ્રહણ કરે છે.",
+   "hi": "अब उसके जो अड़तालीस वर्ष हैं वह तृतीय सवन है; जगती अड़तालीस अक्षर की है और तृतीय सवन जागत है। उस पर आदित्य अधिकारी हैं। प्राण ही आदित्य हैं, क्योंकि वे इस सबको ग्रहण करते हैं।"
+  },
+  {
+   "ref": "3.16.6",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "If in this age anything afflicts him, he should say: 'Pranas, Adityas, let this my third libation extend on to a full life; let me, the sacrifice, not be cut off in the midst of the pranas, the Adityas.' Then he rises up from it and becomes indeed free of illness.",
+   "gu": "જો આ વયમાં તેને કંઈ પીડા થાય, તો તેણે કહેવું: 'હે પ્રાણો, હે આદિત્યો, મારું આ તૃતીય સવન આયુષ્ય સુધી વિસ્તરો; પ્રાણો, આદિત્યોની વચ્ચે હું યજ્ઞ તૂટી ન પડું.' પછી તે તેમાંથી ઊભો થાય છે અને નીરોગી જ થાય છે.",
+   "hi": "यदि इस आयु में उसे कुछ पीड़ा हो, तो उसे कहना चाहिए: 'हे प्राणो, हे आदित्यो, मेरा यह तृतीय सवन आयु तक विस्तृत हो; प्राणों, आदित्यों के बीच मैं यज्ञ टूट न जाऊँ।' तब वह उससे उठ खड़ा होता है और निरोग ही हो जाता है।"
+  },
+  {
+   "ref": "3.16.7",
+   "speaker": {
+    "en": "Mahidasa Aitareya",
+    "gu": "મહિદાસ ઐતરેય",
+    "hi": "महिदास ऐतरेय"
+   },
+   "type": "answer",
+   "en": "Knowing this, Mahidasa Aitareya said: 'Why do you afflict me with this, I who shall not be taken away by it?' He lived a hundred and sixteen years. He who knows this lives on to a hundred and sixteen years.",
+   "gu": "આ જાણનાર મહિદાસ ઐતરેયે કહ્યું: 'તું મને આનાથી કેમ પીડે છે, જેને આનાથી લઈ જઈ શકાતો નથી?' તે એકસો સોળ વર્ષ જીવ્યો. જે આમ જાણે છે તે એકસો સોળ વર્ષ જીવે છે.",
+   "hi": "यह जानने वाले महिदास ऐतरेय ने कहा: 'तू मुझे इससे क्यों पीड़ित करता है, जिसे इससे ले जाया नहीं जा सकता?' वह एक सौ सोलह वर्ष जिया। जो ऐसा जानता है, वह एक सौ सोलह वर्ष जीता है।"
+  }
+ ],
+ "summary": {
+  "gu": "આ વાચનમાં જગતને અક્ષત કોશ તરીકે વર્ણવ્યું છે, જેના ખૂણા દિશાઓ છે, અને પ્રાણ, લોકો તથા વેદોનું શરણ લેવાની પ્રાર્થના શીખવી છે. પછી પુરુષના જીવનને ચોવીસ, ચુમ્માલીસ અને અડતાલીસ વર્ષનાં ત્રણ સવનોવાળા યજ્ઞ સાથે સરખાવ્યું છે, જેના અધિકારી વસુઓ, રુદ્રો અને આદિત્યો છે. આ જાણનાર મહિદાસ ઐતરેય એકસો સોળ વર્ષ જીવ્યા.",
+  "en": "The reading describes the world as an unharmed chest whose corners are the directions, and teaches a prayer of refuge in prana, the worlds and the Vedas. It then likens a person's life to a sacrifice in three libations of twenty-four, forty-four and forty-eight years, presided over by the Vasus, Rudras and Adityas. Mahidasa Aitareya, knowing this, lived a hundred and sixteen years.",
+  "hi": "इस वाचन में जगत को अक्षत कोश के रूप में वर्णित किया गया है, जिसके कोने दिशाएँ हैं, और प्राण, लोकों तथा वेदों की शरण लेने की प्रार्थना सिखाई गई है। फिर पुरुष के जीवन की तुलना चौबीस, चवालीस और अड़तालीस वर्ष के तीन सवनों वाले यज्ञ से की गई है, जिनके अधिकारी वसु, रुद्र और आदित्य हैं। यह जानने वाले महिदास ऐतरेय एक सौ सोलह वर्ष जिए।"
+ },
+ "keyTeaching": {
+  "gu": "પુરુષનું જીવન ત્રણ સવનોનો યજ્ઞ છે, અને જે આ જાણી પ્રાણોને આહ્વાન કરે છે તે યજ્ઞને અખંડ રાખી દીર્ઘ જીવે છે.",
+  "en": "A person's life is a sacrifice of three libations, and one who knows this and invokes the pranas keeps the sacrifice unbroken and lives long.",
+  "hi": "पुरुष का जीवन तीन सवनों का यज्ञ है, और जो यह जानकर प्राणों का आह्वान करता है वह यज्ञ को अखंड रखकर दीर्घ जीवन पाता है।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "The Gayatri has forty-four syllables and belongs to the morning libation.",
+    "gu": "ગાયત્રી ચુમ્માલીસ અક્ષરની છે અને પ્રાતઃસવનની છે.",
+    "hi": "गायत्री चवालीस अक्षर की है और प्रातःसवन की है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says the Gayatri has twenty-four syllables; the forty-four-syllable Trishtubh belongs to the midday libation.",
+    "gu": "ગ્રંથ કહે છે કે ગાયત્રી ચોવીસ અક્ષરની છે; ચુમ્માલીસ અક્ષરની ત્રિષ્ટુપ માધ્યંદિન સવનની છે.",
+    "hi": "ग्रंथ कहता है कि गायत्री चौबीस अक्षर की है; चवालीस अक्षर का त्रिष्टुप् माध्यन्दिन सवन का है।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Mahidasa Aitareya lived a hundred and sixteen years.",
+    "gu": "મહિદાસ ઐતરેય એકસો સોળ વર્ષ જીવ્યા.",
+    "hi": "महिदास ऐतरेय एक सौ सोलह वर्ष जिए।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says he lived a hundred and sixteen years.",
+    "gu": "ગ્રંથ કહે છે કે તે એકસો સોળ વર્ષ જીવ્યા.",
+    "hi": "ग्रंथ कहता है कि वे एक सौ सोलह वर्ष जिए।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 1,
+   "question": {
+    "en": "Who preside over the midday libation?",
+    "gu": "માધ્યંદિન સવન પર કોણ અધિકારી છે?",
+    "hi": "माध्यन्दिन सवन पर कौन अधिकारी हैं?"
+   },
+   "options": {
+    "en": [
+     "The Vasus",
+     "The Rudras",
+     "The Adityas",
+     "The Maruts"
+    ],
+    "gu": [
+     "વસુઓ",
+     "રુદ્રો",
+     "આદિત્યો",
+     "મરુતો"
+    ],
+    "hi": [
+     "वसु",
+     "रुद्र",
+     "आदित्य",
+     "मरुत्"
+    ]
+   },
+   "explanation": {
+    "en": "The Rudras preside over the midday libation, since the pranas are the Rudras.",
+    "gu": "રુદ્રો માધ્યંદિન સવનના અધિકારી છે, કેમ કે પ્રાણો જ રુદ્રો છે.",
+    "hi": "रुद्र माध्यन्दिन सवन के अधिकारी हैं, क्योंकि प्राण ही रुद्र हैं।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "en": "What is the wind called in relation to the directions?",
+    "gu": "દિશાઓના સંબંધમાં વાયુ શું કહેવાય છે?",
+    "hi": "दिशाओं के संबंध में वायु को क्या कहा गया है?"
+   },
+   "options": {
+    "en": [
+     "Their lord",
+     "Their root",
+     "Their calf",
+     "Their guard"
+    ],
+    "gu": [
+     "તેમનો સ્વામી",
+     "તેમનું મૂળ",
+     "તેમનો વત્સ",
+     "તેમનો રક્ષક"
+    ],
+    "hi": [
+     "उनका स्वामी",
+     "उनका मूल",
+     "उनका वत्स",
+     "उनका रक्षक"
+    ]
+   },
+   "explanation": {
+    "en": "The wind is called the calf of the directions.",
+    "gu": "વાયુને દિશાઓનો વત્સ કહ્યો છે.",
+    "hi": "वायु को दिशाओं का वत्स कहा गया है।"
+   }
+  }
+ ]
+}

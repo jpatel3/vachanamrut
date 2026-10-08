@@ -1,0 +1,366 @@
+{
+  "id": 11,
+  "title": {
+    "en": "The Eternal Tree and the Thumb-Sized Person",
+    "gu": "સનાતન અશ્વત્થ અને અંગૂઠા જેવડો પુરુષ",
+    "hi": "सनातन अश्वत्थ और अंगूठे के माप का पुरुष"
+  },
+  "units": [
+    {
+      "ref": "2.3.1",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "This eternal ashvattha tree has its root above and its branches below. That is the pure, that is Brahman, that is called the immortal. In it all worlds rest; no one passes beyond it. This, indeed, is That.",
+      "gu": "આ સનાતન અશ્વત્થનું મૂળ ઉપર છે અને શાખાઓ નીચે છે. તે જ શુદ્ધ છે, તે જ બ્રહ્મ છે, તે જ અમૃત કહેવાય છે. તેમાં સર્વ લોક આશ્રિત છે; તેને કોઈ ઓળંગતું નથી. આ જ તે છે.",
+      "hi": "यह सनातन अश्वत्थ ऊपर की ओर मूल वाला और नीचे की ओर शाखाओं वाला है। वही शुद्ध है, वही ब्रह्म है, वही अमृत कहा जाता है। उसमें सब लोक आश्रित हैं; उसे कोई नहीं लाँघता। यही वह है।"
+    },
+    {
+      "ref": "2.3.2",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "All this world, whatever it is, has come forth and moves in prana. It is a great fear, a thunderbolt raised. Those who know this become immortal.",
+      "gu": "આ જે કંઈ જગત છે તે સર્વ પ્રાણમાંથી નીકળીને ગતિ કરે છે. તે મહાન ભય છે, ઉગામેલું વજ્ર છે. જે આને જાણે છે તેઓ અમર થાય છે.",
+      "hi": "यह जो कुछ भी जगत् है वह सब प्राण से निकलकर गतिमान है। वह महान भय है, उठा हुआ वज्र है। जो इसे जानते हैं वे अमर हो जाते हैं।"
+    },
+    {
+      "ref": "2.3.3",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "From fear of him Agni burns; from fear the sun gives heat; from fear Indra and Vayu, and Death as the fifth, run.",
+      "gu": "તેના ભયથી અગ્નિ તપે છે, ભયથી સૂર્ય તપે છે; ભયથી ઇન્દ્ર અને વાયુ, અને પાંચમો મૃત્યુ, દોડે છે.",
+      "hi": "उसके भय से अग्नि तपता है, भय से सूर्य तपता है; भय से इंद्र और वायु, और पाँचवाँ मृत्यु, दौड़ते हैं।"
+    },
+    {
+      "ref": "2.3.4",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "If one is able to know it here before the body falls away, well and good; if not, one becomes fit for taking a body in the worlds of creation.",
+      "gu": "જો શરીર પડી જાય તે પહેલાં અહીં જ કોઈ તેને જાણી શકે તો સારું; નહિ તો તે સૃષ્ટિના લોકોમાં શરીર ધારણ કરવાને યોગ્ય બને છે.",
+      "hi": "यदि शरीर के गिरने से पहले यहीं कोई इसे जान सके, तो ठीक; नहीं तो वह सृष्टियों के लोकों में शरीर धारण करने के योग्य होता है।"
+    },
+    {
+      "ref": "2.3.5",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "As in a mirror, so in the self; as in a dream, so in the world of the fathers; as seen in water, so in the world of the gandharvas; as shade and light, so in the world of Brahman.",
+      "gu": "જેમ અરીસામાં તેમ આત્મામાં; જેમ સ્વપ્નમાં તેમ પિતૃલોકમાં; જેમ જળમાં દેખાય તેમ ગંધર્વલોકમાં; છાયા અને તડકાની જેમ બ્રહ્મલોકમાં.",
+      "hi": "जैसे दर्पण में वैसे आत्मा में; जैसे स्वप्न में वैसे पितृलोक में; जैसे जल में दिखता है वैसे गंधर्वलोक में; छाया और धूप की भाँति ब्रह्मलोक में।"
+    },
+    {
+      "ref": "2.3.6",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Having understood the separate nature of the senses, and their rising and setting as they arise separately, the wise do not grieve.",
+      "gu": "ઇન્દ્રિયોના જુદા સ્વભાવને અને જુદી જુદી ઉત્પન્ન થતી તેમની ઉદય-અસ્તને જાણીને ધીર પુરુષ શોક કરતો નથી.",
+      "hi": "इंद्रियों के पृथक् भाव को और अलग-अलग उत्पन्न होने वाली उनकी उदय-अस्त को जानकर धीर पुरुष शोक नहीं करता।"
+    },
+    {
+      "ref": "2.3.7",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "Beyond the senses is the mind, beyond the mind is sattva, the best; beyond sattva is the great self, beyond the great is the unmanifest, the highest.",
+      "gu": "ઇન્દ્રિયોથી પર મન છે, મનથી પર ઉત્તમ સત્ત્વ છે; સત્ત્વથી પર મહાન આત્મા છે, મહાનથી પર ઉત્તમ અવ્યક્ત છે.",
+      "hi": "इंद्रियों से परे मन है, मन से परे उत्तम सत्त्व है; सत्त्व से परे महान आत्मा है, महान से परे उत्तम अव्यक्त है।"
+    },
+    {
+      "ref": "2.3.8",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "But beyond the unmanifest is the purusha, all-pervading and without any mark. Knowing him, a creature is freed and goes to immortality.",
+      "gu": "પણ અવ્યક્તથી પર પુરુષ છે, વ્યાપક અને લિંગરહિત. તેને જાણીને જીવ મુક્ત થાય છે અને અમૃતત્વને પામે છે.",
+      "hi": "पर अव्यक्त से परे पुरुष है, व्यापक और लिंगरहित। उसे जानकर प्राणी मुक्त हो जाता है और अमृतत्व को प्राप्त होता है।"
+    },
+    {
+      "ref": "2.3.9",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "His form does not stand in sight; no one sees him with the eye. He is conceived by heart, by thought, by mind. Those who know this become immortal.",
+      "gu": "તેનું રૂપ દૃષ્ટિમાં ટકતું નથી; કોઈ તેને આંખથી જોતું નથી. તે હૃદય, મનીષા અને મનથી સંકલ્પિત થાય છે. જે આને જાણે છે તેઓ અમર થાય છે.",
+      "hi": "उसका रूप दृष्टि में नहीं ठहरता; कोई उसे आँख से नहीं देखता। वह हृदय, मनीषा और मन से अनुभव किया जाता है। जो इसे जानते हैं वे अमर हो जाते हैं।"
+    },
+    {
+      "ref": "2.3.10",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "When the five senses of knowledge stand still together with the mind, and the intellect does not stir, that, they say, is the highest state.",
+      "gu": "જ્યારે પાંચ જ્ઞાનેન્દ્રિયો મન સાથે સ્થિર થઈ જાય છે અને બુદ્ધિ પણ ચેષ્ટા કરતી નથી, તેને પરમ ગતિ કહે છે.",
+      "hi": "जब पाँचों ज्ञानेंद्रियाँ मन के साथ स्थिर हो जाती हैं और बुद्धि भी चेष्टा नहीं करती, उसे परम गति कहते हैं।"
+    },
+    {
+      "ref": "2.3.11",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "That steady holding of the senses they consider yoga. One is then without heedlessness, for yoga is both the arising and the passing away.",
+      "gu": "ઇન્દ્રિયોની તે સ્થિર ધારણાને તેઓ યોગ માને છે. ત્યારે મનુષ્ય અપ્રમત્ત થાય છે, કેમ કે યોગ ઉત્પત્તિ અને લયરૂપ છે.",
+      "hi": "इंद्रियों की उस स्थिर धारणा को वे योग मानते हैं। तब मनुष्य अप्रमत्त होता है, क्योंकि योग उत्पत्ति और लयरूप है।"
+    },
+    {
+      "ref": "2.3.12",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "It cannot be reached by speech, by mind, or by the eye. How can it be apprehended by anyone other than one who says 'it is'?",
+      "gu": "તેને વાણીથી, મનથી કે આંખથી પામી શકાતું નથી. 'તે છે' એમ કહેનાર સિવાય બીજા દ્વારા તે કેવી રીતે પમાય?",
+      "hi": "उसे वाणी से, मन से या आँख से पाया नहीं जा सकता। 'वह है' ऐसा कहने वाले के सिवा किसी दूसरे से वह कैसे पाया जाए?"
+    },
+    {
+      "ref": "2.3.13",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "'It is,' thus it is to be apprehended, and also in its true nature in both ways. When it has been apprehended as 'it is,' its true nature becomes clear.",
+      "gu": "'તે છે' એમ જ તે પામવો જોઈએ, અને બંને રીતે તત્ત્વભાવથી પણ. 'તે છે' એમ પામનારને તેનો તત્ત્વભાવ પ્રસન્ન થાય છે.",
+      "hi": "'वह है' ऐसे ही उसे पाना चाहिए, और दोनों प्रकार से तत्त्वभाव से भी। 'वह है' ऐसा पाने वाले के लिए उसका तत्त्वभाव प्रसन्न हो जाता है।"
+    },
+    {
+      "ref": "2.3.14",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "When all the desires that rest in the heart are released, then the mortal becomes immortal and attains Brahman here.",
+      "gu": "જ્યારે હૃદયમાં આશ્રિત સર્વ કામનાઓ છૂટી જાય છે, ત્યારે મર્ત્ય અમર થાય છે અને અહીં જ બ્રહ્મને પામે છે.",
+      "hi": "जब हृदय में आश्रित सब कामनाएँ छूट जाती हैं, तब मर्त्य अमर हो जाता है और यहीं ब्रह्म को प्राप्त करता है।"
+    },
+    {
+      "ref": "2.3.15",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "When all the knots of the heart are cut here, then the mortal becomes immortal. This much is the instruction.",
+      "gu": "જ્યારે અહીં હૃદયની સર્વ ગાંઠો તૂટી જાય છે, ત્યારે મર્ત્ય અમર થાય છે. આટલો જ ઉપદેશ છે.",
+      "hi": "जब यहाँ हृदय की सब गाँठें कट जाती हैं, तब मर्त्य अमर हो जाता है। इतना ही उपदेश है।"
+    },
+    {
+      "ref": "2.3.16",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "There are a hundred and one channels of the heart; one of them goes out to the crown of the head. Going up by it one reaches immortality; the others lead in every direction at departure.",
+      "gu": "હૃદયની એકસો એક નાડીઓ છે; તેમાંની એક મસ્તક તરફ નીકળે છે. તેના દ્વારા ઉપર જનાર અમરત્વ પામે છે; બીજી નાડીઓ પ્રયાણ સમયે ચારે તરફ લઈ જનારી છે.",
+      "hi": "हृदय की एक सौ एक नाड़ियाँ हैं; उनमें से एक मस्तक की ओर निकलती है। उससे ऊपर जाने वाला अमरत्व को प्राप्त होता है; अन्य नाड़ियाँ उत्क्रमण के समय चारों ओर ले जाने वाली हैं।"
+    },
+    {
+      "ref": "2.3.17",
+      "speaker": {
+        "en": "Yama",
+        "gu": "યમ",
+        "hi": "यम"
+      },
+      "type": "answer",
+      "en": "The person, of the size of a thumb, the inner self, always dwells in the heart of people. One should draw him out from one's body with patience, as the reed from the munja grass. Know him as the pure, the immortal; know him as the pure, the immortal.",
+      "gu": "અંગૂઠા જેવડો પુરુષ, અંતરાત્મા, સદા લોકોના હૃદયમાં રહેલો છે. મુંજમાંથી સળીની જેમ તેને પોતાના શરીરમાંથી ધીરજપૂર્વક જુદો તારવવો. તેને શુદ્ધ અમૃત જાણ; તેને શુદ્ધ અમૃત જાણ.",
+      "hi": "अंगूठे के माप का पुरुष, अंतरात्मा, सदा लोगों के हृदय में स्थित है। मुंज से सींक की भाँति उसे अपने शरीर से धैर्यपूर्वक अलग करे। उसे शुद्ध अमृत जान; उसे शुद्ध अमृत जान।"
+    },
+    {
+      "ref": "2.3.18",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Then Nachiketa, having received this knowledge taught by Death and the whole method of yoga, attained Brahman, became free of stain and free of death; and so does any other who knows the self in this way.",
+      "gu": "પછી નચિકેતા મૃત્યુએ કહેલી આ વિદ્યા અને યોગની સંપૂર્ણ વિધિ પામીને બ્રહ્મને પામ્યો, નિર્મળ અને મૃત્યુરહિત થયો; અને બીજો જે પણ આ રીતે આત્મતત્ત્વને જાણે છે તે પણ એમ જ થાય છે.",
+      "hi": "फिर नचिकेता मृत्यु द्वारा कही गई इस विद्या और योग की संपूर्ण विधि को पाकर ब्रह्म को प्राप्त हुआ, निर्मल और मृत्युरहित हो गया; और दूसरा भी जो इस प्रकार आत्मतत्त्व को जानता है, वह भी वैसा ही होता है।"
+    }
+  ],
+  "summary": {
+    "gu": "યમ ઊંધા મૂળવાળા અશ્વત્થના રૂપમાં બ્રહ્મને કહે છે, જેના ભયથી અગ્નિ, સૂર્ય, ઇન્દ્ર, વાયુ અને મૃત્યુ કાર્ય કરે છે. ઇન્દ્રિયોથી પર ક્રમશઃ મન, સત્ત્વ, મહાન આત્મા, અવ્યક્ત અને પુરુષ છે, અને ઇન્દ્રિયોની સ્થિર ધારણા યોગ કહેવાય છે. કામનાઓ અને હૃદયની ગાંઠો છૂટે ત્યારે મનુષ્ય અમર થાય છે, અને નચિકેતા આ વિદ્યાથી બ્રહ્મને પામે છે.",
+    "en": "Yama speaks of Brahman as the eternal ashvattha with its root above, through fear of whom fire, sun, Indra, Vayu and Death do their work. Beyond the senses stand mind, sattva, the great self, the unmanifest and the purusha, and the steady holding of the senses is called yoga. When desires and the knots of the heart are cut, a mortal becomes immortal, and Nachiketa attains Brahman through this knowledge.",
+    "hi": "यम ऊपर मूल वाले अश्वत्थ के रूप में ब्रह्म का वर्णन करते हैं, जिसके भय से अग्नि, सूर्य, इंद्र, वायु और मृत्यु अपना कार्य करते हैं। इंद्रियों से परे क्रमशः मन, सत्त्व, महान आत्मा, अव्यक्त और पुरुष हैं, और इंद्रियों की स्थिर धारणा योग कहलाती है। कामनाएँ और हृदय की गाँठें कट जाने पर मनुष्य अमर हो जाता है, और नचिकेता इस विद्या से ब्रह्म को प्राप्त होता है।"
+  },
+  "keyTeaching": {
+    "gu": "જ્યારે હૃદયની સર્વ કામનાઓ અને ગાંઠો છૂટી જાય છે, ત્યારે મર્ત્ય અમર બને છે અને અહીં જ બ્રહ્મને પામે છે.",
+    "en": "When all the desires and knots of the heart are loosed, the mortal becomes immortal and reaches Brahman here.",
+    "hi": "जब हृदय की सब कामनाएँ और गाँठें छूट जाती हैं, तब मर्त्य अमर हो जाता है और यहीं ब्रह्म को पाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "ઉપનિષદ કહે છે કે અશ્વત્થનું મૂળ નીચે અને શાખાઓ ઉપર છે.",
+        "en": "The text says the ashvattha has its root below and branches above.",
+        "hi": "उपनिषद् कहता है कि अश्वत्थ का मूल नीचे और शाखाएँ ऊपर हैं।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૨.૩.૧ માં કહ્યું છે કે મૂળ ઉપર અને શાખાઓ નીચે છે.",
+        "en": "Verse 2.3.1 says its root is above and its branches below.",
+        "hi": "मंत्र २.३.१ में कहा है कि मूल ऊपर और शाखाएँ नीचे हैं।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "યોગ એટલે ઇન્દ્રિયોની સ્થિર ધારણા, એમ ઉપનિષદ કહે છે.",
+        "en": "The text says yoga is the steady holding of the senses.",
+        "hi": "उपनिषद् कहता है कि योग इंद्रियों की स्थिर धारणा है।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૨.૩.૧૧ માં તેને યોગ માન્યો છે.",
+        "en": "Verse 2.3.11 calls it yoga.",
+        "hi": "मंत्र २.३.११ में उसे योग माना है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "હૃદયની કેટલી નાડીઓ કહી છે?",
+        "en": "How many channels of the heart are mentioned?",
+        "hi": "हृदय की कितनी नाड़ियाँ बताई गई हैं?"
+      },
+      "options": {
+        "gu": [
+          "એકસો",
+          "બોતેર",
+          "એકસો એક",
+          "એક હજાર"
+        ],
+        "en": [
+          "One hundred",
+          "Seventy-two",
+          "One hundred and one",
+          "One thousand"
+        ],
+        "hi": [
+          "एक सौ",
+          "बहत्तर",
+          "एक सौ एक",
+          "एक हज़ार"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૨.૩.૧૬ માં સો અને એક નાડી કહી છે.",
+        "en": "Verse 2.3.16 says a hundred and one.",
+        "hi": "मंत्र २.३.१६ में सौ और एक नाड़ी कही है।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "અવ્યક્તથી પર શું છે?",
+        "en": "What is beyond the unmanifest?",
+        "hi": "अव्यक्त से परे क्या है?"
+      },
+      "options": {
+        "gu": [
+          "પુરુષ",
+          "મન",
+          "બુદ્ધિ",
+          "ઇન્દ્રિયો"
+        ],
+        "en": [
+          "The purusha",
+          "The mind",
+          "The intellect",
+          "The senses"
+        ],
+        "hi": [
+          "पुरुष",
+          "मन",
+          "बुद्धि",
+          "इंद्रियाँ"
+        ]
+      },
+      "explanation": {
+        "gu": "મંત્ર ૨.૩.૮ માં કહ્યું છે કે અવ્યક્તથી પર પુરુષ છે.",
+        "en": "Verse 2.3.8 says beyond the unmanifest is the purusha.",
+        "hi": "मंत्र २.३.८ में कहा है कि अव्यक्त से परे पुरुष है।"
+      }
+    }
+  ]
+}

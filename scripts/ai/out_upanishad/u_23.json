@@ -1,0 +1,90 @@
+{
+  "id": 23,
+  "title": { "en": "Om and the Four Quarters of the Self", "gu": "ઓમ્ અને આત્માના ચાર પાદ", "hi": "ओम् और आत्मा के चार पाद" },
+  "units": [
+    { "ref": "1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Om: this syllable is all this. This is its explanation: all that was, is and will be is Om alone; and whatever else lies beyond the three times, that too is Om alone.",
+      "gu": "ઓમ્, આ અક્ષર જ આ બધું છે. તેનું ઉપવ્યાખ્યાન: ભૂત, વર્તમાન અને ભવિષ્ય, બધું ઓમ્કાર જ છે; અને જે બીજું ત્રિકાળથી પર છે, તે પણ ઓમ્કાર જ છે.",
+      "hi": "ओम्, यह अक्षर ही यह सब है। उसका उपव्याख्यान: भूत, वर्तमान और भविष्य, सब ओंकार ही है; और जो अन्य त्रिकाल से परे है, वह भी ओंकार ही है।" },
+    { "ref": "2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "All this is Brahman. This Self is Brahman. This same Self has four quarters.",
+      "gu": "આ બધું બ્રહ્મ છે. આ આત્મા બ્રહ્મ છે. આ જ આત્મા ચાર પાદવાળો છે.",
+      "hi": "यह सब ब्रह्म है। यह आत्मा ब्रह्म है। यही आत्मा चार पादों वाला है।" },
+    { "ref": "3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The one whose place is the waking state, who knows what is outside, who has seven limbs and nineteen mouths, who enjoys the gross, Vaishvanara, is the first quarter.",
+      "gu": "જાગૃતિ જેનું સ્થાન છે, જે બહારનું જાણે છે, સાત અંગવાળો, ઓગણીસ મુખવાળો, સ્થૂળનો ભોક્તા વૈશ્વાનર, તે પ્રથમ પાદ છે.",
+      "hi": "जागृति जिसका स्थान है, जो बाहर को जानता है, सात अंगों वाला, उन्नीस मुखों वाला, स्थूल का भोक्ता वैश्वानर, वह प्रथम पाद है।" },
+    { "ref": "4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The one whose place is the dream state, who knows what is within, who has seven limbs and nineteen mouths, who enjoys the subtle, Taijasa, is the second quarter.",
+      "gu": "સ્વપ્ન જેનું સ્થાન છે, જે અંદરનું જાણે છે, સાત અંગવાળો, ઓગણીસ મુખવાળો, પ્રવિવિક્તનો ભોક્તા તૈજસ, તે બીજો પાદ છે.",
+      "hi": "स्वप्न जिसका स्थान है, जो भीतर को जानता है, सात अंगों वाला, उन्नीस मुखों वाला, प्रविविक्त का भोक्ता तैजस, वह दूसरा पाद है।" },
+    { "ref": "5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Where one who sleeps desires no desire whatever and sees no dream, that is deep sleep. The one whose place is deep sleep, who has become one, a mass of consciousness alone, full of bliss, an enjoyer of bliss, with thought as his mouth, Prajna, is the third quarter.",
+      "gu": "જ્યાં સૂતેલો કોઈ કામના કરતો નથી અને કોઈ સ્વપ્ન જોતો નથી, તે સુષુપ્ત છે. સુષુપ્તિ જેનું સ્થાન છે, જે એક થયેલો, પ્રજ્ઞાનઘન જ, આનંદમય, આનંદનો ભોક્તા, ચેતોમુખ પ્રાજ્ઞ છે, તે ત્રીજો પાદ છે.",
+      "hi": "जहाँ सोया हुआ कोई कामना नहीं करता और कोई स्वप्न नहीं देखता, वह सुषुप्त है। सुषुप्ति जिसका स्थान है, जो एक हुआ, प्रज्ञानघन ही, आनंदमय, आनंद का भोक्ता, चेतोमुख प्राज्ञ है, वह तीसरा पाद है।" },
+    { "ref": "6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This is the lord of all; this is the knower of all; this is the inner controller; this is the source of all; for he is the origin and the dissolution of beings.",
+      "gu": "આ સર્વેશ્વર છે, આ સર્વજ્ઞ છે, આ અંતર્યામી છે, આ સર્વનું કારણ છે; કેમ કે તે ભૂતોની ઉત્પત્તિ અને લય છે.",
+      "hi": "यह सर्वेश्वर है, यह सर्वज्ञ है, यह अंतर्यामी है, यह सबका कारण है; क्योंकि यह भूतों की उत्पत्ति और लय है।" },
+    { "ref": "7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Not knowing the inner, not knowing the outer, not knowing both, not a mass of knowing, not knowing, not unknowing; unseen, beyond dealings, ungraspable, without mark, unthinkable, indescribable, the essence of the conviction of the one Self, the cessation of the manifold, peaceful, auspicious, non-dual: this they consider the fourth. That is the Self; that is to be known.",
+      "gu": "અંતઃપ્રજ્ઞ નહિ, બહિઃપ્રજ્ઞ નહિ, ઉભયતઃપ્રજ્ઞ નહિ, પ્રજ્ઞાનઘન નહિ, પ્રજ્ઞ નહિ, અપ્રજ્ઞ નહિ; અદૃષ્ટ, અવ્યવહાર્ય, અગ્રાહ્ય, અલક્ષણ, અચિંત્ય, અવ્યપદેશ્ય, એક આત્માની પ્રતીતિનો સાર, પ્રપંચનો ઉપશમ, શાંત, શિવ, અદ્વૈત: તેને ચોથો માને છે. તે આત્મા છે; તે જાણવા યોગ્ય છે.",
+      "hi": "न अंतःप्रज्ञ, न बहिःप्रज्ञ, न उभयतःप्रज्ञ, न प्रज्ञानघन, न प्रज्ञ, न अप्रज्ञ; अदृष्ट, अव्यवहार्य, अग्राह्य, अलक्षण, अचिंत्य, अव्यपदेश्य, एक आत्मा की प्रतीति का सार, प्रपंच का उपशम, शांत, शिव, अद्वैत: उसे चौथा मानते हैं। वह आत्मा है; वह जानने योग्य है।" },
+    { "ref": "8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This same Self, with regard to the syllable, is Om, with regard to the measures: the quarters are the measures and the measures are the quarters, namely A, U and M.",
+      "gu": "આ જ આત્મા અક્ષરની દૃષ્ટિએ ઓમ્કાર છે, માત્રાઓની દૃષ્ટિએ: પાદો માત્રાઓ છે અને માત્રાઓ પાદો છે, એટલે કે અ, ઉ અને મ્.",
+      "hi": "यही आत्मा अक्षर की दृष्टि से ओंकार है, मात्राओं की दृष्टि से: पाद मात्राएँ हैं और मात्राएँ पाद हैं, अर्थात अ, उ और म्।" },
+    { "ref": "9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Vaishvanara, whose place is the waking state, is the letter A, the first measure, because of reaching or because of being first. One who knows this reaches all desires and becomes first.",
+      "gu": "જાગૃતિસ્થાન વૈશ્વાનર અકાર છે, પ્રથમ માત્રા છે, આપ્તિને કારણે અથવા આદિમત્ત્વને કારણે. જે આમ જાણે છે તે બધી કામનાઓ પામે છે અને આદિ થાય છે.",
+      "hi": "जागृतिस्थान वैश्वानर अकार है, प्रथम मात्रा है, आप्ति के कारण अथवा आदिमत्व के कारण। जो ऐसा जानता है वह सब कामनाएँ प्राप्त करता है और आदि होता है।" },
+    { "ref": "10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Taijasa, whose place is the dream state, is the letter U, the second measure, because of exaltation or because of being in both. One who knows this raises the continuity of knowledge and becomes equal; in his family no one is born who does not know Brahman.",
+      "gu": "સ્વપ્નસ્થાન તૈજસ ઉકાર છે, બીજી માત્રા છે, ઉત્કર્ષને કારણે અથવા ઉભયત્વને કારણે. જે આમ જાણે છે તે જ્ઞાનની પરંપરાને ઉન્નત કરે છે અને સમાન થાય છે; તેના કુળમાં બ્રહ્મને ન જાણનાર જન્મતો નથી.",
+      "hi": "स्वप्नस्थान तैजस उकार है, दूसरी मात्रा है, उत्कर्ष के कारण अथवा उभयत्व के कारण। जो ऐसा जानता है वह ज्ञान की परंपरा को उन्नत करता है और समान होता है; उसके कुल में ब्रह्म को न जानने वाला उत्पन्न नहीं होता।" },
+    { "ref": "11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Prajna, whose place is deep sleep, is the letter M, the third measure, because of measuring or because of merging. One who knows this measures all this and becomes the merging.",
+      "gu": "સુષુપ્તિસ્થાન પ્રાજ્ઞ મકાર છે, ત્રીજી માત્રા છે, મિતિને કારણે અથવા અપીતિને કારણે. જે આમ જાણે છે તે આ બધું માપે છે અને અપીતિ થાય છે.",
+      "hi": "सुषुप्तिस्थान प्राज्ञ मकार है, तीसरी मात्रा है, मिति के कारण अथवा अपीति के कारण। जो ऐसा जानता है वह यह सब मापता है और अपीति होता है।" },
+    { "ref": "12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The measureless fourth, beyond dealings, the cessation of the manifold, auspicious, non-dual: thus Om is the Self itself. One who knows this enters the Self by the Self.",
+      "gu": "માત્રારહિત ચોથો, અવ્યવહાર્ય, પ્રપંચનો ઉપશમ, શિવ, અદ્વૈત: એમ ઓમ્કાર આત્મા જ છે. જે આમ જાણે છે તે આત્માથી આત્મામાં પ્રવેશે છે.",
+      "hi": "मात्रारहित चौथा, अव्यवहार्य, प्रपंच का उपशम, शिव, अद्वैत: इस प्रकार ओंकार आत्मा ही है। जो ऐसा जानता है वह आत्मा से आत्मा में प्रवेश करता है।" }
+  ],
+  "summary": {
+    "gu": "આ ઉપનિષદ કહે છે કે ઓમ્ આ બધું છે, ભૂત, ભવિષ્ય અને વર્તમાન પણ, અને આ આત્મા બ્રહ્મ છે જેના ચાર પાદ છે: જાગૃતિમાં વૈશ્વાનર, સ્વપ્નમાં તૈજસ, સુષુપ્તિમાં પ્રાજ્ઞ, અને પ્રપંચના ઉપશમરૂપ અદ્વૈત ચોથો. ઓમ્ની અ, ઉ અને મ્ માત્રાઓ પ્રથમ ત્રણ પાદ છે, અને માત્રારહિત ઓમ્ ચોથો છે. આમ જાણનાર આત્માથી આત્મામાં પ્રવેશે છે.",
+    "en": "This Upanishad says Om is all this, past, present and future, and that this Self is Brahman with four quarters: Vaishvanara in waking, Taijasa in dream, Prajna in deep sleep, and the fourth, non-dual and the cessation of the manifold. The measures A, U and M of Om are the first three quarters, and Om without measure is the fourth. One who knows this enters the Self by the Self.",
+    "hi": "यह उपनिषद् कहता है कि ओम् यह सब है, भूत, भविष्य और वर्तमान भी, और यह आत्मा ब्रह्म है जिसके चार पाद हैं: जागृति में वैश्वानर, स्वप्न में तैजस, सुषुप्ति में प्राज्ञ, और प्रपंच के उपशम रूप अद्वैत चौथा। ओम् की अ, उ और म् मात्राएँ पहले तीन पाद हैं, और मात्रारहित ओम् चौथा है। ऐसा जानने वाला आत्मा से आत्मा में प्रवेश करता है।"
+  },
+  "keyTeaching": {
+    "gu": "આ આત્મા બ્રહ્મ છે અને ઓમ્ના અ, ઉ, મ્ સહિત ત્રણ પાદ તથા માત્રારહિત, શાંત, અદ્વૈત ચોથા પાદવાળો છે; તેને જાણનાર આત્મામાં જ પ્રવેશે છે.",
+    "en": "This Self is Brahman, with three quarters matching A, U and M of Om and a fourth that is measureless, peaceful and non-dual; one who knows it enters the Self itself.",
+    "hi": "यह आत्मा ब्रह्म है और ओम् के अ, उ, म् के साथ तीन पादों तथा मात्रारहित, शांत, अद्वैत चौथे पाद वाला है; उसे जानने वाला आत्मा में ही प्रवेश करता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે આ આત્મા ચાર પાદવાળો છે.", "en": "The text says this Self has four quarters.", "hi": "ग्रंथ कहता है कि यह आत्मा चार पादों वाला है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: આ આત્મા બ્રહ્મ છે; આ જ આત્મા ચાર પાદવાળો છે.", "en": "The text says: this Self is Brahman; this same Self has four quarters.", "hi": "ग्रंथ कहता है: यह आत्मा ब्रह्म है; यही आत्मा चार पादों वाला है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથ પ્રમાણે સ્વપ્નસ્થાન બહારનું જાણનાર વૈશ્વાનર છે.", "en": "According to the text, the dream-state one who knows what is outside is Vaishvanara.", "hi": "ग्रंथ के अनुसार स्वप्नस्थान बाहर को जानने वाला वैश्वानर है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે વૈશ્વાનર જાગૃતિસ્થાન અને બહિઃપ્રજ્ઞ છે; સ્વપ્નસ્થાન અંતઃપ્રજ્ઞ તૈજસ છે.", "en": "The text says Vaishvanara is the waking state, knowing the outer; the dream state is Taijasa, knowing the inner.", "hi": "ग्रंथ कहता है कि वैश्वानर जागृतिस्थान और बहिःप्रज्ञ है; स्वप्नस्थान अंतःप्रज्ञ तैजस है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "ગ્રંથ પ્રમાણે સુષુપ્તિસ્થાન પ્રાજ્ઞ ઓમ્ની કઈ માત્રા છે?", "en": "According to the text, which measure of Om is Prajna, whose place is deep sleep?", "hi": "ग्रंथ के अनुसार सुषुप्तिस्थान प्राज्ञ ओम् की कौन-सी मात्रा है?" },
+      "options": { "gu": ["અકાર, પ્રથમ", "ઉકાર, બીજી", "મકાર, ત્રીજી", "અમાત્ર, ચોથી"], "en": ["A, the first", "U, the second", "M, the third", "The measureless, the fourth"], "hi": ["अकार, पहली", "उकार, दूसरी", "मकार, तीसरी", "अमात्र, चौथी"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે સુષુપ્તિસ્થાન પ્રાજ્ઞ મકાર, ત્રીજી માત્રા છે.", "en": "The text says Prajna, whose place is deep sleep, is the letter M, the third measure.", "hi": "ग्रंथ कहता है कि सुषुप्तिस्थान प्राज्ञ मकार, तीसरी मात्रा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ગ્રંથ ચોથા પાદનું વર્ણન કેવું કરે છે?", "en": "How does the text describe the fourth quarter?", "hi": "ग्रंथ चौथे पाद का वर्णन कैसे करता है?" },
+      "options": { "gu": ["સ્થૂળનો ભોક્તા", "આનંદનો ભોક્તા", "સાત અંગ અને ઓગણીસ મુખવાળો", "પ્રપંચનો ઉપશમ, શાંત, શિવ અને અદ્વૈત"], "en": ["An enjoyer of the gross", "An enjoyer of bliss", "Seven-limbed and nineteen-mouthed", "The cessation of the manifold, peaceful, auspicious and non-dual"], "hi": ["स्थूल का भोक्ता", "आनंद का भोक्ता", "सात अंगों और उन्नीस मुखों वाला", "प्रपंच का उपशम, शांत, शिव और अद्वैत"] },
+      "explanation": { "gu": "ગ્રંથ ચોથાને પ્રપંચનો ઉપશમ, શાંત, શિવ અને અદ્વૈત કહે છે.", "en": "The text calls the fourth the cessation of the manifold, peaceful, auspicious and non-dual.", "hi": "ग्रंथ चौथे को प्रपंच का उपशम, शांत, शिव और अद्वैत कहता है।" }
+    }
+  ]
+}

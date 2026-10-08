@@ -1,0 +1,318 @@
+{
+ "id": 56,
+ "title": {
+  "en": "The Person in the Eye and the Path of the Gods",
+  "gu": "નેત્રમાંનો પુરુષ અને દેવપથ",
+  "hi": "नेत्र में स्थित पुरुष और देवपथ"
+ },
+ "units": [
+  {
+   "ref": "4.14.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "They said to him: 'Upakosala, dear boy, this is our knowledge and the knowledge of the self; but the teacher will tell you the way.' The teacher came back. The teacher addressed him: 'Upakosala!'",
+   "gu": "તેમણે કહ્યું: 'ઉપકોસલ, સૌમ્ય, આ અમારી વિદ્યા અને આત્મવિદ્યા છે; પણ આચાર્ય તને ગતિ કહેશે.' આચાર્ય પાછા આવ્યા. આચાર્યે તેને કહ્યું: 'ઉપકોસલ!'",
+   "hi": "उन्होंने कहा: 'उपकोसल, सौम्य, यह हमारी विद्या और आत्मविद्या है; परन्तु आचार्य तुझे गति बताएँगे।' आचार्य लौट आए। आचार्य ने उससे कहा: 'उपकोसल!'"
+  },
+  {
+   "ref": "4.14.2",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "question",
+   "en": "'Sir,' he answered. 'Dear boy, your face shines like that of one who knows Brahman. Who has instructed you?' 'Who would instruct me, sir?' he said, as if concealing it. 'These ones here are such and not otherwise,' he said, pointing to the fires. 'Dear boy, what did they tell you?'",
+   "gu": "'ભગવન્,' એમ તેણે ઉત્તર આપ્યો. 'સૌમ્ય, તારું મુખ બ્રહ્મવેત્તા જેવું પ્રકાશે છે. તને કોણે ઉપદેશ આપ્યો?' 'મને કોણ ઉપદેશ આપે, ભગવન્?' એમ તે જાણે છુપાવતો હોય તેમ બોલ્યો. 'આ તો આવા છે, બીજા પ્રકારના નથી,' એમ અગ્નિઓ તરફ ઇશારો કરીને તેણે કહ્યું. 'સૌમ્ય, તેમણે તને શું કહ્યું?'",
+   "hi": "'भगवन्,' ऐसा उसने उत्तर दिया। 'सौम्य, तेरा मुख ब्रह्मवेत्ता जैसा प्रकाशित है। तुझे किसने उपदेश दिया?' 'मुझे कौन उपदेश देता, भगवन्?' ऐसा वह मानो छिपाते हुए बोला। 'ये तो ऐसे ही हैं, और प्रकार के नहीं,' ऐसा अग्नियों की ओर संकेत करके उसने कहा। 'सौम्य, उन्होंने तुझे क्या कहा?'"
+  },
+  {
+   "ref": "4.14.3",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "'This,' he admitted. 'Dear boy, they told you of the worlds only. But I shall tell you that: as water does not cling to a lotus leaf, so evil action does not cling to one who knows thus.' 'Let the venerable one tell me.' He said to him:",
+   "gu": "'આ,' એમ તેણે સ્વીકાર્યું. 'સૌમ્ય, તેમણે તને લોકો વિશે જ કહ્યું છે. પણ હું તને તે કહીશ: જેમ કમળના પાંદડા પર જળ ચોંટતું નથી, તેમ આમ જાણનારને પાપકર્મ ચોંટતું નથી.' 'ભગવાન મને કહે.' તેણે તેને કહ્યું:",
+   "hi": "'यह,' ऐसा उसने स्वीकार किया। 'सौम्य, उन्होंने तुझे लोकों के विषय में ही बताया है। परन्तु मैं तुझे वह बताऊँगा: जैसे कमल के पत्ते पर जल नहीं चिपकता, वैसे ही ऐसा जानने वाले से पापकर्म नहीं चिपकता।' 'भगवान मुझे बताएँ।' उसने उससे कहा:"
+  },
+  {
+   "ref": "4.15.1",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "'The person who is seen in the eye, he is the self,' he said. 'This is the immortal, the fearless; this is Brahman. Even if one pours ghee or water into it, it goes to the eyelids.'",
+   "gu": "'જે આ પુરુષ આંખમાં દેખાય છે, તે આત્મા છે,' એમ તેણે કહ્યું. 'આ અમૃત છે, અભય છે; આ બ્રહ્મ છે. જો તેમાં ઘી કે પાણી રેડે, તો તે પોપચાં સુધી જ જાય છે.'",
+   "hi": "'जो यह पुरुष आँख में दिखाई देता है, वह आत्मा है,' ऐसा उसने कहा। 'यह अमृत है, अभय है; यह ब्रह्म है। यदि इसमें घी या जल डाले, तो वह पलकों तक ही जाता है।'"
+  },
+  {
+   "ref": "4.15.2",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "They call him Samyadvama, for all desirable things come together to him. All desirable things come together to him who knows thus.",
+   "gu": "તેને સંયદ્વામ કહે છે, કેમ કે સર્વ વામો તેની પાસે એકઠા થાય છે. જે આમ જાણે છે તેની પાસે સર્વ વામો એકઠા થાય છે.",
+   "hi": "उसे संयद्वाम कहते हैं, क्योंकि सब वाम उसके पास एकत्र होते हैं। जो ऐसा जानता है, उसके पास सब वाम एकत्र होते हैं।"
+  },
+  {
+   "ref": "4.15.3",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "He is also Vamani, for he leads all desirable things. He leads all desirable things who knows thus.",
+   "gu": "તે વામની પણ છે, કેમ કે તે સર્વ વામોને લઈ જાય છે. જે આમ જાણે છે તે સર્વ વામોને લઈ જાય છે.",
+   "hi": "वह वामनी भी है, क्योंकि वह सब वामों को ले जाता है। जो ऐसा जानता है, वह सब वामों को ले जाता है।"
+  },
+  {
+   "ref": "4.15.4",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "He is also Bhamani, for he shines in all worlds. He shines in all worlds who knows thus.",
+   "gu": "તે ભામની પણ છે, કેમ કે તે સર્વ લોકોમાં પ્રકાશે છે. જે આમ જાણે છે તે સર્વ લોકોમાં પ્રકાશે છે.",
+   "hi": "वह भामनी भी है, क्योंकि वह सब लोकों में प्रकाशित होता है। जो ऐसा जानता है, वह सब लोकों में प्रकाशित होता है।"
+  },
+  {
+   "ref": "4.15.5",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "Now whether they perform the funeral rites for such a one or not, he goes to the flame; from the flame to the day; from the day to the half-month of the waxing moon; from the waxing half-month to the six months in which the sun moves north; from those months to the year; from the year to the sun; from the sun to the moon; from the moon to lightning. There is a person who is not human.",
+   "gu": "હવે આવા માટે શબકર્મ કરે કે ન કરે, તે અર્ચિને પામે છે; અર્ચિથી દિવસને, દિવસથી શુક્લ પક્ષને, શુક્લ પક્ષથી જે છ માસમાં સૂર્ય ઉત્તર તરફ જાય છે તેને; તે માસોથી સંવત્સરને, સંવત્સરથી આદિત્યને, આદિત્યથી ચંદ્રને, ચંદ્રથી વિદ્યુતને. ત્યાં અમાનવ પુરુષ છે.",
+   "hi": "अब ऐसे के लिए शवकर्म करें या न करें, वह अर्चि को प्राप्त होता है; अर्चि से दिन को, दिन से शुक्ल पक्ष को, शुक्ल पक्ष से उन छह मासों को जिनमें सूर्य उत्तर की ओर जाता है; उन मासों से संवत्सर को, संवत्सर से आदित्य को, आदित्य से चन्द्रमा को, चन्द्रमा से विद्युत् को। वहाँ एक अमानव पुरुष है।"
+  },
+  {
+   "ref": "4.15.6",
+   "speaker": {
+    "en": "Satyakama Jabala",
+    "gu": "સત્યકામ જાબાલ",
+    "hi": "सत्यकाम जाबाल"
+   },
+   "type": "answer",
+   "en": "He leads them to Brahman. This is the path of the gods, the path of Brahman. Those who proceed by it do not return to this human cycle; they do not return.",
+   "gu": "તે તેમને બ્રહ્મ સુધી લઈ જાય છે. આ દેવપથ છે, બ્રહ્મપથ છે. તેના વડે જનારા આ માનવ આવર્તમાં પાછા ફરતા નથી, પાછા ફરતા નથી.",
+   "hi": "वह उन्हें ब्रह्म तक ले जाता है। यह देवपथ है, ब्रह्मपथ है। इससे जाने वाले इस मानव आवर्त में नहीं लौटते, नहीं लौटते।"
+  },
+  {
+   "ref": "4.16.1",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "He who blows here is indeed the sacrifice; he, as he moves, purifies all this. Because, as he moves, he purifies all this, he is the sacrifice. Its two paths are mind and speech.",
+   "gu": "જે આ વહે છે તે જ યજ્ઞ છે; તે ગતિ કરતાં આ સર્વને પવિત્ર કરે છે. તે ગતિ કરતાં આ સર્વને પવિત્ર કરે છે તેથી તે જ યજ્ઞ છે. તેના બે માર્ગ મન અને વાણી છે.",
+   "hi": "जो यह बहता है वही यज्ञ है; वह चलते हुए इस सबको पवित्र करता है। वह चलते हुए इस सबको पवित्र करता है, इसलिए वही यज्ञ है। उसके दो मार्ग मन और वाणी हैं।"
+  },
+  {
+   "ref": "4.16.2",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "The Brahma priest prepares one of these with the mind; the Hotri, Adhvaryu and Udgatri prepare the other with speech. When, after the morning recitation has begun and before the concluding verse, the Brahma priest speaks,",
+   "gu": "તેમાંના એકને બ્રહ્મા મનથી સંસ્કારે છે; બીજાને હોતા, અધ્વર્યુ અને ઉદ્ગાતા વાણીથી સંસ્કારે છે. જ્યારે પ્રાતઃઅનુવાક શરૂ થયા પછી પરિધાનીય ઋચા પહેલાં બ્રહ્મા બોલે છે,",
+   "hi": "उनमें से एक को ब्रह्मा मन से संस्कारित करता है; दूसरे को होता, अध्वर्यु और उद्गाता वाणी से संस्कारित करते हैं। जब प्रातःअनुवाक आरम्भ होने के बाद परिधानीया ऋचा से पहले ब्रह्मा बोलता है,"
+  },
+  {
+   "ref": "4.16.3",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "he prepares only one path, and the other is lost. As a person walking on one foot, or a chariot running on one wheel, comes to harm, so his sacrifice comes to harm; and when the sacrifice is harmed, the sacrificer is harmed with it. Having sacrificed, he becomes worse.",
+   "gu": "તે એક જ માર્ગને સંસ્કારે છે અને બીજો ક્ષીણ થાય છે. જેમ એક પગે ચાલનાર કે એક ચક્રે ચાલતો રથ નાશ પામે છે, તેમ તેનો યજ્ઞ નાશ પામે છે; અને યજ્ઞ નાશ પામતાં યજમાન પણ નાશ પામે છે. યજ્ઞ કરીને તે વધુ ખરાબ થાય છે.",
+   "hi": "वह एक ही मार्ग को संस्कारित करता है और दूसरा क्षीण होता है। जैसे एक पैर से चलने वाला या एक चक्र से चलने वाला रथ नष्ट होता है, वैसे ही उसका यज्ञ नष्ट होता है; और यज्ञ के नष्ट होने पर यजमान भी उसके साथ नष्ट होता है। यज्ञ करके वह और बुरा हो जाता है।"
+  },
+  {
+   "ref": "4.16.4",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "But when, after the morning recitation has begun, the Brahma priest does not speak before the concluding verse, they prepare both paths, and neither is lost.",
+   "gu": "પણ જ્યારે પ્રાતઃઅનુવાક શરૂ થયા પછી પરિધાનીય ઋચા પહેલાં બ્રહ્મા બોલતો નથી, ત્યારે બંને માર્ગ સંસ્કારાય છે અને કોઈ ક્ષીણ થતો નથી.",
+   "hi": "परन्तु जब प्रातःअनुवाक आरम्भ होने के बाद परिधानीया ऋचा से पहले ब्रह्मा नहीं बोलता, तब दोनों मार्ग संस्कारित होते हैं और कोई क्षीण नहीं होता।"
+  },
+  {
+   "ref": "4.16.5",
+   "speaker": {
+    "en": "Narrator",
+    "gu": "વર્ણનકાર",
+    "hi": "कथावाचक"
+   },
+   "type": "narrative",
+   "en": "As a person walking on two feet, or a chariot running on two wheels, stands firm, so his sacrifice stands firm; and when the sacrifice stands firm, the sacrificer stands firm with it. Having sacrificed, he becomes better.",
+   "gu": "જેમ બે પગે ચાલનાર કે બે ચક્રે ચાલતો રથ સ્થિર રહે છે, તેમ તેનો યજ્ઞ સ્થિર રહે છે; અને યજ્ઞ સ્થિર રહેતાં યજમાન પણ તેની સાથે સ્થિર રહે છે. યજ્ઞ કરીને તે વધુ સારો થાય છે.",
+   "hi": "जैसे दो पैरों से चलने वाला या दो चक्रों से चलने वाला रथ स्थिर रहता है, वैसे ही उसका यज्ञ स्थिर रहता है; और यज्ञ के स्थिर रहने पर यजमान भी उसके साथ स्थिर रहता है। यज्ञ करके वह और श्रेष्ठ हो जाता है।"
+  }
+ ],
+ "summary": {
+  "gu": "આચાર્ય જુએ છે કે ઉપકોસલને અગ્નિઓએ ઉપદેશ આપ્યો છે, અને તેને આંખમાં દેખાતા પુરુષ વિશે કહે છે, જે આત્મા, અમૃત અને બ્રહ્મ છે. તે અર્ચિ, દિવસ, શુક્લ પક્ષ, ઉત્તર માર્ગ, સંવત્સર, આદિત્ય, ચંદ્ર અને વિદ્યુતનો માર્ગ વર્ણવે છે, જેના પર બ્રહ્મ સુધી પહોંચાય છે અને પાછા ફરાતું નથી. અંતે શીખવ્યું છે કે બ્રહ્મા મૌન રહે તો યજ્ઞના બંને માર્ગ સંસ્કારાય છે.",
+  "en": "The teacher sees that Upakosala has been taught by the fires and tells him of the person seen in the eye, who is the self, the immortal and Brahman. He describes the path of the flame, day, moon's waxing half, the northern course, year, sun, moon and lightning, on which one is led to Brahman without return. The reading ends with the teaching that the Brahma priest must keep silent so that both paths of the sacrifice are prepared.",
+  "hi": "आचार्य देखते हैं कि उपकोसल को अग्नियों ने उपदेश दिया है, और उसे आँख में दिखाई देने वाले पुरुष के विषय में बताते हैं, जो आत्मा, अमृत और ब्रह्म है। वे अर्चि, दिन, शुक्ल पक्ष, उत्तर मार्ग, संवत्सर, आदित्य, चन्द्र और विद्युत् के मार्ग का वर्णन करते हैं, जिससे ब्रह्म तक पहुँचा जाता है और लौटना नहीं होता। अन्त में सिखाया गया है कि ब्रह्मा मौन रहे तो यज्ञ के दोनों मार्ग संस्कारित होते हैं।"
+ },
+ "keyTeaching": {
+  "gu": "આંખમાં દેખાતો પુરુષ અમૃત આત્મા અને બ્રહ્મ છે, અને તેને જાણનારા દેવપથે જાય છે અને પાછા ફરતા નથી.",
+  "en": "The person seen in the eye is the immortal self and Brahman, and those who know him proceed by the path of the gods and do not return.",
+  "hi": "आँख में दिखाई देने वाला पुरुष अमृत आत्मा और ब्रह्म है, और उसे जानने वाले देवपथ से जाते हैं और लौटते नहीं।"
+ },
+ "quiz": [
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 1,
+   "question": {
+    "en": "The teacher said that water clings to a lotus leaf.",
+    "gu": "આચાર્યે કહ્યું કે કમળના પાંદડા પર જળ ચોંટે છે.",
+    "hi": "आचार्य ने कहा कि कमल के पत्ते पर जल चिपकता है।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "He said that water does not cling to a lotus leaf, nor does evil action cling to one who knows thus.",
+    "gu": "તેમણે કહ્યું કે કમળના પાંદડા પર જળ ચોંટતું નથી, તેમ આમ જાણનારને પાપકર્મ ચોંટતું નથી.",
+    "hi": "उन्होंने कहा कि कमल के पत्ते पर जल नहीं चिपकता, वैसे ही ऐसा जानने वाले से पापकर्म नहीं चिपकता।"
+   }
+  },
+  {
+   "type": "true_false",
+   "difficulty": "easy",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Those who go by the path of the gods and of Brahman do not return to the human cycle.",
+    "gu": "દેવપથ અને બ્રહ્મપથે જનારા માનવ આવર્તમાં પાછા ફરતા નથી.",
+    "hi": "देवपथ और ब्रह्मपथ से जाने वाले मानव आवर्त में नहीं लौटते।"
+   },
+   "options": {
+    "gu": [
+     "સાચું",
+     "ખોટું"
+    ],
+    "en": [
+     "True",
+     "False"
+    ],
+    "hi": [
+     "सही",
+     "गलत"
+    ]
+   },
+   "explanation": {
+    "en": "The text says they do not return to this human cycle.",
+    "gu": "ગ્રંથ કહે છે કે તેઓ આ માનવ આવર્તમાં પાછા ફરતા નથી.",
+    "hi": "ग्रंथ कहता है कि वे इस मानव आवर्त में नहीं लौटते।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 0,
+   "question": {
+    "en": "Where is the person who is the self said to be seen?",
+    "gu": "આત્મારૂપ પુરુષ ક્યાં દેખાય છે એમ કહ્યું છે?",
+    "hi": "आत्मा रूप पुरुष कहाँ दिखाई देता है, ऐसा कहा गया है?"
+   },
+   "options": {
+    "en": [
+     "In the eye",
+     "In the heart",
+     "In the sun only",
+     "In the ear"
+    ],
+    "gu": [
+     "આંખમાં",
+     "હૃદયમાં",
+     "માત્ર સૂર્યમાં",
+     "કાનમાં"
+    ],
+    "hi": [
+     "आँख में",
+     "हृदय में",
+     "केवल सूर्य में",
+     "कान में"
+    ]
+   },
+   "explanation": {
+    "en": "The person seen in the eye is the self, the immortal, the fearless, Brahman.",
+    "gu": "આંખમાં દેખાતો પુરુષ આત્મા, અમૃત, અભય, બ્રહ્મ છે.",
+    "hi": "आँख में दिखाई देने वाला पुरुष आत्मा, अमृत, अभय, ब्रह्म है।"
+   }
+  },
+  {
+   "type": "mcq",
+   "difficulty": "medium",
+   "correctAnswer": 2,
+   "question": {
+    "en": "What are the two paths of the sacrifice?",
+    "gu": "યજ્ઞના બે માર્ગ કયા છે?",
+    "hi": "यज्ञ के दो मार्ग कौन-से हैं?"
+   },
+   "options": {
+    "en": [
+     "Fire and water",
+     "Earth and heaven",
+     "Mind and speech",
+     "Day and night"
+    ],
+    "gu": [
+     "અગ્નિ અને જળ",
+     "પૃથ્વી અને દ્યુલોક",
+     "મન અને વાણી",
+     "દિવસ અને રાત"
+    ],
+    "hi": [
+     "अग्नि और जल",
+     "पृथ्वी और द्युलोक",
+     "मन और वाणी",
+     "दिन और रात"
+    ]
+   },
+   "explanation": {
+    "en": "The text says the two paths of the sacrifice are mind and speech.",
+    "gu": "ગ્રંથ કહે છે કે યજ્ઞના બે માર્ગ મન અને વાણી છે.",
+    "hi": "ग्रंथ कहता है कि यज्ञ के दो मार्ग मन और वाणी हैं।"
+   }
+  }
+ ]
+}

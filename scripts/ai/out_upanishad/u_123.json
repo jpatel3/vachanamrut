@@ -1,0 +1,58 @@
+{
+  "id": 123,
+  "title": { "en": "Yajnavalkya Teaches Janaka Fearlessness", "gu": "યાજ્ઞવલ્ક્ય જનકને અભયનો ઉપદેશ આપે છે", "hi": "याज्ञवल्क्य जनक को अभय का उपदेश देते हैं" },
+  "units": [
+    { "ref": "4.2.1", "speaker": { "en": "Janaka", "gu": "જનક", "hi": "जनक" }, "type": "question",
+      "en": "Janaka of Videha, approaching from his cushion of kusha grass, said: 'Salutation to you, Yajnavalkya. Instruct me.' He said: 'As, O emperor, one about to travel a long road would take a chariot or a boat, so you are well equipped in your self with these upanishads. Thus, being wealthy and honored, having studied the Veda and had the upanishads told to you, when you are released from here, where will you go?' 'I do not know, venerable sir, where I shall go.' 'Then I shall tell you where you will go.' 'Let the venerable one speak.'",
+      "gu": "વિદેહના જનક કુશના આસનેથી નજીક આવીને બોલ્યા: 'યાજ્ઞવલ્ક્ય, તમને નમસ્કાર. મને ઉપદેશ આપો.' તેમણે કહ્યું: 'હે સમ્રાટ, જેમ લાંબા માર્ગે જનાર રથ અથવા નૌકા લે છે, તેમ તમે આ ઉપનિષદોથી પોતાના આત્મામાં સુસજ્જ છો. આમ ધનવાન, માનનીય, વેદનું અધ્યયન કરેલા અને ઉપનિષદો કહેવાયેલા તમે અહીંથી મુક્ત થતાં ક્યાં જશો?' 'ભગવન્, હું જાણતો નથી કે હું ક્યાં જઈશ.' 'તો તમે જ્યાં જશો તે હું તમને કહીશ.' 'ભગવન્ કહો.'",
+      "hi": "विदेह के जनक कुश के आसन से पास आकर बोले: 'याज्ञवल्क्य, आपको नमस्कार। मुझे उपदेश दीजिए।' उन्होंने कहा: 'हे सम्राट, जैसे लंबे मार्ग पर जाने वाला रथ या नौका ले लेता है, वैसे ही आप इन उपनिषदों से अपने आत्मा में सुसज्जित हैं। इस प्रकार धनवान, सम्मानित, वेद का अध्ययन किए हुए और उपनिषदें कही हुई आप यहाँ से मुक्त होकर कहाँ जाएँगे?' 'भगवन्, मैं नहीं जानता कि मैं कहाँ जाऊँगा।' 'तो आप जहाँ जाएँगे वह मैं आपको बताऊँगा।' 'भगवन् कहिए।'" },
+    { "ref": "4.2.2", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "This one who is the person in the right eye is called Indha. Him, being Indha, they call Indra, indirectly; for the gods are fond of the indirect and dislike the direct.",
+      "gu": "જમણી આંખમાં જે આ પુરુષ છે તે ઇન્ધ નામનો છે. તે ઇન્ધને લોકો પરોક્ષ રીતે જ ઇન્દ્ર કહે છે; કેમ કે દેવો પરોક્ષપ્રિય છે અને પ્રત્યક્ષના દ્વેષી જેવા છે.",
+      "hi": "दाहिनी आँख में जो यह पुरुष है, वह इन्ध नामक है। उस इन्ध को लोग परोक्ष रूप से ही इन्द्र कहते हैं; क्योंकि देव परोक्षप्रिय हैं और प्रत्यक्ष से द्वेष रखने जैसे हैं।" },
+    { "ref": "4.2.3", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "Now this form of a person in the left eye is his wife Virat. Their meeting place is this space within the heart. Their food is this lump of blood within the heart. Their covering is this net-like thing within the heart. Their path of going is this channel that rises upward from the heart. As a hair is split a thousand ways, so these channels called hita are established within the heart. Through these this flows, flowing on. Therefore he becomes, as it were, one of finer food than this bodily self.",
+      "gu": "હવે ડાબી આંખમાં જે પુરુષ રૂપ છે તે આની પત્ની વિરાટ છે. તેમનું સંમિલન આ હૃદયની અંદરનો આકાશ છે. તેમનું અન્ન આ હૃદયની અંદરનો રક્તપિંડ છે. તેમનું આવરણ આ હૃદયની અંદરની જાળી જેવું છે. તેમનો સંચરણ માર્ગ આ નાડી છે જે હૃદયથી ઉપર તરફ ચઢે છે. જેમ વાળ હજાર રીતે ચીરાયેલો હોય તેમ આ હિતા નામની નાડીઓ હૃદયની અંદર પ્રતિષ્ઠિત છે. આના દ્વારા આ વહેતું વહે છે. તેથી તે આ શારીરિક આત્માથી જાણે વધુ સૂક્ષ્મ આહારવાળો બને છે.",
+      "hi": "अब बाईं आँख में जो पुरुष रूप है, वह इसकी पत्नी विराट है। उनका मिलन-स्थान यह हृदय के भीतर का आकाश है। उनका अन्न यह हृदय के भीतर का रक्तपिंड है। उनका आवरण यह हृदय के भीतर की जाली जैसी वस्तु है। उनका संचरण-मार्ग यह नाड़ी है जो हृदय से ऊपर की ओर चढ़ती है। जैसे बाल हज़ार प्रकार से चीरा हुआ हो, वैसे ये हिता नामक नाड़ियाँ हृदय के भीतर प्रतिष्ठित हैं। इनके द्वारा यह बहता हुआ बहता है। इसलिए वह इस शारीरिक आत्मा से मानो अधिक सूक्ष्म आहार वाला हो जाता है।" },
+    { "ref": "4.2.4", "speaker": { "en": "Yajnavalkya", "gu": "યાજ્ઞવલ્ક્ય", "hi": "याज्ञवल्क्य" }, "type": "answer",
+      "en": "His east is the eastern direction, the forward breaths. The south is the southern direction, the southern breaths. The west is the western direction, the backward breaths. The north is the northern direction, the northern breaths. The above is the upper direction, the upward breaths. The below is the lower direction, the downward breaths. All directions are all the breaths. This Self is that which is described as not this, not this. It is ungraspable, for it is not grasped; indestructible, for it is not destroyed; unattached, for it does not attach itself; unbound, it does not suffer, it is not injured. 'You have reached fearlessness, Janaka,' said Yajnavalkya. Janaka of Videha said: 'May fearlessness come to you too, Yajnavalkya, you who, venerable sir, make us know fearlessness. Salutation to you. Here are the Videhas, and here am I.'",
+      "gu": "તેની પૂર્વ દિશા તે પૂર્વના પ્રાણો છે. દક્ષિણ દિશા તે દક્ષિણના પ્રાણો છે. પશ્ચિમ દિશા તે પશ્ચિમના પ્રાણો છે. ઉત્તર દિશા તે ઉત્તરના પ્રાણો છે. ઊર્ધ્વ દિશા તે ઊર્ધ્વના પ્રાણો છે. અધો દિશા તે અધોના પ્રાણો છે. સર્વ દિશાઓ તે સર્વ પ્રાણો છે. આ આત્મા તે છે જે 'ના આ, ના આ' એમ કહેવાય છે. તે અગ્રાહ્ય છે, કેમ કે ગ્રહણ થતો નથી; અવિનાશી છે, કેમ કે નાશ પામતો નથી; અસંગ છે, કેમ કે આસક્ત થતો નથી; અબદ્ધ છે, તે વ્યથા પામતો નથી, હણાતો નથી. 'હે જનક, તમે અભયને પામ્યા છો,' યાજ્ઞવલ્ક્યે કહ્યું. વિદેહના જનકે કહ્યું: 'ભગવન્, જે તમે અમને અભય જણાવો છો, તે તમને પણ અભય પ્રાપ્ત થાઓ, યાજ્ઞવલ્ક્ય. તમને નમસ્કાર. આ વિદેહો છે અને આ હું છું.'",
+      "hi": "उसकी पूर्व दिशा वह पूर्व के प्राण हैं। दक्षिण दिशा वह दक्षिण के प्राण हैं। पश्चिम दिशा वह पश्चिम के प्राण हैं। उत्तर दिशा वह उत्तर के प्राण हैं। ऊर्ध्व दिशा वह ऊपर के प्राण हैं। अधो दिशा वह नीचे के प्राण हैं। सब दिशाएँ वे सब प्राण हैं। यह आत्मा वह है जो 'नहीं यह, नहीं यह' कहा जाता है। वह अग्राह्य है, क्योंकि ग्रहण नहीं किया जाता; अविनाशी है, क्योंकि नष्ट नहीं होता; असंग है, क्योंकि आसक्त नहीं होता; अबद्ध है, वह व्यथित नहीं होता, हिंसित नहीं होता। 'हे जनक, तुम अभय को प्राप्त हो गए हो,' याज्ञवल्क्य ने कहा। विदेह के जनक ने कहा: 'भगवन्, जो आप हमें अभय का ज्ञान कराते हैं, वह अभय आपको भी प्राप्त हो, याज्ञवल्क्य। आपको नमस्कार। ये विदेह हैं और यह मैं हूँ।'" }
+  ],
+  "summary": {
+    "gu": "જનક કુશના આસનેથી યાજ્ઞવલ્ક્ય પાસે આવીને ઉપદેશ માગે છે, અને યાજ્ઞવલ્ક્ય પૂછે છે કે આટલા સુસજ્જ થઈને અહીંથી મુક્ત થતાં તે ક્યાં જશે. પછી તેઓ આંખમાંના પુરુષ ઇન્ધ અને વિરાટનું, હૃદયની નાડીઓનું અને સર્વ દિશાઓમાં પ્રાણનું વર્ણન કરે છે. અંતે આત્માને 'ના આ, ના આ' કહી જનકને અભય પ્રાપ્ત થયાનું કહે છે.",
+    "en": "Janaka approaches Yajnavalkya from his seat and asks for instruction; Yajnavalkya asks where he will go when released from here. He then describes Indha and Virat in the eyes, the channels of the heart, and the breaths in all directions. He ends by calling the Self not this, not this, and tells Janaka that he has reached fearlessness.",
+    "hi": "जनक अपने आसन से याज्ञवल्क्य के पास आकर उपदेश माँगते हैं, और याज्ञवल्क्य पूछते हैं कि इतने सुसज्जित होकर यहाँ से मुक्त होने पर वे कहाँ जाएँगे। फिर वे आँखों में इन्ध और विराट, हृदय की नाड़ियों और सब दिशाओं में प्राणों का वर्णन करते हैं। अंत में आत्मा को 'नहीं यह, नहीं यह' कहकर वे जनक से कहते हैं कि वे अभय को प्राप्त हो गए हैं।"
+  },
+  "keyTeaching": {
+    "gu": "આત્મા 'ના આ, ના આ' છે, અગ્રાહ્ય, અવિનાશી, અસંગ અને અબદ્ધ; તેને જાણનાર અભયને પામે છે.",
+    "en": "The Self is not this, not this, ungraspable, indestructible, unattached and unbound; whoever knows it reaches fearlessness.",
+    "hi": "आत्मा 'नहीं यह, नहीं यह' है, अग्राह्य, अविनाशी, असंग और अबद्ध; उसे जानने वाला अभय को प्राप्त होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "જનકે કહ્યું કે તેઓ જાણે છે કે અહીંથી મુક્ત થઈને ક્યાં જશે.", "en": "Janaka said he knew where he would go when released from here.", "hi": "जनक ने कहा कि वे जानते हैं कि यहाँ से मुक्त होकर कहाँ जाएँगे।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "જનકે કહ્યું: 'ભગવન્, હું જાણતો નથી કે હું ક્યાં જઈશ.'", "en": "Janaka said: 'I do not know, venerable sir, where I shall go.'", "hi": "जनक ने कहा: 'भगवन्, मैं नहीं जानता कि मैं कहाँ जाऊँगा।'" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "યાજ્ઞવલ્ક્યે કહ્યું કે જમણી આંખમાંના પુરુષનું નામ ઇન્ધ છે.", "en": "Yajnavalkya said that the person in the right eye is named Indha.", "hi": "याज्ञवल्क्य ने कहा कि दाहिनी आँख के पुरुष का नाम इन्ध है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "તેમણે કહ્યું કે જમણી આંખમાં જે પુરુષ છે તે ઇન્ધ નામનો છે.", "en": "He said the person in the right eye is called Indha.", "hi": "उन्होंने कहा कि दाहिनी आँख में जो पुरुष है वह इन्ध नामक है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "જમણી આંખમાંના પુરુષની પત્ની તરીકે કોનું નામ કહ્યું?", "en": "Who is named as the wife of the person in the right eye?", "hi": "दाहिनी आँख के पुरुष की पत्नी का नाम क्या बताया गया है?" },
+      "options": { "gu": ["ગાર્ગી", "મૈત્રેયી", "વિરાટ", "કાત્યાયની"], "en": ["Gargi", "Maitreyi", "Virat", "Katyayani"], "hi": ["गार्गी", "मैत्रेयी", "विराट", "कात्यायनी"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આ આની પત્ની વિરાટ છે.'", "en": "He said: 'This is his wife Virat.'", "hi": "उन्होंने कहा: 'यह इसकी पत्नी विराट है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "આત્મા વિશે યાજ્ઞવલ્ક્યે કયું વર્ણન કર્યું?", "en": "How did Yajnavalkya describe the Self?", "hi": "याज्ञवल्क्य ने आत्मा का वर्णन कैसे किया?" },
+      "options": { "gu": ["ના આ, ના આ; અગ્રાહ્ય અને અવિનાશી", "સૂર્ય જેવો તેજસ્વી અને ગ્રાહ્ય", "વૃક્ષ જેવો અને સ્થિર", "ધન જેવો અને ભોગ્ય"], "en": ["Not this, not this; ungraspable and indestructible", "Bright like the sun and graspable", "Like a tree and fixed", "Like wealth and enjoyable"], "hi": ["नहीं यह, नहीं यह; अग्राह्य और अविनाशी", "सूर्य जैसा तेजस्वी और ग्राह्य", "वृक्ष जैसा और स्थिर", "धन जैसा और भोग्य"] },
+      "explanation": { "gu": "તેમણે કહ્યું: 'આ આત્મા ના આ, ના આ છે. અગ્રાહ્ય, અશીર્ય.'", "en": "He said: 'This Self is not this, not this. Ungraspable, indestructible.'", "hi": "उन्होंने कहा: 'यह आत्मा नहीं यह, नहीं यह है। अग्राह्य, अशीर्य।'" }
+    }
+  ]
+}

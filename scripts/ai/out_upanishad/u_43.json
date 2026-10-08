@@ -1,0 +1,366 @@
+{
+  "id": 43,
+  "title": {
+    "en": "The Sevenfold Saman in the Sun, Gayatra and Rathantara",
+    "gu": "સૂર્યમાં સપ્તવિધ સામ, ગાયત્ર અને રથંતર",
+    "hi": "सूर्य में सप्तविध साम, गायत्र और रथंतर"
+  },
+  "units": [
+    {
+      "ref": "2.9.1",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now one should meditate on yonder sun as the sevenfold saman. He is always the same to all; 'he is toward me, toward me,' so to everyone he is the same; therefore he is saman.",
+      "gu": "હવે પેલા આદિત્યને સપ્તવિધ સામરૂપે ઉપાસવો. તે સદા સર્વ માટે સમાન છે; 'તે મારી તરફ છે, મારી તરફ છે,' એમ સર્વ માટે સમાન છે, તેથી તે સામ છે.",
+      "hi": "अब उस आदित्य को सप्तविध साम के रूप में उपासना करे। वह सदा सबके लिए समान है; 'वह मेरी ओर है, मेरी ओर है,' इस प्रकार सबके लिए समान है, इसलिए वह साम है।"
+    },
+    {
+      "ref": "2.9.2",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "One should know that all these beings depend on him. What is before his rising is the hinkara; on that his animals depend; therefore they make the sound 'hin', for they share in the hinkara of this saman.",
+      "gu": "આ સર્વ ભૂતો તેના પર આધારિત છે એમ જાણવું. ઉદય પહેલાંનો જે સમય છે તે હિંકાર છે; તેના પર તેના પશુઓ આધારિત છે; તેથી તેઓ 'હિં' એવો અવાજ કરે છે, કેમ કે તેઓ આ સામના હિંકારના ભાગીદાર છે.",
+      "hi": "ये सब भूत उस पर आश्रित हैं, ऐसा जानना चाहिए। उदय से पहले का जो समय है वह हिंकार है; उस पर उसके पशु आश्रित हैं; इसीलिए वे 'हिं' ध्वनि करते हैं, क्योंकि वे इस साम के हिंकार के भागी हैं।"
+    },
+    {
+      "ref": "2.9.3",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is at the first rising is the prastava; on that men depend; therefore they are desirous of praise and desirous of acclaim, for they share in the prastava of this saman.",
+      "gu": "હવે, પહેલા ઉદયે જે છે તે પ્રસ્તાવ છે; તેના પર મનુષ્યો આધારિત છે; તેથી તેઓ સ્તુતિ ઇચ્છનારા અને પ્રશંસા ઇચ્છનારા હોય છે, કેમ કે તેઓ આ સામના પ્રસ્તાવના ભાગીદાર છે.",
+      "hi": "अब, पहले उदय पर जो है वह प्रस्ताव है; उस पर मनुष्य आश्रित हैं; इसीलिए वे स्तुति चाहने वाले और प्रशंसा चाहने वाले होते हैं, क्योंकि वे इस साम के प्रस्ताव के भागी हैं।"
+    },
+    {
+      "ref": "2.9.4",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is at the time of the gathering of the cows is the adi; on that the birds depend; therefore they, with nothing to hold on to in the sky, bear themselves up and fly about, for they share in the adi of this saman.",
+      "gu": "હવે, ગાયો ભેગી કરવાના સમયે જે છે તે આદિ છે; તેના પર પક્ષીઓ આધારિત છે; તેથી તેઓ આકાશમાં કોઈ આધાર વિના પોતાને ધારણ કરીને ઊડે છે, કેમ કે તેઓ આ સામના આદિના ભાગીદાર છે.",
+      "hi": "अब, गायों के एकत्र होने के समय जो है वह आदि है; उस पर पक्षी आश्रित हैं; इसीलिए वे आकाश में बिना किसी आधार के अपने को धारण करके उड़ते हैं, क्योंकि वे इस साम के आदि के भागी हैं।"
+    },
+    {
+      "ref": "2.9.5",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is exactly at midday is the udgitha; on that the devas depend; therefore they are the best of the offspring of Prajapati, for they share in the udgitha of this saman.",
+      "gu": "હવે, બરાબર મધ્યાહ્ને જે છે તે ઉદ્ગીથ છે; તેના પર દેવો આધારિત છે; તેથી તેઓ પ્રજાપતિની સંતતિમાં સર્વોત્તમ છે, કેમ કે તેઓ આ સામના ઉદ્ગીથના ભાગીદાર છે.",
+      "hi": "अब, ठीक मध्याह्न में जो है वह उद्गीथ है; उस पर देवता आश्रित हैं; इसीलिए वे प्रजापति की संतानों में सर्वोत्तम हैं, क्योंकि वे इस साम के उद्गीथ के भागी हैं।"
+    },
+    {
+      "ref": "2.9.6",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is after midday and before the late afternoon is the pratihara; on that the embryos depend; therefore, being held up, they do not fall down, for they share in the pratihara of this saman.",
+      "gu": "હવે, મધ્યાહ્ન પછી અને અપરાહ્ન પહેલાં જે છે તે પ્રતિહાર છે; તેના પર ગર્ભો આધારિત છે; તેથી તેઓ ઉપર ધારણ કરાયેલા હોવાથી નીચે પડતા નથી, કેમ કે તેઓ આ સામના પ્રતિહારના ભાગીદાર છે.",
+      "hi": "अब, मध्याह्न के बाद और अपराह्न से पहले जो है वह प्रतिहार है; उस पर गर्भ आश्रित हैं; इसीलिए वे ऊपर धारण किए हुए नीचे नहीं गिरते, क्योंकि वे इस साम के प्रतिहार के भागी हैं।"
+    },
+    {
+      "ref": "2.9.7",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is after the late afternoon and before sunset is the upadrava; on that the wild animals depend; therefore they, seeing a man, run to a thicket or a hole, for they share in the upadrava of this saman.",
+      "gu": "હવે, અપરાહ્ન પછી અને સૂર્યાસ્ત પહેલાં જે છે તે ઉપદ્રવ છે; તેના પર જંગલી પ્રાણીઓ આધારિત છે; તેથી તેઓ મનુષ્યને જોઈને ઝાડી કે ખાડા તરફ દોડે છે, કેમ કે તેઓ આ સામના ઉપદ્રવના ભાગીદાર છે.",
+      "hi": "अब, अपराह्न के बाद और सूर्यास्त से पहले जो है वह उपद्रव है; उस पर वन के पशु आश्रित हैं; इसीलिए वे मनुष्य को देखकर झाड़ी या गड्ढे की ओर दौड़ते हैं, क्योंकि वे इस साम के उपद्रव के भागी हैं।"
+    },
+    {
+      "ref": "2.9.8",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now, what is at the first setting is the nidhana; on that the fathers depend; therefore they are laid down, for they share in the nidhana of this saman. In this way one meditates on yonder sun as the sevenfold saman.",
+      "gu": "હવે, પહેલા અસ્ત વખતે જે છે તે નિધન છે; તેના પર પિતૃઓ આધારિત છે; તેથી તેમને સ્થાપવામાં આવે છે, કેમ કે તેઓ આ સામના નિધનના ભાગીદાર છે. આ રીતે પેલા આદિત્યને સપ્તવિધ સામરૂપે ઉપાસવો.",
+      "hi": "अब, पहले अस्त के समय जो है वह निधन है; उस पर पितर आश्रित हैं; इसीलिए उन्हें स्थापित किया जाता है, क्योंकि वे इस साम के निधन के भागी हैं। इस प्रकार उस आदित्य को सप्तविध साम के रूप में उपासना करे।"
+    },
+    {
+      "ref": "2.10.1",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "Now one should meditate on the sevenfold saman measured by the self, which goes beyond death. 'Hinkara' has three syllables; 'prastava' has three syllables; that is equal.",
+      "gu": "હવે આત્માથી માપેલા, મૃત્યુને પાર કરાવનાર સપ્તવિધ સામની ઉપાસના કરવી. 'હિંકાર' ત્રણ અક્ષરનો છે; 'પ્રસ્તાવ' ત્રણ અક્ષરનો છે; તે સમાન છે.",
+      "hi": "अब आत्मा से मापे हुए, मृत्यु को पार कराने वाले सप्तविध साम की उपासना करे। 'हिंकार' तीन अक्षर का है; 'प्रस्ताव' तीन अक्षर का है; वह समान है।"
+    },
+    {
+      "ref": "2.10.2",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "'Adi' has two syllables; 'pratihara' has four; from that, one is taken over here; that is equal.",
+      "gu": "'આદિ' બે અક્ષરનો છે; 'પ્રતિહાર' ચાર અક્ષરનો છે; તેમાંથી એક અહીં લેવાય છે; તે સમાન છે.",
+      "hi": "'आदि' दो अक्षर का है; 'प्रतिहार' चार अक्षर का है; उसमें से एक यहाँ ले लिया जाता है; वह समान है।"
+    },
+    {
+      "ref": "2.10.3",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "'Udgitha' has three syllables; 'upadrava' has four; with three and three it is equal; one syllable is left over; being of three syllables, that is equal.",
+      "gu": "'ઉદ્ગીથ' ત્રણ અક્ષરનો છે; 'ઉપદ્રવ' ચાર અક્ષરનો છે; ત્રણ અને ત્રણથી તે સમાન થાય છે; એક અક્ષર વધે છે; તે ત્રણ અક્ષરનું થઈને સમાન છે.",
+      "hi": "'उद्गीथ' तीन अक्षर का है; 'उपद्रव' चार अक्षर का है; तीन और तीन से वह समान होता है; एक अक्षर बच जाता है; वह तीन अक्षर का होकर समान है।"
+    },
+    {
+      "ref": "2.10.4",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "'Nidhana' has three syllables; that too is equal. These indeed are twenty-two syllables.",
+      "gu": "'નિધન' ત્રણ અક્ષરનું છે; તે પણ સમાન છે. આ ખરેખર બાવીસ અક્ષરો છે.",
+      "hi": "'निधन' तीन अक्षर का है; वह भी समान है। ये निश्चय ही बाईस अक्षर हैं।"
+    },
+    {
+      "ref": "2.10.5",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "With twenty-one one obtains the sun; for yonder sun is the twenty-first from here. With the twenty-second one conquers what is beyond the sun; that is the sky, that is free from sorrow.",
+      "gu": "એકવીસથી આદિત્યને પ્રાપ્ત કરાય છે; કેમ કે અહીંથી પેલો આદિત્ય એકવીસમો છે. બાવીસમાથી આદિત્યથી પરને જીતે છે; તે નાક, એટલે સ્વર્ગ છે; તે શોકરહિત છે.",
+      "hi": "इक्कीस से आदित्य को प्राप्त किया जाता है; क्योंकि यहाँ से वह आदित्य इक्कीसवाँ है। बाईसवें से आदित्य से परे को जीतता है; वह नाक, अर्थात स्वर्ग है; वह शोकरहित है।"
+    },
+    {
+      "ref": "2.10.6",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "He obtains victory over the sun, and a victory higher than the sun's victory is his, who, knowing thus, meditates on the sevenfold saman measured by the self, which goes beyond death; who meditates on the saman.",
+      "gu": "જે આ રીતે જાણીને આત્માથી માપેલા, મૃત્યુને પાર કરાવનાર સપ્તવિધ સામની ઉપાસના કરે છે, તે આદિત્યનો વિજય પ્રાપ્ત કરે છે, અને આદિત્યના વિજયથી પણ ઊંચો વિજય તેનો થાય છે; તે સામની ઉપાસના કરે છે.",
+      "hi": "जो इस प्रकार जानकर आत्मा से मापे हुए, मृत्यु को पार कराने वाले सप्तविध साम की उपासना करता है, वह आदित्य की जय प्राप्त करता है, और आदित्य की जय से भी ऊँची जय उसकी होती है; वह साम की उपासना करता है।"
+    },
+    {
+      "ref": "2.11.1",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "The mind is the hinkara, speech the prastava, the eye the udgitha, the ear the pratihara, prana the nidhana. This is the gayatra, woven into the pranas.",
+      "gu": "મન હિંકાર છે, વાણી પ્રસ્તાવ છે, ચક્ષુ ઉદ્ગીથ છે, શ્રોત્ર પ્રતિહાર છે, પ્રાણ નિધન છે. આ ગાયત્ર સામ પ્રાણોમાં ગૂંથાયેલું છે.",
+      "hi": "मन हिंकार है, वाणी प्रस्ताव है, चक्षु उद्गीथ है, श्रोत्र प्रतिहार है, प्राण निधन है। यह गायत्र साम प्राणों में गुँथा हुआ है।"
+    },
+    {
+      "ref": "2.11.2",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "He who knows thus this gayatra woven into the pranas becomes possessed of prana, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: be great-minded.",
+      "gu": "જે આ રીતે પ્રાણોમાં ગૂંથાયેલા આ ગાયત્રને જાણે છે, તે પ્રાણવાળો બને છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: મહામના થવું.",
+      "hi": "जो इस प्रकार प्राणों में गुँथे हुए इस गायत्र को जानता है, वह प्राणवान होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: महामना होना।"
+    },
+    {
+      "ref": "2.12.1",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "One rubs the sticks: that is the hinkara. Smoke arises: that is the prastava. It blazes: that is the udgitha. There are embers: that is the pratihara. It subsides: that is the nidhana. It becomes wholly quiet: that is the nidhana. This is the rathantara, woven into fire.",
+      "gu": "તે મંથન કરે છે, તે હિંકાર છે; ધુમાડો થાય છે, તે પ્રસ્તાવ છે; તે બળે છે, તે ઉદ્ગીથ છે; અંગારા થાય છે, તે પ્રતિહાર છે; શાંત થાય છે, તે નિધન છે; સંપૂર્ણ શાંત થાય છે, તે નિધન છે. આ રથંતર સામ અગ્નિમાં ગૂંથાયેલું છે.",
+      "hi": "वह मंथन करता है, वह हिंकार है; धुआँ उत्पन्न होता है, वह प्रस्ताव है; वह जलता है, वह उद्गीथ है; अंगारे हो जाते हैं, वह प्रतिहार है; शांत होता है, वह निधन है; पूर्णतः शांत हो जाता है, वह निधन है। यह रथंतर साम अग्नि में गुँथा हुआ है।"
+    },
+    {
+      "ref": "2.12.2",
+      "speaker": {
+        "en": "Narrator",
+        "gu": "વર્ણનકાર",
+        "hi": "कथावाचक"
+      },
+      "type": "narrative",
+      "en": "He who knows thus this rathantara woven into fire becomes possessed of Brahmic radiance and an eater of food, reaches the full span of life, lives brilliantly, becomes great in offspring and animals, great in fame. The vow is: one should not sip water facing the fire, nor spit.",
+      "gu": "જે આ રીતે અગ્નિમાં ગૂંથાયેલા આ રથંતરને જાણે છે, તે બ્રહ્મતેજવાળો અને અન્ન ખાનાર બને છે, પૂરું આયુષ્ય પામે છે, તેજસ્વી જીવન જીવે છે, પ્રજા અને પશુઓથી મહાન બને છે, કીર્તિથી મહાન બને છે. તેનું વ્રત: અગ્નિની સામે આચમન ન કરવું, અને થૂંકવું નહીં.",
+      "hi": "जो इस प्रकार अग्नि में गुँथे हुए इस रथंतर को जानता है, वह ब्रह्मतेज वाला और अन्न का भोक्ता होता है, पूरी आयु पाता है, तेजस्वी जीवन जीता है, प्रजा और पशुओं से महान होता है, कीर्ति से महान होता है। उसका व्रत है: अग्नि के सामने आचमन न करे, और न थूके।"
+    }
+  ],
+  "summary": {
+    "gu": "આ વાચનમાં સૂર્યના દિવસના સાત કાળને સપ્તવિધ સામના ભાગો તરીકે બતાવ્યા છે, અને દરેક કાળ પર પશુઓ, મનુષ્યો, પક્ષીઓ, દેવો અને પિતૃઓ આધારિત છે એમ કહ્યું છે. પછી બાવીસ અક્ષરોથી મૃત્યુને પાર કરાવનાર સામ બતાવ્યું છે. અંતે પ્રાણોમાં ગાયત્ર અને અગ્નિમાં રથંતરની ઉપાસના, તેમનાં ફળ અને વ્રતો સાથે કહી છે.",
+    "en": "This reading shows the seven phases of the sun's day as the parts of the sevenfold saman, with animals, men, birds, devas and fathers depending on each phase. It then presents the saman of twenty-two syllables that goes beyond death. Finally it gives the gayatra in the pranas and the rathantara in fire, with their fruits and vows.",
+    "hi": "इस पाठ में सूर्य के दिन के सात कालों को सप्तविध साम के भागों के रूप में दिखाया गया है, और प्रत्येक काल पर पशु, मनुष्य, पक्षी, देवता और पितर आश्रित बताए गए हैं। फिर बाईस अक्षरों से मृत्यु को पार कराने वाला साम बताया गया है। अंत में प्राणों में गायत्र और अग्नि में रथंतर की उपासना, उनके फल और व्रतों के साथ कही गई है।"
+  },
+  "keyTeaching": {
+    "gu": "સૂર્ય સર્વ માટે સમાન છે, અને તેને સપ્તવિધ સામરૂપે જાણીને ઉપાસનાર સૂર્યના વિજયથી પણ ઊંચો વિજય પામે છે.",
+    "en": "The sun is the same to all, and one who knows and meditates on him as the sevenfold saman gains a victory higher even than the sun's.",
+    "hi": "सूर्य सबके लिए समान है, और उसे सप्तविध साम के रूप में जानकर उपासना करने वाला सूर्य की जय से भी ऊँची जय पाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 1,
+      "question": {
+        "gu": "મધ્યાહ્ન એ નિધન છે અને તેના પર પિતૃઓ આધારિત છે.",
+        "en": "Midday is the nidhana, and the fathers depend on it.",
+        "hi": "मध्याह्न निधन है और उस पर पितर आश्रित हैं।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "મધ્યાહ્ન ઉદ્ગીથ છે અને તેના પર દેવો આધારિત છે; પહેલો અસ્ત નિધન છે, જેના પર પિતૃઓ આધારિત છે.",
+        "en": "Midday is the udgitha, on which the devas depend; the first setting is the nidhana, on which the fathers depend.",
+        "hi": "मध्याह्न उद्गीथ है जिस पर देवता आश्रित हैं; पहला अस्त निधन है जिस पर पितर आश्रित हैं।"
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "correctAnswer": 0,
+      "question": {
+        "gu": "ગ્રંથ અનુસાર પશુઓ ઉદય પહેલાંના સમય એટલે હિંકાર પર આધારિત છે.",
+        "en": "According to the text, animals depend on the time before sunrise, the hinkara.",
+        "hi": "ग्रंथ के अनुसार पशु उदय से पहले के समय, अर्थात हिंकार पर आश्रित हैं।"
+      },
+      "options": {
+        "gu": [
+          "સાચું",
+          "ખોટું"
+        ],
+        "en": [
+          "True",
+          "False"
+        ],
+        "hi": [
+          "सही",
+          "गलत"
+        ]
+      },
+      "explanation": {
+        "gu": "ગ્રંથ કહે છે કે ઉદય પહેલાંનો સમય હિંકાર છે અને તેના પર પશુઓ આધારિત છે.",
+        "en": "The text says the time before rising is the hinkara and animals depend on it.",
+        "hi": "ग्रंथ कहता है कि उदय से पहले का समय हिंकार है और उस पर पशु आश्रित हैं।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 2,
+      "question": {
+        "gu": "સપ્તવિધ સામના કુલ કેટલા અક્ષરો કહ્યા છે?",
+        "en": "How many syllables in all are given for the sevenfold saman?",
+        "hi": "सप्तविध साम के कुल कितने अक्षर कहे गए हैं?"
+      },
+      "options": {
+        "gu": [
+          "વીસ",
+          "એકવીસ",
+          "બાવીસ",
+          "ત્રેવીસ"
+        ],
+        "en": [
+          "Twenty",
+          "Twenty-one",
+          "Twenty-two",
+          "Twenty-three"
+        ],
+        "hi": [
+          "बीस",
+          "इक्कीस",
+          "बाईस",
+          "तेईस"
+        ]
+      },
+      "explanation": {
+        "gu": "ગ્રંથ કહે છે: આ ખરેખર બાવીસ અક્ષરો છે.",
+        "en": "The text says: these indeed are twenty-two syllables.",
+        "hi": "ग्रंथ कहता है: ये निश्चय ही बाईस अक्षर हैं।"
+      }
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "correctAnswer": 3,
+      "question": {
+        "gu": "અગ્નિમાં ગૂંથાયેલું સામ કયું કહેવાયું છે?",
+        "en": "Which saman is said to be woven into fire?",
+        "hi": "अग्नि में गुँथा हुआ साम कौन-सा कहा गया है?"
+      },
+      "options": {
+        "gu": [
+          "ગાયત્ર",
+          "વામદેવ્ય",
+          "બૃહત્",
+          "રથંતર"
+        ],
+        "en": [
+          "Gayatra",
+          "Vamadevya",
+          "Brihat",
+          "Rathantara"
+        ],
+        "hi": [
+          "गायत्र",
+          "वामदेव्य",
+          "बृहत्",
+          "रथंतर"
+        ]
+      },
+      "explanation": {
+        "gu": "ગ્રંથ કહે છે: આ રથંતર અગ્નિમાં ગૂંથાયેલું છે.",
+        "en": "The text says: this is the rathantara, woven into fire.",
+        "hi": "ग्रंथ कहता है: यह रथंतर अग्नि में गुँथा हुआ है।"
+      }
+    }
+  ]
+}

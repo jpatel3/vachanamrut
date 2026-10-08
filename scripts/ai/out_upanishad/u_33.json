@@ -1,0 +1,98 @@
+{
+  "id": 33,
+  "title": { "en": "Food Cannot Be Seized, and the Self Enters", "gu": "અન્ન ગ્રહણ ન થયું, અને આત્માનો પ્રવેશ", "hi": "अन्न ग्रहण न हुआ, और आत्मा का प्रवेश" },
+  "units": [
+    { "ref": "1.3.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He thought: 'Here are these worlds and the guardians of the worlds; let me create food for them.'",
+      "gu": "તેણે વિચાર્યું: 'આ લોકો અને લોકપાલો છે; હું તેમના માટે અન્ન રચું.'",
+      "hi": "उसने विचार किया: 'ये लोक और लोकपाल हैं; मैं इनके लिए अन्न रचूँ।'" },
+    { "ref": "1.3.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He brooded upon the waters. From the waters, thus brooded upon, a form was born. That form which was born is indeed food.",
+      "gu": "તેણે જળ પર તપ કર્યું. તપાયેલા જળમાંથી મૂર્તિ ઉત્પન્ન થઈ. જે મૂર્તિ ઉત્પન્ન થઈ તે અન્ન છે.",
+      "hi": "उसने जल पर तप किया। तपे हुए जल से मूर्ति उत्पन्न हुई। जो मूर्ति उत्पन्न हुई, वह अन्न है।" },
+    { "ref": "1.3.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "That, once created, turned away and wished to flee. He tried to seize it with speech, but could not seize it with speech. Had he seized it with speech, one would be satisfied with food merely by speaking of it.",
+      "gu": "તે રચાયેલું અન્ન પાછું ફરીને ભાગી જવા ઇચ્છતું હતું. તેણે તેને વાણીથી પકડવા ઇચ્છ્યું, પણ વાણીથી પકડી શક્યો નહીં. જો તેણે તેને વાણીથી પકડ્યું હોત, તો અન્નનું માત્ર ઉચ્ચારણ કરીને જ તૃપ્ત થાત.",
+      "hi": "वह रचा हुआ अन्न पीछे मुड़कर भाग जाना चाहता था। उसने उसे वाणी से पकड़ना चाहा, पर वाणी से पकड़ न सका। यदि वह उसे वाणी से पकड़ लेता, तो अन्न का केवल उच्चारण करके ही तृप्त हो जाता।" },
+    { "ref": "1.3.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with prana, but could not seize it with prana. Had he seized it with prana, one would be satisfied with food merely by breathing it in.",
+      "gu": "તેણે તેને પ્રાણથી પકડવા ઇચ્છ્યું, પણ પ્રાણથી પકડી શક્યો નહીં. જો તેણે તેને પ્રાણથી પકડ્યું હોત, તો અન્નને માત્ર સૂંઘીને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे प्राण से पकड़ना चाहा, पर प्राण से पकड़ न सका। यदि वह उसे प्राण से पकड़ लेता, तो अन्न को केवल सूँघकर ही तृप्त हो जाता।" },
+    { "ref": "1.3.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with the eye, but could not seize it with the eye. Had he seized it with the eye, one would be satisfied with food merely by seeing it.",
+      "gu": "તેણે તેને ચક્ષુથી પકડવા ઇચ્છ્યું, પણ ચક્ષુથી પકડી શક્યો નહીં. જો તેણે તેને ચક્ષુથી પકડ્યું હોત, તો અન્નને માત્ર જોઈને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे चक्षु से पकड़ना चाहा, पर चक्षु से पकड़ न सका। यदि वह उसे चक्षु से पकड़ लेता, तो अन्न को केवल देखकर ही तृप्त हो जाता।" },
+    { "ref": "1.3.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with the ear, but could not seize it with the ear. Had he seized it with the ear, one would be satisfied with food merely by hearing of it.",
+      "gu": "તેણે તેને શ્રોત્રથી પકડવા ઇચ્છ્યું, પણ શ્રોત્રથી પકડી શક્યો નહીં. જો તેણે તેને શ્રોત્રથી પકડ્યું હોત, તો અન્ન વિશે માત્ર સાંભળીને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे श्रोत्र से पकड़ना चाहा, पर श्रोत्र से पकड़ न सका। यदि वह उसे श्रोत्र से पकड़ लेता, तो अन्न के विषय में केवल सुनकर ही तृप्त हो जाता।" },
+    { "ref": "1.3.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with the skin, but could not seize it with the skin. Had he seized it with the skin, one would be satisfied with food merely by touching it.",
+      "gu": "તેણે તેને ત્વચાથી પકડવા ઇચ્છ્યું, પણ ત્વચાથી પકડી શક્યો નહીં. જો તેણે તેને ત્વચાથી પકડ્યું હોત, તો અન્નને માત્ર સ્પર્શ કરીને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे त्वचा से पकड़ना चाहा, पर त्वचा से पकड़ न सका। यदि वह उसे त्वचा से पकड़ लेता, तो अन्न को केवल छूकर ही तृप्त हो जाता।" },
+    { "ref": "1.3.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with the mind, but could not seize it with the mind. Had he seized it with the mind, one would be satisfied with food merely by thinking of it.",
+      "gu": "તેણે તેને મનથી પકડવા ઇચ્છ્યું, પણ મનથી પકડી શક્યો નહીં. જો તેણે તેને મનથી પકડ્યું હોત, તો અન્નનું માત્ર ધ્યાન કરીને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे मन से पकड़ना चाहा, पर मन से पकड़ न सका। यदि वह उसे मन से पकड़ लेता, तो अन्न का केवल ध्यान करके ही तृप्त हो जाता।" },
+    { "ref": "1.3.9", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with the organ of generation, but could not seize it with the organ of generation. Had he seized it with the organ of generation, one would be satisfied with food merely by emitting it.",
+      "gu": "તેણે તેને શિશ્નથી પકડવા ઇચ્છ્યું, પણ શિશ્નથી પકડી શક્યો નહીં. જો તેણે તેને શિશ્નથી પકડ્યું હોત, તો અન્નનું માત્ર વિસર્જન કરીને જ તૃપ્ત થાત.",
+      "hi": "उसने उसे शिश्न से पकड़ना चाहा, पर शिश्न से पकड़ न सका। यदि वह उसे शिश्न से पकड़ लेता, तो अन्न का केवल विसर्जन करके ही तृप्त हो जाता।" },
+    { "ref": "1.3.10", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He tried to seize it with apana, and he swallowed it. This is the seizer of food, which is the wind; and the wind is indeed the one who lives on food.",
+      "gu": "તેણે તેને અપાનથી પકડવા ઇચ્છ્યું, અને તેણે તેને ગ્રહણ કર્યું. આ જ અન્નનો ગ્રાહક છે, જે વાયુ છે; અને વાયુ જ અન્નના આધારે જીવનાર છે.",
+      "hi": "उसने उसे अपान से पकड़ना चाहा, और उसने उसे ग्रहण कर लिया। यही अन्न का ग्राहक है, जो वायु है; और वायु ही अन्न पर जीने वाला है।" },
+    { "ref": "1.3.11", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "He thought: 'How can this be without me?' He thought: 'By which way shall I enter?' He thought: 'If speaking is by speech, breathing by prana, seeing by the eye, hearing by the ear, touching by the skin, thinking by the mind, breathing out by apana, emitting by the organ of generation, then who am I?'",
+      "gu": "તેણે વિચાર્યું: 'મારા વિના આ કેમ હોઈ શકે?' તેણે વિચાર્યું: 'કયા માર્ગે પ્રવેશું?' તેણે વિચાર્યું: 'જો વાણીથી બોલાય, પ્રાણથી શ્વાસ લેવાય, ચક્ષુથી જોવાય, શ્રોત્રથી સંભળાય, ત્વચાથી સ્પર્શાય, મનથી ધ્યાન કરાય, અપાનથી અપાન કરાય, શિશ્નથી વિસર્જન કરાય, તો હું કોણ?'",
+      "hi": "उसने विचार किया: 'मेरे बिना यह कैसे हो सकता है?' उसने विचार किया: 'किस मार्ग से प्रवेश करूँ?' उसने विचार किया: 'यदि वाणी से बोला जाए, प्राण से श्वास लिया जाए, चक्षु से देखा जाए, श्रोत्र से सुना जाए, त्वचा से स्पर्श किया जाए, मन से ध्यान किया जाए, अपान से अपान किया जाए, शिश्न से विसर्जन किया जाए, तो फिर मैं कौन हूँ?'" },
+    { "ref": "1.3.12", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Splitting open this very boundary, he entered by this door. This door is called vidriti; it is the nandana. He has three abodes and three dreams: this is an abode, this is an abode, this is an abode.",
+      "gu": "આ જ સીમાને ચીરીને તે આ દ્વારથી પ્રવેશ્યો. આ દ્વારનું નામ વિદૃતિ છે; તે નાંદન છે. તેના ત્રણ આવાસ છે, ત્રણ સ્વપ્નો છે: આ આવાસ, આ આવાસ, આ આવાસ.",
+      "hi": "इसी सीमा को चीरकर वह इस द्वार से प्रविष्ट हुआ। इस द्वार का नाम विदृति है; वह नांदन है। उसके तीन आवास हैं, तीन स्वप्न हैं: यह आवास, यह आवास, यह आवास।" },
+    { "ref": "1.3.13", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Having been born, he looked about at the beings: 'What else could one speak of here?' He saw this very Person as Brahman, all-pervading: 'I have seen this!'",
+      "gu": "જન્મ પામીને તેણે ભૂતોને ચારે બાજુ જોયાં: 'અહીં બીજું શું કહેવું?' તેણે આ જ પુરુષને સર્વવ્યાપી બ્રહ્મરૂપે જોયો: 'મેં આને જોયો!'",
+      "hi": "जन्म पाकर उसने भूतों को चारों ओर देखा: 'यहाँ और क्या कहा जाए?' उसने इसी पुरुष को सर्वव्यापी ब्रह्म के रूप में देखा: 'मैंने इसे देख लिया!'" },
+    { "ref": "1.3.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Therefore his name is Idandra; indeed Idandra is his name. Though he is Idandra, they call him Indra, indirectly. For the gods are fond of the indirect; the gods are fond of the indirect.",
+      "gu": "તેથી તેનું નામ ઇદન્દ્ર છે; ખરેખર ઇદન્દ્ર તેનું નામ છે. તે ઇદન્દ્ર હોવા છતાં તેને પરોક્ષ રીતે ઇન્દ્ર કહે છે. કેમ કે દેવો જાણે પરોક્ષપ્રિય છે; દેવો જાણે પરોક્ષપ્રિય છે.",
+      "hi": "इसलिए उसका नाम इदन्द्र है; निश्चय ही इदन्द्र उसका नाम है। इदन्द्र होने पर भी उसे परोक्ष रूप से इन्द्र कहते हैं। क्योंकि देवता मानो परोक्षप्रिय हैं; देवता मानो परोक्षप्रिय हैं।" }
+  ],
+  "summary": {
+    "gu": "આત્મા લોકો અને લોકપાલો માટે અન્ન રચે છે, પણ તે ભાગી જાય છે, અને વાણી, પ્રાણ, ચક્ષુ, શ્રોત્ર, ત્વચા, મન અને શિશ્નથી પકડાતું નથી; માત્ર અપાનથી, એટલે વાયુથી, પકડાય છે. પછી તે વિચારે છે કે મારા વિના આ કેમ હોય, અને વિદૃતિ દ્વારથી શરીરમાં પ્રવેશે છે. પુરુષને બ્રહ્મરૂપે જોતાં તેનું નામ ઇદન્દ્ર પડે છે, જેને પરોક્ષ રીતે ઇન્દ્ર કહે છે.",
+    "en": "The Self creates food for the worlds and their guardians, but it flees and cannot be seized by speech, prana, eye, ear, skin, mind or the organ of generation; only apana, the wind, seizes it. Then he thinks that this cannot be without him and enters the body by the door called vidriti. Seeing the Person as Brahman, he is named Idandra, whom they call Indra indirectly.",
+    "hi": "आत्मा लोकों और लोकपालों के लिए अन्न रचता है, पर वह भाग जाता है और वाणी, प्राण, चक्षु, श्रोत्र, त्वचा, मन और शिश्न से पकड़ा नहीं जाता; केवल अपान, अर्थात वायु से पकड़ा जाता है। फिर वह विचारता है कि मेरे बिना यह कैसे हो और विदृति द्वार से शरीर में प्रविष्ट होता है। पुरुष को ब्रह्म के रूप में देखने पर उसका नाम इदन्द्र पड़ता है, जिसे परोक्ष रूप से इन्द्र कहते हैं।"
+  },
+  "keyTeaching": {
+    "gu": "આત્મા પોતે સર્વ ઇન્દ્રિયોના કાર્યમાં પ્રવેશ્યો છે, અને અન્ન માત્ર અપાનથી ગ્રહણ થાય છે.",
+    "en": "The Self himself has entered into the working of all the faculties, and food is taken only by apana.",
+    "hi": "आत्मा स्वयं सब इंद्रियों के कार्य में प्रविष्ट है, और अन्न केवल अपान से ग्रहण होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "અન્ન વાણીથી પકડાઈ ગયું.", "en": "Food was seized by speech.", "hi": "अन्न वाणी से पकड़ लिया गया।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે વાણીથી પકડી શક્યો નહીં.", "en": "The text says he could not seize it with speech.", "hi": "ग्रंथ कहता है कि वह उसे वाणी से पकड़ न सका।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર અન્ન જળમાંથી ઉત્પન્ન થયેલી મૂર્તિ છે.", "en": "According to the text, food is the form born from the waters.", "hi": "ग्रंथ के अनुसार अन्न जल से उत्पन्न मूर्ति है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'તપાયેલા જળમાંથી મૂર્તિ ઉત્પન્ન થઈ; તે અન્ન છે.'", "en": "The text says: 'From the waters, thus brooded upon, a form was born; that is food.'", "hi": "ग्रंथ कहता है: 'तपे हुए जल से मूर्ति उत्पन्न हुई; वह अन्न है।'" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "અન્ન અંતે શાનાથી પકડાયું?", "en": "By what was food finally seized?", "hi": "अन्न अंत में किससे पकड़ा गया?" },
+      "options": { "gu": ["મનથી", "ચક્ષુથી", "અપાનથી", "ત્વચાથી"], "en": ["The mind", "The eye", "Apana", "The skin"], "hi": ["मन से", "चक्षु से", "अपान से", "त्वचा से"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેણે તેને અપાનથી પકડવા ઇચ્છ્યું અને ગ્રહણ કર્યું.", "en": "The text says he tried to seize it with apana, and he swallowed it.", "hi": "ग्रंथ कहता है कि उसने उसे अपान से पकड़ना चाहा और ग्रहण कर लिया।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "આત્મા શરીરમાં કયા દ્વારથી પ્રવેશ્યો?", "en": "By which door did the Self enter the body?", "hi": "आत्मा शरीर में किस द्वार से प्रविष्ट हुआ?" },
+      "options": { "gu": ["નાંદન", "વિદૃતિ", "મરીચિ", "અંભસ્"], "en": ["Nandana", "Vidriti", "Marichi", "Ambhas"], "hi": ["नांदन", "विदृति", "मरीचि", "अंभस्"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: 'આ દ્વારનું નામ વિદૃતિ છે.'", "en": "The text says: 'This door is called vidriti.'", "hi": "ग्रंथ कहता है: 'इस द्वार का नाम विदृति है।'" }
+    }
+  ]
+}

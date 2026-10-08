@@ -1,0 +1,94 @@
+{
+  "id": 38,
+  "title": { "en": "Pranava, Rik and Saman, and the Golden Person", "gu": "પ્રણવ, ઋચા-સામ અને હિરણ્મય પુરુષ", "hi": "प्रणव, ऋचा-साम और हिरण्मय पुरुष" },
+  "units": [
+    { "ref": "1.5.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, what is the udgitha is the pranava, and what is the pranava is the udgitha. That sun yonder is the udgitha, he is the pranava, for he goes sounding 'Om'.",
+      "gu": "હવે, જે ઉદ્ગીથ છે તે પ્રણવ છે, અને જે પ્રણવ છે તે ઉદ્ગીથ છે. પેલો આદિત્ય ઉદ્ગીથ છે, તે પ્રણવ છે, કેમ કે તે 'ઓમ્' એમ સ્વર કરતો ચાલે છે.",
+      "hi": "अब, जो उद्गीथ है वह प्रणव है, और जो प्रणव है वह उद्गीथ है। वह आदित्य उद्गीथ है, वह प्रणव है, क्योंकि वह 'ओम्' ऐसा स्वर करता हुआ चलता है।" },
+    { "ref": "1.5.2", "speaker": { "en": "Kaushitaki", "gu": "કૌષીતકિ", "hi": "कौषीतकि" }, "type": "answer",
+      "en": "'Him alone have I sung to; therefore you are my only one,' said Kaushitaki to his son. 'Turn the rays about, and many indeed will you have.' So it is with reference to the deities.",
+      "gu": "'આને જ હું ગાતો આવ્યો છું, તેથી તું મારો એક જ છે,' એમ કૌષીતકિએ પુત્રને કહ્યું. 'તું કિરણોને ફેરવી દે; તો તારે ઘણા થશે.' આ અધિદૈવત વિષે કહ્યું.",
+      "hi": "'इसी का मैंने गान किया है, इसलिए तू मेरा एक ही है,' ऐसा कौषीतकि ने पुत्र से कहा। 'तू किरणों को घुमा दे; तब तेरे बहुत होंगे।' यह अधिदैवत के विषय में कहा।" },
+    { "ref": "1.5.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now with reference to the self: one should meditate on this chief prana as the udgitha, for it goes sounding 'Om'.",
+      "gu": "હવે અધ્યાત્મની દૃષ્ટિએ: આ મુખ્ય પ્રાણને ઉદ્ગીથરૂપે ઉપાસવો, કેમ કે તે 'ઓમ્' એમ સ્વર કરતો ચાલે છે.",
+      "hi": "अब अध्यात्म की दृष्टि से: इस मुख्य प्राण को उद्गीथ के रूप में उपासना करे, क्योंकि वह 'ओम्' ऐसा स्वर करता हुआ चलता है।" },
+    { "ref": "1.5.4", "speaker": { "en": "Kaushitaki", "gu": "કૌષીતકિ", "hi": "कौषीतकि" }, "type": "answer",
+      "en": "'Him alone have I sung to; therefore you are my only one,' said Kaushitaki to his son. 'Sing to the pranas as the abundant, for many indeed will I have.'",
+      "gu": "'આને જ હું ગાતો આવ્યો છું, તેથી તું મારો એક જ છે,' એમ કૌષીતકિએ પુત્રને કહ્યું. 'તું પ્રાણોનું ભૂમારૂપે ગાન કર, કેમ કે મારે ઘણા થશે.'",
+      "hi": "'इसी का मैंने गान किया है, इसलिए तू मेरा एक ही है,' ऐसा कौषीतकि ने पुत्र से कहा। 'तू प्राणों का भूमा रूप में गान कर, क्योंकि मेरे बहुत होंगे।'" },
+    { "ref": "1.5.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, what is the udgitha is the pranava, and what is the pranava is the udgitha. Thus, even from the hotr's seat, one makes good a wrongly sung udgitha; one makes it good.",
+      "gu": "હવે, જે ઉદ્ગીથ છે તે પ્રણવ છે, અને જે પ્રણવ છે તે ઉદ્ગીથ છે. એ રીતે હોતાના આસનથી પણ ખોટી રીતે ગવાયેલા ઉદ્ગીથનું સમાધાન કરી લેવાય છે; સમાધાન કરી લેવાય છે.",
+      "hi": "अब, जो उद्गीथ है वह प्रणव है, और जो प्रणव है वह उद्गीथ है। इस प्रकार होता के आसन से भी बुरी तरह गाए गए उद्गीथ का समाधान कर लिया जाता है; समाधान कर लिया जाता है।" },
+    { "ref": "1.6.1", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "This earth is the rik, fire is the saman. This saman rests upon this rik; therefore the saman is sung resting upon the rik. This earth is 'sa', fire is 'ama'; that together is saman.",
+      "gu": "આ પૃથ્વી ઋચા છે, અગ્નિ સામ છે. આ સામ આ ઋચા પર આરૂઢ છે; તેથી સામ ઋચા પર આરૂઢ થઈને ગવાય છે. આ પૃથ્વી 'સા' છે, અગ્નિ 'અમ' છે; તે સામ છે.",
+      "hi": "यह पृथ्वी ऋचा है, अग्नि साम है। यह साम इस ऋचा पर आरूढ़ है; इसीलिए साम ऋचा पर आरूढ़ होकर गाया जाता है। यह पृथ्वी 'सा' है, अग्नि 'अम' है; वह साम है।" },
+    { "ref": "1.6.2", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The atmosphere is the rik, the wind is the saman. This saman rests upon this rik; therefore the saman is sung resting upon the rik. The atmosphere is 'sa', the wind is 'ama'; that together is saman.",
+      "gu": "અંતરિક્ષ ઋચા છે, વાયુ સામ છે. આ સામ આ ઋચા પર આરૂઢ છે; તેથી સામ ઋચા પર આરૂઢ થઈને ગવાય છે. અંતરિક્ષ 'સા' છે, વાયુ 'અમ' છે; તે સામ છે.",
+      "hi": "अंतरिक्ष ऋचा है, वायु साम है। यह साम इस ऋचा पर आरूढ़ है; इसीलिए साम ऋचा पर आरूढ़ होकर गाया जाता है। अंतरिक्ष 'सा' है, वायु 'अम' है; वह साम है।" },
+    { "ref": "1.6.3", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Heaven is the rik, the sun is the saman. This saman rests upon this rik; therefore the saman is sung resting upon the rik. Heaven is 'sa', the sun is 'ama'; that together is saman.",
+      "gu": "દ્યૌ ઋચા છે, આદિત્ય સામ છે. આ સામ આ ઋચા પર આરૂઢ છે; તેથી સામ ઋચા પર આરૂઢ થઈને ગવાય છે. દ્યૌ 'સા' છે, આદિત્ય 'અમ' છે; તે સામ છે.",
+      "hi": "द्यौ ऋचा है, आदित्य साम है। यह साम इस ऋचा पर आरूढ़ है; इसीलिए साम ऋचा पर आरूढ़ होकर गाया जाता है। द्यौ 'सा' है, आदित्य 'अम' है; वह साम है।" },
+    { "ref": "1.6.4", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The stars are the rik, the moon is the saman. This saman rests upon this rik; therefore the saman is sung resting upon the rik. The stars are 'sa', the moon is 'ama'; that together is saman.",
+      "gu": "નક્ષત્રો ઋચા છે, ચંદ્રમા સામ છે. આ સામ આ ઋચા પર આરૂઢ છે; તેથી સામ ઋચા પર આરૂઢ થઈને ગવાય છે. નક્ષત્રો 'સા' છે, ચંદ્રમા 'અમ' છે; તે સામ છે.",
+      "hi": "नक्षत्र ऋचा हैं, चंद्रमा साम है। यह साम इस ऋचा पर आरूढ़ है; इसीलिए साम ऋचा पर आरूढ़ होकर गाया जाता है। नक्षत्र 'सा' हैं, चंद्रमा 'अम' है; वह साम है।" },
+    { "ref": "1.6.5", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, the white radiance of the sun is the rik, and the blue, the darkness beyond, is the saman. This saman rests upon this rik; therefore the saman is sung resting upon the rik.",
+      "gu": "હવે, આદિત્યનું જે શુક્લ તેજ છે તે ઋચા છે, અને જે નીલ, પરમ શ્યામ છે તે સામ છે. આ સામ આ ઋચા પર આરૂઢ છે; તેથી સામ ઋચા પર આરૂઢ થઈને ગવાય છે.",
+      "hi": "अब, आदित्य की जो शुक्ल आभा है वह ऋचा है, और जो नील, परम कृष्ण है वह साम है। यह साम इस ऋचा पर आरूढ़ है; इसीलिए साम ऋचा पर आरूढ़ होकर गाया जाता है।" },
+    { "ref": "1.6.6", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "Now, the white radiance of the sun is 'sa', and the blue, the darkness beyond, is 'ama'; that is saman. And that golden person who is seen within the sun, with golden beard and golden hair, wholly golden down to the tips of his nails.",
+      "gu": "હવે, આદિત્યનું જે શુક્લ તેજ છે તે 'સા' છે, અને જે નીલ, પરમ શ્યામ છે તે 'અમ' છે; તે સામ છે. અને આદિત્યની અંદર જે હિરણ્મય પુરુષ દેખાય છે, તેની દાઢી સોનેરી છે, કેશ સોનેરી છે, અને નખના અગ્રભાગ સુધી તે સર્વ સુવર્ણમય છે.",
+      "hi": "अब, आदित्य की जो शुक्ल आभा है वह 'सा' है, और जो नील, परम कृष्ण है वह 'अम' है; वह साम है। और आदित्य के भीतर जो हिरण्मय पुरुष दिखाई देता है, उसकी दाढ़ी सुनहरी है, केश सुनहरे हैं, और नखों के अग्रभाग तक वह सब सुवर्णमय है।" },
+    { "ref": "1.6.7", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "His eyes are like the kapyasa lotus. His name is 'Ut'. He has risen above all evils; he who knows thus rises above all evils.",
+      "gu": "તેની બે આંખો કપ્યાસ પુંડરીક કમળ જેવી છે. તેનું નામ 'ઉત્' છે. તે સર્વ પાપોથી ઊંચે ઉદય પામ્યો છે; જે આ રીતે જાણે છે, તે સર્વ પાપોથી ઊંચે ઉદય પામે છે.",
+      "hi": "उसकी दोनों आँखें कप्यास पुंडरीक कमल के समान हैं। उसका नाम 'उत्' है। वह सब पापों से ऊपर उदित हुआ है; जो इस प्रकार जानता है, वह सब पापों से ऊपर उदित होता है।" },
+    { "ref": "1.6.8", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "narrative",
+      "en": "The rik and the saman are his two singers; therefore he is the udgitha, and therefore the udgatr is his singer. He is lord of the worlds beyond that sun and of the desires of the devas. So it is with reference to the deities.",
+      "gu": "ઋચા અને સામ તેના બે ગાનારા છે; તેથી તે ઉદ્ગીથ છે, અને તેથી જ ઉદ્ગાતા તેનો ગાનાર છે. તે પેલા આદિત્યથી પરના લોકોનો અને દેવોની કામનાઓનો સ્વામી છે. આ અધિદૈવત વિષે કહ્યું.",
+      "hi": "ऋचा और साम उसके दो गायक हैं; इसीलिए वह उद्गीथ है, और इसीलिए उद्गाता उसका गायक है। वह उस आदित्य से परे के लोकों का और देवताओं की कामनाओं का स्वामी है। यह अधिदैवत के विषय में कहा।" }
+  ],
+  "summary": {
+    "gu": "આ વાચનમાં ઉદ્ગીથ અને પ્રણવ એક જ કહેવાયા છે, અને સૂર્ય તથા મુખ્ય પ્રાણ 'ઓમ્' સ્વરે ચાલે છે એમ કહ્યું છે. પૃથ્વી-અગ્નિ, અંતરિક્ષ-વાયુ, દ્યૌ-આદિત્ય, નક્ષત્ર-ચંદ્રમાને ઋચા અને સામ તરીકે બતાવ્યા છે. અંતે આદિત્યની અંદરના હિરણ્મય પુરુષનું વર્ણન છે, જેનું નામ 'ઉત્' છે.",
+    "en": "This reading identifies the udgitha with the pranava, and says that both the sun and the chief prana go sounding 'Om'. It pairs earth and fire, atmosphere and wind, heaven and sun, stars and moon as rik and saman. It ends by describing the golden person within the sun, whose name is 'Ut'.",
+    "hi": "इस पाठ में उद्गीथ और प्रणव को एक कहा गया है, और सूर्य तथा मुख्य प्राण को 'ओम्' स्वर करते हुए चलने वाला बताया गया है। पृथ्वी-अग्नि, अंतरिक्ष-वायु, द्यौ-आदित्य और नक्षत्र-चंद्रमा को ऋचा और साम के रूप में दिखाया गया है। अंत में आदित्य के भीतर के हिरण्मय पुरुष का वर्णन है, जिसका नाम 'उत्' है।"
+  },
+  "keyTeaching": {
+    "gu": "જે ઉદ્ગીથ છે તે જ પ્રણવ છે, અને સામ ઋચા પર આરૂઢ થઈને ગવાય છે.",
+    "en": "The udgitha is the pranava, and the saman is sung resting upon the rik.",
+    "hi": "जो उद्गीथ है वही प्रणव है, और साम ऋचा पर आरूढ़ होकर गाया जाता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "પૃથ્વી સામ છે અને અગ્નિ ઋચા છે.", "en": "The earth is the saman and fire is the rik.", "hi": "पृथ्वी साम है और अग्नि ऋचा है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે પૃથ્વી ઋચા છે અને અગ્નિ સામ છે.", "en": "The text says the earth is the rik and fire is the saman.", "hi": "ग्रंथ कहता है कि पृथ्वी ऋचा है और अग्नि साम है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ અનુસાર જે ઉદ્ગીથ છે તે પ્રણવ છે.", "en": "According to the text, what is the udgitha is the pranava.", "hi": "ग्रंथ के अनुसार जो उद्गीथ है वह प्रणव है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે: જે ઉદ્ગીથ છે તે પ્રણવ છે, અને જે પ્રણવ છે તે ઉદ્ગીથ છે.", "en": "The text says: what is the udgitha is the pranava, and what is the pranava is the udgitha.", "hi": "ग्रंथ कहता है: जो उद्गीथ है वह प्रणव है, और जो प्रणव है वह उद्गीथ है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "આદિત્યની અંદર દેખાતા હિરણ્મય પુરુષનું નામ શું છે?", "en": "What is the name of the golden person seen within the sun?", "hi": "आदित्य के भीतर दिखाई देने वाले हिरण्मय पुरुष का नाम क्या है?" },
+      "options": { "gu": ["સા", "અમ", "ઓમ્", "ઉત્"], "en": ["Sa", "Ama", "Om", "Ut"], "hi": ["सा", "अम", "ओम्", "उत्"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તેનું નામ 'ઉત્' છે અને તે સર્વ પાપોથી ઊંચે ઉદય પામ્યો છે.", "en": "The text says his name is 'Ut', for he has risen above all evils.", "hi": "ग्रंथ कहता है कि उसका नाम 'उत्' है और वह सब पापों से ऊपर उदित हुआ है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "દ્યૌ ઋચા હોય તો સામ શું છે?", "en": "If heaven is the rik, what is the saman?", "hi": "यदि द्यौ ऋचा है तो साम क्या है?" },
+      "options": { "gu": ["વાયુ", "ચંદ્રમા", "આદિત્ય", "અગ્નિ"], "en": ["Wind", "Moon", "Sun", "Fire"], "hi": ["वायु", "चंद्रमा", "आदित्य", "अग्नि"] },
+      "explanation": { "gu": "ગ્રંથમાં દ્યૌ ઋચા છે અને આદિત્ય સામ છે.", "en": "In the text heaven is the rik and the sun is the saman.", "hi": "ग्रंथ में द्यौ ऋचा है और आदित्य साम है।" }
+    }
+  ]
+}

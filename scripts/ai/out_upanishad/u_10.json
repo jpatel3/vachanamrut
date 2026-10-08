@@ -1,0 +1,102 @@
+{
+  "id": 10,
+  "title": { "en": "The One Self Within All Beings", "gu": "સર્વ ભૂતોમાં એક આત્મા", "hi": "सब भूतों में एक आत्मा" },
+  "units": [
+    { "ref": "2.2.1", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The unborn, of unbent mind, has a city of eleven gates. Meditating on him, one does not grieve; set free, one becomes free. This, indeed, is That.",
+      "gu": "અજન્મા, અવક્ર ચિત્તવાળાનું અગિયાર દ્વારવાળું નગર છે. તેનું ધ્યાન કરીને મનુષ્ય શોક કરતો નથી; તે મુક્ત થઈને મુક્ત જ બને છે. આ જ તે છે.",
+      "hi": "अजन्मा, अवक्र चित्त वाले का ग्यारह द्वारों वाला नगर है। उसका ध्यान करके मनुष्य शोक नहीं करता; वह विमुक्त होकर मुक्त ही हो जाता है। यही वह है।" },
+    { "ref": "2.2.2", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The swan dwelling in the clear, the vasu dwelling in the atmosphere, the priest dwelling at the altar, the guest dwelling in the house; dwelling among men, in the best, in rita, in the sky; born of water, born of cattle, born of rita, born of the mountain: the great rita.",
+      "gu": "નિર્મળમાં વસનારો હંસ, અંતરિક્ષમાં વસનારો વસુ, વેદી પર વસનારો હોતા, ઘરમાં વસનારો અતિથિ; મનુષ્યોમાં વસનારો, શ્રેષ્ઠમાં વસનારો, ઋતમાં વસનારો, આકાશમાં વસનારો; જળમાં જન્મેલો, પૃથ્વીમાં જન્મેલો, ઋતમાં જન્મેલો, પર્વતમાં જન્મેલો: તે મહાન ઋત છે.",
+      "hi": "निर्मल में बसने वाला हंस, अंतरिक्ष में बसने वाला वसु, वेदी पर बैठने वाला होता, घर में रहने वाला अतिथि; मनुष्यों में बसने वाला, श्रेष्ठ में बसने वाला, ऋत में बसने वाला, आकाश में बसने वाला; जल में उत्पन्न, पृथ्वी में उत्पन्न, ऋत में उत्पन्न, पर्वत में उत्पन्न: वह महान ऋत है।" },
+    { "ref": "2.2.3", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "He draws prana upward and casts apana downward. The dwarf seated in the middle, all the gods worship.",
+      "gu": "તે પ્રાણને ઉપર ખેંચે છે અને અપાનને નીચે ફેંકે છે. વચ્ચે બેઠેલા વામનની સર્વ દેવો ઉપાસના કરે છે.",
+      "hi": "वह प्राण को ऊपर उठाता है और अपान को नीचे फेंकता है। मध्य में बैठे हुए वामन की सब देवता उपासना करते हैं।" },
+    { "ref": "2.2.4", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "When this embodied one dwelling in the body slips away and is released from the body, what remains here? This, indeed, is That.",
+      "gu": "જ્યારે આ શરીરમાં રહેનાર દેહી સરકી જાય છે અને દેહમાંથી છૂટે છે, ત્યારે અહીં શું બાકી રહે છે? આ જ તે છે.",
+      "hi": "जब शरीर में रहने वाला यह देही खिसक जाता है और देह से छूट जाता है, तब यहाँ क्या शेष रहता है? यही वह है।" },
+    { "ref": "2.2.5", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "No mortal lives by prana or by apana. They live by another, on which these two both depend.",
+      "gu": "કોઈ મનુષ્ય પ્રાણથી કે અપાનથી જીવતો નથી. તેઓ બીજાથી જીવે છે, જેમાં આ બંને આશ્રિત છે.",
+      "hi": "कोई भी मनुष्य प्राण से या अपान से जीवित नहीं रहता। वे किसी दूसरे से जीते हैं, जिसमें ये दोनों आश्रित हैं।" },
+    { "ref": "2.2.6", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Come, I shall tell you this hidden, eternal Brahman, and how the self fares after reaching death, O Gautama.",
+      "gu": "આવ, હું તને આ ગુહ્ય સનાતન બ્રહ્મ કહીશ, અને હે ગૌતમ, મરણ પામ્યા પછી આત્મા કેવી રીતે થાય છે તે પણ.",
+      "hi": "आ, मैं तुझे यह गुह्य सनातन ब्रह्म बताऊँगा, और हे गौतम, मरण को प्राप्त होकर आत्मा की क्या गति होती है, वह भी।" },
+    { "ref": "2.2.7", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "Some embodied beings enter a womb to take on a body; others go into a stump, according to their deeds and according to their learning.",
+      "gu": "કેટલાક દેહધારીઓ શરીર ધારણ કરવા યોનિમાં પ્રવેશે છે; બીજા સ્થાવરમાં જાય છે, પોતાનાં કર્મ અને પોતાના શ્રુત પ્રમાણે.",
+      "hi": "कुछ देहधारी शरीर धारण करने के लिए योनि में प्रवेश करते हैं; दूसरे स्थावर में जाते हैं, अपने कर्म और अपने श्रुत के अनुसार।" },
+    { "ref": "2.2.8", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "This person who stays awake among the sleeping, fashioning desire after desire: that indeed is the pure, that is Brahman, that is called the immortal. In it all worlds rest; no one passes beyond it. This, indeed, is That.",
+      "gu": "સૂતેલાઓમાં જાગતો રહેનાર, કામના પછી કામનાનું સર્જન કરનાર આ પુરુષ, તે જ શુદ્ધ છે, તે જ બ્રહ્મ છે, તે જ અમૃત કહેવાય છે. તેમાં સર્વ લોક આશ્રિત છે; તેને કોઈ ઓળંગતું નથી. આ જ તે છે.",
+      "hi": "सोए हुओं में जागता रहने वाला, कामना पर कामना की रचना करने वाला यह पुरुष, वही शुद्ध है, वही ब्रह्म है, वही अमृत कहा जाता है। उसमें सब लोक आश्रित हैं; उसे कोई नहीं लाँघता। यही वह है।" },
+    { "ref": "2.2.9", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "As fire, one, has entered the world and taken the form of every form, so the one inner self of all beings takes the form of every form, and is also outside.",
+      "gu": "જેમ એક જ અગ્નિ જગતમાં પ્રવેશીને દરેક રૂપ પ્રમાણે રૂપવાળો થયો છે, તેમ સર્વ ભૂતોનો એક અંતરાત્મા દરેક રૂપ પ્રમાણે રૂપવાળો છે, અને બહાર પણ છે.",
+      "hi": "जैसे एक ही अग्नि लोक में प्रविष्ट होकर प्रत्येक रूप के अनुरूप हो गया है, वैसे ही सब भूतों का एक अंतरात्मा प्रत्येक रूप के अनुरूप है, और बाहर भी है।" },
+    { "ref": "2.2.10", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "As air, one, has entered the world and taken the form of every form, so the one inner self of all beings takes the form of every form, and is also outside.",
+      "gu": "જેમ એક જ વાયુ જગતમાં પ્રવેશીને દરેક રૂપ પ્રમાણે રૂપવાળો થયો છે, તેમ સર્વ ભૂતોનો એક અંતરાત્મા દરેક રૂપ પ્રમાણે રૂપવાળો છે, અને બહાર પણ છે.",
+      "hi": "जैसे एक ही वायु लोक में प्रविष्ट होकर प्रत्येक रूप के अनुरूप हो गया है, वैसे ही सब भूतों का एक अंतरात्मा प्रत्येक रूप के अनुरूप है, और बाहर भी है।" },
+    { "ref": "2.2.11", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "As the sun, the eye of the whole world, is not tainted by the outer faults seen by eyes, so the one inner self of all beings is not tainted by the sorrow of the world, being beyond it.",
+      "gu": "જેમ સર્વ લોકની આંખ સૂર્ય આંખોથી દેખાતા બાહ્ય દોષોથી લેપાતો નથી, તેમ સર્વ ભૂતોનો એક અંતરાત્મા જગતના દુઃખથી લેપાતો નથી, કેમ કે તે બહાર છે.",
+      "hi": "जैसे सब लोकों की आँख सूर्य आँखों से दीखने वाले बाहरी दोषों से लिप्त नहीं होता, वैसे ही सब भूतों का एक अंतरात्मा लोक के दुःख से लिप्त नहीं होता, क्योंकि वह बाहर है।" },
+    { "ref": "2.2.12", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The one controller, the inner self of all beings, who makes his one form many: the wise who see him standing in the self, theirs is eternal happiness, not others'.",
+      "gu": "જે એક વશી, સર્વ ભૂતોનો અંતરાત્મા, પોતાના એક રૂપને અનેક રીતે બનાવે છે, તેને પોતાનામાં રહેલો જોનારા ધીર પુરુષોને શાશ્વત સુખ છે, બીજાને નહિ.",
+      "hi": "जो एक वशी, सब भूतों का अंतरात्मा, अपने एक रूप को अनेक प्रकार का बनाता है, उसे अपने में स्थित देखने वाले धीर पुरुषों को शाश्वत सुख है, दूसरों को नहीं।" },
+    { "ref": "2.2.13", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "The eternal among the non-eternal, the conscious among the conscious, the one who grants the desires of the many: the wise who see him standing in the self, theirs is eternal peace, not others'.",
+      "gu": "અનિત્યોમાં નિત્ય, ચેતનોમાં ચેતન, જે એક અનેકની કામનાઓ પૂરી કરે છે, તેને પોતાનામાં રહેલો જોનારા ધીર પુરુષોને શાશ્વત શાંતિ છે, બીજાને નહિ.",
+      "hi": "अनित्यों में नित्य, चेतनों में चेतन, जो एक अनेकों की कामनाओं का विधान करता है, उसे अपने में स्थित देखने वाले धीर पुरुषों को शाश्वत शांति है, दूसरों को नहीं।" },
+    { "ref": "2.2.14", "speaker": { "en": "Narrator", "gu": "વર્ણનકાર", "hi": "कथावाचक" }, "type": "question",
+      "en": "'This is it,' they think of the indescribable supreme bliss. How then shall I know it? Does it shine, or does it shine forth?",
+      "gu": "'આ તે જ છે' એમ તેઓ અનિર્દેશ્ય પરમ સુખને માને છે. તો હું તેને કેવી રીતે જાણું? તે પ્રકાશે છે કે વિશેષ રીતે પ્રકાશે છે?",
+      "hi": "'यह वही है' ऐसा वे अनिर्देश्य परम सुख को मानते हैं। तो मैं उसे कैसे जानूँ? वह प्रकाशित होता है या विशेष रूप से प्रकाशित होता है?" },
+    { "ref": "2.2.15", "speaker": { "en": "Yama", "gu": "યમ", "hi": "यम" }, "type": "answer",
+      "en": "There the sun does not shine, nor the moon and stars, nor do these lightnings shine; how then this fire? Everything shines after him who shines; by his light all this is lit.",
+      "gu": "ત્યાં સૂર્ય પ્રકાશતો નથી, ચંદ્ર અને તારા નથી, આ વીજળીઓ પણ પ્રકાશતી નથી; તો આ અગ્નિની વાત જ શી? તે પ્રકાશે છે ત્યારે જ સર્વ તેની પાછળ પ્રકાશે છે; તેના પ્રકાશથી આ સર્વ પ્રકાશે છે.",
+      "hi": "वहाँ सूर्य नहीं चमकता, न चंद्र और तारे, ये बिजलियाँ भी नहीं चमकतीं; फिर इस अग्नि की तो बात ही क्या? उसके चमकने पर ही सब उसके पीछे चमकता है; उसकी ही दीप्ति से यह सब प्रकाशित होता है।" }
+  ],
+  "summary": {
+    "gu": "યમ અગિયાર દ્વારવાળા નગરના સ્વામી અજન્મા આત્માનું વર્ણન કરે છે, જેના આધારે પ્રાણ અને અપાન ચાલે છે. જેમ એક અગ્નિ અને એક વાયુ દરેક રૂપમાં રૂપવાળા થાય છે, તેમ સર્વ ભૂતોનો એક અંતરાત્મા બધામાં રહે છે, છતાં જગતના દુઃખથી લેપાતો નથી. તેને પોતાનામાં જોનારને શાશ્વત સુખ અને શાંતિ મળે છે, અને તેના પ્રકાશથી જ સર્વ પ્રકાશે છે.",
+    "en": "Yama describes the unborn Self, lord of the city of eleven gates, on whom prana and apana depend. As one fire and one air take the shape of every form, the one inner self of all beings dwells in all yet is not tainted by the world's sorrow. Those who see it in themselves gain eternal happiness and peace, and by its light everything shines.",
+    "hi": "यम ग्यारह द्वारों वाले नगर के स्वामी अजन्मा आत्मा का वर्णन करते हैं, जिस पर प्राण और अपान आश्रित हैं। जैसे एक अग्नि और एक वायु प्रत्येक रूप के अनुरूप हो जाते हैं, वैसे ही सब भूतों का एक अंतरात्मा सबमें रहता है, फिर भी लोक के दुःख से लिप्त नहीं होता। उसे अपने में देखने वालों को शाश्वत सुख और शांति मिलती है, और उसी की दीप्ति से सब प्रकाशित होता है।"
+  },
+  "keyTeaching": {
+    "gu": "સર્વ ભૂતોમાં રહેલો એક અંતરાત્મા જગતના દુઃખથી લેપાતો નથી, અને તેને પોતાનામાં જોનારા ધીર પુરુષો જ શાશ્વત સુખ પામે છે.",
+    "en": "The one inner self in all beings is untouched by the world's sorrow, and only the wise who see it within themselves gain eternal happiness.",
+    "hi": "सब भूतों में रहने वाला एक अंतरात्मा लोक के दुःख से लिप्त नहीं होता, और उसे अपने में देखने वाले धीर पुरुष ही शाश्वत सुख पाते हैं।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ઉપનિષદ કહે છે કે સૂર્ય જેમ બાહ્ય દોષોથી લેપાતો નથી તેમ અંતરાત્મા જગતના દુઃખથી લેપાતો નથી.", "en": "The text says that, as the sun is untainted by outer faults, the inner self is untainted by the world's sorrow.", "hi": "उपनिषद् कहता है कि जैसे सूर्य बाहरी दोषों से लिप्त नहीं होता वैसे अंतरात्मा लोक के दुःख से लिप्त नहीं होता।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૨.૨.૧૧ માં આ દૃષ્ટાંત છે.", "en": "Verse 2.2.11 gives this comparison.", "hi": "मंत्र २.२.११ में यह दृष्टांत है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ઉપનિષદ કહે છે કે મનુષ્ય પ્રાણ અને અપાનથી જ જીવે છે.", "en": "The text says a mortal lives by prana and apana alone.", "hi": "उपनिषद् कहता है कि मनुष्य केवल प्राण और अपान से जीता है।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "મંત્ર ૨.૨.૫ માં કહ્યું છે કે કોઈ પ્રાણ કે અપાનથી જીવતો નથી, પણ બીજાથી જીવે છે.", "en": "Verse 2.2.5 says no one lives by prana or apana but by another on which both depend.", "hi": "मंत्र २.२.५ में कहा है कि कोई प्राण या अपान से नहीं, किसी दूसरे से जीता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 1,
+      "question": { "gu": "અજન્માના નગરને કેટલાં દ્વાર છે?", "en": "How many gates does the city of the unborn have?", "hi": "अजन्मा के नगर में कितने द्वार हैं?" },
+      "options": { "gu": ["નવ", "અગિયાર", "બાર", "સાત"], "en": ["Nine", "Eleven", "Twelve", "Seven"], "hi": ["नौ", "ग्यारह", "बारह", "सात"] },
+      "explanation": { "gu": "મંત્ર ૨.૨.૧ માં અગિયાર દ્વારવાળું નગર કહ્યું છે.", "en": "Verse 2.2.1 speaks of the city of eleven gates.", "hi": "मंत्र २.२.१ में ग्यारह द्वारों वाला नगर कहा है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 3,
+      "question": { "gu": "ત્યાં કોના પ્રકાશથી સર્વ પ્રકાશે છે?", "en": "By whose light does everything shine?", "hi": "किसके प्रकाश से सब प्रकाशित होता है?" },
+      "options": { "gu": ["સૂર્યના", "ચંદ્રના", "અગ્નિના", "તે આત્માના જે પોતે પ્રકાશે છે"], "en": ["The sun's", "The moon's", "Fire's", "That of the Self which itself shines"], "hi": ["सूर्य के", "चंद्र के", "अग्नि के", "उस आत्मा के जो स्वयं प्रकाशित है"] },
+      "explanation": { "gu": "મંત્ર ૨.૨.૧૫ માં સૂર્ય, ચંદ્ર, વીજળી અને અગ્નિ ત્યાં પ્રકાશતા નથી; તેના પ્રકાશથી સર્વ પ્રકાશે છે.", "en": "Verse 2.2.15 says sun, moon, lightning and fire do not shine there; all shines by his light.", "hi": "मंत्र २.२.१५ में कहा है कि वहाँ सूर्य, चंद्र, बिजली और अग्नि नहीं चमकते; उसकी दीप्ति से सब चमकता है।" }
+    }
+  ]
+}

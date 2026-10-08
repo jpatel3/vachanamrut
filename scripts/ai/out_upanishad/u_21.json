@@ -1,0 +1,82 @@
+{
+  "id": 21,
+  "title": { "en": "Two Birds on One Tree", "gu": "એક વૃક્ષ પર બે પક્ષી", "hi": "एक वृक्ष पर दो पक्षी" },
+  "units": [
+    { "ref": "3.1.1", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Two birds, close companions and friends, cling to the same tree. One of them eats the sweet fruit; the other does not eat, but looks on.'",
+      "gu": "'બે પક્ષીઓ, સાથી અને મિત્ર, એક જ વૃક્ષને વળગીને રહ્યાં છે. તેમાંથી એક સ્વાદિષ્ટ ફળ ખાય છે; બીજું ખાતું નથી, ફક્ત જોયા કરે છે.'",
+      "hi": "'दो पक्षी, साथी और मित्र, एक ही वृक्ष से लिपटे हुए हैं। उनमें से एक स्वादिष्ट फल खाता है; दूसरा खाता नहीं, केवल देखता रहता है।'" },
+    { "ref": "3.1.2", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'On the same tree the person, sunk in it, grieves, bewildered by his helplessness. When he sees the other, the lord, who is worshipped, and his greatness, he becomes free from grief.'",
+      "gu": "'એ જ વૃક્ષ પર પુરુષ ડૂબેલો, અસમર્થતાથી મોહિત થઈને શોક કરે છે. જ્યારે તે બીજા, સેવાતા ઈશને અને તેના મહિમાને જુએ છે, ત્યારે તે શોકરહિત થાય છે.'",
+      "hi": "'उसी वृक्ष पर पुरुष डूबा हुआ, असमर्थता से मोहित होकर शोक करता है। जब वह दूसरे, सेवित ईश को और उसकी महिमा को देखता है, तब वह शोकरहित हो जाता है।'" },
+    { "ref": "3.1.3", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'When the seer sees the golden-hued maker, the lord, the person, the source of Brahma, then the knower shakes off merit and sin, becomes stainless, and attains the highest equality.'",
+      "gu": "'જ્યારે દ્રષ્ટા સુવર્ણવર્ણા કર્તા, ઈશ, પુરુષ, બ્રહ્મયોનિને જુએ છે, ત્યારે તે જ્ઞાની પુણ્ય અને પાપને ખંખેરી નાખીને નિર્મળ થઈ પરમ સમતાને પામે છે.'",
+      "hi": "'जब द्रष्टा स्वर्णवर्ण कर्ता, ईश, पुरुष, ब्रह्मयोनि को देखता है, तब वह ज्ञानी पुण्य और पाप को झाड़कर निर्मल होकर परम साम्य को प्राप्त होता है।'" },
+    { "ref": "3.1.4", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This is prana, who shines through all beings. Knowing him, the knower does not speak beyond measure. Playing in the Self, delighting in the Self, doing his work, he is the best of the knowers of Brahman.'",
+      "gu": "'આ પ્રાણ જ છે, જે સર્વ ભૂતો દ્વારા પ્રકાશે છે. તેને જાણતો જ્ઞાની અતિવાદી થતો નથી. આત્મામાં ક્રીડા કરતો, આત્મામાં રમમાણ, ક્રિયાશીલ એવો આ બ્રહ્મવેત્તાઓમાં શ્રેષ્ઠ છે.'",
+      "hi": "'यह प्राण ही है, जो सब भूतों के द्वारा प्रकाशित होता है। उसे जानने वाला ज्ञानी अतिवादी नहीं होता। आत्मा में क्रीड़ा करने वाला, आत्मा में रमने वाला, क्रियाशील यह ब्रह्मवेत्ताओं में श्रेष्ठ है।'" },
+    { "ref": "3.1.5", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This Self is to be gained by truth, by tapas, by right knowledge and by constant continence. Within the body he is luminous and pure; the striving ones, whose faults are spent, behold him.'",
+      "gu": "'આ આત્મા સત્ય, તપ, સમ્યક્ જ્ઞાન અને નિત્ય બ્રહ્મચર્યથી પમાય છે. શરીરની અંદર તે જ્યોતિર્મય અને શુભ્ર છે, જેને દોષો ક્ષીણ થયેલા યતિઓ જુએ છે.'",
+      "hi": "'यह आत्मा सत्य, तप, सम्यक् ज्ञान और नित्य ब्रह्मचर्य से प्राप्त होता है। शरीर के भीतर वह ज्योतिर्मय और शुभ्र है, जिसे क्षीण दोषों वाले यति देखते हैं।'" },
+    { "ref": "3.1.6", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Truth alone conquers, not untruth. By truth the path of the devas is spread out, on which the rishis, their desires fulfilled, ascend to where is that supreme treasure of truth.'",
+      "gu": "'સત્ય જ જીતે છે, અસત્ય નહિ. સત્ય વડે દેવયાન માર્ગ વિસ્તર્યો છે, જેના પર કામનાઓ પૂર્ણ થયેલા ઋષિઓ ચડે છે, ત્યાં જ્યાં સત્યનો તે પરમ ખજાનો છે.'",
+      "hi": "'सत्य ही जीतता है, असत्य नहीं। सत्य से देवयान मार्ग विस्तृत है, जिस पर पूर्णकाम ऋषि चढ़ते हैं, वहाँ जहाँ सत्य का वह परम निधान है।'" },
+    { "ref": "3.1.7", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'It is great and divine, of unthinkable form; it shines subtler than the subtle; farther than the farthest, and yet here, near; placed here in the cave, for those who see.'",
+      "gu": "'તે મહાન, દિવ્ય અને અચિંત્ય રૂપવાળું છે; તે સૂક્ષ્મથી પણ સૂક્ષ્મતર પ્રકાશે છે; દૂરથી પણ અતિ દૂર અને અહીં જ નજીક પણ; જોનારાઓમાં અહીં જ ગુહામાં રહેલું છે.'",
+      "hi": "'वह महान, दिव्य और अचिंत्य रूप वाला है; वह सूक्ष्म से भी सूक्ष्मतर प्रकाशित होता है; दूर से भी अति दूर और यहीं समीप भी; देखने वालों में यहीं गुहा में स्थित है।'" },
+    { "ref": "3.1.8", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'He is not grasped by the eye, nor by speech, nor by the other senses, nor by tapas or by work. By the grace of knowledge, with his being purified, then, meditating, one sees him, the partless.'",
+      "gu": "'તે ચક્ષુથી ગ્રહણ થતો નથી, વાણીથી નહિ, બીજી ઇન્દ્રિયોથી નહિ, તપથી કે કર્મથી પણ નહિ. જ્ઞાનની પ્રસન્નતાથી જેનું સત્ત્વ વિશુદ્ધ થયું છે, તે પછી ધ્યાન કરતાં તે નિષ્કળને જુએ છે.'",
+      "hi": "'वह न चक्षु से ग्रहण होता है, न वाणी से, न अन्य इन्द्रियों से, न तप से, न कर्म से। ज्ञान की प्रसन्नता से जिसका सत्त्व विशुद्ध हो गया है, वह तब ध्यान करते हुए उस निष्कल को देखता है।'" },
+    { "ref": "3.1.9", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'This subtle Self is to be known by the mind, in which prana has entered fivefold. The whole mind of creatures is woven with the pranas; when it is purified, this Self shines forth.'",
+      "gu": "'આ સૂક્ષ્મ આત્મા ચિત્તથી જાણવા યોગ્ય છે, જેમાં પ્રાણ પાંચ પ્રકારે પ્રવેશ્યો છે. પ્રજાઓનું સમગ્ર ચિત્ત પ્રાણો સાથે ગૂંથાયેલું છે; તે વિશુદ્ધ થાય ત્યારે આ આત્મા પ્રગટ થાય છે.'",
+      "hi": "'यह सूक्ष्म आत्मा चित्त से जानने योग्य है, जिसमें प्राण पाँच प्रकार से प्रविष्ट हुआ है। प्रजाओं का समस्त चित्त प्राणों के साथ गुँथा हुआ है; उसके विशुद्ध होने पर यह आत्मा प्रकट होता है।'" },
+    { "ref": "3.1.10", "speaker": { "en": "Angiras", "gu": "અંગિરસ", "hi": "अंगिरस" }, "type": "answer",
+      "en": "'Whatever world one of purified being envisions in mind, and whatever desires he desires, he wins that world and those desires. Therefore one who wants prosperity should honor the knower of the Self.'",
+      "gu": "'વિશુદ્ધ સત્ત્વવાળો જે જે લોકને મનથી સંકલ્પે છે અને જે જે કામનાઓ ઇચ્છે છે, તે તે લોક અને તે કામનાઓ તે જીતે છે. તેથી ઐશ્વર્ય ઇચ્છનારે આત્મજ્ઞાનીનું પૂજન કરવું.'",
+      "hi": "'विशुद्ध सत्त्व वाला जिस-जिस लोक का मन से संकल्प करता है और जिन-जिन कामनाओं की इच्छा करता है, उस-उस लोक और उन कामनाओं को वह जीतता है। इसलिए ऐश्वर्य चाहने वाले को आत्मज्ञ का पूजन करना चाहिए।'" }
+  ],
+  "summary": {
+    "gu": "અંગિરસ બે પક્ષીઓનું દૃષ્ટાંત આપે છે: એક ફળ ખાય છે અને શોક કરે છે, બીજું જોયા કરે છે; બીજાને અને તેના મહિમાને જોતાં શોક જાય છે. સત્ય, તપ, જ્ઞાન અને બ્રહ્મચર્યથી શુભ્ર, જ્યોતિર્મય આત્મા પમાય છે, અને તે ચક્ષુ કે વાણીથી નહિ પણ જ્ઞાનની પ્રસન્નતાથી અને ધ્યાનથી જોવાય છે. સત્ય જ જીતે છે, અને વિશુદ્ધ સત્ત્વવાળો જે લોક ઇચ્છે તે જીતે છે.",
+    "en": "Angiras gives the image of two birds on one tree: one eats the fruit and grieves, the other looks on; seeing the other and his greatness, grief departs. The luminous, pure Self is gained by truth, tapas, knowledge and continence, and is seen not by eye or speech but through the grace of knowledge and meditation. Truth alone conquers, and one of purified being wins whatever world he wishes.",
+    "hi": "अंगिरस दो पक्षियों का दृष्टांत देते हैं: एक फल खाता है और शोक करता है, दूसरा देखता रहता है; दूसरे को और उसकी महिमा को देखने पर शोक दूर होता है। सत्य, तप, ज्ञान और ब्रह्मचर्य से शुभ्र, ज्योतिर्मय आत्मा प्राप्त होता है, और वह चक्षु या वाणी से नहीं, ज्ञान की प्रसन्नता और ध्यान से देखा जाता है। सत्य ही जीतता है, और विशुद्ध सत्त्व वाला जो लोक चाहे उसे जीतता है।"
+  },
+  "keyTeaching": {
+    "gu": "જીવ કર્મફળ ભોગવીને શોક કરે છે, પણ સાક્ષીરૂપ ઈશને અને તેના મહિમાને જાણતાં તે શોકમુક્ત થાય છે; સત્ય, તપ અને જ્ઞાનથી તે આત્મા પમાય છે.",
+    "en": "The person who eats the fruit grieves, but on seeing the lord who looks on, and his greatness, he is freed from grief; that Self is gained by truth, tapas and knowledge.",
+    "hi": "फल भोगने वाला पुरुष शोक करता है, पर साक्षी ईश और उसकी महिमा को देखकर वह शोकमुक्त हो जाता है; सत्य, तप और ज्ञान से वह आत्मा प्राप्त होता है।"
+  },
+  "quiz": [
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 1,
+      "question": { "gu": "ગ્રંથમાં બંને પક્ષીઓ ફળ ખાય છે.", "en": "In the text, both birds eat the fruit.", "hi": "ग्रंथ में दोनों पक्षी फल खाते हैं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે એક સ્વાદિષ્ટ ફળ ખાય છે, જ્યારે બીજું ખાતું નથી અને ફક્ત જુએ છે.", "en": "The text says one eats the sweet fruit while the other does not eat but looks on.", "hi": "ग्रंथ कहता है कि एक स्वादिष्ट फल खाता है, जबकि दूसरा खाता नहीं और केवल देखता है।" }
+    },
+    {
+      "type": "true_false", "difficulty": "easy", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ કહે છે કે સત્ય જ જીતે છે, અસત્ય નહિ.", "en": "The text says that truth alone conquers, not untruth.", "hi": "ग्रंथ कहता है कि सत्य ही जीतता है, असत्य नहीं।" },
+      "options": { "gu": ["સાચું", "ખોટું"], "en": ["True", "False"], "hi": ["सही", "गलत"] },
+      "explanation": { "gu": "ગ્રંથમાં સ્પષ્ટ કહ્યું છે: સત્યમેવ જયતે નાનૃતમ્.", "en": "The text states plainly: truth alone conquers, not untruth.", "hi": "ग्रंथ में स्पष्ट कहा है: सत्यमेव जयते नानृतम्।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 2,
+      "question": { "gu": "પુરુષ શોકથી ક્યારે મુક્ત થાય છે?", "en": "When is the person freed from grief?", "hi": "पुरुष शोक से कब मुक्त होता है?" },
+      "options": { "gu": ["જ્યારે તે ફળ ખાવાનું વધારે છે", "જ્યારે તે યજ્ઞ કરે છે", "જ્યારે તે બીજા ઈશને અને તેના મહિમાને જુએ છે", "જ્યારે તે લોકો વચ્ચે વાદ કરે છે"], "en": ["When he eats more of the fruit", "When he performs sacrifice", "When he sees the other, the lord, and his greatness", "When he debates among people"], "hi": ["जब वह अधिक फल खाता है", "जब वह यज्ञ करता है", "जब वह दूसरे ईश और उसकी महिमा को देखता है", "जब वह लोगों में वाद करता है"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે જ્યારે તે બીજા ઈશને અને તેના મહિમાને જુએ છે ત્યારે તે શોકરહિત થાય છે.", "en": "The text says that when he sees the other, the lord, and his greatness, he becomes free from grief.", "hi": "ग्रंथ कहता है कि जब वह दूसरे ईश और उसकी महिमा को देखता है तब वह शोकरहित होता है।" }
+    },
+    {
+      "type": "mcq", "difficulty": "medium", "correctAnswer": 0,
+      "question": { "gu": "ગ્રંથ પ્રમાણે આત્મા શાનાથી ગ્રહણ થતો નથી?", "en": "By what is the Self not grasped, according to the text?", "hi": "ग्रंथ के अनुसार आत्मा किससे ग्रहण नहीं होता?" },
+      "options": { "gu": ["ચક્ષુ અને વાણીથી", "સત્યથી", "બ્રહ્મચર્યથી", "સમ્યક્ જ્ઞાનથી"], "en": ["By the eye and by speech", "By truth", "By continence", "By right knowledge"], "hi": ["चक्षु और वाणी से", "सत्य से", "ब्रह्मचर्य से", "सम्यक् ज्ञान से"] },
+      "explanation": { "gu": "ગ્રંથ કહે છે કે તે ચક્ષુથી કે વાણીથી ગ્રહણ થતો નથી; સત્ય, તપ, જ્ઞાન અને બ્રહ્મચર્યથી તે પમાય છે.", "en": "The text says he is not grasped by eye or speech; he is gained by truth, tapas, knowledge and continence.", "hi": "ग्रंथ कहता है कि वह चक्षु या वाणी से ग्रहण नहीं होता; सत्य, तप, ज्ञान और ब्रह्मचर्य से प्राप्त होता है।" }
+    }
+  ]
+}
